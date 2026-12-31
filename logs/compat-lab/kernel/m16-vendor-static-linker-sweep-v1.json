@@ -1,0 +1,1491 @@
+{
+ "dlopenCandidates": {
+  "donorSystemOnlyNotLlndk": [
+   {
+    "alsoInStockSystem": true,
+    "lib": "libandroid.so",
+    "sample": [
+     "vendor/lib64/libmibokeh_855.so"
+    ],
+    "users": 1
+   },
+   {
+    "alsoInStockSystem": true,
+    "lib": "libdmabufheap.so",
+    "sample": [
+     "vendor/lib64/com.qti.feature2.anchorsync.so",
+     "vendor/lib64/libmialgo_rfs.so",
+     "vendor/lib64/libmialgo_video_seg_depth.so"
+    ],
+    "users": 5
+   }
+  ],
+  "inVendor": 891,
+  "inVndk30": 187,
+  "llndk": 12,
+  "nowhere": 131,
+  "referencedNames": 1223,
+  "stockSystemOnlyGoneInDonor": []
+ },
+ "dlopenNowhereTop": [
+  [
+   "libdspqueue_rpc_skel.so",
+   10,
+   [
+    "vendor/lib/libadsprpc.so",
+    "vendor/lib/libcdsprpc.so"
+   ]
+  ],
+  [
+   "liblmclient.so",
+   10,
+   [
+    "vendor/lib/libadsprpc.so",
+    "vendor/lib/libcdsprpc.so"
+   ]
+  ],
+  [
+   "libGLES_mali.so",
+   8,
+   [
+    "vendor/lib64/libanc_dc_base.so",
+    "vendor/lib64/libmialgo_ie_capture.so"
+   ]
+  ],
+  [
+   "libmialgo_basic_cdsp_skel.so",
+   8,
+   [
+    "vendor/lib64/libmialgo_ie_capture.so",
+    "vendor/lib64/libmialgo_ie_preview.so"
+   ]
+  ],
+  [
+   "librpcversion_skel.so",
+   8,
+   [
+    "vendor/lib/libadsprpc.so",
+    "vendor/lib/libcdsprpc.so"
+   ]
+  ],
+  [
+   "libirml.so",
+   6,
+   [
+    "vendor/lib64/libmiai_portraitsupernight.so",
+    "vendor/lib64/libmibokeh_845_video.so"
+   ]
+  ],
+  [
+   "libtbbmalloc.so",
+   6,
+   [
+    "vendor/lib64/libmiai_portraitsupernight.so",
+    "vendor/lib64/libmibokeh_845_video.so"
+   ]
+  ],
+  [
+   "libOpenCL_system.so",
+   5,
+   [
+    "vendor/lib64/libPlatformValidatorShared.so",
+    "vendor/lib64/libSNPE.so"
+   ]
+  ],
+  [
+   "libmemkind.so",
+   5,
+   [
+    "vendor/lib64/libanc_dc_base.so",
+    "vendor/lib64/libwa_depth.so"
+   ]
+  ],
+  [
+   "libOmxMux.so",
+   4,
+   [
+    "vendor/lib/libOmxCore.so",
+    "vendor/lib/libmm-omxcore.so"
+   ]
+  ],
+  [
+   "libPVROCL.so",
+   4,
+   [
+    "vendor/lib64/libanc_dc_base.so",
+    "vendor/lib64/libst_soft_isp_shared.so"
+   ]
+  ],
+  [
+   "libTango.so",
+   4,
+   [
+    "vendor/lib/libqti-iopd.so",
+    "vendor/lib/libqti-perfd.so"
+   ]
+  ],
+  [
+   "libfastcvdsp_skel.so",
+   4,
+   [
+    "vendor/lib/libfastcvopt.so",
+    "vendor/lib/libopenvx.so"
+   ]
+  ],
+  [
+   "libsnpe_dsp_domains_skel.so",
+   4,
+   [
+    "vendor/lib64/libsnpe_dsp_domains.so",
+    "vendor/lib64/libsnpe_dsp_domains_system.so"
+   ]
+  ],
+  [
+   "libsnpe_dsp_v65_domains_v2_skel.so",
+   4,
+   [
+    "vendor/lib64/libsnpe_dsp_domains.so",
+    "vendor/lib64/libsnpe_dsp_domains_system.so"
+   ]
+  ],
+  [
+   "libsnpe_dsp_v66_domains_v2_skel.so",
+   4,
+   [
+    "vendor/lib64/libsnpe_dsp_domains.so",
+    "vendor/lib64/libsnpe_dsp_domains_system.so"
+   ]
+  ],
+  [
+   "libpocl.so",
+   3,
+   [
+    "vendor/lib64/libanc_dc_base.so",
+    "vendor/lib64/libwa_widelens_undistort.so"
+   ]
+  ],
+  [
+   "libwfdconfigutils.so",
+   3,
+   [
+    "vendor/lib/libFileMux_proprietary.so",
+    "vendor/lib/libmmrtpencoder_proprietary.so"
+   ]
+  ],
+  [
+   "lib-imsoemsec.so",
+   2,
+   [
+    "vendor/lib/lib-rtpcore.so",
+    "vendor/lib64/lib-rtpcore.so"
+   ]
+  ],
+  [
+   "libCL.so",
+   2,
+   [
+    "vendor/lib/libswregistrationalgo.so",
+    "vendor/lib64/libswregistrationalgo.so"
+   ]
+  ],
+  [
+   "libGLES_android.so",
+   2,
+   [
+    "vendor/lib/egl/libq3dtools_adreno.so",
+    "vendor/lib64/egl/libq3dtools_adreno.so"
+   ]
+  ],
+  [
+   "libVKLayer_q3dtools.so",
+   2,
+   [
+    "vendor/lib/hw/vulkan.adreno.so",
+    "vendor/lib64/hw/vulkan.adreno.so"
+   ]
+  ],
+  [
+   "libanc_dc_plugin_xiaomi_v2.so",
+   2,
+   [
+    "vendor/lib64/libwa_depth.so",
+    "vendor/lib64/libwa_rtdof.so"
+   ]
+  ],
+  [
+   "libaudiohalplugin.so",
+   2,
+   [
+    "vendor/lib/libexthwplugin.so",
+    "vendor/lib64/libexthwplugin.so"
+   ]
+  ],
+  [
+   "libaudiozoom.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libautohal.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libbitml_nsp_skel.so",
+   2,
+   [
+    "vendor/lib/libbitmlengine.so",
+    "vendor/lib64/libbitmlengine.so"
+   ]
+  ],
+  [
+   "libboost.so",
+   2,
+   [
+    "vendor/lib/libgui_vendor.so",
+    "vendor/lib64/libgui_vendor.so"
+   ]
+  ],
+  [
+   "libbthost_if.so",
+   2,
+   [
+    "vendor/lib/hw/com.qualcomm.qti.bluetooth_audio@1.0-impl.so",
+    "vendor/lib64/hw/com.qualcomm.qti.bluetooth_audio@1.0-impl.so"
+   ]
+  ],
+  [
+   "libbthost_if_qti.so",
+   2,
+   [
+    "vendor/lib/hw/com.qualcomm.qti.bluetooth_audio@1.0-impl.so",
+    "vendor/lib64/hw/com.qualcomm.qti.bluetooth_audio@1.0-impl.so"
+   ]
+  ],
+  [
+   "libbthost_if_sink.so",
+   2,
+   [
+    "vendor/lib/liba2dpoffload.so",
+    "vendor/lib64/liba2dpoffload.so"
+   ]
+  ],
+  [
+   "libc2d2.so",
+   2,
+   [
+    "vendor/lib/libc2dcolorconvert.so",
+    "vendor/lib64/libc2dcolorconvert.so"
+   ]
+  ],
+  [
+   "libc2d30-a3xx.so",
+   2,
+   [
+    "vendor/lib/libC2D2.so",
+    "vendor/lib64/libC2D2.so"
+   ]
+  ],
+  [
+   "libc2plugin_store.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcirrusspkrprot.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_aacdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_aacenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_amrnbdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_amrnbenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_amrwbdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_amrwbenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_avcdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_avcenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_flacdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_flacenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_g711alawdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_g711mlawdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_gsmdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_h263dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_h263enc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_hevcdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_hevcenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_mp3dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_mpeg2dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_mpeg4dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_mpeg4enc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_opusdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_opusenc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_rawdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_vorbisdec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_vp8dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_vp8enc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_vp9dec.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcodec2_soft_vp9enc.so",
+   2,
+   [
+    "vendor/lib/libcodec2_vndk.so",
+    "vendor/lib64/libcodec2_vndk.so"
+   ]
+  ],
+  [
+   "libcsd-client.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libdsmfeedback.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libdsp_streamer_skel.so",
+   2,
+   [
+    "vendor/lib/hw/camera.qcom.so",
+    "vendor/lib64/hw/camera.qcom.so"
+   ]
+  ],
+  [
+   "libeglSubDriverFbdev.so",
+   2,
+   [
+    "vendor/lib/egl/libGLESv2_adreno.so",
+    "vendor/lib64/egl/libGLESv2_adreno.so"
+   ]
+  ],
+  [
+   "libeglSubDriverFreon.so",
+   2,
+   [
+    "vendor/lib/egl/libGLESv2_adreno.so",
+    "vendor/lib64/egl/libGLESv2_adreno.so"
+   ]
+  ],
+  [
+   "libeglSubDriverQnx.so",
+   2,
+   [
+    "vendor/lib/egl/libGLESv2_adreno.so",
+    "vendor/lib64/egl/libGLESv2_adreno.so"
+   ]
+  ],
+  [
+   "libeglSubDriverWayland.so",
+   2,
+   [
+    "vendor/lib/egl/libGLESv2_adreno.so",
+    "vendor/lib64/egl/libGLESv2_adreno.so"
+   ]
+  ],
+  [
+   "libeglSubDriverX11.so",
+   2,
+   [
+    "vendor/lib/egl/libGLESv2_adreno.so",
+    "vendor/lib64/egl/libGLESv2_adreno.so"
+   ]
+  ],
+  [
+   "libextqdsp.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libextspkr.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libextspkr_tfa.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libfb.so",
+   2,
+   [
+    "vendor/lib/libqti-perfd.so",
+    "vendor/lib64/libqti-perfd.so"
+   ]
+  ],
+  [
+   "libfcvopt.so",
+   2,
+   [
+    "vendor/lib/libfastcvopt.so",
+    "vendor/lib64/libfastcvopt.so"
+   ]
+  ],
+  [
+   "libhcp_rpc_skel.so",
+   2,
+   [
+    "vendor/lib/libvpplibrary.so",
+    "vendor/lib64/libvpplibrary.so"
+   ]
+  ],
+  [
+   "libhta_dsp_skel.so",
+   2,
+   [
+    "vendor/lib/libhta_hexagon_runtime.so",
+    "vendor/lib64/libhta_hexagon_runtime.so"
+   ]
+  ],
+  [
+   "libhwdepcal.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libimmotion_skel.so",
+   2,
+   [
+    "vendor/lib/libvppimmotion.so",
+    "vendor/lib64/libvppimmotion.so"
+   ]
+  ],
+  [
+   "libion_mtk.so",
+   2,
+   [
+    "vendor/lib64/libarcsoft_mf_superresolution.so",
+    "vendor/lib64/libxmi_high_dynamic_range.so"
+   ]
+  ],
+  [
+   "libizat_api_pds.so",
+   2,
+   [
+    "vendor/lib/liblbs_core.so",
+    "vendor/lib64/liblbs_core.so"
+   ]
+  ],
+  [
+   "libkernelmanager.so",
+   2,
+   [
+    "vendor/lib/libCB.so",
+    "vendor/lib64/libCB.so"
+   ]
+  ],
+  [
+   "libloc_api-rpc-qc.so",
+   2,
+   [
+    "vendor/lib/libloc_core.so",
+    "vendor/lib64/libloc_core.so"
+   ]
+  ],
+  [
+   "libloc_emu.so",
+   2,
+   [
+    "vendor/lib/libgps.utils.so",
+    "vendor/lib64/libgps.utils.so"
+   ]
+  ],
+  [
+   "libloc_eng_hub.so",
+   2,
+   [
+    "vendor/lib/libgnss.so",
+    "vendor/lib64/libgnss.so"
+   ]
+  ],
+  [
+   "libloc_net_iface.so",
+   2,
+   [
+    "vendor/lib/libgnss.so",
+    "vendor/lib64/libgnss.so"
+   ]
+  ],
+  [
+   "libloc_sll_impl.so",
+   2,
+   [
+    "vendor/lib/libsynergy_loc_api.so",
+    "vendor/lib64/libsynergy_loc_api.so"
+   ]
+  ],
+  [
+   "libloc_sll_sim.so",
+   2,
+   [
+    "vendor/lib/libsynergy_loc_api.so",
+    "vendor/lib64/libsynergy_loc_api.so"
+   ]
+  ],
+  [
+   "liblocdiagiface.so",
+   2,
+   [
+    "vendor/lib/libgnss.so",
+    "vendor/lib64/libgnss.so"
+   ]
+  ],
+  [
+   "libmaxxaudio.so",
+   2,
+   [
+    "vendor/lib/hw/audio.primary.kona.so",
+    "vendor/lib64/hw/audio.primary.kona.so"
+   ]
+  ],
+  [
+   "libonebinary.so",
+   2,
+   [
+    "vendor/lib/nfc_nci.nqx.default.hw.so",
+    "vendor/lib64/nfc_nci.nqx.default.hw.so"
+   ]
+  ],
+  [
+   "libopenvxdsp_skel.so",
+   2,
+   [
+    "vendor/lib/libopenvx.so",
+    "vendor/lib64/libopenvx.so"
+   ]
+  ],
+  [
+   "libqc2vppfilter.so",
+   2,
+   [
+    "vendor/lib/libqcodec2_basecodec.so",
+    "vendor/lib64/libqcodec2_basecodec.so"
+   ]
+  ],
+  [
+   "libqcomvoiceprocessingdescriptors.so",
+   2,
+   [
+    "vendor/lib/soundfx/libqcomvoiceprocessing.so",
+    "vendor/lib64/soundfx/libqcomvoiceprocessing.so"
+   ]
+  ],
+  [
+   "librcmask.so",
+   2,
+   [
+    "vendor/lib/libsdmextension.so",
+    "vendor/lib64/libsdmextension.so"
+   ]
+  ],
+  [
+   "libscalar.so",
+   2,
+   [
+    "vendor/lib/libsdmextension.so",
+    "vendor/lib64/libsdmextension.so"
+   ]
+  ],
+  [
+   "libsn100u.so",
+   2,
+   [
+    "vendor/lib/nfc_nci.nqx.default.hw.so",
+    "vendor/lib64/nfc_nci.nqx.default.hw.so"
+   ]
+  ],
+  [
+   "libsn100u_fw_pku.so",
+   2,
+   [
+    "vendor/lib/nfc_nci.nqx.default.hw.so",
+    "vendor/lib64/nfc_nci.nqx.default.hw.so"
+   ]
+  ],
+  [
+   "libsn100u_fw_platform.so",
+   2,
+   [
+    "vendor/lib/nfc_nci.nqx.default.hw.so",
+    "vendor/lib64/nfc_nci.nqx.default.hw.so"
+   ]
+  ],
+  [
+   "libsnapdragoncolor.so",
+   2,
+   [
+    "vendor/lib/libsdmcore.so",
+    "vendor/lib64/libsdmcore.so"
+   ]
+  ],
+  [
+   "libsnpe_oem.so",
+   2,
+   [
+    "vendor/lib64/libPlatformValidatorShared.so",
+    "vendor/lib64/libSNPE.so"
+   ]
+  ],
+  [
+   "libunity.so",
+   2,
+   [
+    "vendor/lib/libqti-perfd.so",
+    "vendor/lib64/libqti-perfd.so"
+   ]
+  ],
+  [
+   "libvoH264Dec_v7_OSMP.so",
+   2,
+   [
+    "vendor/lib/libqti-perfd.so",
+    "vendor/lib64/libqti-perfd.so"
+   ]
+  ],
+  [
+   "libvossl_OSMP.so",
+   2,
+   [
+    "vendor/lib/libqti-perfd.so",
+    "vendor/lib64/libqti-perfd.so"
+   ]
+  ],
+  [
+   "libvpp_svc_skel.so",
+   2,
+   [
+    "vendor/lib/libvpplibrary.so",
+    "vendor/lib64/libvpplibrary.so"
+   ]
+  ],
+  [
+   "libwfdcommonutils.so",
+   2,
+   [
+    "vendor/lib/libmmrtpdecoder_proprietary.so",
+    "vendor/lib/libmmrtpencoder_proprietary.so"
+   ]
+  ],
+  [
+   "libwpa_drv_oem.so",
+   2,
+   [
+    "vendor/bin/hw/hostapd",
+    "vendor/bin/hw/wpa_supplicant"
+   ]
+  ],
+  [
+   "libOpenCL-pixel.so",
+   1,
+   [
+    "vendor/lib64/libxmi_high_dynamic_range.so"
+   ]
+  ],
+  [
+   "libSuperSensor_skel.so",
+   1,
+   [
+    "vendor/lib64/libSuperSensor.so"
+   ]
+  ],
+  [
+   "libadsprpc_system.so",
+   1,
+   [
+    "vendor/lib64/libPlatformValidatorShared.so"
+   ]
+  ],
+  [
+   "libcnelog.so",
+   1,
+   [
+    "vendor/bin/cnd"
+   ]
+  ],
+  [
+   "libhdr_cdsp_skel.so",
+   1,
+   [
+    "vendor/lib64/libxmi_high_dynamic_range_cdsp.so"
+   ]
+  ],
+  [
+   "libhexagon_nn_skel.so",
+   1,
+   [
+    "vendor/lib64/unnhal-acc-hvx.so"
+   ]
+  ],
+  [
+   "libhexagon_nn_skel_secondary.so",
+   1,
+   [
+    "vendor/lib64/unnhal-acc-hvx.so"
+   ]
+  ],
+  [
+   "libittnotify.so",
+   1,
+   [
+    "vendor/lib64/libfocus.so"
+   ]
+  ],
+  [
+   "libloadalgo_skel.so",
+   1,
+   [
+    "vendor/bin/loadalgo"
+   ]
+  ],
+  [
+   "libloc_multinet.so",
+   1,
+   [
+    "vendor/bin/ssgtzd"
+   ]
+  ],
+  [
+   "libmemperfd.so",
+   1,
+   [
+    "vendor/bin/hw/vendor.qti.hardware.perf@2.2-service"
+   ]
+  ],
+  [
+   "libmialgo_rfs_cdsp_skel.so",
+   1,
+   [
+    "vendor/lib64/libmialgo_rfs.so"
+   ]
+  ],
+  [
+   "libneuron_adapter.so",
+   1,
+   [
+    "vendor/lib64/libmibokeh_855.so"
+   ]
+  ],
+  [
+   "libneuronusdk_adapter.mtk.so",
+   1,
+   [
+    "vendor/lib64/libmibokeh_855.so"
+   ]
+  ],
+  [
+   "libpn548ad_fw.so",
+   1,
+   [
+    "vendor/bin/ftmdaemon"
+   ]
+  ],
+  [
+   "libpn553_fw.so",
+   1,
+   [
+    "vendor/bin/ftmdaemon"
+   ]
+  ],
+  [
+   "libpn557_fw.so",
+   1,
+   [
+    "vendor/bin/ftmdaemon"
+   ]
+  ],
+  [
+   "libqc-opt.so",
+   1,
+   [
+    "vendor/lib64/libSNPE.so"
+   ]
+  ],
+  [
+   "libsnpe_loader.so",
+   1,
+   [
+    "vendor/lib64/libanc_dc_base.so"
+   ]
+  ],
+  [
+   "libtzcom.so",
+   1,
+   [
+    "vendor/bin/ssgtzd"
+   ]
+  ],
+  [
+   "libvpu.so",
+   1,
+   [
+    "vendor/lib64/libarcsoft_mf_superresolution.so"
+   ]
+  ],
+  [
+   "libwa_ancbase.so",
+   1,
+   [
+    "vendor/lib64/libanc_dc_base.so"
+   ]
+  ]
+ ],
+ "donorApexLibrariesAcceptedByNameOnly": {
+  "libandroidicu.so": 4,
+  "libcom.android.tethering.connectivity_native.so": 36
+ },
+ "filesWithFindings": [],
+ "limits": [
+  "DT_NEEDED closure only; dlopen strings are a heuristic",
+  "shared objects may legitimately get symbols from the loading executable",
+  "rules transcribed from AOSP linkerconfig; Xiaomi may differ",
+  "symbol versions and C++ ABI not checked",
+  "stock bionic not available for the LLNDK ABI diff"
+ ],
+ "llndkAbi": [
+  {
+   "arch": "lib64",
+   "donorExports": 124,
+   "donorFile": true,
+   "lib": "libEGL.so",
+   "removedInDonor": 6,
+   "stockExports": 130,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 278,
+   "donorFile": true,
+   "lib": "libGLESv1_CM.so",
+   "removedInDonor": 0,
+   "stockExports": 278,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 846,
+   "donorFile": true,
+   "lib": "libGLESv2.so",
+   "removedInDonor": 0,
+   "stockExports": 846,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 846,
+   "donorFile": true,
+   "lib": "libGLESv3.so",
+   "removedInDonor": 0,
+   "stockExports": 846,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 116,
+   "donorFile": true,
+   "lib": "libRS.so",
+   "removedInDonor": 0,
+   "stockExports": 116,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 14,
+   "donorFile": true,
+   "lib": "libandroid_net.so",
+   "removedInDonor": 0,
+   "stockExports": 13,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 214,
+   "donorFile": true,
+   "lib": "libbinder_ndk.so",
+   "removedInDonor": 0,
+   "stockExports": 145,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorFile": true,
+   "lib": "libc.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 7,
+   "donorFile": true,
+   "lib": "libcgrouprc.so",
+   "removedInDonor": 0,
+   "stockExports": 7,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 2133,
+   "donorFile": true,
+   "lib": "libclang_rt.asan-aarch64-android.so",
+   "removedInDonor": 2,
+   "stockExports": 1511,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorFile": false,
+   "lib": "libclang_rt.asan-arm-android.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib64",
+   "donorFile": true,
+   "lib": "libdl.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 527,
+   "donorFile": true,
+   "lib": "libft2.so",
+   "removedInDonor": 0,
+   "stockExports": 521,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 64,
+   "donorFile": true,
+   "lib": "liblog.so",
+   "removedInDonor": 0,
+   "stockExports": 63,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorFile": true,
+   "lib": "libm.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 379,
+   "donorFile": true,
+   "lib": "libmediandk.so",
+   "removedInDonor": 8,
+   "stockExports": 317,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 79,
+   "donorFile": true,
+   "lib": "libnativewindow.so",
+   "removedInDonor": 1,
+   "stockExports": 69,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorFile": false,
+   "lib": "libneuralnetworks.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 51,
+   "donorFile": true,
+   "lib": "libselinux.so",
+   "removedInDonor": 0,
+   "stockExports": 49,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 10,
+   "donorFile": true,
+   "lib": "libsync.so",
+   "removedInDonor": 0,
+   "stockExports": 10,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 3,
+   "donorFile": true,
+   "lib": "libvndksupport.so",
+   "removedInDonor": 0,
+   "stockExports": 3,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib64",
+   "donorExports": 261,
+   "donorFile": true,
+   "lib": "libvulkan.so",
+   "removedInDonor": 0,
+   "stockExports": 234,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 124,
+   "donorFile": true,
+   "lib": "libEGL.so",
+   "removedInDonor": 6,
+   "stockExports": 130,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 278,
+   "donorFile": true,
+   "lib": "libGLESv1_CM.so",
+   "removedInDonor": 0,
+   "stockExports": 278,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 846,
+   "donorFile": true,
+   "lib": "libGLESv2.so",
+   "removedInDonor": 0,
+   "stockExports": 846,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 846,
+   "donorFile": true,
+   "lib": "libGLESv3.so",
+   "removedInDonor": 0,
+   "stockExports": 846,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 116,
+   "donorFile": true,
+   "lib": "libRS.so",
+   "removedInDonor": 0,
+   "stockExports": 116,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 14,
+   "donorFile": true,
+   "lib": "libandroid_net.so",
+   "removedInDonor": 0,
+   "stockExports": 13,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 214,
+   "donorFile": true,
+   "lib": "libbinder_ndk.so",
+   "removedInDonor": 0,
+   "stockExports": 145,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorFile": true,
+   "lib": "libc.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib",
+   "donorExports": 7,
+   "donorFile": true,
+   "lib": "libcgrouprc.so",
+   "removedInDonor": 0,
+   "stockExports": 7,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorFile": false,
+   "lib": "libclang_rt.asan-aarch64-android.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib",
+   "donorExports": 2220,
+   "donorFile": true,
+   "lib": "libclang_rt.asan-arm-android.so",
+   "removedInDonor": 2,
+   "stockExports": 1576,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorFile": true,
+   "lib": "libdl.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib",
+   "donorExports": 527,
+   "donorFile": true,
+   "lib": "libft2.so",
+   "removedInDonor": 0,
+   "stockExports": 521,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 64,
+   "donorFile": true,
+   "lib": "liblog.so",
+   "removedInDonor": 0,
+   "stockExports": 63,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorFile": true,
+   "lib": "libm.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib",
+   "donorExports": 379,
+   "donorFile": true,
+   "lib": "libmediandk.so",
+   "removedInDonor": 8,
+   "stockExports": 317,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 79,
+   "donorFile": true,
+   "lib": "libnativewindow.so",
+   "removedInDonor": 1,
+   "stockExports": 69,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorFile": false,
+   "lib": "libneuralnetworks.so",
+   "stockFile": false
+  },
+  {
+   "arch": "lib",
+   "donorExports": 51,
+   "donorFile": true,
+   "lib": "libselinux.so",
+   "removedInDonor": 0,
+   "stockExports": 49,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 10,
+   "donorFile": true,
+   "lib": "libsync.so",
+   "removedInDonor": 0,
+   "stockExports": 10,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 3,
+   "donorFile": true,
+   "lib": "libvndksupport.so",
+   "removedInDonor": 0,
+   "stockExports": 3,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  },
+  {
+   "arch": "lib",
+   "donorExports": 262,
+   "donorFile": true,
+   "lib": "libvulkan.so",
+   "removedInDonor": 0,
+   "stockExports": 234,
+   "stockFile": true,
+   "vendorElfsImportingRemoved": {}
+  }
+ ],
+ "missingLibraries": {},
+ "negativeControlWithoutVndk30": false,
+ "status": "M16_FULL_VENDOR_STATIC_LINKER_SWEEP_SOURCE_ONLY_NOT_RUNTIME",
+ "summary": {
+  "clean": 2090,
+  "elfs": 2090,
+  "elfsWithUndefinedSymbols": 2080,
+  "executables": 240,
+  "executablesWithUnexportedSymbols": 0,
+  "samedirOnly": 0,
+  "sharedObjects": 1850,
+  "sharedObjectsWithUnexportedSymbols": 0,
+  "undefinedSymbolReferencesChecked": 209520,
+  "withLibraryProblems": 0
+ },
+ "symbolsExportedNowhere": {
+  "count": 0,
+  "top": []
+ }
+}

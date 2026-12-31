@@ -1,0 +1,38 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "867407d0060792ce0ee1ccc6277bf6cc3859fbd23961cd4f19649308a5d5472d",
+ "sourceBytes": 4297646080,
+ "outputBytes": 4239765504,
+ "outputSha256": "ae837ce6deaeb71730494629ee5de92a38baa20a89aede05a3aad6acfb0a031a",
+ "inodesBefore": 2285,
+ "inodesAfter": 2281,
+ "overlay": [
+  {
+   "path": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "replaced": true,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "dc41c2590601fa397a8a941ea4e4b823cd48bf564859cd2bc3cc4eb02de84d9f"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "priv-app/MiuiCamera/oat",
+   "inodes": 4
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

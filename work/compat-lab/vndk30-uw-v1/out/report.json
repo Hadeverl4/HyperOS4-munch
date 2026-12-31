@@ -1,0 +1,27 @@
+{
+ "status": "PC_BUILT_NOT_ON_DEVICE",
+ "changed_libcxx_blocks": [
+  24074,
+  24079,
+  24104
+ ],
+ "libcxx_extent": [
+  24061,
+  24234
+ ],
+ "e2fsck_n": [
+  "Pass 5: Checking group summary information",
+  "/tmp/b/payload.img: 597/608 files (2.5% non-contiguous), 27692/27698 blocks",
+  "e2fsck 1.47.0 (5-Feb-2023)"
+ ],
+ "avb": [
+  "Image size:               114360320 bytes",
+  "Public key (sha1):        e2ed4751555a43b5c6d24fc76d4baa0db505a3f1",
+  "      Salt:                  041b9a73ccf530693ebe82982f9a62fd63d1d487a3985f2b58e78db4d83d5088",
+  "      Root Digest:           1aa8f7ce3e4912244af397edc283fdd1a80ea77b7c7497b9deb70337c6a10213"
+ ],
+ "apex_sha256": "108029fcb708628f5114d6e53ec36877de6d7c95ea28bfe54445fc81ecb81865",
+ "apex_bytes": 114446336,
+ "libuw_sha256": "6967472723b79a055b0d866c074669dea08936acb09a971c2805cad029877ccb",
+ "libcxx_sha256": "8132946af6b323fa24ad6809ecfce0946f4a46d89e130be9e7496ebf0d439c7c"
+}

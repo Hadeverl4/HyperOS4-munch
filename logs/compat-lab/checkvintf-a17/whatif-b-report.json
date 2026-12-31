@@ -1,0 +1,24 @@
+{
+ "packages": [
+  "com.qualcomm.qti.bluetooth_audio",
+  "vendor.qti.gnss",
+  "vendor.qti.hardware.audiohalext",
+  "vendor.rongcard.hardware.eid",
+  "vendor.xiaomi.hardware.antdtx",
+  "vendor.xiaomi.hardware.citsensorservice",
+  "vendor.xiaomi.hardware.citvendorservice",
+  "vendor.xiaomi.hardware.mfidoca",
+  "vendor.xiaomi.hardware.midevauth",
+  "vendor.xiaomi.hardware.mioob",
+  "vendor.xiaomi.hardware.mlipay",
+  "vendor.xiaomi.hardware.mtdservice",
+  "vendor.xiaomi.hardware.tidaservice",
+  "vendor.xiaomi.hardware.touchfeature",
+  "vendor.xiaomi.hardware.vsimapp"
+ ],
+ "blocksCopied": 16,
+ "packagesNotInStockMatrix": [],
+ "scratchSha256Before": "bd6cc3392253c7fbd266b82ebcf3798dc82ef81a18dab4ffc9c5b95864461498",
+ "scratchSha256After": "2864e8590710729ac41d92f869028cecf33594c10edad6092b01a8f611712380",
+ "stockMatrixSha256": "1ded618ebf894ab4e4e443640175fcae28b9e4a57d3351c1f9886476f7b7d01c"
+}

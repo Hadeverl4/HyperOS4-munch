@@ -1,0 +1,377 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "7ef3513a429e648fc6f90421542c332ba39f046da2731358be5cb87b113b3855",
+ "sourceBytes": 3413553152,
+ "outputBytes": 3259604992,
+ "outputSha256": "04157ad7569d8db8a38cfe705c167d4285975ed56316ee5883c560f0b680882d",
+ "inodesBefore": 2158,
+ "inodesAfter": 2104,
+ "overlay": [
+  {
+   "path": "app/AiAsstVision/AiAsstVision.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c86ddfb0e6ea577fd178c6edaedadcf47319a2718edf5d1a56818574839329d7"
+  },
+  {
+   "path": "app/Calendar/Calendar.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "00faef3cf428989f55531b918580e76959482158062c053106ae4f1fdc4bb74f"
+  },
+  {
+   "path": "app/MediaViewerGlobal/MediaViewerGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "02b6d250b276e31abe8629a437a253c3e17e7fc4328a720d2ef0134d41597f50"
+  },
+  {
+   "path": "app/MiBugReportOS4Global/MiBugReportOS4Global.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "968f92b990956d7908282737b99ac5db458648d625d1110c38314358aa2659b3"
+  },
+  {
+   "path": "app/MiLinkOS4Global/MiLinkOS4Global.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1172877cff791ea8f16a8c6f75a0f385d57640bbc7d9a3680cacfe1176f545c5"
+  },
+  {
+   "path": "app/MiSightServiceGlobal/MiSightServiceGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2f50e1b536a5f4542ac2b4a8f68b4e42b5d077609e62d48d655295ec48235804"
+  },
+  {
+   "path": "app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "31e0ce18df11e86a03165e32544188f6a900c5b37901517763d7fdd63d9190e1"
+  },
+  {
+   "path": "app/MIUIFileExplorerGlobal/MIUIFileExplorerGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "11222fc076e6e8fa2f4796745405eb09d1d9ec7d9b2367d46524c9ff9bc0edfb"
+  },
+  {
+   "path": "app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f9224148066716569c2e5ffa46d57fb0dbb268876ed606ed3794a8904f951a26"
+  },
+  {
+   "path": "app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ac6e5abaff0b5168fdb088832cca7bad62d581b0bc6d3c0f54daa958ce004fb6"
+  },
+  {
+   "path": "app/MIUISecurityAdd/MIUISecurityAdd.apk",
+   "replaced": true,
+   "labelFrom": "app/MIUISecurityAdd/MIUISecurityAdd.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2ce8acb97a1f29051bd16e4ddcbce15b4340d5acafba30389bdac8f5975e31d8"
+  },
+  {
+   "path": "app/MiuixEditor_global/MiuixEditor_global.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "138a3c8c6e29b363c7604a6853337ea7156183283b0d0f313f6ffdd550eeb853"
+  },
+  {
+   "path": "app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6e7ac1e1b43c180503b5a73490760e33332076daab90d2fa8af5937f4cf58e51"
+  },
+  {
+   "path": "app/XMSFKeeperAll/XMSFKeeperAll.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f3d3bc80d6cf3a3ec1b1dee52da35cc9565905af37335a8aee364ea13d836e72"
+  },
+  {
+   "path": "data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "99973d74bd7d0116b76a533e09aa71343e395c5bed696e5fa2d976c092e02009"
+  },
+  {
+   "path": "data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f72eb61a55171ae85dffe2bc1592073d68d3a0efceb6b7cb8a16d05874994a04"
+  },
+  {
+   "path": "data-app/MiuiCalendarGlobal/MiuiCalendarGlobal.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "efba927ce8983fd9caa5e1d862136c3b902ee82d6773b10313c1883a35853920"
+  },
+  {
+   "path": "data-app/MIUICompassGlobal/MIUICompassGlobal.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8279c271d94f78a59ae143fab1d2713980414caac3e72d9c3d72782715f4e22c"
+  },
+  {
+   "path": "data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "918f5513ae3303e4571ef9d5db578a366311008d05db1678a7817e9efefaa15c"
+  },
+  {
+   "path": "data-app/MIUINotes/MIUINotes.apk",
+   "replaced": true,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bedcb213ea6c3aa220be02a844edad73163303bb0d907fff5afd8c0b9626fddd"
+  },
+  {
+   "path": "data-app/MiuiScanner/MiuiScanner.apk",
+   "replaced": true,
+   "labelFrom": "data-app/MiuiScanner/MiuiScanner.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ecd1a02f66b5f1b2e3212d19fdfd8489eefa3098c897aaf25f147573c857016b"
+  },
+  {
+   "path": "data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk",
+   "replaced": false,
+   "labelFrom": "data-app/MIUINotes/MIUINotes.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3e3c81d155d05bee2cac918fce04e3136c0b21cfcaa94178b015d77373b723f4"
+  },
+  {
+   "path": "etc/removable_apk_info.xml",
+   "replaced": true,
+   "labelFrom": "etc/removable_apk_info.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "239a7a1e1c2f4d910c7c1e080d5d96f18dd9eb46a0fbf021c9dce5a12cdf43c0"
+  },
+  {
+   "path": "etc/permissions/privapp-permissions-munch-m23.xml",
+   "replaced": false,
+   "labelFrom": "etc/permissions/privapp-permissions-product.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d143b9cc0316a87a77264c0e8f56f34904aec2758beb80284665e20b51985137"
+  },
+  {
+   "path": "overlay/MiuiFrameworkResOverlay.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MiuiFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "26022162c45d7b40a3e5b54177142fb12bcc75a6de902ab2b8323199b9c4d5e8"
+  },
+  {
+   "path": "overlay/MiuiPermissionControllerOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8a5f677a14bf975006e9b6221caf91810aeae40eacc73922706ce75a83391911"
+  },
+  {
+   "path": "priv-app/MIServiceGlobal/MIServiceGlobal.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7acf2245819f0e773929b8b8741aa5e98b86ec7144e8cce566b070363e0fb628"
+  },
+  {
+   "path": "priv-app/MIShareGlobal/MIShareGlobal.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e0500fc62f95de68d43c04487de5ed1a5a0f5a3d2e0b0d718048420e42ee380e"
+  },
+  {
+   "path": "priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cce8053cbce9c28e8163d7a8e5da3bf67a6a58d2e229c73d614f1726ba7a2851"
+  },
+  {
+   "path": "priv-app/MiuiFindDevice/MiuiFindDevice.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55cbc4d9b888c4df505ffdc94630879efda4953c8e8e5551fe7b3ca11b270b88"
+  },
+  {
+   "path": "priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d969d606038b0be310a44dc5c44c6ff782d3c52a8004c0dfe6646c97fe3cfc12"
+  }
+ ],
+ "newDirectories": [
+  "app/AiAsstVision",
+  "app/Calendar",
+  "app/MediaViewerGlobal",
+  "app/MiBugReportOS4Global",
+  "app/MiLinkOS4Global",
+  "app/MiSightServiceGlobal",
+  "app/MIUICloudServiceGlobal",
+  "app/MIUIFileExplorerGlobal",
+  "app/MIUIGuardProviderGlobal",
+  "app/MIUIMiCloudSyncGlobal",
+  "app/MiuixEditor_global",
+  "app/XiaomiSimActivateServiceGlobal",
+  "app/XMSFKeeperAll",
+  "data-app/MiGalleryLockScreenGlobalOs4",
+  "data-app/MIUICalculatorGlobal",
+  "data-app/MiuiCalendarGlobal",
+  "data-app/MIUICompassGlobal",
+  "data-app/MIUIDeskClockGlobal",
+  "data-app/MIUISoundRecorderTargetSdk30Global",
+  "priv-app/MIServiceGlobal",
+  "priv-app/MIShareGlobal",
+  "priv-app/MIUICloudBackupGlobal",
+  "priv-app/MiuiFindDevice",
+  "priv-app/MIUISecurityCenterGlobal"
+ ],
+ "removed": [
+  {
+   "path": "data-app/MIUIDeskClock",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUICalculator",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUICompass",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUISoundRecorderTargetSdk30",
+   "inodes": 2
+  },
+  {
+   "path": "app/MediaViewer",
+   "inodes": 6
+  },
+  {
+   "path": "app/MiuixEditor",
+   "inodes": 6
+  },
+  {
+   "path": "app/MIUIFileExplorer",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIGalleryLockscreen",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIService",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUICalendar",
+   "inodes": 2
+  },
+  {
+   "path": "app/MIUICloudService",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MIUICloudBackup",
+   "inodes": 6
+  },
+  {
+   "path": "app/MIUIMiCloudSync",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MIUIFindDeviceCN",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MIShare",
+   "inodes": 2
+  },
+  {
+   "path": "app/MiLinkOS4Cn",
+   "inodes": 2
+  },
+  {
+   "path": "app/XiaomiSimActivateServiceCn",
+   "inodes": 6
+  },
+  {
+   "path": "app/MIUIGuardProvider",
+   "inodes": 2
+  },
+  {
+   "path": "app/MiBugReportOS4",
+   "inodes": 6
+  },
+  {
+   "path": "app/XMSFKeeperCN",
+   "inodes": 6
+  },
+  {
+   "path": "app/AiasstVision",
+   "inodes": 2
+  },
+  {
+   "path": "app/MiSightServiceCn",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MIUISecurityCenter",
+   "inodes": 6
+  },
+  {
+   "path": "app/MIUISecurityAdd/oat",
+   "inodes": 4
+  },
+  {
+   "path": "data-app/MIUIEmail",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIBestPhotos",
+   "inodes": 2
+  },
+  {
+   "path": "priv-app/AutoRegistration",
+   "inodes": 6
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

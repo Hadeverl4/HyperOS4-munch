@@ -1,0 +1,901 @@
+{
+  "status": "HOST_PREBUILT_SELINUX_DIAGNOSTIC_ONLY",
+  "testMethod": "secilc 3.11 strict -m -M true -G -c 30 on combined prebuilt partition CIL",
+  "runs": [
+    {
+      "label": "stock",
+      "file": "logs/compat-lab/baseline-stock-munch-3_11/selinux/strict.stderr.log",
+      "sha256": "493bdb3d9a87e182527400cb97b259bc18fc7053f03f8e113dd4ea52a76c9998",
+      "total": 203,
+      "unique": 203,
+      "origins": {
+        "Legacy vendor versioned public policy": 57,
+        "Stock Android14 platform": 146
+      }
+    },
+    {
+      "label": "donor-stock",
+      "file": "logs/compat-lab/stock-munch-mapping-3_11/selinux/strict.stderr.log",
+      "sha256": "9e0a3bc84c1aef7a5d1b8e5b1c2ee9a16bb9e495ab962bca97b81ed375d9e849",
+      "total": 314,
+      "unique": 313,
+      "origins": {
+        "Legacy vendor versioned public policy": 93,
+        "Android17 product": 1,
+        "Android17 system_ext": 5,
+        "Android17 platform": 215
+      }
+    },
+    {
+      "label": "donor-ki",
+      "file": "logs/compat-lab/debian-3_11/selinux/strict.stderr.log",
+      "sha256": "8e19b96d5192a0d67c3e0aa10d02231bdf0e5fbc278e6bb0721c4fc2d5dc2ab9",
+      "total": 316,
+      "unique": 314,
+      "origins": {
+        "Legacy vendor versioned public policy": 92,
+        "Android17 product": 1,
+        "Android17 system_ext": 5,
+        "Android17 platform": 218
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "against": "stock",
+      "test": "donor-stock",
+      "sharedUniqueRules": 87,
+      "uniqueRulesOnlyInTest": 226,
+      "uniqueRulesOnlyInBaseline": 116,
+      "compilerBlocksOnTestOnlyRules": 227,
+      "compilerBlocksOnBaselineOnlyRules": 116,
+      "originForTestOnlyRules": {
+        "Legacy vendor versioned public policy": 36,
+        "Android17 product": 1,
+        "Android17 system_ext": 5,
+        "Android17 platform": 185
+      },
+      "sampleTestOnlyRules": [
+        {
+          "rule": "(neverallow base_typeattr_223_30_0 exported3_default_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow init_dev_config telephony_config_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/init_dev_config.te",
+          "blocks": 2
+        },
+        {
+          "rule": "(neverallow base_typeattr_534_30_0 vold_metadata_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (file (read write getattr open)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_532_30_0 vold_metadata_file_30_0 (file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (file (read write getattr open)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_309_30_0 vold_metadata_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (dir (search)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow shell_30_0 dev_type (blk_file (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow shell apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/shell.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_496_30_0 adbd_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow adbd_common adbd_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/adbd_common.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_223_30_0 media_variant_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow init_dev_config media_variant_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/init_dev_config.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_454_30_0 iorapd_data_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_data_file (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/iorapd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_452_30_0 iorapd_data_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_data_file (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/iorapd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_451_30_0 iorapd_service_30_0 (service_manager (add)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_service (service_manager (add find)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/installd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_445_30_0 system_data_root_file_30_0 (dir (write add_name remove_name)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow casefolding_remover system_data_root_file (dir (read write create open add_name remove_name rmdir)))",
+            "(allow userdata_alias_remove system_data_root_file (dir (write remove_name)))"
+          ],
+          "firstSource": "system/sepolicy/private/casefolding_remover.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_388_30_0 file_type (file (execute_no_trans)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow base_typeattr_412 shell_exec (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))",
+            "(allow base_typeattr_412 toolbox_exec (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))"
+          ],
+          "firstSource": "system/sepolicy/private/domain.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_283_30_0 base_typeattr_284_30_0 (process (transition dyntransition)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow native_app_zygote isolated_app (process (dyntransition)))",
+            "(allow zygote_next isolated_app (process (dyntransition)))"
+          ],
+          "firstSource": "system/sepolicy/private/native_app_zygote.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_178_30_0 proc_30_0 (dir (mounton)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow dexopt_chroot_setup proc (dir (mounton)))"
+          ],
+          "firstSource": "system/sepolicy/private/dexopt_chroot_setup.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_250_30_0 base_typeattr_252_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow hal_face face_vendor_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))",
+            "(allow hal_fingerprint fingerprint_vendor_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))"
+          ],
+          "firstSource": null,
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_250_30_0 base_typeattr_251_30_0 (file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow crosvm_domain vendor_vm_data_file (file (ioctl read getattr lock)))",
+            "(allow hal_face face_vendor_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))",
+            "(allow hal_fingerprint fingerprint_vendor_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_229_30_0 serialno_prop_30_0 (file (ioctl read getattr lock map open watch watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow adbd_common serialno_prop (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/adbd_common.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_179_30_0 self (cap2_userns (mac_admin)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow system_server self (cap2_userns (mac_admin)))"
+          ],
+          "firstSource": "system/sepolicy/private/system_server.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_179_30_0 self (capability2 (mac_admin)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow system_server self (capability2 (mac_admin)))"
+          ],
+          "firstSource": "system/sepolicy/private/system_server.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_217_30_0 self (cap_userns (mknod)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd self (cap_userns (mknod)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_217_30_0 self (capability (mknod)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd self (capability (mknod)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_204_30_0 last_boot_reason_prop_30_0 (file (ioctl read getattr lock map open watch watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all last_boot_reason_prop (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain proc_30_0 (file (write)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow network_stack proc_net_type (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/network_stack.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_private_tmp_file (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))",
+            "(allow priv_app_all apk_private_tmp_file (dir (ioctl read getattr lock open watch watch_reads search)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow isolated_app_all apk_private_tmp_file (file (read getattr map)))",
+            "(allow pcc_component apk_private_tmp_file (file (read getattr)))",
+            "(allow platform_app_all apk_private_tmp_file (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/isolated_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_tmp_file (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))",
+            "(allow priv_app_all apk_tmp_file (dir (ioctl read getattr lock open watch watch_reads search)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow isolated_app_all apk_tmp_file (file (read getattr map)))",
+            "(allow pcc_component apk_tmp_file (file (read getattr)))",
+            "(allow platform_app_all apk_tmp_file (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/isolated_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_198_30_0 apk_private_tmp_file_30_0 (dir (write create setattr relabelfrom relabelto append unlink link rename)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_private_tmp_file (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_198_30_0 apk_private_tmp_file_30_0 (file (write create setattr relabelfrom relabelto append unlink link rename)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_private_tmp_file (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_197_30_0 apk_tmp_file_30_0 (dir (write create setattr relabelfrom relabelto append unlink link rename)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_tmp_file (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_197_30_0 apk_tmp_file_30_0 (file (write create setattr relabelfrom relabelto append unlink link rename)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all apk_tmp_file (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain base_typeattr_196_30_0 (process (sigkill sigstop signal)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all platform_app_all_virtmgr_crosvm (process (sigkill)))",
+            "(allow priv_app_all priv_app_all_virtmgr_crosvm (process (sigkill)))",
+            "(allow shell shell_virtmgr_crosvm (process (sigkill)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain dev_type (blk_file (read write)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow priv_app_all apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))",
+            "(allow shell apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))",
+            "(allow system_app apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/priv_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_189_30_0 self (cap2_userns (mac_override mac_admin syslog wake_alarm block_suspend audit_read)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow nfc self (cap2_userns (block_suspend)))"
+          ],
+          "firstSource": "system/sepolicy/private/nfc.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_189_30_0 self (capability2 (mac_override mac_admin syslog wake_alarm block_suspend audit_read)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow nfc self (capability2 (block_suspend)))"
+          ],
+          "firstSource": "system/sepolicy/private/nfc.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1340 vendor_hal_qvirt_service (service_manager (find)))",
+          "source": "Android17 product",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/product/private/qvirtservice.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_734 vendor_hal_telephony_service2 (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/modem/common/config/sepolicy/common/private/hal_telephony.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1305 vendor_hal_systemhelper_aidl_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/systemhelper_app.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1295 vendor_hal_sigma_miracast_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/sigma-hal.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1234 vendor_hal_imsvt_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/imsvtdaemon.te",
+          "blocks": 1
+        }
+      ]
+    },
+    {
+      "against": "stock",
+      "test": "donor-ki",
+      "sharedUniqueRules": 87,
+      "uniqueRulesOnlyInTest": 227,
+      "uniqueRulesOnlyInBaseline": 116,
+      "compilerBlocksOnTestOnlyRules": 229,
+      "compilerBlocksOnBaselineOnlyRules": 116,
+      "originForTestOnlyRules": {
+        "Legacy vendor versioned public policy": 36,
+        "Android17 product": 1,
+        "Android17 system_ext": 5,
+        "Android17 platform": 187
+      },
+      "sampleTestOnlyRules": [
+        {
+          "rule": "(neverallow base_typeattr_223_30_0 exported3_default_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow init_dev_config telephony_config_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/init_dev_config.te",
+          "blocks": 2
+        },
+        {
+          "rule": "(neverallow fs_type file_type (filesystem (associate)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow fs_type self (filesystem (associate)))",
+            "(allow fs_type self (filesystem (associate)))"
+          ],
+          "firstSource": "system/sepolicy/private/file.te",
+          "blocks": 2
+        },
+        {
+          "rule": "(neverallow base_typeattr_534_30_0 vold_metadata_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (file (read write getattr open)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_532_30_0 vold_metadata_file_30_0 (file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (file (read write getattr open)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_309_30_0 vold_metadata_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd vold_metadata_file (dir (search)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow shell_30_0 dev_type (blk_file (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow shell apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/shell.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_496_30_0 adbd_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow adbd_common adbd_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/adbd_common.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_223_30_0 media_variant_prop_30_0 (property_service (set)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow init_dev_config media_variant_prop (property_service (set)))"
+          ],
+          "firstSource": "system/sepolicy/private/init_dev_config.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_454_30_0 iorapd_data_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_data_file (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/iorapd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_452_30_0 iorapd_data_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_data_file (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/iorapd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_451_30_0 iorapd_service_30_0 (service_manager (add)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow artd iorapd_service (service_manager (add find)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/installd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_445_30_0 system_data_root_file_30_0 (dir (write add_name remove_name)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow casefolding_remover system_data_root_file (dir (read write create open add_name remove_name rmdir)))",
+            "(allow userdata_alias_remove system_data_root_file (dir (write remove_name)))"
+          ],
+          "firstSource": "system/sepolicy/private/casefolding_remover.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_388_30_0 file_type (file (execute_no_trans)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow base_typeattr_412 shell_exec (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))",
+            "(allow base_typeattr_412 toolbox_exec (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))"
+          ],
+          "firstSource": "system/sepolicy/private/domain.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_297_30_0 vendor_file_30_0 (file (write create setattr relabelfrom append unlink link rename execute open execute_no_trans)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow update_engine vendor_boot_ota_file (file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/update_engine.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_283_30_0 base_typeattr_284_30_0 (process (transition dyntransition)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow native_app_zygote isolated_app (process (dyntransition)))",
+            "(allow zygote_next isolated_app (process (dyntransition)))"
+          ],
+          "firstSource": "system/sepolicy/private/native_app_zygote.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_178_30_0 proc_30_0 (dir (mounton)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow dexopt_chroot_setup proc (dir (mounton)))"
+          ],
+          "firstSource": "system/sepolicy/private/dexopt_chroot_setup.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_250_30_0 base_typeattr_252_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow hal_face face_vendor_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))",
+            "(allow hal_fingerprint fingerprint_vendor_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))"
+          ],
+          "firstSource": null,
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_250_30_0 base_typeattr_251_30_0 (file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow crosvm_domain vendor_vm_data_file (file (ioctl read getattr lock)))",
+            "(allow hal_face face_vendor_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))",
+            "(allow hal_fingerprint fingerprint_vendor_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_229_30_0 serialno_prop_30_0 (file (ioctl read getattr lock map open watch watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow adbd_common serialno_prop (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/adbd_common.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow domain device_30_0 (chr_file (read write open)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow crosvm_domain vfio_device (chr_file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_179_30_0 self (cap2_userns (mac_admin)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow system_server self (cap2_userns (mac_admin)))"
+          ],
+          "firstSource": "system/sepolicy/private/system_server.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_179_30_0 self (capability2 (mac_admin)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow system_server self (capability2 (mac_admin)))"
+          ],
+          "firstSource": "system/sepolicy/private/system_server.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_217_30_0 self (cap_userns (mknod)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd self (cap_userns (mknod)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_217_30_0 self (capability (mknod)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow apexd self (capability (mknod)))"
+          ],
+          "firstSource": "system/sepolicy/private/apexd.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_204_30_0 last_boot_reason_prop_30_0 (file (ioctl read getattr lock map open watch watch_reads)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all last_boot_reason_prop (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain proc_30_0 (file (write)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow network_stack proc_net_type (file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/network_stack.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow priv_app_all apk_private_tmp_file (dir (ioctl read getattr lock open watch watch_reads search)))"
+          ],
+          "firstSource": "system/sepolicy/private/priv_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow isolated_app_all apk_private_tmp_file (file (read getattr map)))",
+            "(allow pcc_component apk_private_tmp_file (file (read getattr)))",
+            "(allow priv_app_all apk_private_tmp_file (file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/isolated_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow priv_app_all apk_tmp_file (dir (ioctl read getattr lock open watch watch_reads search)))"
+          ],
+          "firstSource": "system/sepolicy/private/priv_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow isolated_app_all apk_tmp_file (file (read getattr map)))",
+            "(allow pcc_component apk_tmp_file (file (read getattr)))",
+            "(allow priv_app_all apk_tmp_file (file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/isolated_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain base_typeattr_196_30_0 (process (sigkill sigstop signal)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow platform_app_all platform_app_all_virtmgr_crosvm (process (sigkill)))",
+            "(allow priv_app_all priv_app_all_virtmgr_crosvm (process (sigkill)))",
+            "(allow shell shell_virtmgr_crosvm (process (sigkill)))"
+          ],
+          "firstSource": "system/sepolicy/private/platform_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow appdomain dev_type (blk_file (read write)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow priv_app_all apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))",
+            "(allow shell apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))",
+            "(allow system_app apex_dm_device (blk_file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/priv_app_all.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_189_30_0 self (cap2_userns (mac_override mac_admin syslog wake_alarm block_suspend audit_read)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow nfc self (cap2_userns (block_suspend)))"
+          ],
+          "firstSource": "system/sepolicy/private/nfc.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_189_30_0 self (capability2 (mac_override mac_admin syslog wake_alarm block_suspend audit_read)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow nfc self (capability2 (block_suspend)))"
+          ],
+          "firstSource": "system/sepolicy/private/nfc.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1340 vendor_hal_qvirt_service (service_manager (find)))",
+          "source": "Android17 product",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/product/private/qvirtservice.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_734 vendor_hal_telephony_service2 (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "vendor/xiaomi/proprietary/modem/common/config/sepolicy/common/private/hal_telephony.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1305 vendor_hal_systemhelper_aidl_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/systemhelper_app.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1295 vendor_hal_sigma_miracast_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/sigma-hal.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1234 vendor_hal_imsvt_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/imsvtdaemon.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow base_typeattr_1232 vendor_qccsyshal_service (service_manager (find)))",
+          "source": "Android17 system_ext",
+          "allows": [
+            "(allow dumpstate_30_0 base_typeattr_304_30_0 (service_manager (find)))"
+          ],
+          "firstSource": "device/qcom/sepolicy/generic/private/hal_qccsyshalservice.te",
+          "blocks": 1
+        }
+      ]
+    },
+    {
+      "against": "donor-stock",
+      "test": "donor-ki",
+      "sharedUniqueRules": 309,
+      "uniqueRulesOnlyInTest": 5,
+      "uniqueRulesOnlyInBaseline": 4,
+      "compilerBlocksOnTestOnlyRules": 6,
+      "compilerBlocksOnBaselineOnlyRules": 4,
+      "originForTestOnlyRules": {
+        "Legacy vendor versioned public policy": 4,
+        "Android17 platform": 2
+      },
+      "sampleTestOnlyRules": [
+        {
+          "rule": "(neverallow fs_type file_type (filesystem (associate)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow fs_type self (filesystem (associate)))",
+            "(allow fs_type self (filesystem (associate)))"
+          ],
+          "firstSource": "system/sepolicy/private/file.te",
+          "blocks": 2
+        },
+        {
+          "rule": "(neverallow base_typeattr_297_30_0 vendor_file_30_0 (file (write create setattr relabelfrom append unlink link rename execute open execute_no_trans)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow update_engine vendor_boot_ota_file (file (ioctl read getattr lock map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/update_engine.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow domain device_30_0 (chr_file (read write open)))",
+          "source": "Legacy vendor versioned public policy",
+          "allows": [
+            "(allow crosvm_domain vfio_device (chr_file (ioctl read write getattr lock append map open watch watch_reads)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow crosvm_vu_fs base_typeattr_391 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Android17 platform",
+          "allows": [
+            "(allow domain vendor_configs_file_30_0 (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm_vu_fs.te",
+          "blocks": 1
+        },
+        {
+          "rule": "(neverallow crosvm_domain base_typeattr_388 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+          "source": "Android17 platform",
+          "allows": [
+            "(allow domain vendor_configs_file_30_0 (file (read getattr map open)))"
+          ],
+          "firstSource": "system/sepolicy/private/crosvm.te",
+          "blocks": 1
+        }
+      ]
+    }
+  ],
+  "importantLimitations": [
+    "Original stock munch policy triggers 203 strict diagnostics in this ad hoc compilation, so raw strict diagnostic count is not an authoritative Android security compliance metric.",
+    "Exact CIL neverallow expression comparisons cannot account for changed base_typeattr numbering or source-attribute mapping between Android14 and Android17.",
+    "AOSP may use -N during certain final Treble combined policy linking workflows, while neverallow compliance requires separate source/build and CTS validation.",
+    "Never bypass SELinux enforcing or remove neverallow rules as a product workaround."
+  ],
+  "aospReferences": [
+    "https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/main/Android.bp",
+    "https://android.googlesource.com/platform/system/sepolicy/+/refs/heads/main/build/soong/policy.go"
+  ]
+}

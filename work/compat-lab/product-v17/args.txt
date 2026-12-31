@@ -1,0 +1,1 @@
+priv-app/MIUIPersonalAssistantPhoneOS4 etc/permissions/privapp-permissions-munch-m24.xml=etc/permissions/privapp-permissions-product.xml priv-app/MIUIGlobalMinusScreenWidget/MIUIGlobalMinusScreenWidget.apk=priv-app/MiuiCamera/MiuiCamera.apk

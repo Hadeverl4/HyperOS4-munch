@@ -1,0 +1,147 @@
+{
+ "tool": "erofs-pick.py",
+ "image": "work/pudding-global-404/partitions/product.img",
+ "imageSize": 3939577856,
+ "uuid": "b5f201797d475db99c1a362bd3163268",
+ "buildTime": 1230768000,
+ "blockSize": 4096,
+ "featureIncompat": "0x1",
+ "files": [
+  {
+   "path": "etc/selinux/mapping/202404.cil",
+   "size": 680,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "9eafa4355e2474c062fad49e81df66ffd67e01ef8904b23bffb2eded9b585838"
+  },
+  {
+   "path": "etc/selinux/mapping/202504.cil",
+   "size": 542,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "934bb77bba43f8dfe26c7eabb1498adb5a5656992d1c35fba815b62128a0b263"
+  },
+  {
+   "path": "etc/selinux/mapping/202604.cil",
+   "size": 542,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "96724db22a779415a441191a1a4f0eebb79f0753b21b10883cfc6d50d9a3186a"
+  },
+  {
+   "path": "etc/selinux/mapping/31.0.cil",
+   "size": 1587,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "565ef5b228a9deca6eceb60ff8f6eb6a307d6f3bc83b906d41ffc600c0391695"
+  },
+  {
+   "path": "etc/selinux/mapping/32.0.cil",
+   "size": 1396,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "41d078a8d4892ba772da1d475c2ba4173ede8be50fe2e47d5d9841a38a504d1c"
+  },
+  {
+   "path": "etc/selinux/mapping/33.0.cil",
+   "size": 1328,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "12ca213df20603a0c10bf11d7315a0d255100112bd2a02ee0fba6dfdeeb0c562"
+  },
+  {
+   "path": "etc/selinux/mapping/34.0.cil",
+   "size": 801,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "8c712428ea9d531884f42246f14c5742f087076c8d68cd4e546fea60b0eb3dec"
+  },
+  {
+   "path": "etc/selinux/product_file_contexts",
+   "size": 887,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "bcea6da8d3e09943b73d05c1603d0f7544b9f28247476c59b4c8f17a5a0615cd"
+  },
+  {
+   "path": "etc/selinux/product_hwservice_contexts",
+   "size": 0,
+   "mode": "0o644",
+   "layout": "FLAT_PLAIN",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "etc/selinux/product_keystore2_key_contexts",
+   "size": 178,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "a360f040b69dd5183696805ecaa625bfb7abe12987d8e345b79c44f9c4518b88"
+  },
+  {
+   "path": "etc/selinux/product_mac_permissions.xml",
+   "size": 101,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "9fc6e3bc49b67055ec3e2059f5fce7c7e5b72069697d82f963aec4dd2d61fcf0"
+  },
+  {
+   "path": "etc/selinux/product_property_contexts",
+   "size": 2093,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "516910d1dca53cfe2edec61d22d84a931283ca7759ce079bfda3f1bdc3264637"
+  },
+  {
+   "path": "etc/selinux/product_seapp_contexts",
+   "size": 702,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "2fd04f9d730e073a00621765150741958e02e9ba6a4aa4079d3ac68908aadbf0"
+  },
+  {
+   "path": "etc/selinux/product_sepolicy_and_mapping.sha256",
+   "size": 65,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "fb63ae8502889ef3cfaae9c0f3544127c72e58b1b688d85e10e7247277e2ed62"
+  },
+  {
+   "path": "etc/selinux/product_service_contexts",
+   "size": 103,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "26dbd3f533249aa2c3bb2c72f516d271a0950ee4a4e262498b394fa3d14e2076"
+  },
+  {
+   "path": "etc/selinux/product_tee_service_contexts",
+   "size": 176,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "832e9b8802ea7413586d1cfeb0be63e6942583003d6b0ebe292bdf88e3cc0ded"
+  },
+  {
+   "path": "etc/vintf/compatibility_matrix.xml",
+   "size": 405,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "d28566e663605590cdb192f17c525ea39e79e5a28078946838c4e22046e6252c"
+  },
+  {
+   "path": "etc/vintf/manifest/vendor.qti.qvirt-service.xml",
+   "size": 319,
+   "mode": "0o644",
+   "layout": "FLAT_INLINE",
+   "sha256": "c6c3a1e1c491453e5b86d63b9d51a99aee85ef6270a6076031a034a6d97f30fa"
+  }
+ ],
+ "skipped": [
+  {
+   "path": "etc/selinux/product_sepolicy.cil",
+   "layout": "COMPRESSED_COMPACT",
+   "size": 93225
+  }
+ ],
+ "missing": [
+  "build.prop"
+ ]
+}

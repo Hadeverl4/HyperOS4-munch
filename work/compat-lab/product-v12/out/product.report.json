@@ -1,0 +1,30 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "f3d7989a13c05518fe51b173d10fd2d186bd14832b839d71b2ca04287584315e",
+ "sourceBytes": 3750858752,
+ "outputBytes": 3741765632,
+ "outputSha256": "d95b781fe9196b2451d9c6dd622dd9989b0199158484365fccd4ae3a3c61d7f2",
+ "inodesBefore": 2249,
+ "inodesAfter": 2247,
+ "overlay": [],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "priv-app/MIUIPackageInstaller",
+   "inodes": 2
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

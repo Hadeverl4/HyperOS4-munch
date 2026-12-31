@@ -1,0 +1,151 @@
+{
+ "status": "PC_TEST_OVERLAYS_TEST_KEY_NOT_FOR_RELEASE",
+ "overlays": [
+  {
+   "file": "MunchDevicePluginOverlay4.apk",
+   "package": "com.hyperos4munch.overlay.plugin4",
+   "target": "miui.systemui.plugin",
+   "priority": 3003,
+   "isStatic": true,
+   "names": [
+    "dimen/cutout_height",
+    "dimen/cutout_width"
+   ],
+   "sha256": "836c9754dc51f97566167d14155290106aca31d9d6db57ae16e8478a501a7cf6",
+   "bytes": 8530
+  },
+  {
+   "file": "MunchSettingsLogoOverlay4.apk",
+   "package": "com.hyperos4munch.overlay.settingslogo4",
+   "target": "com.android.settings",
+   "priority": 3003,
+   "isStatic": true,
+   "names": [
+    "drawable/provision_os_logo_lite",
+    "drawable/xiaomi_os_logo",
+    "drawable/xiaomi_os_logo_new",
+    "drawable/xiaomi_os_logo_new_lite"
+   ],
+   "sha256": "1e07fcab00989e5bcf85bc68c62f3015a407f4651adfba61edb3db3ebe61fec4",
+   "bytes": 25424
+  }
+ ],
+ "logos": [
+  {
+   "member": "res/drawable-night-v8/xiaomi_os_logo.xml",
+   "shift": 332.98,
+   "viewportWidth": [
+    3473.0,
+    3805.98
+   ],
+   "widthDp": [
+    3473.0,
+    3805.98
+   ],
+   "stemWidth": 55.6,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  },
+  {
+   "member": "res/drawable-night-v8/xiaomi_os_logo_new_lite.xml",
+   "shift": 47.95,
+   "viewportWidth": [
+    500.0,
+    547.95
+   ],
+   "widthDp": [
+    500.0,
+    547.95
+   ],
+   "stemWidth": 8.0,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  },
+  {
+   "member": "res/drawable/provision_os_logo_big.xml",
+   "result": "SKIPPED: expected 20 sub-paths (X i a o m i H y p e r O S), found 40"
+  },
+  {
+   "member": "res/drawable/provision_os_logo_lite.xml",
+   "shift": 30.69,
+   "viewportWidth": [
+    320.0,
+    350.69
+   ],
+   "widthDp": [
+    320.0,
+    350.69
+   ],
+   "stemWidth": 5.12,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  },
+  {
+   "member": "res/drawable/provision_os_logo_small.xml",
+   "result": "SKIPPED: expected 20 sub-paths (X i a o m i H y p e r O S), found 40"
+  },
+  {
+   "member": "res/drawable/xiaomi_os_logo.xml",
+   "shift": 332.81,
+   "viewportWidth": [
+    3471.0,
+    3803.81
+   ],
+   "widthDp": [
+    3471.0,
+    3803.81
+   ],
+   "stemWidth": 55.5,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  },
+  {
+   "member": "res/drawable/xiaomi_os_logo_new.xml",
+   "shift": 47.95,
+   "viewportWidth": [
+    500.0,
+    547.95
+   ],
+   "widthDp": [
+    500.0,
+    547.95
+   ],
+   "stemWidth": 8.0,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  },
+  {
+   "member": "res/drawable/xiaomi_os_logo_new_lite.xml",
+   "shift": 22.63,
+   "viewportWidth": [
+    236.0,
+    258.63
+   ],
+   "widthDp": [
+    236.0,
+    258.63
+   ],
+   "stemWidth": 3.77,
+   "xScale": [
+    0.8,
+    0.709
+   ],
+   "result": "CHANGED"
+  }
+ ]
+}

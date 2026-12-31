@@ -1,0 +1,315 @@
+{
+ "bootSha256": "5c30ccf7305357706d4febef6d38c06e2a07414e49ce071bf107d0292f1a7575",
+ "kernelBytes": 46714896,
+ "kernelSha256": "d7851ef2ed6740e666c0c073368eb4c195308ef0728b78a7fdc2abe7aa222f56",
+ "arm64ImageMagic": true,
+ "hasIkconfig": true,
+ "configCount": 2055,
+ "configDiffCount": 358,
+ "relevantConfigDiff_stock_vs_ki": {
+  "CONFIG_ANDROID_PARANOID_NETWORK": [
+   "y",
+   null
+  ],
+  "CONFIG_ARCH_WANT_DEFAULT_BPF_JIT": [
+   null,
+   "y"
+  ],
+  "CONFIG_BPF_JIT_DEFAULT_ON": [
+   null,
+   "y"
+  ],
+  "CONFIG_CGROUP_DEVICE": [
+   null,
+   "y"
+  ],
+  "CONFIG_CGROUP_NET_PRIO": [
+   null,
+   "y"
+  ],
+  "CONFIG_CGROUP_PIDS": [
+   null,
+   "y"
+  ],
+  "CONFIG_EROFS_FS_PCPU_KTHREAD": [
+   null,
+   "y"
+  ],
+  "CONFIG_EROFS_FS_PCPU_KTHREAD_HIPRI": [
+   null,
+   "y"
+  ],
+  "CONFIG_HIDRAW": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_FULL_NAME_FORMAT": [
+   null,
+   "\"%TAG_NAME%-%COMMIT_SHA%\""
+  ],
+  "CONFIG_KSU_MULTI_MANAGER_SUPPORT": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_ENABLE_AVC_LOG_SPOOFING": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_ENABLE_LOG": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_OPEN_REDIRECT": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_SUS_KSTAT": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_SUS_MAP": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_SUS_MOUNT": [
+   null,
+   "y"
+  ],
+  "CONFIG_KSU_SUSFS_SUS_PATH": [
+   null,
+   "y"
+  ],
+  "CONFIG_LOCALVERSION": [
+   "\"-perf\"",
+   "\"-Ki-kernel-v1.6\""
+  ],
+  "CONFIG_LOCALVERSION_AUTO": [
+   "y",
+   null
+  ],
+  "CONFIG_NETFILTER_XT_TARGET_CHECKSUM": [
+   null,
+   "y"
+  ],
+  "CONFIG_NET_ACT_BPF": [
+   null,
+   "y"
+  ],
+  "CONFIG_NET_ACT_CSUM": [
+   "y",
+   null
+  ],
+  "CONFIG_NET_ACT_NAT": [
+   "y",
+   null
+  ],
+  "CONFIG_NET_ACT_PEDIT": [
+   "y",
+   null
+  ],
+  "CONFIG_NET_SCH_CAKE": [
+   null,
+   "y"
+  ],
+  "CONFIG_NET_SCH_FQ": [
+   null,
+   "y"
+  ],
+  "CONFIG_NET_SCH_FQ_CODEL": [
+   null,
+   "y"
+  ],
+  "CONFIG_RD_LZ4": [
+   null,
+   "y"
+  ]
+ },
+ "interestingStringCount": 165,
+ "interestingStrings": [
+  "3KernelSU: avc_spoof: failed to register handler: %d",
+  "3susfs:[%u][%d][%s]FUSE fs is not supported for open_redirect feature",
+  "3susfs:[%u][%d][%s]add mark failed for %s (%d)",
+  "3susfs:[%u][%d][%s]buflen not big enough",
+  "3susfs:[%u][%d][%s]bufsize is not big enough to hold the string.",
+  "3susfs:[%u][%d][%s]copy_to_user() failed",
+  "3susfs:[%u][%d][%s]domain is not ksu, exiting the thread",
+  "3susfs:[%u][%d][%s]domain is not ksu, restoring the original creds",
+  "3susfs:[%u][%d][%s]duplicated '%s' cannot be removed/added because it is used for reversed lookup only",
+  "3susfs:[%u][%d][%s]empty target_pathname",
+  "3susfs:[%u][%d][%s]failed opening file '%s'",
+  "3susfs:[%u][%d][%s]failed opening redirected file '%s'",
+  "3susfs:[%u][%d][%s]failed opening target file '%s'",
+  "3susfs:[%u][%d][%s]failed to create the thread susfs_priority_app_strings",
+  "3susfs:[%u][%d][%s]failed to create thread susfs_sdcard_monitor",
+  "3susfs:[%u][%d][%s]failed to open /data/system/packages.list: %d",
+  "3susfs:[%u][%d][%s]failed to prepare creds!",
+  "3susfs:[%u][%d][%s]fi || fi->inode.i_mapping is NULL",
+  "3susfs:[%u][%d][%s]inode || inode->i_mapping is NULL",
+  "3susfs:[%u][%d][%s]inode->i_mapping is NULL",
+  "3susfs:[%u][%d][%s]invalid app name '%s'",
+  "3susfs:[%u][%d][%s]invalid uid scheme: %d",
+  "3susfs:[%u][%d][%s]out_spoofed_name cannot be NULL and *out_spoofed_name has to be NULL",
+  "3susfs:[%u][%d][%s]redirected_inode || redirected_inode->i_mapping is NULL",
+  "3susfs:[%u][%d][%s]secctx '%s', type_value '%u', was added before already",
+  "3susfs:[%u][%d][%s]target_inode || target_inode->i_mapping is NULL",
+  "3susfs:[%u][%d][%s]target_pathname cannot be empty",
+  "3susfs:[%u][%d][%s]the app names string cannot be empty",
+  "3susfs:[%u][%d][%s]the app names string is not null terminated",
+  "3susfs:[%u][%d][%s]the uid %u of the app '%s' is out of the allowed range [%d, %d]",
+  "3susfs:[%u][%d][%s]wd->inode is NULL",
+  "4Cannot find struct %s in btf_vmlinux",
+  "4Cannot find struct module in btf_vmlinux",
+  "4KernelSU: Failed to cache susfs_priv_app SID: %d",
+  "4sit: Dst spoofed %pI4/%pI6c -> %pI4/%pI6c",
+  "4sit: Src spoofed %pI4/%pI6c -> %pI4/%pI6c",
+  "5.15.404",
+  "6KernelSU: Cached susfs_priv_app SID: %u",
+  "6susfs: disable logging to kernel",
+  "6susfs: enable logging to kernel",
+  "6susfs:[%u][%d][%s] '%s' detected, mask: 0x%x",
+  "6susfs:[%u][%d][%s] /sdcard is decrypted",
+  "6susfs:[%u][%d][%s] /sdcard is forcibly set decrypted",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_OPEN_REDIRECT -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_SUS_KSTAT -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_SUS_KSTAT_STATICALLY -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_SUS_MAP -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_SUS_PATH -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ADD_SUS_PATH_LOOP -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ENABLE_AVC_LOG_SPOOFING -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_ENABLE_LOG -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_HIDE_SUS_MNTS_FOR_NON_SU_PROCS -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_SET_CMDLINE_OR_BOOTCONFIG -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_SET_PRIORITY_UID_FILTER -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_SHOW_ENABLED_FEATURES -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_SHOW_VARIANT -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_SHOW_VERSION -> ret: %d",
+  "6susfs:[%u][%d][%s] CMD_SUSFS_UPDATE_SUS_KSTAT -> ret: %d",
+  "6susfs:[%u][%d][%s] Initializing susfs_extra_works",
+  "6susfs:[%u][%d][%s] app_name '%s', uid '%u' is now added to priority_uid_filter_bitmap",
+  "6susfs:[%u][%d][%s] av_rule '%u %u %u %u' has been added to SUS_AVD_ALLOWED_HLIST",
+  "6susfs:[%u][%d][%s] cleaning up fsnotify sdcard watch",
+  "6susfs:[%u][%d][%s] deferring cleanup for 5 seconds",
+  "6susfs:[%u][%d][%s] disabling susfs_avc_log_spoofing",
+  "6susfs:[%u][%d][%s] enabling susfs_avc_log_spoofing",
+  "6susfs:[%u][%d][%s] fake_cmdline_or_bootconfig is set",
+  "6susfs:[%u][%d][%s] flagged AS_FLAGS_SUS_PATH on pathname: '%s', fi->nodeid: %llu, fi->inode.i_ino: %lu, fi->inode.i_state: 0x%lx",
+  "6susfs:[%u][%d][%s] flagged AS_FLAGS_SUS_PATH on pathname: '%s', ino: '%lu', inode->i_state: 0x%lx",
+  "6susfs:[%u][%d][%s] hiding path with ino '%lu'",
+  "6susfs:[%u][%d][%s] path not ready: %s (%d)",
+  "6susfs:[%u][%d][%s] pathname: '%s', is flagged as AS_FLAGS_SUS_MAP",
+  "6susfs:[%u][%d][%s] re-flag AS_FLAGS_SUS_PATH on path '%s', fi->inode.i_ino: '%lu', fi->inode.i_state: 0x%lx",
+  "6susfs:[%u][%d][%s] re-flag AS_FLAGS_SUS_PATH on path '%s', inode->i_ino: '%lu', inode->i_state: 0x%lx",
+  "6susfs:[%u][%d][%s] redirect path '%s' to '%s', uid_scheme: %d",
+  "6susfs:[%u][%d][%s] renewing the priority uid filter",
+  "6susfs:[%u][%d][%s] ret: %d",
+  "6susfs:[%u][%d][%s] secctx '%s', type '%u', has been added to SUS_TYPE_HLIST",
+  "6susfs:[%u][%d][%s] spoof maps ino/dev/name for redirected path: '%s'",
+  "6susfs:[%u][%d][%s] spoof path '%s' to '%s'",
+  "6susfs:[%u][%d][%s] spoofing kstat for inotify_fdinfo, target_ino: %lu, target_dev: %u",
+  "6susfs:[%u][%d][%s] spoofing kstat for proc_fd_seq_show, target_ino: %lu, target_dev: %u",
+  "6susfs:[%u][%d][%s] spoofing kstat for show_map_vma, target_ino: %lu, target_dev: %u",
+  "6susfs:[%u][%d][%s] spoofing kstat for vfs_getattr_nosec, target_ino: %lu, target_dev: %u",
+  "6susfs:[%u][%d][%s] spoofing kstat for vfs_statfs, target_ino: %lu, target_dev: %u",
+  "6susfs:[%u][%d][%s] start monitoring path '%s' using fsnotify",
+  "6susfs:[%u][%d][%s] susfs is initialized! version: v2.4.0 ",
+  "6susfs:[%u][%d][%s] susfs_is_hide_sus_mnts_for_non_su_procs_enabled: %d",
+  "6susfs:[%u][%d][%s] target_pathname: '%s', is successfully added to LH_SUS_PATH_LOOP",
+  "6susfs:[%u][%d][%s] the priority uid filter is set",
+  "6susfs:[%u][%d][%s] the uids of the priority uid filter are resolved again",
+  "6susfs:[%u][%d][%s] updating target_ino from '%lu' to '%lu' for pathname: '%s' in SUS_KSTAT_HLIST",
+  "6susfs:[%u][%d][%s] watching %s",
+  "CONFIG_KSU_SUSFS_ENABLE_AVC_LOG_SPOOFING",
+  "CONFIG_KSU_SUSFS_ENABLE_LOG",
+  "CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS",
+  "CONFIG_KSU_SUSFS_OPEN_REDIRECT",
+  "CONFIG_KSU_SUSFS_PRIORITY_UID_FILTER",
+  "CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG",
+  "CONFIG_KSU_SUSFS_SUS_KSTAT",
+  "CONFIG_KSU_SUSFS_SUS_MAP",
+  "CONFIG_KSU_SUSFS_SUS_MOUNT",
+  "CONFIG_KSU_SUSFS_SUS_PATH",
+  "Linux version %s (%s)",
+  "avc_spoof",
+  "bpf_get_netns_cookie",
+  "bpf_ktime_get_boot_ns",
+  "bpf_probe_read_kernel",
+  "bpf_probe_read_kernel_str",
+  "bpf_ringbuf_discard",
+  "bpf_ringbuf_map",
+  "bpf_ringbuf_output",
+  "bpf_ringbuf_query",
+  "bpf_ringbuf_reserve",
+  "bpf_ringbuf_submit",
+  "bpf_sk_storage_delete",
+  "bpf_sk_storage_diag_alloc",
+  "bpf_sk_storage_diag_free",
+  "bpf_sk_storage_diag_put",
+  "bpf_sk_storage_get",
+  "bpf_sk_storage_map",
+  "bpf_skb_adjust_room",
+  "btf_vmlinux is malformed",
+  "gEnableMacAddrSpoof",
+  "susfs_add_open_redirect",
+  "susfs_add_sus_avd_allowed_by_type",
+  "susfs_add_sus_kstat",
+  "susfs_add_sus_map",
+  "susfs_add_sus_path",
+  "susfs_add_sus_path_loop",
+  "susfs_add_sus_type",
+  "susfs_enable_log",
+  "susfs_get_enabled_features",
+  "susfs_gpsp_appstr",
+  "susfs_handle_sdcard_inode_event",
+  "susfs_init",
+  "susfs_is_inode_sus_kstat",
+  "susfs_is_inode_sus_path",
+  "susfs_mark_inode_sus_kstat",
+  "susfs_open_redirect_spoof_do_proc_readlink",
+  "susfs_open_redirect_spoof_do_sys_openat",
+  "susfs_open_redirect_spoof_show_map_vma_srcu",
+  "susfs_open_redirect_spoof_vfs_readlink",
+  "susfs_parse_priority_app_names",
+  "susfs_parse_priority_app_strings",
+  "susfs_priority_app_strings_worker",
+  "susfs_resolve_priority_app_uid",
+  "susfs_run_sus_path_loop",
+  "susfs_sdcard_cleanup_fn",
+  "susfs_sdcard_monitor",
+  "susfs_sdcard_monitor_fn",
+  "susfs_set_avc_log_spoofing",
+  "susfs_set_cmdline_or_bootconfig",
+  "susfs_set_hide_sus_mnts_for_non_su_procs",
+  "susfs_set_priority_uid_filter",
+  "susfs_show_variant",
+  "susfs_show_version",
+  "susfs_start_sdcard_monitor_fn",
+  "susfs_sus_kstat_spoof_generic_fillattr",
+  "susfs_sus_kstat_spoof_inotify_fdinfo",
+  "susfs_sus_kstat_spoof_proc_fd_seq_show",
+  "susfs_sus_kstat_spoof_show_map_vma",
+  "susfs_sus_kstat_spoof_vfs_statfs",
+  "susfs_switch_to_ksu_domain",
+  "susfs_update_sus_kstat",
+  "ucfg_scan_is_mac_spoofing_enabled"
+ ]
+}

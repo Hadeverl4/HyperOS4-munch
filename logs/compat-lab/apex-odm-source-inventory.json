@@ -1,0 +1,767 @@
+{
+  "status": "OFFLINE_APEX_ARCHIVE_INVENTORY_ONLY_PAYLOADS_NOT_ACTIVATED",
+  "genuineCheckvintfRun": false,
+  "apexdHostRun": false,
+  "doNotFlash": true,
+  "sources": {
+    "donor-system": [
+      {
+        "name": "com.android.adbd.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.adbd.capex",
+        "bytes": 5722669,
+        "sha256": "200d3401336ab823d8b00d7fb34c060c8bdd3fc1311990d8752cabcaa9500bd2",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.adservices.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.adservices.capex",
+        "bytes": 7471658,
+        "sha256": "d554d172b3753c25c33d3e82c50ea33c1ce833facf6bd13206e2af137f529d64",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.apex.cts.shim.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.apex.cts.shim.apex",
+        "bytes": 360448,
+        "sha256": "18451d0ac06a9532a0c75f2f89544a096ebb8b2a1b4ee7357b5747d972e60a42",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.appsearch.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.appsearch.capex",
+        "bytes": 2032169,
+        "sha256": "baffc844df9de1012344624138dc88962583d04d1ba09d8201c0d68c22a997c5",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.art.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.art.capex",
+        "bytes": 23564842,
+        "sha256": "3a9f77369343a20731a1ac0a1dacf3a2c9f07b30aa1b0c9b22cda0d56ff929b5",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.bt.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.bt.apex",
+        "bytes": 32231424,
+        "sha256": "173cf0849e9b9a733f8e46099bfa30e1f558b1937eebc9a85c1a4f50399fa567",
+        "zipEntries": 11,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.configinfrastructure.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.configinfrastructure.capex",
+        "bytes": 2613803,
+        "sha256": "4e4cf39f6887fbc608e4fdb8969acec8254607b73a509765845333ba5660331c",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.conscrypt.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.conscrypt.capex",
+        "bytes": 3813929,
+        "sha256": "20d0c09ef633870c931c749a41c67103bf6cfaa904edecaff88b890d16077950",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.crashrecovery.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.crashrecovery.capex",
+        "bytes": 225831,
+        "sha256": "c1babb552c0e161e7cbaa3b26c30e23a870f76f352a6e3c19a17f2e01a70131f",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.devicelock.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.devicelock.apex",
+        "bytes": 5607424,
+        "sha256": "fccc16c2264a592ecd16f2b0c7ae42ad785d1c125ed3288a3787e95f82c404ed",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.extservices.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.extservices.capex",
+        "bytes": 8761898,
+        "sha256": "ba877a6df9fc7b1240e52734cca84ccd59f34bab7dda7f03fc0961c0dd7de322",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.healthfitness.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.healthfitness.apex",
+        "bytes": 9928704,
+        "sha256": "f6cde35784425dfc4ccfa73b07246233a8cfa7de7448477710de695ded1a28d3",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.i18n.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.i18n.apex",
+        "bytes": 43061248,
+        "sha256": "d57e8fde6ff250c640509bec2e1fafbde7f01f5d69e42294204874c39c9b65ec",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.ipsec.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.ipsec.capex",
+        "bytes": 434727,
+        "sha256": "c888b199c9fef4eef3f57c6a8360aa9349b339803bef2069d3c7389a0ad29489",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.media.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.media.capex",
+        "bytes": 3449386,
+        "sha256": "d5025ac47f55a976c4982eb1a3a9baf5a9128ddad7643525cc3120cfc0d633eb",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.media.swcodec.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.media.swcodec.capex",
+        "bytes": 23724584,
+        "sha256": "8fc8182a6084743afb4ea0abca73b2be2790e1642493ba73d16d28089efd8845",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.mediaprovider.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.mediaprovider.capex",
+        "bytes": 21426731,
+        "sha256": "03fb34d8326b60d932c86d519991e3b16a61a9a616386e6be55a802ba57c31a0",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.neuralnetworks.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.neuralnetworks.capex",
+        "bytes": 3908138,
+        "sha256": "72440627424e21399e917e2220a00693a78a55a558b23ce1df554c51710d6330",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.npumanager.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.npumanager.capex",
+        "bytes": 4244012,
+        "sha256": "183eef21263f9a19a5e15a9a02c6dabc366925714a8be6d890877d4cbbff5a7a",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.ondevicepersonalization.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.ondevicepersonalization.capex",
+        "bytes": 6619687,
+        "sha256": "ba22f5e9dada8c073ec0638a9edc4e5910c86d6996008f7a7469616685af1a11",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.os.statsd.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.os.statsd.apex",
+        "bytes": 4030464,
+        "sha256": "0719065b64a8a5f21abe8bfb9323af4c72cef23188abd25e10af373422cf27b4",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.permission.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.permission.capex",
+        "bytes": 9519658,
+        "sha256": "01b529165ffef27d2e6b22efe04bca3b1c3bcd5d0c7d29815701e9b8b8e312d6",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.profiling.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.profiling.capex",
+        "bytes": 1049128,
+        "sha256": "3d33397e55c291393fa6e9e852ff18f379b680a41554a093670aa11f0b9933ce",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.resolv.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.resolv.capex",
+        "bytes": 90668,
+        "sha256": "653dc4cb45f596b898ec86c208b446a3aa2e0b5964a07bed87e5acc089ed0d83",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.rkpd.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.rkpd.apex",
+        "bytes": 1552384,
+        "sha256": "1aa2f82ec9945c4c74b413b382f95c7ddeed8bb4e8b598124e349d51f8cb67da",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.runtime.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.runtime.apex",
+        "bytes": 12996608,
+        "sha256": "021646695ba127260ea9cc96df6c924edfeb86ba783781a9cc276db232443fc4",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.scheduling.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.scheduling.capex",
+        "bytes": 148013,
+        "sha256": "edef94cb727bd30ed644062eaaf86cdae2991dc17b1701fb787ab920cd98c507",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.sdkext.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.sdkext.apex",
+        "bytes": 1388544,
+        "sha256": "ead816fb73302b73bc0f39a71e62bd3b22fded5123df4f16855dc1e0404dac56",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.telephonycore.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.telephonycore.capex",
+        "bytes": 401960,
+        "sha256": "be1a914b2342080799629541f5c6582a3a61ddc0431e54954405e0082db46ef9",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.tethering.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.tethering.capex",
+        "bytes": 17248810,
+        "sha256": "327c191797ac3cbfb4562df5423ae0129a68a4f02f4d91b7171a526e861b1a35",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.tzdata.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.tzdata.apex",
+        "bytes": 983040,
+        "sha256": "b01a08097a77e44a89302e09dc84d7a7c9a612fd148f1118e67fa551f2765f1c",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.uprobestats.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.uprobestats.capex",
+        "bytes": 1819177,
+        "sha256": "5ac0ee8c688ce70f89faf0e0684deb29563885d9adb95a0b788fe7b3198b0617",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.uwb.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.uwb.capex",
+        "bytes": 2859561,
+        "sha256": "1f20b98eb41f9b0c35810c0e5f9a460e503fe5ebc22ed98e928e2a6a4202800c",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.virt.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.virt.apex",
+        "bytes": 93360128,
+        "sha256": "aebf8a999aed5e0da6eb5fba1f35db28d1d804499c3994b9ce7439911f927df4",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.webapp.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.webapp.capex",
+        "bytes": 2990635,
+        "sha256": "f6a5cd4d515f2ec7224e903dda45aa71ce0b9c5910dfae8a8e4abb5952a3e151",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.wifi.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.wifi.capex",
+        "bytes": 7455274,
+        "sha256": "3bf39f348f2ec4fab9b7cfad572ea2cf0b7a9c9ee283b5559248a95b635a1cab",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      }
+    ],
+    "donor-system_ext": [
+      {
+        "name": "com.android.art.compatible.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.art.compatible.apex",
+        "bytes": 52412416,
+        "sha256": "4cd5973a1ded1bf71fe70ea5481827f60ae754a8cd1eb55904c7f45f0ca01edc",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.compos.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.compos.apex",
+        "bytes": 4952064,
+        "sha256": "ba00cbfc389b2f919d0e37583e7684a429f3e85178bdb2d3ec2eda9196b9e31f",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.v34.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.vndk.v34.apex",
+        "bytes": 42348544,
+        "sha256": "e6dce9a41f4709ccc90554609a9d10f9983f3fab7e0acc65ac0871e3e83f182d",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      }
+    ],
+    "stock-system": [
+      {
+        "name": "com.android.adbd.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.adbd.capex",
+        "bytes": 4043308,
+        "sha256": "a9f6894e5a9b302c3969768d62f8df40b99e03688e1981b83b5960aa685198b2",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.adservices.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.adservices.capex",
+        "bytes": 9896492,
+        "sha256": "9983911d13ca0c1e677792afbfcb11a06dc8484abf5fd009ebf2b97a4d40b18b",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.apex.cts.shim.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.apex.cts.shim.apex",
+        "bytes": 368640,
+        "sha256": "ed96d5d7c1172de6069cb76ddeae5ed4e9b3016c66058f53bd3d0b84e704bfb5",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.appsearch.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.appsearch.capex",
+        "bytes": 1495594,
+        "sha256": "8d95e934b09575b0989ca99b7e7e4d621fa582c03ad25559856f90adf16b90ea",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.art.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.art.capex",
+        "bytes": 22213162,
+        "sha256": "b6e691a708aa09b5bb32377a7a2ad567ec46251c30538b91ffbaa678d44726e1",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.configinfrastructure.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.configinfrastructure.capex",
+        "bytes": 139817,
+        "sha256": "dcf0acfc59cf06d70d3d0963897eff91a9e3103e8d1a89ce1c9c450bbbde879d",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.conscrypt.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.conscrypt.capex",
+        "bytes": 2720297,
+        "sha256": "d99f518c33a3579ef00f5e5d6da993d8d2317ff3549f6f6d3ccb8909bebcff43",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.devicelock.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.devicelock.apex",
+        "bytes": 5304320,
+        "sha256": "7c6b257b72b4c453b9d511e271b096a3849bce223928efb7dfeb11a69a0be183",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.healthfitness.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.healthfitness.apex",
+        "bytes": 6623232,
+        "sha256": "b7108058567a8e2717e8dc614e88e2b9fda25d595776fbd24087683c3327c4ef",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.i18n.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.i18n.apex",
+        "bytes": 40488960,
+        "sha256": "a9630a8c3b5692cb2234c180786ac15d14490e9408a2b25950188e9f488df0c5",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.ipsec.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.ipsec.capex",
+        "bytes": 389672,
+        "sha256": "f9b236697fcace75e6f3810853ea62005009a344ee15ee699adf9a77bcde875c",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.media.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.media.capex",
+        "bytes": 2843178,
+        "sha256": "c0e1a88b451870e28c7de7782cc6888c3863bb4fb3e2cb6df0479f7cd02b8d66",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.media.swcodec.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.media.swcodec.capex",
+        "bytes": 11330088,
+        "sha256": "e9a5e3026b68a3e5559a921add5a5a14aa8ab812c08e86606aff8638b200607e",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.mediaprovider.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.mediaprovider.capex",
+        "bytes": 3666472,
+        "sha256": "2c880b1d275f60e3799c6fc222ec28778c79c5bbb403107a753cab8602bcd8e1",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.neuralnetworks.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.neuralnetworks.capex",
+        "bytes": 3863082,
+        "sha256": "0a72178436efbc16693dc7cdc1a68bdafc5a300c924733d9d39a0d846c74a8c9",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.ondevicepersonalization.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.ondevicepersonalization.capex",
+        "bytes": 1012267,
+        "sha256": "fbf33ac0c61aeb59982c2397afeec6202b4208ffe441a8d36efb178ebeea9e7f",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.os.statsd.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.os.statsd.apex",
+        "bytes": 3653632,
+        "sha256": "2fcae984aada4b6337a40a2b3e1f0c2101bc9ed6d24cc9e06ef3b3d9a1cc412e",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.permission.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.permission.capex",
+        "bytes": 4547116,
+        "sha256": "a3e9f208f9b48ec23cc292f469d82c0f0fe6ca8b14d2ab07b42cd1f54de24fd4",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.resolv.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.resolv.capex",
+        "bytes": 2007591,
+        "sha256": "6353a37a0848313e90ffd7118fa5e6af87f966eb06704cd2273582af7b335784",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.rkpd.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.rkpd.apex",
+        "bytes": 1216512,
+        "sha256": "e8b12483ad4381c34a90dbae0a2ef7f78e6e0c02c4684e65a468986d075196bc",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.runtime.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.runtime.apex",
+        "bytes": 11649024,
+        "sha256": "6b4ffe1a565f1ed8cbcea298258a06f93cc546519cc68a2e68504592ecf7a654",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.scheduling.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.scheduling.capex",
+        "bytes": 123437,
+        "sha256": "cf3c7be210c565f3660934264271e1e0ff3f42c52a2bedbb15e01e4896c85175",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.sdkext.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.sdkext.apex",
+        "bytes": 909312,
+        "sha256": "0cacbbb21c2ce761cb55b03c73cca23a09acf6db0ddea5020f878a0de484db75",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.tethering.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.tethering.capex",
+        "bytes": 11797034,
+        "sha256": "4acb716863d4c00bfb6f48ec1ea679151909534b7dff5c10aa34978b9f8b3099",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.tzdata.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.tzdata.apex",
+        "bytes": 876544,
+        "sha256": "95a2b273ad5b351dd9d8b1d929f77f8cd61a4eb5d163ad327d16c644ee465895",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.virt.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.virt.apex",
+        "bytes": 503808,
+        "sha256": "edc753b0079038c5c7fec3429d17bc8394a11193343489c293589530fdc0abfb",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.current.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.vndk.current.apex",
+        "bytes": 44384256,
+        "sha256": "928f6b8f34c35821a3fb8c754a9b9991c479fc02c1c85888b39c9e38f4edd830",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.wifi.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.wifi.capex",
+        "bytes": 3031595,
+        "sha256": "db5b13e46873331d5d2f2c48b9eace72f73bf1a99c724a8667125601b8ff4d55",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.google.android.extservices.cn.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.google.android.extservices.cn.capex",
+        "bytes": 5190187,
+        "sha256": "40ad7ac26f8645b93b09c5ab9d1aeb4588abcde050e7ba8a318bd9e0a4f2d186",
+        "zipEntries": 8,
+        "hasApexPayloadImage": false,
+        "hasOriginalApex": true,
+        "hasApexManifestPb": true
+      }
+    ],
+    "stock-system_ext": [
+      {
+        "name": "com.android.art.compatible.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.art.compatible.apex",
+        "bytes": 51130368,
+        "sha256": "903efddd8d12528395a3215172d49aafb94f4a48517b70e4a4c967c03f0b320f",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.v30.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v30.apex",
+        "bytes": 114446336,
+        "sha256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.v31.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v31.apex",
+        "bytes": 41897984,
+        "sha256": "c6550e02fa950a576aadd5849d424989ede15f6fc236f7162173522980926477",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.v32.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v32.apex",
+        "bytes": 42016768,
+        "sha256": "f910ed37a0488e6fa5d03e02c3d294ed3d32e990fe1e6589d58272594d0734f4",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      },
+      {
+        "name": "com.android.vndk.v33.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v33.apex",
+        "bytes": 47316992,
+        "sha256": "0109c8ec19a0d77452a272e8b753c58e92fc08ff54c34d6f9b8687f260b7fcba",
+        "zipEntries": 10,
+        "hasApexPayloadImage": true,
+        "hasOriginalApex": false,
+        "hasApexManifestPb": true
+      }
+    ]
+  },
+  "totalApexArchives": 73,
+  "originalStockOdm": {
+    "sourceImage": "work/munch/partitions/odm_a.img",
+    "sourceImageSha256": "04e813b1d73327cd8cc888f92485145b3a5c1bb0cfb25e0ba78d3df8c88a0653",
+    "extractedRoot": "work/compat-lab/stock-odm-full",
+    "extractedFiles": 21,
+    "extractedVintfPaths": []
+  },
+  "staging": {
+    "inputManifest": "work/compat-lab/checkvintf-input-v1/manifest.json",
+    "fileCount": 86,
+    "hasOdmDirectory": false,
+    "hasAppexActivatedVintf": false
+  },
+  "caveats": [
+    "APEX ZIP central directory and archive SHA256 only; cannot establish inner payload VINTF fragments",
+    "No APEX was decompressed, activated by apexd_host or merged into VINTF staging",
+    "Stock ODM EROFS extracted with fsck.erofs exit 0 in CP-0171, not on a live device",
+    "Donor product/vendor and SKU-specific APEX inventories are not complete",
+    "Host checkvintf binary has not been obtained or executed"
+  ]
+}

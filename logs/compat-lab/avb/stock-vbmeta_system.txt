@@ -1,0 +1,67 @@
+Minimum libavb version:   1.0
+Header Block:             256 bytes
+Authentication Block:     320 bytes
+Auxiliary Block:          2432 bytes
+Public key (sha1):        b2a02f1e56e366d727a1a8e089762fe0b91bbc84
+Algorithm:                SHA256_RSA2048
+Rollback Index:           1740787200
+Flags:                    0
+Rollback Index Location:  0
+Release String:           'avbtool 1.2.0'
+Descriptors:
+    Prop: com.android.build.system.os_version -> '14'
+    Prop: com.android.build.system.fingerprint -> 'Xiaomi/munch_cn/missi:14/UKQ1.231207.002/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.system.security_patch -> '2025-03-01'
+    Prop: com.android.build.system.security_patch -> '2025-03-01'
+    Prop: com.android.build.product.os_version -> '14'
+    Prop: com.android.build.product.fingerprint -> 'Xiaomi/munch_cn/missi:14/UKQ1.231207.002/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.product.security_patch -> '2025-03-01'
+    Prop: com.android.build.product.security_patch -> '2025-03-01'
+    Prop: com.android.build.system_ext.os_version -> '14'
+    Prop: com.android.build.system_ext.fingerprint -> 'Xiaomi/munch_cn/missi:14/UKQ1.231207.002/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.system_ext.security_patch -> '2025-03-01'
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            4083777536 bytes
+      Tree Offset:           4083777536
+      Tree Size:             32161792 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            4115939328
+      FEC size:              32538624 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        product
+      Salt:                  1402b1855ee366b94d627a48de6d61217fb826ac62a40f1c780cb9639d4b41dd
+      Root Digest:           ab5692a2aac43de538b0bf7c48e5262c4978c60813bae76cd7bda221879fef9a
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            687517696 bytes
+      Tree Offset:           687517696
+      Tree Size:             5423104 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            692940800
+      FEC size:              5480448 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        system
+      Salt:                  2ed28da3e44696a35faf1c45a8614e71285f36a2702ce245e636463ccd3b9197
+      Root Digest:           9886ac17085e0f435ac2d2c200f100373811b4c303bc3cf7e40e66be9298b497
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            564092928 bytes
+      Tree Offset:           564092928
+      Tree Size:             4448256 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            568541184
+      FEC size:              4497408 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        system_ext
+      Salt:                  2ed28da3e44696a35faf1c45a8614e71285f36a2702ce245e636463ccd3b9197
+      Root Digest:           16dd65b81a4f6ad2f0f093fac50407d8dbcbf69b49f1f5a06f33275b52dc3cc0
+      Flags:                 0

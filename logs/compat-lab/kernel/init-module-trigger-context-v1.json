@@ -1,0 +1,462 @@
+{
+  "status": "READ_ONLY_VENDOR_INIT_TRIGGER_RECONCILIATION",
+  "sourceVendorRoot": "logs/vintf/unpacked/munch-vendor",
+  "originalFileHashes": {
+    "etc/init/exfat.rc": "03dd228d8973528c69889f77334533657c34c22aee8535a2b1866a4250071827",
+    "etc/init/hw/init.qcom.rc": "3916d17d009bcee3ee012fea6b5dbb6556d4263df882c6b90f872cbed755fc19",
+    "etc/init/hw/init.target.rc": "ac20b451eb8e91ded30da321055e4ac5d2d40c12744e64d4c30ca97a19bf49d3",
+    "etc/init/init.fpc1540_ko.rc": "dafa63152b351df996d0e0392bc48340f613223bf5faff86be9051c5f03bc399",
+    "etc/init/init.gf_spi_ko.rc": "1862f07726529833abec2493d98c2ca41d4e7d4c757d06ffcef0fde4d05509ce",
+    "etc/init/netmgrd.rc": "568143f3edf386dda7a13503cea2df6cc03904cfa798e14dfab5487aa8e6403b",
+    "etc/init/slad.rc": "671f135c94091f107cfd6ca9d3a214efdd246e8c9cadd2683d4f75b6740cc11c"
+  },
+  "initCommandCount": 28,
+  "triggerPhaseCounts": {
+    "POST_FS": 4,
+    "PROPERTY_CONDITIONAL": 17,
+    "EARLY_INIT": 1,
+    "BOOT": 6
+  },
+  "cases": [
+    {
+      "file": "etc/init/exfat.rc",
+      "commandLine": 2,
+      "triggerLine": 1,
+      "trigger": "on post-fs",
+      "phase": "POST_FS",
+      "modules": [
+        "exfat"
+      ],
+      "command": "insmod /vendor/lib/modules/exfat.ko",
+      "riskFlags": [
+        "BOOT_PHASE_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.qcom.rc",
+      "commandLine": 727,
+      "triggerLine": 726,
+      "trigger": "on property:vendor.wifi.ftmd.load=true",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "pronto_wlan"
+      ],
+      "command": "insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "commandLine": 38,
+      "triggerLine": 37,
+      "trigger": "on early-init",
+      "phase": "EARLY_INIT",
+      "modules": [
+        "audio_q6_pdr",
+        "audio_q6_notifier",
+        "audio_snd_event",
+        "audio_apr",
+        "audio_adsp_loader",
+        "audio_q6",
+        "audio_native",
+        "audio_usf",
+        "audio_pinctrl_wcd",
+        "audio_pinctrl_lpi",
+        "audio_swr",
+        "audio_platform",
+        "audio_hdmi",
+        "audio_stub",
+        "audio_wcd_core",
+        "audio_wsa881x",
+        "audio_bolero_cdc",
+        "audio_wsa_macro",
+        "audio_va_macro",
+        "audio_rx_macro",
+        "audio_tx_macro",
+        "audio_wcd938x",
+        "audio_wcd938x_slave",
+        "audio_cs35l41",
+        "audio_tfa98xx",
+        "audio_machine_kona"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules audio_q6_pdr audio_q6_notifier audio_snd_event audio_apr audio_adsp_loader audio_q6 audio_native audio_usf audio_pinctrl_wcd audio_pinctrl_lpi audio_swr audio_platform audio_hdmi audio_stub audio_wcd_core audio_wsa881x audio_bolero_cdc audio_wsa_macro audio_va_macro audio_rx_macro audio_tx_macro audio_wcd938x audio_wcd938x_slave audio_cs35l41 audio_tfa98xx audio_machine_kona",
+      "riskFlags": [
+        "BOOT_PATH_EARLY_HIGH_PRIORITY",
+        "LEGACY_KO_ABI_MISMATCH"
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "commandLine": 159,
+      "triggerLine": 139,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "qca_cld3_wlan"
+      ],
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_wlan",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "commandLine": 188,
+      "triggerLine": 139,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "qca_cld3_qca6390",
+        "qca_cld3_qca6490"
+      ],
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_qca6390 qca_cld3_qca6490",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/init.fpc1540_ko.rc",
+      "commandLine": 2,
+      "triggerLine": 1,
+      "trigger": "on post-fs",
+      "phase": "POST_FS",
+      "modules": [
+        "fpc1540"
+      ],
+      "command": "insmod /vendor/lib/modules/fpc1540.ko",
+      "riskFlags": [
+        "BOOT_PHASE_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/init.gf_spi_ko.rc",
+      "commandLine": 2,
+      "triggerLine": 1,
+      "trigger": "on post-fs",
+      "phase": "POST_FS",
+      "modules": [
+        "gf_spi"
+      ],
+      "command": "insmod /vendor/lib/modules/gf_spi.ko",
+      "riskFlags": [
+        "BOOT_PHASE_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 16,
+      "triggerLine": 6,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "rmnet_ctl"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_ctl",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 17,
+      "triggerLine": 6,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "rmnet_core"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_core",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 18,
+      "triggerLine": 6,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "rmnet_ctl"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_ctl",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 19,
+      "triggerLine": 6,
+      "trigger": "on boot",
+      "phase": "BOOT",
+      "modules": [
+        "rmnet_core"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_core",
+      "riskFlags": [
+        "BOOT_ACTION"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 48,
+      "triggerLine": 47,
+      "trigger": "on property:persist.vendor.data.shs_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_shs",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 49,
+      "triggerLine": 47,
+      "trigger": "on property:persist.vendor.data.shs_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 52,
+      "triggerLine": 51,
+      "trigger": "on property:persist.vendor.data.shs_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_shs",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_UNLOAD_INCOMPATIBILITY"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 53,
+      "triggerLine": 51,
+      "trigger": "on property:persist.vendor.data.shs_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_UNLOAD_INCOMPATIBILITY"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 56,
+      "triggerLine": 55,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=3",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_ingress_deag=N",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_PARAMETERS_INIT_REVIEW"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 57,
+      "triggerLine": 55,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=3",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_ingress_deag=N",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_PARAMETERS_INIT_REVIEW"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 60,
+      "triggerLine": 59,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=2",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_PARAMETERS_INIT_REVIEW"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 61,
+      "triggerLine": 59,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=2",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_PARAMETERS_INIT_REVIEW"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 64,
+      "triggerLine": 63,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_perf",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 65,
+      "triggerLine": 63,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 68,
+      "triggerLine": 67,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_perf",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_UNLOAD_INCOMPATIBILITY"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 69,
+      "triggerLine": 67,
+      "trigger": "on property:persist.vendor.data.perf_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT",
+        "BUILTIN_UNLOAD_INCOMPATIBILITY"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 72,
+      "triggerLine": 71,
+      "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_offload",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 73,
+      "triggerLine": 71,
+      "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 76,
+      "triggerLine": 75,
+      "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_offload",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "commandLine": 77,
+      "triggerLine": 75,
+      "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+      "phase": "PROPERTY_CONDITIONAL",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "riskFlags": [
+        "MAY_FIRE_WHEN_PROPERTY_IS_SET_EVEN_DURING_BOOT"
+      ]
+    },
+    {
+      "file": "etc/init/slad.rc",
+      "commandLine": 17,
+      "triggerLine": 15,
+      "trigger": "on post-fs-data",
+      "phase": "POST_FS",
+      "modules": [
+        "sla"
+      ],
+      "command": "insmod /vendor/lib/modules/sla.ko",
+      "riskFlags": [
+        "BOOT_PHASE_ACTION",
+        "LEGACY_KO_ABI_MISMATCH"
+      ]
+    }
+  ],
+  "priorities": [
+    "EARLY_INIT audio module chain should be reconciled before focusing only on performance RMNET property toggles.",
+    "BOOT rmnet_ctl/core actions may run during boot despite kernel builtin options; check actual vendor modprobe exit behavior.",
+    "PROPERTY_CONDITIONAL performance RMNET actions can also fire during startup if trigger properties are set; not safe to classify as late-only.",
+    "POST_FS fingerprint and SLA module actions still reference original stock 4.19.157 modules; presence of kernel builtin flags is not runtime proof."
+  ],
+  "limitations": [
+    "Read-only conditional trigger grouping; no full init action dependency or crash inference",
+    "No Android17 device boot to validate service timing, module support, or SELinux"
+  ],
+  "sourceOrPhoneModified": false,
+  "notFlashable": true
+}

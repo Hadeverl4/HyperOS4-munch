@@ -1,0 +1,7 @@
+built_utc=2026-11-20T10:21:38Z
+source=AOSP platform/external/selinux android17-release (libsepol + secilc), see logs/compat-lab/secilc-a17-sources.tsv
+compiler=Debian clang version 21.1.8 (13); static glibc (Debian); not a Soong build
+libsepol_version=3.7
+binary_sha256=30cfd9950ad048b02b86cc1ae13cff1ca221792c369c5788cd3c061b22be50d9
+fb654d22fd1494796ddb999e146a5d0edebf5a5529f13a0d86d8f04515c750c9  libsepol.tar.gz
+2ef8dfd70656fe3920a006f18152a33e32c5425bce41918ab0d19ef66fc9385a  secilc.tar.gz

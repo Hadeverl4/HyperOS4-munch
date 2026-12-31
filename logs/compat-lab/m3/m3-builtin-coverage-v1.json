@@ -1,0 +1,655 @@
+[
+ {
+  "module": "audio_adsp_loader.ko",
+  "definedSymbols": 33,
+  "inKernelV4": 12,
+  "ratio": 0.364,
+  "missingSample": [
+   "_note_6",
+   "adsp_boot_store.descriptor",
+   "adsp_boot_store.descriptor.31",
+   "adsp_load_fw.descriptor",
+   "adsp_load_fw.descriptor.51",
+   "adsp_load_fw.descriptor.53",
+   "adsp_load_fw.descriptor.55",
+   "adsp_load_fw.descriptor.58"
+  ]
+ },
+ {
+  "module": "audio_apr.ko",
+  "definedSymbols": 102,
+  "inKernelV4": 61,
+  "ratio": 0.598,
+  "missingSample": [
+   "_note_6",
+   "apr_cb_func.descriptor",
+   "apr_cb_func.descriptor.51",
+   "apr_cb_func.descriptor.53",
+   "apr_cb_func.descriptor.55",
+   "apr_cb_func.descriptor.57",
+   "apr_cb_func.descriptor.67",
+   "apr_cb_func.descriptor.69"
+  ]
+ },
+ {
+  "module": "audio_bolero_cdc.ko",
+  "definedSymbols": 138,
+  "inKernelV4": 78,
+  "ratio": 0.565,
+  "missingSample": [
+   "_note_6",
+   "bolero_add_child_devices.descriptor",
+   "bolero_cdc_notifier_call.descriptor",
+   "bolero_clk_rsc_fs_gen_request.descriptor",
+   "bolero_clk_rsc_fs_gen_request.descriptor.12",
+   "bolero_clk_rsc_mgr",
+   "bolero_clk_rsc_mux0_clk_request._rs.31",
+   "bolero_clk_rsc_mux0_clk_request._rs.32"
+  ]
+ },
+ {
+  "module": "audio_cs35l41.ko",
+  "definedSymbols": 268,
+  "inKernelV4": 21,
+  "ratio": 0.078,
+  "missingSample": [
+   "_note_6",
+   "amp_gain_tlv",
+   "asp_tx1_mux",
+   "asp_tx2_mux",
+   "asp_tx3_mux",
+   "asp_tx4_mux",
+   "cs35l41_asptx1_enum",
+   "cs35l41_asptx2_enum"
+  ]
+ },
+ {
+  "module": "audio_hdmi.ko",
+  "definedSymbols": 50,
+  "inKernelV4": 32,
+  "ratio": 0.64,
+  "missingSample": [
+   "_note_6",
+   "msm_ext_disp_audio_ack_set.descriptor",
+   "msm_ext_disp_audio_ack_set.descriptor.44",
+   "msm_ext_disp_audio_codec_rx_dai_hw_params._rs.74",
+   "msm_ext_disp_audio_codec_rx_dai_hw_params._rs.78",
+   "msm_ext_disp_audio_codec_rx_dai_hw_params.descriptor",
+   "msm_ext_disp_audio_codec_rx_dai_hw_params.descriptor.76",
+   "msm_ext_disp_audio_codec_rx_dai_shutdown.descriptor"
+  ]
+ },
+ {
+  "module": "audio_machine_kona.ko",
+  "definedSymbols": 492,
+  "inKernelV4": 355,
+  "ratio": 0.722,
+  "missingSample": [
+   "_note_6",
+   "afe_loopback_tx_cfg.0.2",
+   "afe_loopback_tx_ch_get.descriptor",
+   "afe_loopback_tx_ch_put.descriptor",
+   "aux_pcm_rx_sample_rate_get.descriptor",
+   "aux_pcm_rx_sample_rate_put.descriptor",
+   "aux_pcm_tx_sample_rate_get.descriptor",
+   "aux_pcm_tx_sample_rate_put.descriptor"
+  ]
+ },
+ {
+  "module": "audio_mbhc.ko",
+  "definedSymbols": 246,
+  "inKernelV4": 48,
+  "ratio": 0.195,
+  "missingSample": [
+   "_note_6",
+   "wcd_btn_lpress_fn.descriptor",
+   "wcd_btn_lpress_fn.descriptor.182",
+   "wcd_btn_lpress_fn.descriptor.184",
+   "wcd_cancel_hs_detect_plug.descriptor",
+   "wcd_cancel_hs_detect_plug.descriptor.64",
+   "wcd_cancel_hs_detect_plug.descriptor.65",
+   "wcd_cancel_hs_detect_plug.descriptor.67"
+  ]
+ },
+ {
+  "module": "audio_native.ko",
+  "definedSymbols": 465,
+  "inKernelV4": 219,
+  "ratio": 0.471,
+  "missingSample": [
+   "_note_6",
+   "aac_in_ioctl_shared.descriptor",
+   "aac_in_ioctl_shared.descriptor.32",
+   "aac_in_ioctl_shared.descriptor.35",
+   "aac_in_ioctl_shared.descriptor.38",
+   "aac_in_ioctl_shared.descriptor.43",
+   "aac_in_ioctl_shared.descriptor.45",
+   "aac_in_ioctl_shared.descriptor.50"
+  ]
+ },
+ {
+  "module": "audio_pinctrl_lpi.ko",
+  "definedSymbols": 73,
+  "inKernelV4": 44,
+  "ratio": 0.603,
+  "missingSample": [
+   "_note_6",
+   "lpi_config_set.descriptor",
+   "lpi_config_set.descriptor.64",
+   "lpi_gpio_read._rs.58",
+   "lpi_gpio_write._rs.61",
+   "lpi_notifier_service_cb.descriptor",
+   "lpi_pinctrl_probe.__key.39",
+   "lpi_pinctrl_probe.descriptor"
+  ]
+ },
+ {
+  "module": "audio_pinctrl_wcd.ko",
+  "definedSymbols": 19,
+  "inKernelV4": 17,
+  "ratio": 0.895,
+  "missingSample": [
+   "_note_6",
+   "wcd_config_set.descriptor"
+  ]
+ },
+ {
+  "module": "audio_platform.ko",
+  "definedSymbols": 6689,
+  "inKernelV4": 4638,
+  "ratio": 0.693,
+  "missingSample": [
+   ".compoundliteral.1086",
+   ".compoundliteral.1170",
+   ".compoundliteral.2068",
+   ".compoundliteral.2070",
+   ".compoundliteral.2072",
+   ".compoundliteral.2074",
+   ".compoundliteral.2076",
+   ".compoundliteral.2078"
+  ]
+ },
+ {
+  "module": "audio_q6.ko",
+  "definedSymbols": 2276,
+  "inKernelV4": 1163,
+  "ratio": 0.511,
+  "missingSample": [
+   "_note_6",
+   "add_popp.descriptor",
+   "adm_alloc_cal.descriptor",
+   "adm_arrange_mch_ep2_map_v8",
+   "adm_arrange_mch_map.descriptor",
+   "adm_callback.descriptor",
+   "adm_callback.descriptor.289",
+   "adm_callback.descriptor.293"
+  ]
+ },
+ {
+  "module": "audio_q6_notifier.ko",
+  "definedSymbols": 29,
+  "inKernelV4": 18,
+  "ratio": 0.621,
+  "missingSample": [
+   "_note_6",
+   "audio_notifer_convert_opcode.descriptor",
+   "audio_notifer_dereg_client.descriptor",
+   "audio_notifer_dereg_service.descriptor",
+   "audio_notifer_pdr_callback.descriptor",
+   "audio_notifer_reg_all_clients",
+   "audio_notifer_reg_client.descriptor",
+   "audio_notifer_reg_client_service.descriptor"
+  ]
+ },
+ {
+  "module": "audio_q6_pdr.ko",
+  "definedSymbols": 11,
+  "inKernelV4": 8,
+  "ratio": 0.727,
+  "missingSample": [
+   "_note_6",
+   "audio_pdr_locator_callback.descriptor",
+   "audio_pdr_locator_callback.descriptor.10"
+  ]
+ },
+ {
+  "module": "audio_rx_macro.ko",
+  "definedSymbols": 264,
+  "inKernelV4": 208,
+  "ratio": 0.788,
+  "missingSample": [
+   "_note_6",
+   "get_impedance_index.descriptor",
+   "get_impedance_index.descriptor.355",
+   "get_impedance_index.descriptor.357",
+   "rx_macro_add_child_devices.descriptor",
+   "rx_macro_aux_hpf_mode_get.descriptor",
+   "rx_macro_aux_hpf_mode_put.descriptor",
+   "rx_macro_config_aux_hpf.descriptor"
+  ]
+ },
+ {
+  "module": "audio_snd_event.ko",
+  "definedSymbols": 22,
+  "inKernelV4": 11,
+  "ratio": 0.5,
+  "missingSample": [
+   "_note_6",
+   "snd_event_client_deregister.descriptor",
+   "snd_event_client_deregister.descriptor.7",
+   "snd_event_client_register.descriptor",
+   "snd_event_client_register.descriptor.4",
+   "snd_event_find_clients.descriptor",
+   "snd_event_find_clients.descriptor.21",
+   "snd_event_master_deregister.descriptor"
+  ]
+ },
+ {
+  "module": "audio_stub.ko",
+  "definedSymbols": 8,
+  "inKernelV4": 6,
+  "ratio": 0.75,
+  "missingSample": [
+   "_note_6",
+   "msm_stub_dev_probe.descriptor"
+  ]
+ },
+ {
+  "module": "audio_swr.ko",
+  "definedSymbols": 54,
+  "inKernelV4": 46,
+  "ratio": 0.852,
+  "missingSample": [
+   "_note_6",
+   "of_register_swr_devices.descriptor",
+   "regmap_swr",
+   "swr_match_ctrl_to_boardinfo.descriptor",
+   "swr_new_device.descriptor",
+   "swr_new_device.descriptor.6",
+   "swr_register_master.descriptor",
+   "swr_remove_from_group.descriptor"
+  ]
+ },
+ {
+  "module": "audio_swr_ctrl.ko",
+  "definedSymbols": 231,
+  "inKernelV4": 55,
+  "ratio": 0.238,
+  "missingSample": [
+   "_note_6",
+   "swr_mstr_interrupt._rs.259",
+   "swr_mstr_interrupt._rs.271",
+   "swr_mstr_interrupt._rs.279",
+   "swr_mstr_interrupt._rs.281",
+   "swr_mstr_interrupt._rs.287",
+   "swr_mstr_interrupt.descriptor",
+   "swr_mstr_interrupt.descriptor.261"
+  ]
+ },
+ {
+  "module": "audio_tfa98xx.ko",
+  "definedSymbols": 585,
+  "inKernelV4": 413,
+  "ratio": 0.706,
+  "missingSample": [
+   "_note_6",
+   "dsp_msg.descriptor",
+   "dsp_msg.descriptor.76",
+   "dsp_msg.descriptor.79",
+   "dsp_msg.descriptor.82",
+   "dsp_msg.descriptor.85",
+   "dsp_msg_read.descriptor",
+   "dsp_msg_read.descriptor.91"
+  ]
+ },
+ {
+  "module": "audio_tx_macro.ko",
+  "definedSymbols": 234,
+  "inKernelV4": 190,
+  "ratio": 0.812,
+  "missingSample": [
+   "_note_6",
+   "tx_macro_add_child_devices.descriptor",
+   "tx_macro_enable_dec.descriptor",
+   "tx_macro_enable_dmic.descriptor",
+   "tx_macro_event_handler.descriptor",
+   "tx_macro_event_handler.trace_printk_fmt",
+   "tx_macro_event_handler.trace_printk_fmt.347",
+   "tx_macro_event_handler.trace_printk_fmt.349"
+  ]
+ },
+ {
+  "module": "audio_usf.ko",
+  "definedSymbols": 133,
+  "inKernelV4": 65,
+  "ratio": 0.489,
+  "missingSample": [
+   "_note_6",
+   "add_opened_dev.descriptor",
+   "config_xx.descriptor",
+   "config_xx.descriptor.36",
+   "config_xx.descriptor.38",
+   "config_xx.descriptor.40",
+   "config_xx.descriptor.44",
+   "notify_key_event.descriptor"
+  ]
+ },
+ {
+  "module": "audio_va_macro.ko",
+  "definedSymbols": 218,
+  "inKernelV4": 182,
+  "ratio": 0.835,
+  "missingSample": [
+   "_note_6",
+   "va_macro_add_child_devices.descriptor",
+   "va_macro_enable_dec.descriptor",
+   "va_macro_enable_dmic.descriptor",
+   "va_macro_enable_micbias.descriptor",
+   "va_macro_enable_tx.descriptor",
+   "va_macro_event_handler._rs.324",
+   "va_macro_event_handler.descriptor"
+  ]
+ },
+ {
+  "module": "audio_wcd938x.ko",
+  "definedSymbols": 261,
+  "inKernelV4": 201,
+  "ratio": 0.77,
+  "missingSample": [
+   "_note_6",
+   "msg_format",
+   "send_mbhc_impedance_to_xlog",
+   "wcd9380_debug_snd_controls",
+   "wcd938x_codec_aux_dac_event.descriptor",
+   "wcd938x_codec_debug_get",
+   "wcd938x_codec_debug_set",
+   "wcd938x_codec_ear_dac_event.descriptor"
+  ]
+ },
+ {
+  "module": "audio_wcd938x_slave.ko",
+  "definedSymbols": 10,
+  "inKernelV4": 8,
+  "ratio": 0.8,
+  "missingSample": [
+   "_note_6",
+   "wcd938x_slave_bind.descriptor"
+  ]
+ },
+ {
+  "module": "audio_wcd9xxx.ko",
+  "definedSymbols": 152,
+  "inKernelV4": 81,
+  "ratio": 0.533,
+  "missingSample": [
+   "_note_6",
+   "audio_ext_clk_get_parent.descriptor",
+   "audio_ext_clk_prepare.trace_printk_fmt",
+   "audio_ext_clk_prepare.trace_printk_fmt.45",
+   "audio_ext_clk_unprepare.trace_printk_fmt",
+   "audio_ext_clk_unprepare.trace_printk_fmt.49",
+   "audio_get_pinctrl.descriptor",
+   "audio_ref_clk_driver"
+  ]
+ },
+ {
+  "module": "audio_wcd_core.ko",
+  "definedSymbols": 54,
+  "inKernelV4": 47,
+  "ratio": 0.87,
+  "missingSample": [
+   "_note_6",
+   "msm_cdc_disable_static_supplies.descriptor",
+   "msm_cdc_dt_parse_vreg_info.descriptor",
+   "msm_cdc_parse_supplies.descriptor",
+   "msm_cdc_pinctrl_driver",
+   "msm_cdc_pinctrl_probe.descriptor",
+   "msm_cdc_set_supplies_lpm_mode.descriptor"
+  ]
+ },
+ {
+  "module": "audio_wsa881x.ko",
+  "definedSymbols": 109,
+  "inKernelV4": 74,
+  "ratio": 0.679,
+  "missingSample": [
+   "_note_6",
+   "wsa881x_bandgap_ctrl.descriptor",
+   "wsa881x_boost_ctrl.descriptor",
+   "wsa881x_clk_ctrl.descriptor",
+   "wsa881x_codec_info_create_codec_entry.descriptor",
+   "wsa881x_codec_info_create_codec_entry.descriptor.7",
+   "wsa881x_enable_swr_dac_port.descriptor",
+   "wsa881x_get_boost_level.descriptor"
+  ]
+ },
+ {
+  "module": "audio_wsa_macro.ko",
+  "definedSymbols": 174,
+  "inKernelV4": 117,
+  "ratio": 0.672,
+  "missingSample": [
+   "_note_6",
+   "wsa_macro_add_child_devices.descriptor",
+   "wsa_macro_config_compander.descriptor",
+   "wsa_macro_config_ear_spkr_gain",
+   "wsa_macro_config_ear_spkr_gain.descriptor",
+   "wsa_macro_config_ear_spkr_gain.descriptor.157",
+   "wsa_macro_config_softclip.descriptor",
+   "wsa_macro_ear_spkr_pa_gain_get.descriptor"
+  ]
+ },
+ {
+  "module": "exfat.ko",
+  "definedSymbols": 263,
+  "inKernelV4": 56,
+  "ratio": 0.213,
+  "missingSample": [
+   "FAT_cache_array",
+   "FAT_cache_hash_list",
+   "FAT_cache_lru_list",
+   "FAT_getblk",
+   "FAT_modify",
+   "FAT_read",
+   "FAT_release_all",
+   "FAT_sync"
+  ]
+ },
+ {
+  "module": "fpc1540.ko",
+  "definedSymbols": 70,
+  "inKernelV4": 42,
+  "ratio": 0.6,
+  "missingSample": [
+   "_note_6",
+   "clk_enable_set.descriptor",
+   "device_prepare.descriptor",
+   "device_prepare.descriptor.112",
+   "device_prepare.descriptor.114",
+   "device_prepare.descriptor.116",
+   "device_prepare.descriptor.118",
+   "device_prepare.descriptor.120"
+  ]
+ },
+ {
+  "module": "fragmentize.ko",
+  "definedSymbols": 15,
+  "inKernelV4": 0,
+  "ratio": 0.0,
+  "missingSample": [
+   "_note_6",
+   "accupy",
+   "alloc_size_total_show",
+   "alloc_times",
+   "alloc_times_total_show",
+   "block_order",
+   "dev_attr_alloc_size_total",
+   "dev_attr_alloc_times_total"
+  ]
+ },
+ {
+  "module": "gf_spi.ko",
+  "definedSymbols": 82,
+  "inKernelV4": 31,
+  "ratio": 0.378,
+  "missingSample": [
+   "_note_6",
+   "gf_init.descriptor",
+   "gf_ioctl.descriptor",
+   "gf_ioctl.descriptor.13",
+   "gf_ioctl.descriptor.16",
+   "gf_ioctl.descriptor.19",
+   "gf_ioctl.descriptor.22",
+   "gf_ioctl.descriptor.25"
+  ]
+ },
+ {
+  "module": "gspca_main.ko",
+  "definedSymbols": 48,
+  "inKernelV4": 0,
+  "ratio": 0.0,
+  "missingSample": [
+   "_note_6",
+   "bulk_irq",
+   "destroy_urbs",
+   "dev_fops",
+   "dev_ioctl_ops",
+   "gspca_buffer_finish",
+   "gspca_buffer_prepare",
+   "gspca_buffer_queue"
+  ]
+ },
+ {
+  "module": "lcd.ko",
+  "definedSymbols": 27,
+  "inKernelV4": 1,
+  "ratio": 0.037,
+  "missingSample": [
+   "_note_6",
+   "contrast_show",
+   "contrast_store",
+   "contrast_store.descriptor",
+   "dev_attr_contrast",
+   "dev_attr_lcd_power",
+   "dev_attr_max_contrast",
+   "devm_lcd_device_match"
+  ]
+ },
+ {
+  "module": "llcc_perfmon.ko",
+  "definedSymbols": 52,
+  "inKernelV4": 0,
+  "ratio": 0.0,
+  "missingSample": [
+   "_note_6",
+   "beac_event_config",
+   "beac_event_enable",
+   "beac_event_filter_config",
+   "beac_port_ops",
+   "berc_event_config",
+   "berc_event_enable",
+   "berc_event_filter_config"
+  ]
+ },
+ {
+  "module": "mpq-adapter.ko",
+  "definedSymbols": 30,
+  "inKernelV4": 0,
+  "ratio": 0.0,
+  "missingSample": [
+   "_note_6",
+   "adapter_nr",
+   "mpq_adapter_exit.descriptor",
+   "mpq_adapter_get",
+   "mpq_adapter_get_stream_if",
+   "mpq_adapter_init.__key",
+   "mpq_adapter_init.descriptor",
+   "mpq_adapter_notify_stream_if"
+  ]
+ },
+ {
+  "module": "mpq-dmx-hw-plugin.ko",
+  "definedSymbols": 174,
+  "inKernelV4": 1,
+  "ratio": 0.006,
+  "missingSample": [
+   "_note_6",
+   "mpq_dmx_convert_tts",
+   "mpq_dmx_decoder_buffer_status",
+   "mpq_dmx_decoder_eos_cmd",
+   "mpq_dmx_decoder_eos_cmd.descriptor",
+   "mpq_dmx_decoder_frame_closure.descriptor",
+   "mpq_dmx_decoder_fullness_abort",
+   "mpq_dmx_decoder_fullness_abort.descriptor"
+  ]
+ },
+ {
+  "module": "qca_cld3_qca6390.ko",
+  "definedSymbols": 11975,
+  "inKernelV4": 11007,
+  "ratio": 0.919,
+  "missingSample": [
+   "DBG_MSG_ARR",
+   "FFS_AddTSRequest",
+   "FFS_AddTSResponse",
+   "FFS_AssocRequest",
+   "FFS_AssocResponse",
+   "FFS_Authentication",
+   "FFS_Beacon",
+   "FFS_Beacon1"
+  ]
+ },
+ {
+  "module": "qca_cld3_qca6490.ko",
+  "definedSymbols": 12144,
+  "inKernelV4": 11007,
+  "ratio": 0.906,
+  "missingSample": [
+   "DBG_MSG_ARR",
+   "FFS_AddTSRequest",
+   "FFS_AddTSResponse",
+   "FFS_AssocRequest",
+   "FFS_AssocResponse",
+   "FFS_Authentication",
+   "FFS_Beacon",
+   "FFS_Beacon1"
+  ]
+ },
+ {
+  "module": "rdbg.ko",
+  "definedSymbols": 22,
+  "inKernelV4": 1,
+  "ratio": 0.045,
+  "missingSample": [
+   "_note_6",
+   "g_rdbg_instance",
+   "on_interrupt_from",
+   "on_interrupt_from.descriptor",
+   "proc_info",
+   "rdbg_driver",
+   "rdbg_fops",
+   "rdbg_init.__key"
+  ]
+ },
+ {
+  "module": "rmnet_perf.ko",
+  "definedSymbols": 75,
+  "inKernelV4": 72,
+  "ratio": 0.96,
+  "missingSample": [
+   "_note_6",
+   "rmnet_perf_core_lock",
+   "rmnet_perf_ingress_deag"
+  ]
+ },
+ {
+  "module": "rmnet_shs.ko",
+  "definedSymbols": 259,
+  "inKernelV4": 257,
+  "ratio": 0.992,
+  "missingSample": [
+   "_note_6",
+   "rmnet_shs_ep_lock"
+  ]
+ }
+]

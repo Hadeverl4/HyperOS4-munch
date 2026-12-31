@@ -1,0 +1,48 @@
+{
+  "toolSha256": "e5a664a38db623da00f080219bc0ee60a640a9dc4a872803616fae4938ac749b",
+  "status": "SIGNED_PAYLOAD_AND_PACKAGED_PUBLIC_KEY_MATCH_NOT_ANDROID17_TRUST",
+  "images": {
+    "munch-stock": {
+      "payloadSize": 114360320,
+      "payloadSha256": "8948745de8d27cae3fbdf23f6185ae4b6aec680b6a6febf2a2f0eaba1ab59b9e",
+      "packagedPubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "embeddedPubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "pubkeyBytes": 1032,
+      "pubkeyExactMatch": true,
+      "algorithmType": 2,
+      "vbmetaOffset": 114352128,
+      "vbmetaSize": 2176,
+      "officialSignatureVerified": true,
+      "hashtreeVerified": true,
+      "stdout": [
+        "Verifying image /input/munch-stock/apex_payload.img using embedded public key",
+        "vbmeta: Successfully verified footer and SHA256_RSA4096 vbmeta struct in /input/munch-stock/apex_payload.img",
+        ": Successfully verified sha256 hashtree of /input/munch-stock/apex_payload.img for image of 113451008 bytes"
+      ]
+    },
+    "kiproject": {
+      "payloadSize": 114651136,
+      "payloadSha256": "11c7af15bb45ee63ace1ff2bc37ec569b3bd67b8a46728630795a200ceefb3ae",
+      "packagedPubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "embeddedPubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "pubkeyBytes": 1032,
+      "pubkeyExactMatch": true,
+      "algorithmType": 2,
+      "vbmetaOffset": 114642944,
+      "vbmetaSize": 2176,
+      "officialSignatureVerified": true,
+      "hashtreeVerified": true,
+      "stdout": [
+        "Verifying image /input/kiproject/apex_payload.img using embedded public key",
+        "vbmeta: Successfully verified footer and SHA256_RSA4096 vbmeta struct in /input/kiproject/apex_payload.img",
+        ": Successfully verified sha256 hashtree of /input/kiproject/apex_payload.img for image of 113741824 bytes"
+      ]
+    }
+  },
+  "caveats": [
+    "Self-signature and hashtree integrity are verified, but not OS trust of public key.",
+    "Outer APK certificate verification is not performed.",
+    "AOSP Android17 APEX activation and linker namespace compatibility remain untested.",
+    "No source partition, APEX archive, or physical device changed."
+  ]
+}

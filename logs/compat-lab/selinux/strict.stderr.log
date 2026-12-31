@@ -1,0 +1,5 @@
+Unknown permissionx kind, nlmsg. Must be "ioctl"
+Bad permissionx content at /src/donor_system/system/etc/selinux/plat_sepolicy.cil:16237 from system/sepolicy/private/app_neverallows.te:151
+Bad allowx rule at /src/donor_system/system/etc/selinux/plat_sepolicy.cil:16237 from system/sepolicy/private/app_neverallows.te:151
+Failed to build AST
+Failed to compile cildb: -1

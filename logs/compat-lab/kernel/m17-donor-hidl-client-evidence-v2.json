@@ -1,0 +1,6998 @@
+{
+ "distinctDescriptorPackagesInDonor": 188,
+ "hals": [
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IAtraceDevice",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.atrace",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAtraceDevice"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "6.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IDevice",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDevicesFactory",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPrimaryDevice",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IStream",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IStreamIn",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IStreamOut",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IStreamOutCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IStreamOutEventCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.audio",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDevicesFactory"
+   ],
+   "vendorVersions": [
+    "6.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "6.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IAcousticEchoCancelerEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IAutomaticGainControlEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IBassBoostEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDownmixEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IEffectBufferProviderCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IEffectsFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IEnvironmentalReverbEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IEqualizerEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ILoudnessEnhancerEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "INoiseSuppressionEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPresetReverbEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IVirtualizerEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IVisualizerEffect",
+     "sample": [],
+     "sources": 2,
+     "version": "6.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.audio.effect",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IEffectsFactory"
+   ],
+   "vendorVersions": [
+    "6.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.3",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IBiometricsFingerprint",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBiometricsFingerprintClientCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBiometricsFingerprint",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBiometricsFingerprintClientCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBiometricsFingerprint",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.biometrics.fingerprint",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBiometricsFingerprint"
+   ],
+   "vendorVersions": [
+    "2.1"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so",
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IBluetoothHci",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so",
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothHciCallbacks",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothHci",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothHciCallbacks",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.bluetooth",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothHci"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+   ],
+   "donorMaxMinorReferenced": "2.1",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioPort",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvider",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvidersFactory",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvider",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvidersFactory",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.bluetooth.audio",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothAudioProvidersFactory"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IBootControl",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBootControl",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBootControl",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.boot",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBootControl"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/bin/cameraserver",
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.7",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "ICameraProvider",
+     "sample": [
+      "system/bin/cameraserver",
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "2.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICameraProviderCallback",
+     "sample": [
+      "system/bin/cameraserver"
+     ],
+     "sources": 1,
+     "version": "2.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICameraProvider",
+     "sample": [
+      "system/bin/cameraserver"
+     ],
+     "sources": 1,
+     "version": "2.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICameraProvider",
+     "sample": [
+      "system/bin/cameraserver"
+     ],
+     "sources": 1,
+     "version": "2.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICameraProviderCallback",
+     "sample": [
+      "system/bin/cameraserver"
+     ],
+     "sources": 1,
+     "version": "2.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICameraProvider",
+     "sample": [
+      "system/bin/cameraserver"
+     ],
+     "sources": 1,
+     "version": "2.7"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.camera.provider",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ICameraProvider"
+   ],
+   "vendorVersions": [
+    "2.4"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+    "system/framework/framework.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "ICas",
+     "sample": [
+      "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ICasListener",
+     "sample": [
+      "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IDescramblerBase",
+     "sample": [
+      "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IMediaCasService",
+     "sample": [
+      "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICas",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICasListener",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IMediaCasService",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICas",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ICasListener",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IMediaCasService",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 10,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.cas",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMediaCasService"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.4",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "ICryptoFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmFactory",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPluginListener",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPluginListener",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "ICryptoPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmFactory",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDrmPlugin",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.drm",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ICryptoFactory",
+    "IDrmFactory"
+   ],
+   "vendorVersions": [
+    "1.3"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.dumpstate",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDumpstateDevice"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IGatekeeper",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.gatekeeper",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IGatekeeper"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/framework.jar!classes2.dex",
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.1",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IAGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnssRil",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnssRilCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex",
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssBatching",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssBatchingCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssConfiguration",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssDebug",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssGeofenceCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssGeofencing",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurement",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurementCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssNavigationMessage",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssNavigationMessageCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssNi",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssNiCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssXtra",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssXtraCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssConfiguration",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurement",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurementCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAGnssRil",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssBatching",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssBatchingCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssConfiguration",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssDebug",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurement",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurementCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnss",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssAntennaInfo",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssAntennaInfoCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssConfiguration",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurement",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IGnssMeasurementCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 43,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.gnss",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IGnss"
+   ],
+   "vendorVersions": [
+    "1.0",
+    "1.1",
+    "2.1"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "4.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IAllocator",
+     "sample": [],
+     "sources": 4,
+     "version": "3.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IAllocator",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 5,
+     "version": "4.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.graphics.allocator",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAllocator"
+   ],
+   "vendorVersions": [
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.4",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IComposer",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposer",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposer",
+     "sample": [],
+     "sources": 2,
+     "version": "2.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "2.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposer",
+     "sample": [],
+     "sources": 2,
+     "version": "2.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "2.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "2.4"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.graphics.composer",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IComposer"
+   ],
+   "vendorVersions": [
+    "2.4"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "4.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IMapper",
+     "sample": [],
+     "sources": 4,
+     "version": "3.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IMapper",
+     "sample": [],
+     "sources": 4,
+     "version": "4.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.graphics.mapper",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "passthrough",
+   "vendorInterfaces": [
+    "IMapper"
+   ],
+   "vendorVersions": [
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex",
+    "system/framework/services.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "2.1",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IHealth",
+     "sample": [
+      "system/framework/services.jar!classes.dex",
+      "system/framework/services.jar!classes2.dex"
+     ],
+     "sources": 5,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHealthInfoCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHealth",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHealthInfoCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "2.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 4,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.health",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IHealth"
+   ],
+   "vendorVersions": [
+    "2.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.ir",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IConsumerIr"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "4.1",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IKeymasterDevice",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 2,
+     "version": "4.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IKeymasterDevice",
+     "sample": [],
+     "sources": 1,
+     "version": "4.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.keymaster",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IKeymasterDevice"
+   ],
+   "vendorVersions": [
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IComponent",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponentInterface",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponentListener",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IComponentStore",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 5,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IConfigurable",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IInputSink",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IInputSurface",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IInputSurfaceConnection",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "InputSurface",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponent",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponentStore",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponent",
+     "sample": [],
+     "sources": 3,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IComponentStore",
+     "sample": [],
+     "sources": 3,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.media.c2",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IComponentStore"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IGraphicBufferSource",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IOmx",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 5,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IOmxBufferSource",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IOmxNode",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IOmxObserver",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IOmxStore",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 5,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.media.omx",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IOmx",
+    "IOmxStore"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "android.hardware.memtrack",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMemtrack"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+    "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so",
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 3,
+     "interface": "IDevice",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so",
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IExecutionCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModel",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModelCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IDevice",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 2,
+     "interface": "IBurstCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IBurstContext",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IDevice",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IExecutionCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModel",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModelCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IBuffer",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "IDevice",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "IExecutionCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "IFencedExecutionCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModel",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "IPreparedModelCallback",
+     "sample": [
+      "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+      "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 17,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.neuralnetworks",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDevice"
+   ],
+   "vendorVersions": [
+    "1.3"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "INfc",
+     "sample": [
+      "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "INfcClientCallback",
+     "sample": [
+      "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "INfc",
+     "sample": [
+      "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "INfcClientCallback",
+     "sample": [
+      "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "INfc",
+     "sample": [
+      "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 5,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.nfc",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "INfc"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product",
+    "system",
+    "system/apex",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "product/framework/extphonelib-product.jar!classes.dex",
+    "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+    "system/framework/framework.jar!classes2.dex",
+    "system_ext/framework/extphonelib.jar!classes.dex",
+    "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+    "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+    "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.6",
+   "donorReferences": [
+    {
+     "consumers": 7,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex"
+     ],
+     "sources": 9,
+     "version": "1.0"
+    },
+    {
+     "consumers": 7,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex"
+     ],
+     "sources": 9,
+     "version": "1.0"
+    },
+    {
+     "consumers": 7,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex"
+     ],
+     "sources": 9,
+     "version": "1.0"
+    },
+    {
+     "consumers": 7,
+     "interface": "ISap",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex"
+     ],
+     "sources": 9,
+     "version": "1.0"
+    },
+    {
+     "consumers": 7,
+     "interface": "ISapCallback",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex"
+     ],
+     "sources": 9,
+     "version": "1.0"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.1"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.1"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.1"
+    },
+    {
+     "consumers": 6,
+     "interface": "ISap",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.1"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.2"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.2"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.2"
+    },
+    {
+     "consumers": 6,
+     "interface": "ISap",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.2"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.3"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.3"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.3"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.4"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.4"
+    },
+    {
+     "consumers": 6,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.0-java.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 8,
+     "version": "1.4"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.5"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.5"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.5"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadio",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.6"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadioIndication",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.6"
+    },
+    {
+     "consumers": 5,
+     "interface": "IRadioResponse",
+     "sample": [
+      "product/framework/extphonelib-product.jar!classes.dex",
+      "system/framework/framework.jar!classes2.dex",
+      "system_ext/framework/extphonelib.jar!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/vendor.qti.hardware.data.iwlan-V1.1-java.jar!classes.dex"
+     ],
+     "sources": 7,
+     "version": "1.6"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 22,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.radio",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IRadio",
+    "ISap"
+   ],
+   "vendorVersions": [
+    "1.2",
+    "1.5"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/telephony-common.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IRadioConfig",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigIndication",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigResponse",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfig",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigIndication",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigResponse",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigIndication",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigResponse",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfig",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IRadioConfigResponse",
+     "sample": [
+      "system/framework/telephony-common.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 6,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.radio.config",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IRadioConfig"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/app/SecureElement/SecureElement.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "ISecureElement",
+     "sample": [
+      "system/app/SecureElement/SecureElement.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISecureElementHalCallback",
+     "sample": [
+      "system/app/SecureElement/SecureElement.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISecureElement",
+     "sample": [
+      "system/app/SecureElement/SecureElement.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISecureElementHalCallback",
+     "sample": [
+      "system/app/SecureElement/SecureElement.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISecureElement",
+     "sample": [
+      "system/app/SecureElement/SecureElement.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 5,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.secure_element",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISecureElement"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "ISensors",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.sensors",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISensors"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.3",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHw",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHwCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHw",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHwCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHw",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISoundTriggerHw",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 6,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.soundtrigger",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISoundTriggerHw"
+   ],
+   "vendorVersions": [
+    "2.3"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IOffloadConfig",
+     "sample": [
+      "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.tetheroffload.config",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IOffloadConfig"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IOffloadControl",
+     "sample": [
+      "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ITetheringOffloadCallback",
+     "sample": [
+      "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IOffloadControl",
+     "sample": [
+      "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ITetheringOffloadCallback",
+     "sample": [
+      "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.tetheroffload.control",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IOffloadControl"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/framework.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "2.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IThermal",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IThermal",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IThermalCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IThermal",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 4,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IThermalChangedCallback",
+     "sample": [
+      "system/framework/framework.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "2.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.thermal",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IThermal"
+   ],
+   "vendorVersions": [
+    "1.0",
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex",
+    "system/framework/services.jar!classes3.dex"
+   ],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IUsb",
+     "sample": [
+      "system/framework/services.jar!classes.dex",
+      "system/framework/services.jar!classes3.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsbCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsb",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsbCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsb",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsbCallback",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUsb",
+     "sample": [
+      "system/framework/services.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 6,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.usb",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IUsb"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.6",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiApIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IWifiChipEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIfaceEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiP2pIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttController",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttControllerEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIfaceEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "IWifiChipEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIfaceEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiApIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 2,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 2,
+     "interface": "IWifiChipEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttController",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttControllerEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiApIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIfaceEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.5"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifi",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiChip",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiNanIfaceEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttController",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiRttControllerEventCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    },
+    {
+     "consumers": 1,
+     "interface": "IWifiStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.6"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 31,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.wifi",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IWifi"
+   ],
+   "vendorVersions": [
+    "1.4"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IHostapd",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapd",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapd",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapd",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 4,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.wifi.hostapd",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IHostapd"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.4",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "ISupplicant",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetworkCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicant",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicant",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicant",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.3"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicant",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantP2pIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantStaIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantStaNetworkCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 23,
+   "mainInterfaceReferenced": true,
+   "pkg": "android.hardware.wifi.supplicant",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISupplicant"
+   ],
+   "vendorVersions": [
+    "1.3"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "com.fingerprints.extension",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IFingerprintNavigation",
+    "IFingerprintSensorTest"
+   ],
+   "vendorVersions": [
+    "3.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IBluetoothAudio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IBluetoothAudioCallbacks",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "com.qualcomm.qti.bluetooth_audio",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothAudio"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IdpmClientCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IdpmQmi",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "com.qualcomm.qti.dpm.api",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IdpmQmi"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/app/QColor/QColor.apk!classes.dex",
+    "system_ext/app/colorservice/colorservice.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.4",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IDisplayColor",
+     "sample": [
+      "system_ext/app/QColor/QColor.apk!classes.dex",
+      "system_ext/app/colorservice/colorservice.apk!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDisplayColor",
+     "sample": [
+      "system_ext/app/QColor/QColor.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDisplayColor",
+     "sample": [
+      "system_ext/app/QColor/QColor.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDisplayColor",
+     "sample": [
+      "system_ext/app/QColor/QColor.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDisplayColor",
+     "sample": [
+      "system_ext/app/QColor/QColor.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.4"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 5,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.display.color",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDisplayColor"
+   ],
+   "vendorVersions": [
+    "1.5"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "2.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IDisplayConfig",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDisplayConfigCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.display.config",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDisplayConfig"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IDisplayPostproc",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.display.postproc",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDisplayPostproc"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.dolby.hardware.dms",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDms"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.nxp.hardware.nfc",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "INqNfc"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/priv-app/TeleService/TeleService.apk!classes.dex",
+    "system/priv-app/TeleService/TeleService.apk!classes2.dex",
+    "system_ext/framework/com.qti.dpmframework.jar!classes.dex",
+    "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.8",
+   "donorReferences": [
+    {
+     "consumers": 4,
+     "interface": "IFactory",
+     "sample": [
+      "system/priv-app/TeleService/TeleService.apk!classes.dex",
+      "system/priv-app/TeleService/TeleService.apk!classes2.dex",
+      "system_ext/framework/com.qti.dpmframework.jar!classes.dex",
+      "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+     ],
+     "sources": 15,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IFactory",
+     "sample": [
+      "system_ext/framework/com.qti.dpmframework.jar!classes.dex"
+     ],
+     "sources": 11,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IFactory",
+     "sample": [
+      "system_ext/framework/com.qti.dpmframework.jar!classes.dex"
+     ],
+     "sources": 10,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IFactory",
+     "sample": [],
+     "sources": 8,
+     "version": "2.3"
+    },
+    {
+     "consumers": 1,
+     "interface": "IFactory",
+     "sample": [
+      "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+     ],
+     "sources": 8,
+     "version": "2.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IFactory",
+     "sample": [],
+     "sources": 6,
+     "version": "2.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IFactory",
+     "sample": [],
+     "sources": 5,
+     "version": "2.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IFactory",
+     "sample": [],
+     "sources": 4,
+     "version": "2.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IFactory",
+     "sample": [],
+     "sources": 3,
+     "version": "2.8"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.data.factory",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IFactory"
+   ],
+   "vendorVersions": [
+    "2.2"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.esepowermanager",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IEsePowerManager"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.gnss",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ILocHidlGnss"
+   ],
+   "vendorVersions": [
+    "1.2",
+    "2.1",
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IAlarm",
+     "sample": [
+      "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.alarm",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAlarm"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.audiohalext",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAudioHalExt"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+   ],
+   "donorMaxMinorReferenced": "2.1",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioPort",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvider",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvidersFactory",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioPort",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvider",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IBluetoothAudioProvidersFactory",
+     "sample": [
+      "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+     ],
+     "sources": 1,
+     "version": "2.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.bluetooth_audio",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothAudioProvidersFactory"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.bluetooth_sar",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothSar"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IBTConfigStore",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.btconfigstore",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBTConfigStore"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.cacert",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.camera.postproc",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IPostProcService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "ICapabilityConfigStore",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.capabilityconfigstore",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ICapabilityConfigStore"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IDataConnection",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDataConnectionIndication",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDataConnectionResponse",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDataConnection",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.data.connection",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDataConnection"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IIWlan",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IIWlanIndication",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IIWlanResponse",
+     "sample": [],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IIWlan",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IIWlanIndication",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IIWlanResponse",
+     "sample": [],
+     "sources": 3,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.data.iwlan",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IIWlan"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IClientToken",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ILinkLatency",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ILinkLatencyService",
+     "sample": [],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.data.latency",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ILinkLatency"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.display.allocator",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQtiAllocator"
+   ],
+   "vendorVersions": [
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "3.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IQtiComposer",
+     "sample": [],
+     "sources": 2,
+     "version": "3.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "3.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiComposer",
+     "sample": [],
+     "sources": 2,
+     "version": "3.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiComposerClient",
+     "sample": [],
+     "sources": 2,
+     "version": "3.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.display.composer",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQtiComposer"
+   ],
+   "vendorVersions": [
+    "3.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.display.mapper",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "passthrough",
+   "vendorInterfaces": [
+    "IQtiMapper"
+   ],
+   "vendorVersions": [
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.dsp",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDspService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.factory",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IFactory"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "2.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IIop",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "Iop",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.iop",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IIop"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "ILimits",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "ILimits",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "ILimitsCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.limits",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ILimits"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "2.3",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IPerf",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPerf",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPerfCallback",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPerf",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IPerf",
+     "sample": [],
+     "sources": 2,
+     "version": "2.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.perf",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IPerf"
+   ],
+   "vendorVersions": [
+    "2.2"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IQccvndhal",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.qccvndhal",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQccvndhal"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IQSEECom",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.qseecom",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQSEECom"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IApp",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IAppConnector",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IGPApp",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IGPAppConnector",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.qteeconnector",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAppConnector",
+    "IGPAppConnector"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IQcRilAudio",
+     "sample": [
+      "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IQcRilAudioCallback",
+     "sample": [
+      "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.radio.am",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQcRilAudio"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.9",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "ImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.8"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.8"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.8"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.9"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.9"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.9"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.radio.ims",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IImsRadio"
+   ],
+   "vendorVersions": [
+    "1.7"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IDeviceInfo",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDeviceInfoIndication",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IDeviceInfoResponse",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.radio.internal.deviceinfo",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDeviceInfo"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IUimLpa",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpaIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpaResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpa",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpaIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpa",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpaResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpa",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimLpaIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.radio.lpa",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IUimLpa"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+    "system_ext/framework/qti-telephony-common.jar!classes.dex",
+    "system_ext/framework/xiaomi-modem-common.jar!classes.dex",
+    "system_ext/framework/xiaomi-telephony-common.jar!classes.dex",
+    "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 5,
+     "interface": "IQtiOemHook",
+     "sample": [
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/qti-telephony-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-modem-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-telephony-common.jar!classes.dex",
+      "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk!classes.dex"
+     ],
+     "sources": 6,
+     "version": "1.0"
+    },
+    {
+     "consumers": 5,
+     "interface": "IQtiOemHookIndication",
+     "sample": [
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/qti-telephony-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-modem-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-telephony-common.jar!classes.dex",
+      "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk!classes.dex"
+     ],
+     "sources": 6,
+     "version": "1.0"
+    },
+    {
+     "consumers": 5,
+     "interface": "IQtiOemHookResponse",
+     "sample": [
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/qti-telephony-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-modem-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-telephony-common.jar!classes.dex",
+      "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk!classes.dex"
+     ],
+     "sources": 6,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.radio.qcrilhook",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQtiOemHook"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "2.7",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.2"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.3"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.4"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "2.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.5"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.6"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadio",
+     "sample": [],
+     "sources": 2,
+     "version": "2.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "2.7"
+    },
+    {
+     "consumers": 0,
+     "interface": "IQtiRadioResponse",
+     "sample": [],
+     "sources": 2,
+     "version": "2.7"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.radio.qtiradio",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQtiRadio"
+   ],
+   "vendorVersions": [
+    "1.0",
+    "2.4"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/framework/uimservicelibrary.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IUim",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimIndication",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimResponse",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUim",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimResponse",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUim",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimResponse",
+     "sample": [
+      "product/framework/uimservicelibrary.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 7,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.radio.uim",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IUim"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/uimremoteclient/uimremoteclient.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceClient",
+     "sample": [
+      "product/app/uimremoteclient/uimremoteclient.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceClientIndication",
+     "sample": [
+      "product/app/uimremoteclient/uimremoteclient.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceClientResponse",
+     "sample": [
+      "product/app/uimremoteclient/uimremoteclient.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimRemoteServiceClientIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IUimRemoteServiceClientIndication",
+     "sample": [],
+     "sources": 2,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.radio.uim_remote_client",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IUimRemoteServiceClient"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/uimremoteserver/uimremoteserver.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceServer",
+     "sample": [
+      "product/app/uimremoteserver/uimremoteserver.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceServerIndication",
+     "sample": [
+      "product/app/uimremoteserver/uimremoteserver.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IUimRemoteServiceServerResponse",
+     "sample": [
+      "product/app/uimremoteserver/uimremoteserver.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.radio.uim_remote_server",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IUimRemoteServiceServer"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "ISensorsCalibrate",
+     "sample": [],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.sensorscalibrate",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISensorsCalibrate"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/miui-services.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IServicetracker",
+     "sample": [
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IServicetracker",
+     "sample": [
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IActivityEventInfoCallback",
+     "sample": [
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "IServicetracker",
+     "sample": [
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 4,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.servicetracker",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IServicetracker"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.soter",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISoter"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.tui_comm",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ITuiComm"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IHidlVpp",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IHidlVppCallbacks",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 0,
+     "interface": "IHidlVppService",
+     "sample": [],
+     "sources": 2,
+     "version": "1.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.vpp",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IHidlVppService"
+   ],
+   "vendorVersions": [
+    "1.3"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IHostapdVendor",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdVendorIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdVendor",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdVendorIfaceCallback",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.1"
+    },
+    {
+     "consumers": 1,
+     "interface": "IHostapdVendor",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 5,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.wifi.hostapd",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IHostapdVendor"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system/apex",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.2",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "ISupplicantVendor",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantVendorIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantVendorNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ISupplicantVendorStaIface",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantVendorStaNetwork",
+     "sample": [
+      "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantVendor",
+     "sample": [
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.2"
+    },
+    {
+     "consumers": 1,
+     "interface": "ISupplicantVendorStaIface",
+     "sample": [
+      "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 7,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.hardware.wifi.supplicant",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISupplicantVendor"
+   ],
+   "vendorVersions": [
+    "2.2"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.wifi.wifilearner",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IWifiStats"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySession",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionAudioTrack",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionAudioTrackCb",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionCb",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionImageTrack",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionImageTrackCb",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionVideoTrack",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IWifiDisplaySessionVideoTrackCb",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.hardware.wifidisplaysession",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IWifiDisplaySession",
+    "IWifiDisplaySessionAudioTrack",
+    "IWifiDisplaySessionImageTrack",
+    "IWifiDisplaySessionVideoTrack"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/lib/lib-imsvt.so",
+    "system_ext/lib64/lib-imsvt.so"
+   ],
+   "donorMaxMinorReferenced": "3.1",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IImsMediaServiceCallBacks",
+     "sample": [],
+     "sources": 2,
+     "version": "3.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IRTPService",
+     "sample": [
+      "system_ext/lib/lib-imsvt.so",
+      "system_ext/lib64/lib-imsvt.so"
+     ],
+     "sources": 4,
+     "version": "3.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IImsMediaServiceCallBacks",
+     "sample": [],
+     "sources": 2,
+     "version": "3.1"
+    },
+    {
+     "consumers": 2,
+     "interface": "IRTPService",
+     "sample": [
+      "system_ext/lib/lib-imsvt.so",
+      "system_ext/lib64/lib-imsvt.so"
+     ],
+     "sources": 4,
+     "version": "3.1"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.imsrtpservice",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IRTPService"
+   ],
+   "vendorVersions": [
+    "3.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 0,
+     "interface": "IQspmhal",
+     "sample": [],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.qti.qspmhal",
+   "status": "ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IQspmhal"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/NetworkBoost.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "ISlaService",
+     "sample": [
+      "system_ext/framework/NetworkBoost.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.qti.sla.service",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISlaService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.rongcard.hardware.eid",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IEidDevice"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IBluetoothService",
+     "sample": [
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.cit.bluetooth",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IBluetoothService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IWifiService",
+     "sample": [
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.cit.wifi",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IWifiService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.antdtx",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IAntdtxService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.citsensorservice",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ICitSensorService"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.citvendorservice",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ICitVendorService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex",
+    "system_ext/framework/miui-framework.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IDisplayFeature",
+     "sample": [
+      "system/framework/services.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    },
+    {
+     "consumers": 1,
+     "interface": "IDisplayFeatureCallback",
+     "sample": [
+      "system_ext/framework/miui-framework.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.displayfeature",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IDisplayFeature"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system/framework/services.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 2,
+     "interface": "IXiaomiFingerprint",
+     "sample": [
+      "system/framework/services.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes.dex"
+     ],
+     "sources": 4,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.fingerprintextension",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IXiaomiFingerprint"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/miui-framework.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 3,
+     "interface": "IMiFxTunnel",
+     "sample": [
+      "system_ext/framework/miui-framework.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IMiFxTunnelCallback",
+     "sample": [
+      "system_ext/framework/miui-framework.jar!classes.dex",
+      "system_ext/framework/miui-services.jar!classes2.dex"
+     ],
+     "sources": 2,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 2,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.fx.tunnel",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMiFxTunnel"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/FidoAuthen2/FidoAuthen2.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IFidoService",
+     "sample": [
+      "product/app/FidoAuthen2/FidoAuthen2.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.mfidoca",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IFidoService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IMiCharge",
+     "sample": [
+      "system_ext/framework/miui-framework.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.micharge",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMiCharge"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/MiDevAuthService/MiDevAuthService.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "2.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IMidevauthService",
+     "sample": [
+      "product/app/MiDevAuthService/MiDevAuthService.apk!classes.dex"
+     ],
+     "sources": 1,
+     "version": "2.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.midevauth",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMidevauthService"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.mimd",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMimd"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IMiOob",
+     "sample": [
+      "system_ext/framework/miui-framework.jar!classes.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.mioob",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMiOob"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.miperf",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMiPerf"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "product/app/CameraTools_beta/CameraTools_beta.apk!classes.dex",
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+    "product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk!classes4.dex",
+    "product/priv-app/MIUISecurityCenter/oat/arm64/MIUISecurityCenter.vdex",
+    "product/priv-app/MiuiCamera/MiuiCamera.apk!classes.dex",
+    "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+    "system_ext/framework/miui-wifi-service.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "4.0",
+   "donorReferences": [
+    {
+     "consumers": 12,
+     "interface": "IMiSys",
+     "sample": [
+      "product/app/CameraTools_beta/CameraTools_beta.apk!classes.dex",
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/miui-wifi-service.jar!classes.dex",
+      "system_ext/framework/miui.car.server.jar!classes.dex"
+     ],
+     "sources": 17,
+     "version": "1.0"
+    },
+    {
+     "consumers": 18,
+     "interface": "IMiSys",
+     "sample": [
+      "product/app/CameraTools_beta/CameraTools_beta.apk!classes.dex",
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+      "product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk!classes4.dex",
+      "product/priv-app/MIUISecurityCenter/oat/arm64/MIUISecurityCenter.vdex",
+      "product/priv-app/MiuiCamera/MiuiCamera.apk!classes.dex"
+     ],
+     "sources": 19,
+     "version": "2.0"
+    },
+    {
+     "consumers": 9,
+     "interface": "IVCameraCallback",
+     "sample": [
+      "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+      "system_ext/framework/miui-wifi-service.jar!classes.dex",
+      "system_ext/framework/miui.car.server.jar!classes.dex",
+      "system_ext/framework/qti-telephony-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-modem-common.jar!classes.dex",
+      "system_ext/framework/xiaomi-telephony-common.jar!classes.dex"
+     ],
+     "sources": 10,
+     "version": "2.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IMiSys",
+     "sample": [],
+     "sources": 2,
+     "version": "3.0"
+    },
+    {
+     "consumers": 0,
+     "interface": "IMiSysCallBack",
+     "sample": [],
+     "sources": 2,
+     "version": "3.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "IMiSys",
+     "sample": [
+      "product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk!classes4.dex",
+      "product/priv-app/MIUISecurityCenter/oat/arm64/MIUISecurityCenter.vdex"
+     ],
+     "sources": 3,
+     "version": "4.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 4,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.misys",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMiSys"
+   ],
+   "vendorVersions": [
+    "1.0",
+    "2.0",
+    "3.0",
+    "4.0"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.mlipay",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMlipayService"
+   ],
+   "vendorVersions": [
+    "1.1"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+    "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex",
+    "product/app/MIUIXiaomiAccount/MIUIXiaomiAccount.apk!classes2.dex",
+    "product/app/MiTrustService/MiTrustService.apk!classes.dex",
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+    "product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk!classes5.dex",
+    "product/priv-app/MIUIFindDeviceCN/oat/arm64/MIUIFindDeviceCN.vdex"
+   ],
+   "donorMaxMinorReferenced": "1.3",
+   "donorReferences": [
+    {
+     "consumers": 8,
+     "interface": "IMTService",
+     "sample": [
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex",
+      "product/app/MiTrustService/MiTrustService.apk!classes.dex",
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+      "product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk!classes5.dex",
+      "product/priv-app/MIUIFindDeviceCN/oat/arm64/MIUIFindDeviceCN.vdex"
+     ],
+     "sources": 8,
+     "version": "1.0"
+    },
+    {
+     "consumers": 6,
+     "interface": "IMTService",
+     "sample": [
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex",
+      "product/app/MIUIXiaomiAccount/MIUIXiaomiAccount.apk!classes2.dex",
+      "product/app/MiTrustService/MiTrustService.apk!classes.dex",
+      "product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk!classes5.dex",
+      "product/priv-app/MIUIFindDeviceCN/oat/arm64/MIUIFindDeviceCN.vdex"
+     ],
+     "sources": 6,
+     "version": "1.1"
+    },
+    {
+     "consumers": 3,
+     "interface": "IMTService",
+     "sample": [
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex",
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.2"
+    },
+    {
+     "consumers": 3,
+     "interface": "IMTService",
+     "sample": [
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex",
+      "product/app/MiTrustService/MiTrustService.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.3"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 4,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.mtdservice",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IMTService"
+   ],
+   "vendorVersions": [
+    "1.3"
+   ]
+  },
+  {
+   "clientLocations": [],
+   "consumerSample": [],
+   "donorMaxMinorReferenced": null,
+   "donorReferences": [],
+   "donorReferencesAtOrBelowVendorVersion": 0,
+   "mainInterfaceReferenced": false,
+   "pkg": "vendor.xiaomi.hardware.otrpagent",
+   "status": "NO_CLIENT_STRING_IN_DONOR",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IOTrPAgent"
+   ],
+   "vendorVersions": [
+    "2.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "product/app/PaymentService/PaymentService.apk!classes3.dex",
+    "product/app/split-XiaomiServiceFrameworkCN/pay-master.apk!classes.dex",
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.2",
+   "donorReferences": [
+    {
+     "consumers": 3,
+     "interface": "ITidaService",
+     "sample": [
+      "product/app/PaymentService/PaymentService.apk!classes3.dex",
+      "product/app/split-XiaomiServiceFrameworkCN/pay-master.apk!classes.dex",
+      "system_ext/framework/miui-framework.jar!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    },
+    {
+     "consumers": 2,
+     "interface": "ITidaService",
+     "sample": [
+      "product/app/PaymentService/PaymentService.apk!classes3.dex",
+      "product/app/split-XiaomiServiceFrameworkCN/pay-master.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.1"
+    },
+    {
+     "consumers": 2,
+     "interface": "ITidaService",
+     "sample": [
+      "product/app/PaymentService/PaymentService.apk!classes3.dex",
+      "product/app/split-XiaomiServiceFrameworkCN/pay-master.apk!classes.dex"
+     ],
+     "sources": 2,
+     "version": "1.2"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 3,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.tidaservice",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ITidaService"
+   ],
+   "vendorVersions": [
+    "1.2"
+   ]
+  },
+  {
+   "clientLocations": [
+    "system_ext"
+   ],
+   "consumerSample": [
+    "system_ext/app/PowerKeeper/PowerKeeper.apk!classes.dex",
+    "system_ext/framework/miui-framework.jar!classes.dex",
+    "system_ext/priv-app/TouchService/TouchService.apk!classes.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 3,
+     "interface": "ITouchFeature",
+     "sample": [
+      "system_ext/app/PowerKeeper/PowerKeeper.apk!classes.dex",
+      "system_ext/framework/miui-framework.jar!classes.dex",
+      "system_ext/priv-app/TouchService/TouchService.apk!classes.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.touchfeature",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ITouchFeature"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product"
+   ],
+   "consumerSample": [
+    "product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 1,
+     "interface": "IVSIMService",
+     "sample": [
+      "product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk!classes2.dex"
+     ],
+     "sources": 1,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.hardware.vsimapp",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "IVSIMService"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  },
+  {
+   "clientLocations": [
+    "product",
+    "system_ext"
+   ],
+   "consumerSample": [
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+    "system_ext/app/BluetoothExtension/BluetoothExtension.apk!classes2.dex"
+   ],
+   "donorMaxMinorReferenced": "1.0",
+   "donorReferences": [
+    {
+     "consumers": 3,
+     "interface": "ISensorCommunicate",
+     "sample": [
+      "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+      "product/app/MiuiCit/MiuiCit.apk!classes.dex",
+      "system_ext/app/BluetoothExtension/BluetoothExtension.apk!classes2.dex"
+     ],
+     "sources": 3,
+     "version": "1.0"
+    }
+   ],
+   "donorReferencesAtOrBelowVendorVersion": 1,
+   "mainInterfaceReferenced": true,
+   "pkg": "vendor.xiaomi.sensor.communicate",
+   "status": "CLIENT_STRINGS_FOUND",
+   "transport": "hwbinder",
+   "vendorInterfaces": [
+    "ISensorCommunicate"
+   ],
+   "vendorVersions": [
+    "1.0"
+   ]
+  }
+ ],
+ "limits": [
+  "string presence only: shipped code, not proven reachable or working",
+  "vendor manifest fragments that are not well-formed XML are skipped",
+  "vndk.v34 APEX excluded (vendor-side copies, not framework clients)",
+  "AIDL HAL versions not analysed"
+ ],
+ "scan": {
+  "apexPayloads": 39,
+  "bytesScanned": 6788168031,
+  "errors": [],
+  "filesScanned": 5692,
+  "zipEntriesScanned": 2293
+ },
+ "scanErrorCount": 0,
+ "status": "M17_DONOR_A17_HIDL_CLIENT_STRING_EVIDENCE_SOURCE_ONLY_NOT_RUNTIME",
+ "summary": {
+  "aosp:CLIENT_STRINGS_FOUND": 28,
+  "aosp:NO_CLIENT_STRING_IN_DONOR": 3,
+  "aosp:ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS": 5,
+  "vendor-ext:CLIENT_STRINGS_FOUND": 29,
+  "vendor-ext:NO_CLIENT_STRING_IN_DONOR": 24,
+  "vendor-ext:ONLY_INTERFACE_LIBRARY_OR_NAME_LISTS": 24
+ },
+ "vendorAidlHalCount": 5,
+ "vendorAidlHals": [
+  "android.hardware.light",
+  "android.hardware.power",
+  "android.hardware.vibrator",
+  "vendor.xiaomi.hardware.misight",
+  "vendor.xiaomi.hardware.mrm"
+ ],
+ "vendorHidlHalCount": 113,
+ "vendorManifestFilesUnparsed": []
+}

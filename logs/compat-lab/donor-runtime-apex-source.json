@@ -1,0 +1,20 @@
+{
+  "source": "Verified Xiaomi17 pudding Android17 system apex com.android.runtime.apex",
+  "sourceSha256": "021646695ba127260ea9cc96df6c924edfeb86ba783781a9cc276db232443fc4",
+  "sourceBytes": 12996608,
+  "files": {
+    "apex_payload.img": {
+      "bytes": 12853248,
+      "sha256": "9776b642132872ce4931218694c345231ecaac4490ead5d7c2f7c24e17481c17"
+    },
+    "apex_pubkey": {
+      "bytes": 1032,
+      "sha256": "5d4f0f9d7356ddf9bafd5b77c7264d340263f28d3e408441d289db120d04cc99"
+    }
+  },
+  "format": "EROFS",
+  "limits": [
+    "ZIP CRC and filesystem extraction are integrity observations, not APEX platform trust/ABI runtime.",
+    "Original ROM/APEX image has not been changed."
+  ]
+}

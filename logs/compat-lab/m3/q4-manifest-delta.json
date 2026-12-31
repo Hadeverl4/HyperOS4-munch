@@ -1,0 +1,66 @@
+{
+ "system": {
+  "v1": "work/compat-lab/system-v1-gl/out/system.manifest-after.json",
+  "v2": "work/compat-lab/m3-q4/system-v2-gl/out/system-v2-gl.manifest-after.json",
+  "entriesV1": 4486,
+  "entriesV2": 4486,
+  "changed": [
+   "system/etc/selinux/mapping/30.0.cil",
+   "system/etc/selinux/mapping/30.0.compat.cil"
+  ],
+  "undeclared": [],
+  "metadataChanged": [],
+  "declaredButUnchanged": [],
+  "vintfApexApkChanged": [],
+  "labels": {
+   "system/etc/selinux/mapping/30.0.cil": "753a6f626a6563745f723a7365706f6c6963795f66696c653a7330",
+   "system/etc/selinux/mapping/30.0.compat.cil": "753a6f626a6563745f723a7365706f6c6963795f66696c653a7330"
+  },
+  "result": "PASS"
+ },
+ "system_ext": {
+  "v1": "work/compat-lab/system_ext-v1-gl/out/system_ext.manifest-after.json",
+  "v2": "work/compat-lab/m3-q4/system_ext-v2-gl/out/system_ext-v2-gl.manifest-after.json",
+  "entriesV1": 3167,
+  "entriesV2": 3167,
+  "changed": [
+   "etc/selinux/mapping/30.0.cil",
+   "etc/selinux/mapping/30.0.compat.cil",
+   "etc/vintf/manifest.xml"
+  ],
+  "undeclared": [],
+  "metadataChanged": [],
+  "declaredButUnchanged": [],
+  "vintfApexApkChanged": [
+   "etc/vintf/manifest.xml"
+  ],
+  "labels": {
+   "etc/selinux/mapping/30.0.cil": "753a6f626a6563745f723a73797374656d5f66696c653a7330",
+   "etc/selinux/mapping/30.0.compat.cil": "753a6f626a6563745f723a73797374656d5f66696c653a7330",
+   "etc/vintf/manifest.xml": "753a6f626a6563745f723a73797374656d5f66696c653a7330"
+  },
+  "result": "PASS"
+ },
+ "product": {
+  "v1": "work/compat-lab/product-v1-gl/out/product.manifest-after.json",
+  "v2": "work/compat-lab/m3-q4/product-v2-gl/out/product-v2-gl.manifest-after.json",
+  "entriesV1": 2194,
+  "entriesV2": 2194,
+  "changed": [
+   "etc/build.prop",
+   "etc/displayconfig/display_id_4630946736638489729.xml",
+   "etc/selinux/mapping/30.0.cil"
+  ],
+  "undeclared": [],
+  "metadataChanged": [],
+  "declaredButUnchanged": [],
+  "vintfApexApkChanged": [],
+  "labels": {
+   "etc/build.prop": "753a6f626a6563745f723a73797374656d5f66696c653a7330",
+   "etc/displayconfig/display_id_4630946736638489729.xml": "753a6f626a6563745f723a73797374656d5f66696c653a7330",
+   "etc/selinux/mapping/30.0.cil": "753a6f626a6563745f723a73797374656d5f66696c653a7330"
+  },
+  "result": "PASS"
+ },
+ "result": "PASS"
+}

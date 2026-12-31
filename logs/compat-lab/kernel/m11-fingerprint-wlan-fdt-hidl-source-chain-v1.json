@@ -1,0 +1,232 @@
+{
+  "status": "M11_FINGERPRINT_WLAN_OEM_VS_TRIAL_FDT_VENDOR_HIDL_SOURCE_CHAIN_AUDITED_RUNTIME_NO_GO",
+  "sourceOnlyScope": "Original munch DTBO table entry16 and PC-trial overlay only; true bootloader-selected DTB/overlay, actual device sensor, HIDL registration and WLAN firmware unknown",
+  "pinnedKernelCommit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "pinnedM7DtsiGitSha1": "4d62a01bab0ea1270af3842eb8388573b9dec2fc",
+  "pinnedM10GitBundleSha256": "484ae49c0744055f029e713243f23c28cb3e2eaccdcb33f1189829d567526b74",
+  "m10SourceReportSha256": "717f4224e6a706edc2d9130dacf71ebe4222895a5c2cf1819cada58aeb822b5a",
+  "m9InitReportSha256": "158d52d6b92a0fefcbeb4133bcb67f40a0a0133e2ec253da010e26b0a0fff042",
+  "stockOriginalDtboSha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+  "stockMunchEntry16FdtSha256": "ec57a0a8eea46eafb52d2f00a8e5fe6735f2beaeb2bbe4b763fa52cb6fe0e4d8",
+  "trialDtboSha256": "da6c4c9ff8461c70df556b8580428ca59e72d63c4f4ec7fd7e3453655d684ecc",
+  "stockEntry16FingerprintNodes": [
+    {
+      "path": "/fragment@118/__overlay__/fingerprint_fpc",
+      "compatible": [
+        "fpc,fpc1020"
+      ],
+      "family": "FPC",
+      "status": [
+        "ok"
+      ],
+      "fpcResetGpioCells": [
+        4294967295,
+        24,
+        0
+      ],
+      "fpcIrqGpioCells": [
+        4294967295,
+        23,
+        0
+      ],
+      "goodixResetGpioCells": null,
+      "goodixIrqGpioCells": null,
+      "pinctrlNames": [
+        "fpc1020_reset_reset",
+        "fpc1020_reset_active",
+        "fpc1020_irq_active"
+      ],
+      "vregSupplyPhandle": [
+        4294967295
+      ],
+      "gpioCellsContainPhandleNumbersNotHardwareVerification": true
+    },
+    {
+      "path": "/fragment@118/__overlay__/fingerprint_goodix",
+      "compatible": [
+        "goodix,fingerprint"
+      ],
+      "family": "GOODIX",
+      "status": [
+        "ok"
+      ],
+      "fpcResetGpioCells": null,
+      "fpcIrqGpioCells": null,
+      "goodixResetGpioCells": [
+        4294967295,
+        24,
+        0
+      ],
+      "goodixIrqGpioCells": [
+        4294967295,
+        23,
+        0
+      ],
+      "pinctrlNames": [],
+      "vregSupplyPhandle": [
+        4294967295
+      ],
+      "gpioCellsContainPhandleNumbersNotHardwareVerification": true
+    }
+  ],
+  "trialOverlayFingerprintNodes": [
+    {
+      "path": "/fragment@242/__overlay__/fingerprint_fpc",
+      "compatible": [
+        "fpc,fpc1020"
+      ],
+      "family": "FPC",
+      "status": [
+        "ok"
+      ],
+      "fpcResetGpioCells": [
+        4294967295,
+        24,
+        0
+      ],
+      "fpcIrqGpioCells": [
+        4294967295,
+        23,
+        0
+      ],
+      "goodixResetGpioCells": null,
+      "goodixIrqGpioCells": null,
+      "pinctrlNames": [
+        "fpc1020_reset_reset",
+        "fpc1020_reset_active",
+        "fpc1020_irq_active"
+      ],
+      "vregSupplyPhandle": [
+        4294967295
+      ],
+      "gpioCellsContainPhandleNumbersNotHardwareVerification": true
+    },
+    {
+      "path": "/fragment@242/__overlay__/fingerprint_goodix",
+      "compatible": [
+        "goodix,fingerprint"
+      ],
+      "family": "GOODIX",
+      "status": [
+        "ok"
+      ],
+      "fpcResetGpioCells": null,
+      "fpcIrqGpioCells": null,
+      "goodixResetGpioCells": [
+        4294967295,
+        24,
+        0
+      ],
+      "goodixIrqGpioCells": [
+        4294967295,
+        23,
+        0
+      ],
+      "pinctrlNames": [],
+      "vregSupplyPhandle": [
+        4294967295
+      ],
+      "gpioCellsContainPhandleNumbersNotHardwareVerification": true
+    }
+  ],
+  "stockEntry16FingerprintFamilies": [
+    "FPC",
+    "GOODIX"
+  ],
+  "trialOverlayFingerprintFamilies": [
+    "FPC",
+    "GOODIX"
+  ],
+  "kernelSourceMunchDtsiFingerprint": {
+    "fpc": {
+      "compatible": "fpc,fpc1020",
+      "status": "ok",
+      "resetTlmmPin": 24,
+      "irqTlmmPin": 23,
+      "propertyReset": "fpc,gpio_rst",
+      "propertyIrq": "fpc,gpio_irq"
+    },
+    "goodix": {
+      "compatible": "goodix,fingerprint",
+      "status": "ok",
+      "resetTlmmPin": 24,
+      "irqTlmmPin": 23,
+      "propertyReset": "goodix,gpio-reset",
+      "propertyIrq": "goodix,gpio-irq"
+    },
+    "sameResetAndIrqPinsInSource": true,
+    "sourceDoesNotProveWhichVariantPresent": true,
+    "fpcAndGoodixCompiledBuiltIn": true
+  },
+  "trialSourceFingerprintLinkedProbes": [
+    "fpc1020_probe",
+    "gf_probe"
+  ],
+  "trialSourceWlanLinkedGenericStartup": "hdd_wlan_startup",
+  "trialSourceWlanRails": [
+    "vdd-wlan-dig-supply",
+    "vdd-wlan-3antenna-supply"
+  ],
+  "originalVendorFiles": {
+    "etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml",
+      "sha256": "473cf370500637de575dc89fbac74e4942d969717a0a72cb5adaa3511bdba693",
+      "bytes": 348
+    },
+    "etc/vintf/manifest/manifest_fpc.xml": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_fpc.xml",
+      "sha256": "2fc4a86c55c53cce45058b234164babe08d4a17693530b473095f4ba2a9563c8",
+      "bytes": 2371
+    },
+    "etc/vintf/manifest/android.hardware.wifi@1.0-service.xml": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
+      "sha256": "5b785b5e6f63baab071ca757ec3e5bf0ee7a877186c17e2b36ce5bc63112756e",
+      "bytes": 313
+    },
+    "etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc",
+      "sha256": "59b25d979cace120c72a027fa9f34ac6195b47712fd8c06d59666cf0a95ffc1a",
+      "bytes": 2951
+    },
+    "etc/init/android.hardware.wifi@1.0-service.rc": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/init/android.hardware.wifi@1.0-service.rc",
+      "sha256": "ad76dc52f91f79c254279044067713e9beb9247917267730af7ac7dc0931a603",
+      "bytes": 448
+    },
+    "etc/init/init.fpc1540_ko.rc": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/init/init.fpc1540_ko.rc",
+      "sha256": "dafa63152b351df996d0e0392bc48340f613223bf5faff86be9051c5f03bc399",
+      "bytes": 53
+    },
+    "etc/init/init.gf_spi_ko.rc": {
+      "path": "logs/vintf/unpacked/munch-vendor/etc/init/init.gf_spi_ko.rc",
+      "sha256": "1862f07726529833abec2493d98c2ca41d4e7d4c757d06ffcef0fde4d05509ce",
+      "bytes": 130
+    }
+  },
+  "originalVendorFingerprintHidl": "android.hardware.biometrics.fingerprint@2.1::IBiometricsFingerprint/default",
+  "originalVendorFingerprintExtension": "com.fingerprints.extension@3.0 (non-AOSP extension)",
+  "originalVendorWifiHidl": "android.hardware.wifi@1.4::IWifi/default",
+  "originalVendorFingerprintServiceClass": "late_start",
+  "originalVendorFingerprintDevicePaths": [
+    "/dev/goodix_fp",
+    "/sys/bus/platform/devices/soc:fingerprint_fpc/irq"
+  ],
+  "originalVendorWifiServiceBinary": "/vendor/bin/hw/android.hardware.wifi@1.0-service",
+  "originalVendorFingerprintServiceBinary": "/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service",
+  "vendorBinaryPathsVerifiedInCurrentPartialUnpackedFiles": {
+    "fingerprint": false,
+    "wifi": false
+  },
+  "partialVendorMetadataExtractionDoesNotProveBinaryAbsentFromOriginalVendorImage": true,
+  "actualActiveFingerprintSensorUnknown": true,
+  "hardwareSelectedOverlayUnknown": true,
+  "fingerprintProbeRuntimeVerified": false,
+  "biometricHalRuntimeVerified": false,
+  "wifiQca6390Or6490SelectedRuntimeVerified": false,
+  "wlanFirmwareAndCalibrationMatched": false,
+  "sourceCompatibilityOnAndroid17Verified": false,
+  "notFlashable": true,
+  "noInitKernelImagesOrPhoneChanges": true,
+  "releaseDecision": "NO_GO_FINGERPRINT_VARIANT_WLAN_FIRMWARE_AND_HIDL_RUNTIME_UNVERIFIED"
+}

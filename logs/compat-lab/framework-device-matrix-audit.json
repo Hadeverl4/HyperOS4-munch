@@ -1,0 +1,718 @@
+{
+  "matrixSha256": "d88230363c875e51bb686e9213d17db24094fb73f3841a65becb37d77dee61cc",
+  "vndkRequested": [
+    "30"
+  ],
+  "systemSdkRequested": [
+    "30"
+  ],
+  "requiredHalCount": 7,
+  "optionalHalCount": 3,
+  "frameworks": {
+    "pudding-Android17-donor": {
+      "manifestHashes": {
+        "/donor/system/etc/vintf/manifest.xml": "b9a2ee3ab7e2edcf3dc20737336cb838e7aa2a401f842e36d3a6402fecd0e433",
+        "/donor/system/etc/vintf/manifest/android.frameworks.stats-service.xml": "0a8c3597585cf9af2c7bdbb63307fe8b166eb353a1f61e29441d4a44c83ebacc",
+        "/donor/system/etc/vintf/manifest/android.system.keystore2-service.xml": "297270541e7c2d576df080fca26b0208fcc5be095a971cda7a2c15ccc52b3430",
+        "/donor/system/etc/vintf/manifest/android.system.mieed-service.xml": "3f150bbd7c50a00ad59e21febcaaf4754ddefd9811b7900b068cebaea2e204e7",
+        "/donor/system/etc/vintf/manifest/android.system.net.netd-service.xml": "341b514fec4eba4685925ac4e6734bae6061f2a4f9d0254b88ae39ee004f218f",
+        "/donor/system/etc/vintf/manifest/android.system.suspend-service.xml": "7eff4e114e33d1275dd99b0c1a5c91a04ef6f2ba84a7d1af32ad3635735371cb",
+        "/donor/system/etc/vintf/manifest/android.system.vold-service.xml": "a211b21a679093c11afde045b54113268af6135edfa0d70ecb806a93e5fddd93",
+        "/donor/system/etc/vintf/manifest/app_launcher_service.xml": "188994fa0b1cfb8265d04c097da26b2fd5853300bf2827ec7e6f5456915c0d02",
+        "/donor/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml": "997a729b5836499a0d4e6387a6019916070264fcf85645035e3b426b7a344d56",
+        "/donor/system/etc/vintf/manifest/manifest_media_c2_software.xml": "efef93595686a610c379538578a5f42b70e27717d8d2ae3a9a4c47fb408a6cec",
+        "/donor/system/etc/vintf/manifest/manifest_services_android.frameworks.devicestate.xml": "cc09de50d211dfc2e707ffc9148c85bb854f350c212b94ab8fb0972d254ad898",
+        "/donor/system/etc/vintf/manifest/manifest_services_android.frameworks.location.xml": "fd47c69a3f5298243fcfc21ff33dbf6cc24a68cd28eb219ddf75c3123323ece9",
+        "/donor/system/etc/vintf/manifest/manifest_services_android.frameworks.vibrator.xml": "7cb3d23f37270e284f3979bb8c39316e4b3d58518cfd337d3fe5dd4718fdae85",
+        "/donor/system_ext/etc/vintf/manifest.xml": "14bf5e9ace4504695d6fe0067547d8ea7f51be335cdda37316641ff7083def9b",
+        "/donor/system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml": "b0444198fcfedc428719034c6fcb926a66fa00e866ce5b857c1e2a0de47751f4",
+        "/donor/system_ext/etc/vintf/manifest/manifest_hypsys_system.xml": "0a340d63e498f47acd83187c367e8491a5d7bc84d4adec42d197b31eb8bb98fc",
+        "/donor/system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml": "77cfd4787e87a394fa178cb343b47954b42289a23bc7aa2bf5591cc94f64260d",
+        "/donor/system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast_aidl.xml": "2753999b5d500f0362544ee07021cb7ac2b44901a9528cf71507dd9bbfe07873",
+        "/donor/system_ext/etc/vintf/manifest/vendor.qti.hardware.systemhelperaidl.xml": "d33cb0b6c0f208eb30f633dd61691e24f1bbda26dcd874bf8bdf5f1e0c2a31ae",
+        "/donor/system_ext/etc/vintf/manifest/vendor.qti.qccsyshal_aidl-service.xml": "05251536915bb7727df26541eda2a75b6a5c3e147c373afad622e1b3024a81de",
+        "/donor/system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml": "f85d88ae972197fae6796a899baaf2572bc899e179d628d6ffac9cb5675e6127"
+      },
+      "mainManifestCount": 2,
+      "fragmentManifestCount": 19,
+      "unparseableFragments": [],
+      "vndkDeclared": [
+        "34"
+      ],
+      "vndkRequirementDeclared": false,
+      "systemSdkDeclared": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "CinnamonBun"
+      ],
+      "systemSdkRequirementDeclared": true,
+      "requiredDeclared": 6,
+      "missingRequiredHalDeclarations": [
+        {
+          "name": "android.frameworks.schedulerservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISchedulingPolicyService",
+          "instance": "default",
+          "optional": false,
+          "declared": false,
+          "matchingManifestEntries": []
+        }
+      ],
+      "allRequirements": [
+        {
+          "name": "android.frameworks.schedulerservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISchedulingPolicyService",
+          "instance": "default",
+          "optional": false,
+          "declared": false,
+          "matchingManifestEntries": []
+        },
+        {
+          "name": "android.frameworks.sensorservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISensorManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.frameworks.sensorservice",
+              "major": 1,
+              "minor": 0,
+              "interface": "ISensorManager",
+              "instance": "default",
+              "source": "/donor/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.allocator",
+          "major": 1,
+          "minor": 0,
+          "interface": "IAllocator",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.allocator",
+              "major": 1,
+              "minor": 0,
+              "interface": "IAllocator",
+              "instance": "ashmem",
+              "source": "/donor/system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.manager",
+          "major": 1,
+          "minor": 0,
+          "interface": "IServiceManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.manager",
+              "major": 1,
+              "minor": 2,
+              "interface": "IServiceManager",
+              "instance": "default",
+              "source": "/donor/system_ext/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.memory",
+          "major": 1,
+          "minor": 0,
+          "interface": "IMapper",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.memory",
+              "major": 1,
+              "minor": 0,
+              "interface": "IMapper",
+              "instance": "ashmem",
+              "source": "/donor/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.token",
+          "major": 1,
+          "minor": 0,
+          "interface": "ITokenManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.token",
+              "major": 1,
+              "minor": 0,
+              "interface": "ITokenManager",
+              "instance": "default",
+              "source": "/donor/system_ext/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.system.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystore",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.system.wifi.keystore",
+              "major": 1,
+              "minor": 0,
+              "interface": "IKeystore",
+              "instance": "default",
+              "source": "/donor/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.qccsyshal",
+          "major": 1,
+          "minor": 0,
+          "interface": "IQccsyshal",
+          "instance": "qccsyshal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.qccsyshal",
+              "major": 1,
+              "minor": 2,
+              "interface": "IQccsyshal",
+              "instance": "qccsyshal",
+              "source": "/donor/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.sigma_miracast",
+          "major": 1,
+          "minor": 0,
+          "interface": "Isigma_miracast",
+          "instance": "sigmahal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.sigma_miracast",
+              "major": 1,
+              "minor": 0,
+              "interface": "Isigma_miracast",
+              "instance": "sigmahal",
+              "source": "/donor/system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystoreExt",
+          "instance": "default",
+          "optional": true,
+          "declared": false,
+          "matchingManifestEntries": []
+        }
+      ]
+    },
+    "munch-Android14-stock": {
+      "manifestHashes": {
+        "/stock/munch-system/system/etc/vintf/manifest.xml": "8bdadefc0a95047c3e23016685c1be8e86efc8bddc976cc05ed2b59348c5cb44",
+        "/stock/munch-system/system/etc/vintf/manifest/android.frameworks.stats-service.xml": "c9e446cbb10527ead94de47d09e4d387df5adea10f992b819a007527f284ba84",
+        "/stock/munch-system/system/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml": "9e6fee7d22163cfdb0392e10b1dee1f0d7efb24d4f5c3b50adddc3368dc4f11e",
+        "/stock/munch-system/system/etc/vintf/manifest/android.system.keystore2-service.xml": "c78c3670c8759f0302fe66dbaf3d8a5b2511c25d3f16a36bd65756c0c11f76e0",
+        "/stock/munch-system/system/etc/vintf/manifest/android.system.net.netd-service.xml": "36e9fb87f674a280046fc10edd9f50e00f0dc596ddccaeece43320e60a31996a",
+        "/stock/munch-system/system/etc/vintf/manifest/android.system.suspend-service.xml": "fb203c213eb5e54a41fd00b83971e6f90cf913311f8a107c4c8cde4a0db1705e",
+        "/stock/munch-system/system/etc/vintf/manifest/hwservicemanager.xml": "d4b18a56c98367abb972bc05e586a6e8e41bb534605776b3f21f14551cf09644",
+        "/stock/munch-system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml": "7e0b12eb0fb43e88d79e39dc8f0abf4d8d804562fa85b0d18d1e5024ba98e260",
+        "/stock/munch-system/system/etc/vintf/manifest/manifest_media_c2_software.xml": "f0f1200643774e9d3e5cadd78a9266c26a48612f1688bf157dfbd9b57af6e9ca",
+        "/stock/munch-system/system/etc/vintf/manifest/manifest_services.xml": "0bdae9100184950bed4e0937c6a9ac44426d1dc66384145dddfb34af1cc758ee",
+        "/stock/munch-system_ext/etc/vintf/manifest.xml": "59bf9ed475b42218307844e64d82d1937f7ca7c78720a2da0d10a59603c62b71",
+        "/stock/munch-system_ext/etc/vintf/manifest/atcmdfwd-saidl.xml": "38c7de4813d605d2130ee7967ffebcd79a9ccd1ff8bd7bed67ca4e75a17e3163",
+        "/stock/munch-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml": "8c9d7f81e905a2d511e1d97b36717ff5ff3193e3b16dbc20aa3f97de8ae388cf",
+        "/stock/munch-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml": "7834325792417d9c9b3d221e5acffd1182f098c6b85d6c920202e09544f9cc5b"
+      },
+      "mainManifestCount": 2,
+      "fragmentManifestCount": 12,
+      "unparseableFragments": [
+        {
+          "source": "/stock/munch-system_ext/etc/vintf/manifest/atcmdfwd-saidl.xml",
+          "sha256": "38c7de4813d605d2130ee7967ffebcd79a9ccd1ff8bd7bed67ca4e75a17e3163",
+          "reason": "Invalid XML source /stock/munch-system_ext/etc/vintf/manifest/atcmdfwd-saidl.xml first_bytes=2f2a0a202a20436f707972696768742028632920 error=not well-formed (invalid token): line 1, column 0"
+        },
+        {
+          "source": "/stock/munch-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml",
+          "sha256": "7834325792417d9c9b3d221e5acffd1182f098c6b85d6c920202e09544f9cc5b",
+          "reason": "Invalid XML source /stock/munch-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml first_bytes=2f2a2a0a202a20436f7079726967687420286329 error=not well-formed (invalid token): line 1, column 0"
+        }
+      ],
+      "vndkDeclared": [
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "vndkRequirementDeclared": true,
+      "systemSdkDeclared": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34"
+      ],
+      "systemSdkRequirementDeclared": true,
+      "requiredDeclared": 7,
+      "missingRequiredHalDeclarations": [],
+      "allRequirements": [
+        {
+          "name": "android.frameworks.schedulerservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISchedulingPolicyService",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.frameworks.schedulerservice",
+              "major": 1,
+              "minor": 0,
+              "interface": "ISchedulingPolicyService",
+              "instance": "default",
+              "source": "/stock/munch-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.frameworks.sensorservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISensorManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.frameworks.sensorservice",
+              "major": 1,
+              "minor": 0,
+              "interface": "ISensorManager",
+              "instance": "default",
+              "source": "/stock/munch-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.allocator",
+          "major": 1,
+          "minor": 0,
+          "interface": "IAllocator",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.allocator",
+              "major": 1,
+              "minor": 0,
+              "interface": "IAllocator",
+              "instance": "ashmem",
+              "source": "/stock/munch-system/system/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.manager",
+          "major": 1,
+          "minor": 0,
+          "interface": "IServiceManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.manager",
+              "major": 1,
+              "minor": 2,
+              "interface": "IServiceManager",
+              "instance": "default",
+              "source": "/stock/munch-system/system/etc/vintf/manifest/hwservicemanager.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.memory",
+          "major": 1,
+          "minor": 0,
+          "interface": "IMapper",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.memory",
+              "major": 1,
+              "minor": 0,
+              "interface": "IMapper",
+              "instance": "ashmem",
+              "source": "/stock/munch-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.token",
+          "major": 1,
+          "minor": 0,
+          "interface": "ITokenManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.token",
+              "major": 1,
+              "minor": 0,
+              "interface": "ITokenManager",
+              "instance": "default",
+              "source": "/stock/munch-system/system/etc/vintf/manifest/hwservicemanager.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.system.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystore",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.system.wifi.keystore",
+              "major": 1,
+              "minor": 0,
+              "interface": "IKeystore",
+              "instance": "default",
+              "source": "/stock/munch-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.qccsyshal",
+          "major": 1,
+          "minor": 0,
+          "interface": "IQccsyshal",
+          "instance": "qccsyshal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.qccsyshal",
+              "major": 1,
+              "minor": 2,
+              "interface": "IQccsyshal",
+              "instance": "qccsyshal",
+              "source": "/stock/munch-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.sigma_miracast",
+          "major": 1,
+          "minor": 0,
+          "interface": "Isigma_miracast",
+          "instance": "sigmahal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.sigma_miracast",
+              "major": 1,
+              "minor": 0,
+              "interface": "Isigma_miracast",
+              "instance": "sigmahal",
+              "source": "/stock/munch-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystoreExt",
+          "instance": "default",
+          "optional": true,
+          "declared": false,
+          "matchingManifestEntries": []
+        }
+      ]
+    },
+    "KiProject-reference": {
+      "manifestHashes": {
+        "/reference/ki-system/system/etc/vintf/manifest.xml": "b9a2ee3ab7e2edcf3dc20737336cb838e7aa2a401f842e36d3a6402fecd0e433",
+        "/reference/ki-system/system/etc/vintf/manifest/android.frameworks.stats-service.xml": "0a8c3597585cf9af2c7bdbb63307fe8b166eb353a1f61e29441d4a44c83ebacc",
+        "/reference/ki-system/system/etc/vintf/manifest/android.system.keystore2-service.xml": "297270541e7c2d576df080fca26b0208fcc5be095a971cda7a2c15ccc52b3430",
+        "/reference/ki-system/system/etc/vintf/manifest/android.system.net.netd-service.xml": "341b514fec4eba4685925ac4e6734bae6061f2a4f9d0254b88ae39ee004f218f",
+        "/reference/ki-system/system/etc/vintf/manifest/android.system.suspend-service.xml": "7eff4e114e33d1275dd99b0c1a5c91a04ef6f2ba84a7d1af32ad3635735371cb",
+        "/reference/ki-system/system/etc/vintf/manifest/android.system.vold-service.xml": "a211b21a679093c11afde045b54113268af6135edfa0d70ecb806a93e5fddd93",
+        "/reference/ki-system/system/etc/vintf/manifest/app_launcher_service.xml": "188994fa0b1cfb8265d04c097da26b2fd5853300bf2827ec7e6f5456915c0d02",
+        "/reference/ki-system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml": "997a729b5836499a0d4e6387a6019916070264fcf85645035e3b426b7a344d56",
+        "/reference/ki-system/system/etc/vintf/manifest/manifest_media_c2_software.xml": "efef93595686a610c379538578a5f42b70e27717d8d2ae3a9a4c47fb408a6cec",
+        "/reference/ki-system/system/etc/vintf/manifest/manifest_services_android.frameworks.devicestate.xml": "cc09de50d211dfc2e707ffc9148c85bb854f350c212b94ab8fb0972d254ad898",
+        "/reference/ki-system/system/etc/vintf/manifest/manifest_services_android.frameworks.location.xml": "fd47c69a3f5298243fcfc21ff33dbf6cc24a68cd28eb219ddf75c3123323ece9",
+        "/reference/ki-system/system/etc/vintf/manifest/manifest_services_android.frameworks.vibrator.xml": "7cb3d23f37270e284f3979bb8c39316e4b3d58518cfd337d3fe5dd4718fdae85",
+        "/reference/ki-system_ext/etc/vintf/manifest.xml": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5",
+        "/reference/ki-system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml": "b0444198fcfedc428719034c6fcb926a66fa00e866ce5b857c1e2a0de47751f4",
+        "/reference/ki-system_ext/etc/vintf/manifest/manifest_hypsys_system.xml": "0a340d63e498f47acd83187c367e8491a5d7bc84d4adec42d197b31eb8bb98fc",
+        "/reference/ki-system_ext/etc/vintf/manifest/manifest_mosey.xml": "a579b9c69c6decd8e980f73457460b4f40cf351d608316ac55d10639f0531718",
+        "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml": "77cfd4787e87a394fa178cb343b47954b42289a23bc7aa2bf5591cc94f64260d",
+        "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast_aidl.xml": "2753999b5d500f0362544ee07021cb7ac2b44901a9528cf71507dd9bbfe07873",
+        "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.hardware.systemhelperaidl.xml": "27b7a7476ebae078eb77d04ed280d651e13f03d4200bc160a854cbbb2c961d0f",
+        "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.qccsyshal_aidl-service.xml": "05251536915bb7727df26541eda2a75b6a5c3e147c373afad622e1b3024a81de",
+        "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml": "f85d88ae972197fae6796a899baaf2572bc899e179d628d6ffac9cb5675e6127"
+      },
+      "mainManifestCount": 2,
+      "fragmentManifestCount": 19,
+      "unparseableFragments": [],
+      "vndkDeclared": [
+        "30",
+        "34"
+      ],
+      "vndkRequirementDeclared": true,
+      "systemSdkDeclared": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "CinnamonBun"
+      ],
+      "systemSdkRequirementDeclared": true,
+      "requiredDeclared": 6,
+      "missingRequiredHalDeclarations": [
+        {
+          "name": "android.frameworks.schedulerservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISchedulingPolicyService",
+          "instance": "default",
+          "optional": false,
+          "declared": false,
+          "matchingManifestEntries": []
+        }
+      ],
+      "allRequirements": [
+        {
+          "name": "android.frameworks.schedulerservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISchedulingPolicyService",
+          "instance": "default",
+          "optional": false,
+          "declared": false,
+          "matchingManifestEntries": []
+        },
+        {
+          "name": "android.frameworks.sensorservice",
+          "major": 1,
+          "minor": 0,
+          "interface": "ISensorManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.frameworks.sensorservice",
+              "major": 1,
+              "minor": 0,
+              "interface": "ISensorManager",
+              "instance": "default",
+              "source": "/reference/ki-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.allocator",
+          "major": 1,
+          "minor": 0,
+          "interface": "IAllocator",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.allocator",
+              "major": 1,
+              "minor": 0,
+              "interface": "IAllocator",
+              "instance": "ashmem",
+              "source": "/reference/ki-system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.manager",
+          "major": 1,
+          "minor": 0,
+          "interface": "IServiceManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.manager",
+              "major": 1,
+              "minor": 2,
+              "interface": "IServiceManager",
+              "instance": "default",
+              "source": "/reference/ki-system_ext/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.memory",
+          "major": 1,
+          "minor": 0,
+          "interface": "IMapper",
+          "instance": "ashmem",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.memory",
+              "major": 1,
+              "minor": 0,
+              "interface": "IMapper",
+              "instance": "ashmem",
+              "source": "/reference/ki-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.hidl.token",
+          "major": 1,
+          "minor": 0,
+          "interface": "ITokenManager",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.hidl.token",
+              "major": 1,
+              "minor": 0,
+              "interface": "ITokenManager",
+              "instance": "default",
+              "source": "/reference/ki-system_ext/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "android.system.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystore",
+          "instance": "default",
+          "optional": false,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "android.system.wifi.keystore",
+              "major": 1,
+              "minor": 0,
+              "interface": "IKeystore",
+              "instance": "default",
+              "source": "/reference/ki-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.qccsyshal",
+          "major": 1,
+          "minor": 0,
+          "interface": "IQccsyshal",
+          "instance": "qccsyshal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.qccsyshal",
+              "major": 1,
+              "minor": 2,
+              "interface": "IQccsyshal",
+              "instance": "qccsyshal",
+              "source": "/reference/ki-system/system/etc/vintf/manifest.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.sigma_miracast",
+          "major": 1,
+          "minor": 0,
+          "interface": "Isigma_miracast",
+          "instance": "sigmahal",
+          "optional": true,
+          "declared": true,
+          "matchingManifestEntries": [
+            {
+              "name": "vendor.qti.hardware.sigma_miracast",
+              "major": 1,
+              "minor": 0,
+              "interface": "Isigma_miracast",
+              "instance": "sigmahal",
+              "source": "/reference/ki-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml"
+            }
+          ]
+        },
+        {
+          "name": "vendor.qti.hardware.wifi.keystore",
+          "major": 1,
+          "minor": 0,
+          "interface": "IKeystoreExt",
+          "instance": "default",
+          "optional": true,
+          "declared": false,
+          "matchingManifestEntries": []
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "HIDL same-major and later-minor compatibility approximation, NOT libvintf.",
+    "APEX-supplied VINTF fragments are omitted: missing HAL in these files is not a confirmed runtime failure.",
+    "VNDK XML declarations alone are not proof of signed and activated VNDK30 APEX or linker compatibility.",
+    "No device, ROM image, or protected source modified."
+  ]
+}

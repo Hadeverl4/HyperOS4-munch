@@ -1,0 +1,60 @@
+{
+ "name": "HyperOS4 munch SELinux 30.0 mapping overlay V4 \u2014 NOT FLASHABLE",
+ "status": "BLOCKED_DO_NOT_INTEGRATE_OR_FLASH",
+ "doNotDeploy": true,
+ "basedOn": "work/compat-lab/patchset-v2 (KiProject-modified mappings)",
+ "donorOfficial34MappingSha256": "d7bc36a0ac232eea5cd0e671e29a31e15c395d1a6c239494e9f5ed0323f705fd",
+ "addedSplitTypes": {
+  "proc": [
+   "proc_firmware_config"
+  ],
+  "sysfs": [
+   "sysfs_block",
+   "sysfs_powercap",
+   "sysfs_thunderbolt",
+   "sysfs_typec",
+   "sysfs_usb_pd",
+   "sysfs_usbcore"
+  ],
+  "untrusted_app": [
+   "untrusted_app_34"
+  ]
+ },
+ "files": [
+  {
+   "path": "system/etc/selinux/mapping/30.0.cil",
+   "kind": "DERIVED: patchset-v2 mapping + 3 typeattributeset statements",
+   "bytes": 126744,
+   "sha256": "e1150046d91beecce1ecf87a7f54ccc23291b3bf45aaf96f21d8529ccc5d0e7b"
+  },
+  {
+   "path": "system/etc/selinux/mapping/30.0.compat.cil",
+   "kind": "UNMODIFIED_COPY of patchset-v2",
+   "bytes": 2849,
+   "sha256": "ba1b503300c418ddff935d31dfe4591aa70f99edad07046278dfadfc90f8d566"
+  },
+  {
+   "path": "system_ext/etc/selinux/mapping/30.0.cil",
+   "kind": "UNMODIFIED_COPY of patchset-v2",
+   "bytes": 12834,
+   "sha256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0"
+  },
+  {
+   "path": "system_ext/etc/selinux/mapping/30.0.compat.cil",
+   "kind": "UNMODIFIED_COPY of patchset-v2",
+   "bytes": 214,
+   "sha256": "ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2"
+  },
+  {
+   "path": "product/etc/selinux/mapping/30.0.cil",
+   "kind": "UNMODIFIED_COPY of patchset-v2",
+   "bytes": 1448,
+   "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+  }
+ ],
+ "notVerified": [
+  "runtime denials on device",
+  "AOSP treble_sepolicy_tests / CTS neverallow",
+  "system_ext/product mapping completeness for donor types"
+ ]
+}

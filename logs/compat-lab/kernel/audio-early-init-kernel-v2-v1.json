@@ -1,0 +1,465 @@
+{
+  "status": "KERNEL_V2_EARLY_AUDIO_BUILTIN_CANDIDATES_SOURCE_ONLY",
+  "trialImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "originalAudioModuleCount": 26,
+  "verifiedArchiveCount": 15,
+  "candidateStatuses": {
+    "INDIRECT_KONA_SYMBOL_AND_OBJECT_PRESENT": 2,
+    "OBJECT_IN_BUILTIN_ARCHIVE": 24
+  },
+  "candidateObjectOrSymbolMissing": [],
+  "stockModuleAbiStillIncompatible": true,
+  "sourceCodeRuntimeEquivalent": false,
+  "stockVendorInitLoadCommandsCompatible": false,
+  "kernelBootedOnMunch": false,
+  "noAVBOrSELinuxBypass": true,
+  "notFlashable": true,
+  "stockEarlyInitSource": "etc/init/hw/init.target.rc:38",
+  "sourceKonaConfig": "techpack/audio/config/konaauto.conf",
+  "rows": [
+    {
+      "stockModule": "audio_q6_pdr.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "d9173442dd779371a5879401473ba195105e5dc5e45e36ac8c68505b71342e23",
+      "candidateBuiltInObject": "techpack/audio/dsp/audio_pdr.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_q6_notifier.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "3f5153464905dbd493c8379907e54e7f14a7d21b8d1753f9e276ba0400353f33",
+      "candidateBuiltInObject": "techpack/audio/dsp/audio_notifier.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_snd_event.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "9b5a7f00921c42b419f257b8b9d8bf9602a5baf832c9c19a9cb3223f75b48a6a",
+      "candidateBuiltInObject": "techpack/audio/soc/snd_event.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/soc/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_apr.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "af307a539ebc625d1b609ea5fe459ee3892b7a8a23c260f92048e0d47a92808a",
+      "candidateBuiltInObject": "techpack/audio/ipc/apr.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/ipc/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_adsp_loader.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "6ca7536ea40a03d0580af778af0b0a7eb3cf24734f186f1e32c9e5f5375930a5",
+      "candidateBuiltInObject": "techpack/audio/dsp/adsp-loader.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_q6.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "ac854fcad00b5d352592f7e5bdffcf7c33a6ddca97fd3a6dc2ee8770ca6f6bb6",
+      "candidateBuiltInObject": "techpack/audio/dsp/q6audio-v2.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_native.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "9e371a12ce6f1039f1bae87524e38395a4651eb10a89ed89955957f2d649ff53",
+      "candidateBuiltInObject": "techpack/audio/dsp/codecs/audio_native.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a",
+        "techpack/audio/dsp/codecs/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_usf.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "0fa5acd5807fdd53f5f82465fd6518c82a831f8b994d38ae463ea3142b815c05",
+      "candidateBuiltInObject": "techpack/audio/dsp/usf.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/dsp/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_pinctrl_wcd.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "fe9af5f06d6966e47b26ae6d444483e95fb404f76b0b1a9b41d05d8d353dee78",
+      "candidateBuiltInObject": "techpack/audio/soc/pinctrl-wcd.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/soc/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_pinctrl_lpi.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "d718fd9e737832af988812e0758f140c6c15e1fda88218e87f7223a70679515a",
+      "candidateBuiltInObject": "techpack/audio/soc/pinctrl-lpi.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/soc/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_swr.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "5bece4b940f0d0e86d10a21f99b365ee1b8c0329372c955e1741eb5bfb7c02b6",
+      "candidateBuiltInObject": "techpack/audio/soc/soundwire.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/built-in.a",
+        "techpack/audio/soc/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_platform.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "f6548cb3fa316ac974d0932bba9ca5fe4aa68e185543c3f34be084e7dec75682",
+      "candidateBuiltInObject": "techpack/audio/asoc/platform_init.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_hdmi.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "e72d51914979e52c435d9c711690486ea4eb9884cf10bba8fa689cb70c061f15",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/msm_hdmi_codec_rx.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_stub.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "a38d7e6ca3349f48229767e3d3b1d3e4c58366d562122376ebd590dd0e969d97",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/msm_stub.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_wcd_core.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "c52955d6708ec9775fdc66999a4bff407404661b73442dcfc206aa7f821d9cf9",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/wcd9xxx-core-init.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_wsa881x.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "6cf02cd0a77fdc06d89c80765d91fccf7a2853783a461e3dfdf874129f178c8c",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/wsa881x.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_bolero_cdc.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "9254c10d3b14d7a3de46c72d92ce2aa1c995082ec69d0fbaecf8527281bffbc6",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/bolero/bolero-cdc.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/bolero/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_wsa_macro.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "95ed4644291f8a8c6ef10a7793afba982499e3738a66b0ecd4d8ddb66583448b",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/bolero/wsa-macro.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/bolero/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_va_macro.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "67e98e953dd4fa1fe409530ced0185ab0c9e0112573ac87412441d537ea75f54",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/bolero/va-macro.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/bolero/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_rx_macro.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "9d8682e9c291e1b52713983d4a9868e441af72b0d4074f1dec0aa90978bc0cd1",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/bolero/rx-macro.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/bolero/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_tx_macro.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "3b3c85bfd3a5bb0a2c49a3e776eb1b83d6ff011a1612eda10842981798a20648",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/bolero/tx-macro.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/bolero/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_wcd938x.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "74143e8354b31c46262abf4b0bde29f5c1aee2467ae82609acb79e8b4954ed11",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/wcd938x/wcd938x.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/asoc/codecs/wcd938x/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_wcd938x_slave.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "ae7cfca9c1b9fc9f4ab51f282502d79e1cc18683b490e607522127e0a049b576",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/wcd938x/wcd938x-slave.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/asoc/codecs/wcd938x/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_cs35l41.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "4c75e42335a380ab5fbc99c5f44a400611b41b281de544116ac8d226c1275d46",
+      "candidateBuiltInObject": "techpack/audio/asoc/kona.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": "cs35l41_init",
+      "linkedKernelSymbolFound": true,
+      "auditStatus": "INDIRECT_KONA_SYMBOL_AND_OBJECT_PRESENT",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_tfa98xx.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "5f48c0940b40508ebf8ec65c443ac1386f4c2bf18bd9851503a5fb2bf834cfee",
+      "candidateBuiltInObject": "techpack/audio/asoc/codecs/tfa9874/src/tfa98xx.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/asoc/codecs/built-in.a",
+        "techpack/audio/asoc/codecs/tfa9874/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": null,
+      "linkedKernelSymbolFound": null,
+      "auditStatus": "OBJECT_IN_BUILTIN_ARCHIVE",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    },
+    {
+      "stockModule": "audio_machine_kona.ko",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "stockSha256": "33d25822ab2f2a664a8e488d308c3ff7be129998b499acc1b68f0f681a441a88",
+      "candidateBuiltInObject": "techpack/audio/asoc/kona.o",
+      "candidateExists": true,
+      "includedInArchive": true,
+      "archiveNames": [
+        "techpack/audio/asoc/built-in.a",
+        "techpack/audio/built-in.a"
+      ],
+      "linkedKernelSymbolChecked": "kona_asoc_machine_driver_init",
+      "linkedKernelSymbolFound": true,
+      "auditStatus": "INDIRECT_KONA_SYMBOL_AND_OBJECT_PRESENT",
+      "caution": "This candidate object/symbol is NOT proven equivalent to stock module API or firmware."
+    }
+  ],
+  "interpretation": [
+    "A built-in object in the experimental kernel is source/link evidence only; not proof of ABI, firmware, device-tree or ALSA control compatibility.",
+    "The original init still invokes modprobe for 26 4.19.157 modules. The command semantics and timeouts remain unresolved.",
+    "The cs35l41 candidate is an indirect cs35l41_init function in compiled kona.o, not a standalone cs35l41.o replacement.",
+    "Stock vendor audio HAL/ADSP calibration and module runtime must be compared independently before a hardware test.",
+    "Do not drop init module commands, remove stock .ko, or force insecure AVB/SELinux during this study."
+  ]
+}

@@ -1,0 +1,21 @@
+﻿[19:02:34] === flash-m4.ps1 Set=M4 Execute=False SkipWipe=False ===
+[19:02:38] OK sha256 system-v1-gl\out\system.img
+[19:02:41] OK sha256 system_ext-v1-gl\out\system_ext.img
+[19:02:56] OK sha256 product-v1-gl\out\product.img
+[19:03:01] OK sha256 mi_ext-v1-gl\mi_ext_v1_gl.zip
+[19:03:02] adb state: 'device'  fastboot: ''
+[19:03:02] battery 86%
+[19:03:02] DRY-RUN would run: adb.exe reboot fastboot
+[19:03:02] DRY-RUN would wait for fastboot
+[19:03:02] DRY-RUN would run: fastboot.exe flash system D:\HyperOS4-munch\work\compat-lab\system-v1-gl\out\system.img
+[19:03:02] DRY-RUN would run: fastboot.exe flash system_ext D:\HyperOS4-munch\work\compat-lab\system_ext-v1-gl\out\system_ext.img
+[19:03:02] DRY-RUN would run: fastboot.exe flash product D:\HyperOS4-munch\work\compat-lab\product-v1-gl\out\product.img
+[19:03:02] DRY-RUN would run: fastboot.exe resize-logical-partition mi_ext_a 1139179520
+[19:03:02] DRY-RUN would run: fastboot.exe reboot recovery
+[19:03:02] DRY-RUN would wait for recovery
+[19:03:02] DRY-RUN would run: adb.exe push D:\HyperOS4-munch\work\compat-lab\mi_ext-v1-gl\mi_ext_v1_gl.zip /tmp/miext.zip
+[19:03:02] DRY-RUN would run: adb.exe shell twrp install /tmp/miext.zip
+[19:03:02] DRY-RUN would run: adb.exe shell twrp wipe data
+[19:03:02] DRY-RUN would run: adb.exe shell mount /metadata 2>/dev/null; rm -rf /metadata/apex; ls /metadata
+[19:03:02] DRY-RUN would run: adb.exe reboot
+[19:03:02] === done (M4). First boot can take several minutes. Log: D:\HyperOS4-munch\logs\compat-lab\m4\p6-flash-M4-20261207-190234.log ===

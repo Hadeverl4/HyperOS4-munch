@@ -1,0 +1,178 @@
+{
+ "stockKernelBytes": 50628624,
+ "trialKernelBytes": 53532688,
+ "names": {
+  "disp_param": {
+   "stock": true,
+   "trial": true
+  },
+  "panel_info": {
+   "stock": true,
+   "trial": true
+  },
+  "doze_brightness": {
+   "stock": true,
+   "trial": true
+  },
+  "brightness_clone": {
+   "stock": true,
+   "trial": true
+  },
+  "mi_display": {
+   "stock": false,
+   "trial": false
+  },
+  "disp-DSI": {
+   "stock": false,
+   "trial": false
+  },
+  "panel0-backlight": {
+   "stock": false,
+   "trial": false
+  },
+  "msm_fb_panel_info": {
+   "stock": false,
+   "trial": false
+  },
+  "lcd-backlight": {
+   "stock": false,
+   "trial": false
+  },
+  "fod_ui": {
+   "stock": true,
+   "trial": true
+  },
+  "dim_layer": {
+   "stock": true,
+   "trial": true
+  },
+  "hbm": {
+   "stock": true,
+   "trial": true
+  },
+  "dc_status": {
+   "stock": true,
+   "trial": true
+  },
+  "thermal_hbm_disabled": {
+   "stock": true,
+   "trial": true
+  },
+  "xiaomi-touch": {
+   "stock": true,
+   "trial": true
+  },
+  "touch_dev": {
+   "stock": true,
+   "trial": true
+  },
+  "fts_ts": {
+   "stock": true,
+   "trial": true
+  },
+  "fpc1020": {
+   "stock": false,
+   "trial": true
+  },
+  "goodix_fp": {
+   "stock": false,
+   "trial": true
+  },
+  "qca6390": {
+   "stock": true,
+   "trial": true
+  },
+  "qca6490": {
+   "stock": true,
+   "trial": true
+  },
+  "cnss2": {
+   "stock": true,
+   "trial": true
+  },
+  "icnss": {
+   "stock": false,
+   "trial": false
+  },
+  "tfa98xx": {
+   "stock": false,
+   "trial": true
+  },
+  "cs35l41": {
+   "stock": false,
+   "trial": true
+  },
+  "aw8692": {
+   "stock": true,
+   "trial": true
+  },
+  "bq2597x": {
+   "stock": true,
+   "trial": true
+  },
+  "ln8000": {
+   "stock": true,
+   "trial": true
+  },
+  "bq27z561": {
+   "stock": true,
+   "trial": true
+  },
+  "smart_charge": {
+   "stock": false,
+   "trial": false
+  },
+  "quick_charge_type": {
+   "stock": true,
+   "trial": true
+  },
+  "mi_thermal": {
+   "stock": false,
+   "trial": false
+  },
+  "thermal_message": {
+   "stock": true,
+   "trial": true
+  },
+  "msm_drm": {
+   "stock": true,
+   "trial": true
+  },
+  "sde_connector": {
+   "stock": true,
+   "trial": true
+  },
+  "dsi_panel_mi": {
+   "stock": true,
+   "trial": false
+  },
+  "mi_disp": {
+   "stock": true,
+   "trial": true
+  },
+  "ir-spi": {
+   "stock": true,
+   "trial": true
+  },
+  "us_prox": {
+   "stock": true,
+   "trial": true
+  },
+  "elliptic": {
+   "stock": false,
+   "trial": true
+  }
+ },
+ "inStockNotTrial": [
+  "dsi_panel_mi"
+ ],
+ "inTrialNotStock": [
+  "cs35l41",
+  "elliptic",
+  "fpc1020",
+  "goodix_fp",
+  "tfa98xx"
+ ],
+ "stockBanner": "Linux version 4.19.157-perf-ge7d64d2c1baa (builder@pangu-build-component-vendor-864456-qx0lp-dqm6n-dqq0z) (clang version 10.0.7 for And",
+ "trialBanner": "Linux version 4.19.325-cip136-st20-perf (root@e65a572b23cf) (Debian clang version 16.0.6 (15~deb12u1), Debian LLD 16.0.6) #1 SMP PREEMP"
+}

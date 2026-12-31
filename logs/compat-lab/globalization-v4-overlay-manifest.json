@@ -1,0 +1,47 @@
+{
+  "status": "OFFLINE_GLOBALIZATION_V4_OVERLAY_ONLY_NOT_FLASHABLE",
+  "sourceOfficialZipSha256": "bad7cc1627bc10388023bc61b016e6dc49cc68057e525aa93997b2681a4624ba",
+  "sourceGmsCoreSignerSha256": "5f2391277b1dbd489000467e4c2fa6af802430080457dce2f618992e9dfb5402",
+  "sourceApkSha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9",
+  "sourcePermissionXmlSha256": {
+    "___etc___permissions/com.google.android.gms.xml": "3bc6ae1059098b062f8d842366639dc87cbe734ff42566b61bfa0a12277982e5",
+    "___etc___permissions/NikGapps-privapp-permissions-google-p.xml": "b80124c97a1d4e691bfff0d604b30cd77cd8e31df49ad35953ae01ec1eff2add",
+    "___etc___permissions/NikGapps-privapp-permissions-google.xml": "46d65519b803529613723c6d93bdedbbed4488a8a738fed4af72835c4ee5ed1b"
+  },
+  "sourcePermissionsAcross3Xml": 525,
+  "appRequestedPermissionCount": 377,
+  "scopedGrants": 377,
+  "allowlistAllGrantsRequestedByApk": true,
+  "propertyLocale": "vi-VN",
+  "regionalPropertyUnchanged": "ro.miui.build.region=cn in mi_ext v2 (NOT adapted yet)",
+  "originalImageModified": false,
+  "deviceModified": false,
+  "newImageBuilt": false,
+  "apksInstalled": false,
+  "apkSignedSourceVerified": true,
+  "excludedGappsComponents": [
+    "GooglePlayStore",
+    "GoogleServicesFramework",
+    "Pixel-specific sysconfig",
+    "Unrelated NikGapps default permissions",
+    "NikGapps installer scripts",
+    "GmsCoreOverlay APK signed with independent overlay certificate"
+  ],
+  "files": [
+    {
+      "path": "priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+      "sha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9",
+      "bytes": 191214429
+    },
+    {
+      "path": "etc/permissions/privapp-permissions-gmscore-munch.xml",
+      "sha256": "64fe9ac88ce356bb3cdb147c95d97c1fb2d4540ca83bcdd6ec1a0b96e92e57a8",
+      "bytes": 27633
+    },
+    {
+      "path": "etc/build.prop",
+      "sha256": "775310ff5c639e4648493105fc5d343ed7fd8f2d47c6426a6c1dcbfa823fcd66",
+      "bytes": 14070
+    }
+  ]
+}

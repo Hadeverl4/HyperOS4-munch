@@ -1,0 +1,196 @@
+{
+ "tool": "q2-bootlab-gate.py",
+ "bootlab": "work/compat-lab/m3-bootlab-v3/out",
+ "kernel": "4.19.325-cip136-st20-perf",
+ "kernelImageSha256": "cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6",
+ "overall": "PASS_STATIC",
+ "gates": {
+  "G1_boot": {
+   "result": "PASS",
+   "detail": {
+    "header_version": 3,
+    "kernel_eq_image": true,
+    "ramdisk_eq_stock": true,
+    "cmdline": "",
+    "os_version": 570425770,
+    "device_boot_a_os_version": 570425770
+   }
+  },
+  "G2_vendor_boot": {
+   "result": "PASS",
+   "detail": {
+    "headerFieldsEqualStock": {
+     "header_version": true,
+     "page_size": true,
+     "kernel_addr": true,
+     "ramdisk_addr": true,
+     "cmdline": true,
+     "tags_addr": true,
+     "name": true,
+     "header_size": true,
+     "dtb_addr": true
+    },
+    "dtbEqualKernelDtbs": true,
+    "dtbMsmIds": [
+     "0x164 0x20001",
+     "0x164 0x20000",
+     "0x164 0x10000"
+    ],
+    "dtbBytes": 1424944
+   }
+  },
+  "G3_vendor_ramdisk_fstab": {
+   "result": "PASS",
+   "detail": {
+    "layoutEqualStock": true,
+    "nofbeEqualDeviceFstab": true,
+    "fbeEqualStockMinusAvb": true,
+    "avbFlagsLeft": [],
+    "firstStageMountStock": [
+     "/metadata",
+     "/mnt/vendor/mi_ext",
+     "/mnt/vendor/mi_ext",
+     "/odm",
+     "/odm",
+     "/product",
+     "/product",
+     "/system",
+     "/system",
+     "/system_ext",
+     "/system_ext",
+     "/vendor",
+     "/vendor"
+    ],
+    "firstStageMountNofbe": [
+     "/metadata",
+     "/mnt/vendor/mi_ext",
+     "/mnt/vendor/mi_ext",
+     "/odm",
+     "/odm",
+     "/product",
+     "/product",
+     "/system",
+     "/system",
+     "/system_ext",
+     "/system_ext",
+     "/vendor",
+     "/vendor"
+    ],
+    "firstStageMountFbe": [
+     "/metadata",
+     "/mnt/vendor/mi_ext",
+     "/mnt/vendor/mi_ext",
+     "/odm",
+     "/odm",
+     "/product",
+     "/product",
+     "/system",
+     "/system",
+     "/system_ext",
+     "/system_ext",
+     "/vendor",
+     "/vendor"
+    ],
+    "userdataNofbe": [
+     [
+      "/dev/block/bootdevice/by-name/userdata",
+      "/data",
+      "f2fs",
+      "noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier",
+      "latemount,wait,check,formattable,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+     ]
+    ],
+    "userdataFbe": [
+     [
+      "/dev/block/bootdevice/by-name/userdata",
+      "/data",
+      "f2fs",
+      "noatime,nosuid,nodev,discard,reserve_root=32768,resgid=1065,fsync_mode=nobarrier,inlinecrypt",
+      "latemount,wait,check,formattable,fileencryption=aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized+wrappedkey_v0,metadata_encryption=aes-256-xts:wrappedkey_v0,keydirectory=/metadata/vold/metadata_encryption,quota,reservedsize=128M,sysfs_path=/sys/devices/platform/soc/1d84000.ufshc,checkpoint=fs"
+     ]
+    ]
+   }
+  },
+  "G4_dtbo_dt": {
+   "result": "PASS",
+   "detail": {
+    "dtboEqualStock": true,
+    "overlayEntry": 16,
+    "overlayModel": "Qualcomm Technologies, Inc. xiaomi munch",
+    "fixupLabels": 133,
+    "unresolvedLabels": [],
+    "unresolvedFragments": [],
+    "chargingNodesBootlab": 95,
+    "chargingNodesStock": 95,
+    "chargingDiffVsStock": {},
+    "nonChargingNoteDiffs": [
+     "/soc/qcom,dp_display@ae90000"
+    ],
+    "driversLostVsLineageOwnDt": [],
+    "kiVsStockKnownRaise": "see q2 report: KiProject/Lineage DT raise max-voltage 4.44->4.49 V"
+   }
+  },
+  "G5_vbmeta": {
+   "result": "PASS",
+   "detail": {
+    "vbmeta.img": {
+     "magic": "AVB0",
+     "auth": 0,
+     "aux": 0,
+     "algorithm": 0,
+     "flags": 3,
+     "header256EqualDevice": false
+    },
+    "vbmeta_system.img": {
+     "magic": "AVB0",
+     "auth": 0,
+     "aux": 0,
+     "algorithm": 0,
+     "flags": 3,
+     "header256EqualDevice": false
+    }
+   }
+  },
+  "G6_sizes": {
+   "result": "PASS",
+   "detail": {
+    "boot.img": [
+     74338304,
+     201326592
+    ],
+    "vendor_boot.img": [
+     1433600,
+     100663296
+    ],
+    "vendor_boot-fbe.img": [
+     1433600,
+     100663296
+    ],
+    "dtbo.img": [
+     33554432,
+     33554432
+    ],
+    "vbmeta.img": [
+     4096,
+     131072
+    ],
+    "vbmeta_system.img": [
+     4096,
+     131072
+    ]
+   }
+  }
+ },
+ "notes": [
+  "vbmeta.img header differs from the device vbmeta (release string?)",
+  "vbmeta_system.img header differs from the device vbmeta (release string?)"
+ ],
+ "notProven": [
+  "runtime boot",
+  "overlay apply by ABL on the device",
+  "charging current/temperature",
+  "display/touch/audio/modem",
+  "stock 4.19.157 vendor modules vs kernel 4.19.325 (Q3)",
+  "first-stage init A14 with A17 system on this kernel"
+ ]
+}

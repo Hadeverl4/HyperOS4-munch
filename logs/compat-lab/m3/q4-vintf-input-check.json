@@ -1,0 +1,53 @@
+{
+ "system": {
+  "manifest": "work/compat-lab/m3-q4/system-v2-gl/out/system-v2-gl.manifest-after.json",
+  "files": 20,
+  "staged": 20,
+  "mismatch": [],
+  "onlyStaged": [],
+  "onlyInImage": [],
+  "result": "PASS"
+ },
+ "system_ext": {
+  "manifest": "work/compat-lab/m3-q4/system_ext-v2-gl/out/system_ext-v2-gl.manifest-after.json",
+  "files": 9,
+  "staged": 9,
+  "mismatch": [],
+  "onlyStaged": [],
+  "onlyInImage": [],
+  "result": "PASS"
+ },
+ "product": {
+  "manifest": "work/compat-lab/m3-q4/product-v2-gl/out/product-v2-gl.manifest-after.json",
+  "files": 2,
+  "staged": 2,
+  "mismatch": [],
+  "onlyStaged": [],
+  "onlyInImage": [],
+  "result": "PASS"
+ },
+ "vendor": {
+  "manifest": "work/compat-lab/m3-q3/vendor-q3/out/vendor-q3-v1.manifest-after.json",
+  "files": 52,
+  "staged": 52,
+  "mismatch": [],
+  "onlyStaged": [],
+  "onlyInImage": [],
+  "result": "PASS"
+ },
+ "odm": {
+  "manifest": "work/compat-lab/m3-q4/inv/stock-odm.json",
+  "files": 0,
+  "staged": 0,
+  "mismatch": [],
+  "onlyStaged": [],
+  "onlyInImage": [],
+  "result": "PASS"
+ },
+ "apexApkChangedV1toV2": {
+  "system": [],
+  "system_ext": [],
+  "product": []
+ },
+ "result": "PASS"
+}

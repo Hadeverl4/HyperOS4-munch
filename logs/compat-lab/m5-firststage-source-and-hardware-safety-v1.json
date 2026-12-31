@@ -1,0 +1,145 @@
+{
+  "status": "M5_FIRST_STAGE_SOURCE_TRACED_BOOT_GO_NO_GO_BLOCKED",
+  "sourceTag": "android-17.0.0_r1",
+  "verifiedAospGitSources": [
+    {
+      "path": "research/aosp-a17-system-core-r1",
+      "tag": "f1f2be8ce0571547f72f2565a7c90001fa189ad0",
+      "commit": "545d2487e38192a2ce25040897ced877cf6b4f53"
+    },
+    {
+      "path": "research/aosp-a17-fs_mgr-r1",
+      "tag": "fb6b312d6ad542b146e6c52a2a5c7a5ab7677908",
+      "commit": "157112fcbaa00b6e84c63146cfde249c56cd652c"
+    }
+  ],
+  "sourceSha256": [
+    {
+      "path": "research/aosp-a17-system-core-r1/init/first_stage_init.cpp",
+      "sha256": "968e63daf654d85e23698e879efcf2b0cb64f636a172c0a8f184dceeb7336478"
+    },
+    {
+      "path": "research/aosp-a17-system-core-r1/init/first_stage_mount.cpp",
+      "sha256": "2947b613158c63451d699e97bbcfbca319dfff198db1b4c52950693776999584"
+    },
+    {
+      "path": "research/aosp-a17-fs_mgr-r1/fs_mgr.cpp",
+      "sha256": "8d90479395d43fac3023ad049123b98cdabb6e490254015506e9825d0bc92420"
+    }
+  ],
+  "aospCallChain": [
+    {
+      "action": "Boot first stage initializes devices then calls DoFirstStageMount before selinux_setup",
+      "source": "research/aosp-a17-system-core-r1/init/first_stage_init.cpp",
+      "callLine": 551
+    },
+    {
+      "action": "TrySwitchSystemAsRoot mounts /system and switches root before remaining first-stage entries",
+      "source": "research/aosp-a17-system-core-r1/init/first_stage_mount.cpp",
+      "callLine": 339
+    },
+    {
+      "action": "FirstStageMount::MountPartition invokes fs_mgr_do_mount_one",
+      "source": "research/aosp-a17-system-core-r1/init/first_stage_mount.cpp",
+      "callLine": 210
+    },
+    {
+      "action": "fs_mgr_do_mount_one calls prepare_fs_for_mount before __mount",
+      "source": "research/aosp-a17-fs_mgr-r1/fs_mgr.cpp",
+      "callLine": 1851
+    },
+    {
+      "action": "ext4 check flag runs check_fs and attempts /system/bin/e2fsck",
+      "source": "research/aosp-a17-fs_mgr-r1/fs_mgr.cpp",
+      "callLine": 836
+    },
+    {
+      "action": "check_fs logs skip if e2fsck executable is inaccessible; otherwise attempts exec",
+      "source": "research/aosp-a17-fs_mgr-r1/fs_mgr.cpp",
+      "callLine": 285
+    }
+  ],
+  "targetFstabSha256": "c132ed1cdfbbe72f0ccbce9fd29ac0ef039e410c09bbcfeb27a64f6f413a4cff",
+  "targetSystemErOFSFirstStageFstabEntries": 2,
+  "targetMetadataExt4FirstStageCheck": true,
+  "systemMountBeforeOtherFirstStageByAospSource": true,
+  "firstStageA17E2fsckLocation": "/system/bin/e2fsck",
+  "a17E2fsckRequiredDirectLibs": 9,
+  "originalSystemLinkerAndBionicLibsOnRuntimeApex": [
+    {
+      "path": "/system/lib64/libc.so",
+      "nid": 27331384,
+      "fileBytes": 46,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/lib64/bionic/libc.so",
+      "linkContentSha256": "cf582a15c14e416f9f33722c39edeadc84a236a480af1767a2305859fc03f8fb"
+    },
+    {
+      "path": "/system/lib64/libdl.so",
+      "nid": 27334878,
+      "fileBytes": 47,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/lib64/bionic/libdl.so",
+      "linkContentSha256": "bd291499fed6ccee225c35e68ac2587d126ec408ed1b1af9fe71fece404289d8"
+    },
+    {
+      "path": "/system/bin/linker64",
+      "nid": 10842620,
+      "fileBytes": 38,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/bin/linker64",
+      "linkContentSha256": "46a32ffba660f4092788b844d9e4bcba597fa83b5bd52c314a750ca792157e72"
+    }
+  ],
+  "runtimeApexAvailableBeforeMetadataProven": false,
+  "missingFirstStageE2fsckNotAutomaticallyFatalInAospSource": true,
+  "firstStageE2fsckReliablyRunsBeforeMetadataProven": false,
+  "stockE2fsckStandaloneOnBootRamdisk": true,
+  "oldE2fsckCopiedIntoM3": false,
+  "safety": {
+    "targetDtboStockOnlyPropertyCount": 24,
+    "chargerJeitaBqStockOnlyPropertyCount": 15,
+    "chargerJeitaBqStockOnlyProperties": [
+      "qcom,cold-step-chg-ranges-1000",
+      "qcom,cold-step-chg-ranges-600",
+      "qcom,cold-step-chg-ranges-800",
+      "qcom,jeita-fcc-ranges-1000",
+      "qcom,jeita-fcc-ranges-600",
+      "qcom,jeita-fcc-ranges-800",
+      "qcom,jeita-fv-ranges-1000",
+      "qcom,jeita-fv-ranges-600",
+      "qcom,jeita-fv-ranges-800",
+      "qcom,step-chg-ranges-1000",
+      "qcom,step-chg-ranges-600",
+      "qcom,step-chg-ranges-800",
+      "ti,bq2597x,bus-ocp-alarm-disable",
+      "ti,bq2597x,bus-ocp-disable",
+      "ti,bq2597x,bus-ovp-alarm-disable"
+    ],
+    "stockVendorKoCount": 44,
+    "stockVendorModulesCompatibleWithTrialKernel": false,
+    "audioEarlyInitSourceCandidates": 26,
+    "audioEarlyInitRuntimeVerified": false,
+    "originalOemAvbTrustForResearchBoot": false,
+    "chargeAndThermalSafeForDeviceBoot": false
+  },
+  "releaseDecision": "NO_GO_HARDWARE_BOOT_WITH_PRESENT_TRIAL_IMAGES",
+  "remainingReleaseBlockers": 8,
+  "noE2fsckExecuted": true,
+  "noRomsPatchedByAudit": true,
+  "noPhoneAction": true,
+  "notFlashable": true,
+  "limitations": [
+    "Exact published AOSP source tagged Android17.0.0_r1 is not proof Xiaomi has no vendor modifications to first-stage init/fs_mgr",
+    "Mounting /system before /metadata does not prove runtime APEX is mounted. Original ELF linker/libc paths require /apex/com.android.runtime, which is unverified this early.",
+    "fstab check/force behavior and lack of executable can change filesystem health handling; no real metadata filesystem or recovery action tested",
+    "15 battery/charging/JEITA property names missing from trial DTBO and 44 original vendor KO incompatible with trial kernel constitute hard safety NO-GO for real device",
+    "Valid signed OEM AVB boot chain and source-policy CTS/SELinux runtime are still missing"
+  ]
+}

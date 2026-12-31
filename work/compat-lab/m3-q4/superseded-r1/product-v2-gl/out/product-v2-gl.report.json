@@ -1,0 +1,44 @@
+{
+ "name": "product-v2-gl",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "tool": "q3-build-vendor.py",
+ "source": "/img/product.img",
+ "sourceSha256": "4dc5202091ae510c502f9728609b5cdd7d5cf62d9bbc0b438a56ea65b3b09fb6",
+ "sourceBytes": 3816583168,
+ "outputBytes": 3816583168,
+ "outputSha256": "a08f26cc2a675c245b0dad42397bd6fae32cd0a86f19c78f0127e141a16adfa9",
+ "inodesBefore": 2194,
+ "inodesAfter": 2194,
+ "inodeCountOk": true,
+ "changes": [
+  {
+   "kind": "file",
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "da82968f707528da2cc15e558b1dce8894702eeb0d7ad5d2fb04f8605b61cac4"
+  },
+  {
+   "kind": "file",
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": true,
+   "labelFrom": "etc/selinux/mapping/30.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5db019904c86e9c937b860d1e6388686a2a2597c9726ad2ca3eb825a53e53138"
+  }
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "removedStillPresent": [],
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              b5f20179-7d47-5db9-9c1a-362bd3163268"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U b5f20179-7d47-5db9-9c1a-362bd3163268 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

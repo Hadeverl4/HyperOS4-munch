@@ -1,0 +1,82 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "25e84adb2c3ca774959580baad51523379285adb010d186cc6080d4359b1b9cc",
+ "sourceBytes": 4297662464,
+ "outputBytes": 4297646080,
+ "outputSha256": "867407d0060792ce0ee1ccc6277bf6cc3859fbd23961cd4f19649308a5d5472d",
+ "inodesBefore": 2285,
+ "inodesAfter": 2285,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "64ee58e79fb6fd486f33bd4897f262a7629b1004b88e23477c7e9dff94d33ad8"
+  },
+  {
+   "path": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "replaced": true,
+   "labelFrom": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "18ad955e1b6badb3d9b1a3f9a43471fa9c0410a05ad5ee98ac443ec6eecef4da"
+  },
+  {
+   "path": "etc/init/init.miui.opconfig.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.miui.opconfig.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55af25559dfb2aeaea5a166c3aeea814560313cd3acb535915f2c79650c05818"
+  },
+  {
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": true,
+   "labelFrom": "etc/selinux/mapping/30.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8b2b938156aadd08d94316736ae339bb73e06d6a435ed374e4c178394c8bd924"
+  },
+  {
+   "path": "overlay/MunchDeviceMiuiOverlay2.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceMiuiOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b98ce8a725e4ab72975293a75b46439b5432d9a48525623749abbe33c7e108aa"
+  },
+  {
+   "path": "pangu/system/app/XMNfcNci/XMNfcNci.apk",
+   "replaced": false,
+   "labelFrom": "pangu/system/app/Joyose/Joyose.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b3513118e5265d61ec96af22f6bebfd83a9ca359a7303aec20a3e1659f8fa0ce"
+  }
+ ],
+ "newDirectories": [
+  "pangu/system/app/XMNfcNci"
+ ],
+ "removed": [
+  {
+   "path": "pangu/system/app/Nfc_st",
+   "inodes": 2
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

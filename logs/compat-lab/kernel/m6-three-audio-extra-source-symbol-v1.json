@@ -1,0 +1,155 @@
+{
+  "status": "M6_EARLY_AUDIO_THREE_TRANSITIVE_DEPENDENCY_SOURCE_BINDINGS_VERIFIED_NOT_RUNTIME",
+  "definitionOf100Percent": "All three originally omitted modules have pinned Kbuild/config paths and exact trial Image System.map symbols; no runtime equivalence claims",
+  "totalTransitiveExtras": 3,
+  "sourceBoundExtraCount": 3,
+  "sourceCoveragePercent": 100,
+  "deviceRuntimeVerifiedCount": 0,
+  "deviceRuntimeCoveragePercent": 0,
+  "exactKernelCommit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "repository": "LineageOS/android_kernel_xiaomi_sm8250",
+  "pinnedGitBundlePath": "research/kernel-m6-audio-pinned-v1.json",
+  "pinnedGitBundleSha256": "4e9b4acfb260a0ab1402d973ca8d8dea93e45e3342a853cf9cbb36cee0c803ea",
+  "trialKernelImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "trialSystemMapSha256": "b2dd522dbc966d093d3f7e59fcde37e6940a127809e7509735b7ef94440d7eb7",
+  "totalSystemMapEntries": 238891,
+  "originalSourceData": "logs/compat-lab/kernel/m6-module-init-dependency-matrix-v1.json",
+  "sourceModuleMatrixSha256": "cd93cec62310ef382fcb18f34c84eb4b3a38f19db82e85696ee9160a3bb5babb",
+  "sourceCoreInitCallsVerified": true,
+  "sourceRows": [
+    {
+      "stockModule": "audio_swr_ctrl.ko",
+      "stockModuleSha256": "f18707895c5b96b9b17522619056a778ff0255b727e52b667ce09bb8e3fc2f12",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "sourceKbuildPath": "techpack/audio/soc/Kbuild",
+      "sourceKbuildGitBlobSha1": "9beb8e839cc3b96d42e53ad2d79319be43489c74",
+      "originalInternalDriverHint": "swr_ctrl_dlkm",
+      "kernelKbuildTarget": "swr_ctrl_dlkm.o",
+      "candidateObjectPaths": [
+        "techpack/audio/soc/swr-mstr-ctrl.o"
+      ],
+      "selectedConfigs": [
+        {
+          "symbol": "CONFIG_SOUNDWIRE_MSTR_CTRL",
+          "konaConfY": true,
+          "konaAutoconfDefined": true
+        }
+      ],
+      "finalSystemMapSymbols": [
+        {
+          "symbol": "swrm_probe",
+          "address": "ffffff80115b178c",
+          "binding": "t"
+        },
+        {
+          "symbol": "swrm_remove",
+          "address": "ffffff80115b2270",
+          "binding": "t"
+        }
+      ],
+      "sourceCodeAndLinkerSymbolPathsFound": true,
+      "originalModuleLoadSemanticsEquivalent": false,
+      "codecProbeOnMunchValidated": false,
+      "audioFirmwareAndHALRuntimeValidated": false
+    },
+    {
+      "stockModule": "audio_mbhc.ko",
+      "stockModuleSha256": "4d6a92995a76c2ce9520977c55f4da0f858815857a78131aa1e2af28e8c066b4",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "sourceKbuildPath": "techpack/audio/asoc/codecs/Kbuild",
+      "sourceKbuildGitBlobSha1": "b9f3d421366fc13d39df40920f5c28d7c36cb673",
+      "originalInternalDriverHint": "mbhc_dlkm",
+      "kernelKbuildTarget": "mbhc_dlkm.o",
+      "candidateObjectPaths": [
+        "techpack/audio/asoc/codecs/wcd-mbhc-v2.o",
+        "techpack/audio/asoc/codecs/wcd-mbhc-adc.o"
+      ],
+      "selectedConfigs": [
+        {
+          "symbol": "CONFIG_SND_SOC_WCD_MBHC",
+          "konaConfY": true,
+          "konaAutoconfDefined": true
+        },
+        {
+          "symbol": "CONFIG_SND_SOC_WCD_MBHC_ADC",
+          "konaConfY": true,
+          "konaAutoconfDefined": true
+        }
+      ],
+      "finalSystemMapSymbols": [
+        {
+          "symbol": "wcd_mbhc_init",
+          "address": "ffffff8011665f80",
+          "binding": "T"
+        },
+        {
+          "symbol": "wcd_mbhc_deinit",
+          "address": "ffffff8011668748",
+          "binding": "T"
+        },
+        {
+          "symbol": "wcd_mbhc_adc_init",
+          "address": "ffffff8011668b1c",
+          "binding": "T"
+        }
+      ],
+      "sourceCodeAndLinkerSymbolPathsFound": true,
+      "originalModuleLoadSemanticsEquivalent": false,
+      "codecProbeOnMunchValidated": false,
+      "audioFirmwareAndHALRuntimeValidated": false
+    },
+    {
+      "stockModule": "audio_wcd9xxx.ko",
+      "stockModuleSha256": "96a797aee993346ee4390da9e58940c5f1276c00e4414feebf0bca25cc4f8c23",
+      "stockVermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "sourceKbuildPath": "techpack/audio/asoc/codecs/Kbuild",
+      "sourceKbuildGitBlobSha1": "b9f3d421366fc13d39df40920f5c28d7c36cb673",
+      "originalInternalDriverHint": "wcd9xxx_dlkm",
+      "kernelKbuildTarget": "wcd9xxx_dlkm.o",
+      "candidateObjectPaths": [
+        "techpack/audio/asoc/codecs/wcd9xxx-soc-init.o",
+        "techpack/audio/asoc/codecs/wcd9xxx-core-init.o"
+      ],
+      "selectedConfigs": [
+        {
+          "symbol": "CONFIG_SND_SOC_WCD9XXX_V2",
+          "konaConfY": true,
+          "konaAutoconfDefined": true
+        },
+        {
+          "symbol": "CONFIG_WCD9XXX_CODEC_CORE_V2",
+          "konaConfY": true,
+          "konaAutoconfDefined": true
+        }
+      ],
+      "finalSystemMapSymbols": [
+        {
+          "symbol": "wcd9xxx_soc_init",
+          "address": "ffffff8012e07e9c",
+          "binding": "t"
+        },
+        {
+          "symbol": "wcd9xxx_core_init",
+          "address": "ffffff8012e6ccdc",
+          "binding": "t"
+        },
+        {
+          "symbol": "wcd9xxx_irq_drv_init",
+          "address": "ffffff801165af38",
+          "binding": "T"
+        }
+      ],
+      "sourceCodeAndLinkerSymbolPathsFound": true,
+      "originalModuleLoadSemanticsEquivalent": false,
+      "codecProbeOnMunchValidated": false,
+      "audioFirmwareAndHALRuntimeValidated": false
+    }
+  ],
+  "legacyModule44AbiFixed": false,
+  "earlyAudio29RuntimeResolved": false,
+  "noModifiedKernelOrOriginalVendorRc": true,
+  "noImageBuilt": false,
+  "phoneTouched": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_AUDIO_KBUILD_AND_SYMBOL_SOURCE_COMPLETE_NOT_PROBE_OR_FIRMWARE"
+}

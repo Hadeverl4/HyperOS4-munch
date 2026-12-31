@@ -1,0 +1,59 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "c9941cfc743b04f08cd2da908d6348adf5fb027048d76182dc8fb497e277856c",
+ "sourceBytes": 4379701248,
+ "outputBytes": 4297646080,
+ "outputSha256": "c2ed0cc716f5d77cf02d5aa46fdd56589335479b2e355024fac821332dd2313e",
+ "inodesBefore": 2277,
+ "inodesAfter": 2281,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "31fc44c7e5f0f1633456d6f0a597d864915dbb6564d34e3f97a4d734e441189e"
+  },
+  {
+   "path": "etc/device_features/munch.xml",
+   "replaced": false,
+   "labelFrom": "etc/device_features/pudding.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "20fe630087c43153e980fe37c63c6ef52533961d7edaf8c032cc6ed04a89b51f"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/DevicesAndroidOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9f5cbae00ee58bb9c63cfb890c5b87ec57bb73fc5483639c6f683d640a1045a6"
+  },
+  {
+   "path": "overlay/MunchDeviceMiuiOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/DevicesAndroidOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cd39e3e76d322f2035632468a5d8dc7d1713fe4feaebd3496325f79069909510"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/DevicesAndroidOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "59551263821972162df1ddfff21b761c47c6207eda1c2a57280d23ef248edbc6"
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

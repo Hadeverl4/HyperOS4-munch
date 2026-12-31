@@ -1,0 +1,46 @@
+{
+  "status": "DONOR_EROFS_PAYLOAD_SOURCE_ONLY_NOT_ACTIVATED",
+  "checkvintfExecuted": false,
+  "apexdHostExecuted": false,
+  "sourceMutation": false,
+  "stagingMutation": false,
+  "sourceV1": "logs/compat-lab/apex-vintf-payload-audit-v1.json",
+  "groupsScanned": [
+    "donor-system"
+  ],
+  "archives": [
+    {
+      "source": "work/compat-lab/donor-system-full/system/apex/com.android.runtime.apex",
+      "name": "com.android.runtime.apex",
+      "sourceSha256": "021646695ba127260ea9cc96df6c924edfeb86ba783781a9cc276db232443fc4",
+      "payloadSha256": "9776b642132872ce4931218694c345231ecaac4490ead5d7c2f7c24e17481c17",
+      "originalErofsMagic": true,
+      "fsckExtractExit": 0,
+      "extractedRegularFiles": 21,
+      "hasEtcVintf": false,
+      "vintf": [],
+      "vintfStatus": "NO_ETC_VINTF"
+    },
+    {
+      "source": "work/compat-lab/donor-system-full/system/apex/com.android.virt.apex",
+      "name": "com.android.virt.apex",
+      "sourceSha256": "aebf8a999aed5e0da6eb5fba1f35db28d1d804499c3994b9ce7439911f927df4",
+      "payloadSha256": "faa00c7ecc50b338f3cbb93af2129e6cd6bb412ee088a62295bf925e81cbcb1c",
+      "originalErofsMagic": true,
+      "fsckExtractExit": 0,
+      "extractedRegularFiles": 40,
+      "hasEtcVintf": true,
+      "vintf": [
+        {
+          "path": "etc/vintf/virtualizationservice.xml",
+          "sha256": "24fe8c0384583e2ba1cde204ac9083699650ebcd7199884c81cd1b30ce525d76",
+          "bytes": 367,
+          "schedulerMention": false,
+          "xmlRoot": "manifest",
+          "validXml": true
+        }
+      ],
+      "vintfStatus": "FOUND_XML"
+    }
+  ]
+}

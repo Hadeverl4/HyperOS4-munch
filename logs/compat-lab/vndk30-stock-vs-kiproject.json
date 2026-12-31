@@ -1,0 +1,185 @@
+{
+  "source": "Verified Android14 munch fastboot system_ext vs KiProject reference APEX",
+  "status": "STRUCTURAL_RESEARCH_ONLY_NOT_SIGNATURE_VERIFIED",
+  "sources": {
+    "stock": {
+      "apexSHA256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e",
+      "size": 114446336,
+      "payloadBytes": 114360320,
+      "pubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "manifestSha256": "041b9a73ccf530693ebe82982f9a62fd63d1d487a3985f2b58e78db4d83d5088",
+      "payloadSha256": "8948745de8d27cae3fbdf23f6185ae4b6aec680b6a6febf2a2f0eaba1ab59b9e",
+      "archiveEntries": 10
+    },
+    "KiProject": {
+      "apexSHA256": "acc061023e1db91fe870a3fbbdfbaffe165557508a8962eaf8155b8f23c7e0f7",
+      "size": 114737152,
+      "payloadBytes": 114651136,
+      "pubkeySha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+      "manifestSha256": "041b9a73ccf530693ebe82982f9a62fd63d1d487a3985f2b58e78db4d83d5088",
+      "payloadSha256": "11c7af15bb45ee63ace1ff2bc37ec569b3bd67b8a46728630795a200ceefb3ae",
+      "archiveEntries": 10
+    }
+  },
+  "zipFiles": {
+    "AndroidManifest.xml": {
+      "stock": {
+        "sha256": "5533d9cebdec38603b6925a0c559a443786b4f8163998e44debf893921cb75c4",
+        "bytes": 1112,
+        "compressedBytes": 434
+      },
+      "KiProject": {
+        "sha256": "27d2ccb85244afb7c9a283a47619b0c35f2e24d5f4c9679b5bd97ad0148cd7c5",
+        "bytes": 1088,
+        "compressedBytes": 423
+      },
+      "identical": false
+    },
+    "META-INF/CERT.RSA": {
+      "stock": {
+        "sha256": "cc166c1a357f026726b629160bb4020bbda7436ed673c8bf124b0a38cb88bdc7",
+        "bytes": 1642,
+        "compressedBytes": 1150
+      },
+      "KiProject": {
+        "sha256": "105cbed0daf147a72da3358558a2afeb80f6d3f0e18c4f28a3590bb0d2ef1be5",
+        "bytes": 1642,
+        "compressedBytes": 1149
+      },
+      "identical": false
+    },
+    "META-INF/CERT.SF": {
+      "stock": {
+        "sha256": "31223c4e7e6bb027a209f785f88244eab06990757f7d768eaeef2f3bc2dfb4d6",
+        "bytes": 779,
+        "compressedBytes": 495
+      },
+      "KiProject": {
+        "sha256": "fd34e626df05869e663abd4e484c869ccab958ee596e41d17dcf17dc04cd63af",
+        "bytes": 779,
+        "compressedBytes": 495
+      },
+      "identical": false
+    },
+    "META-INF/MANIFEST.MF": {
+      "stock": {
+        "sha256": "35b81405167115bb1974e8c7a73644bb2b784b8ee8a650f0f19d54a2882b3b54",
+        "bytes": 644,
+        "compressedBytes": 406
+      },
+      "KiProject": {
+        "sha256": "3787d6f4b57fa801a0b7dee6ddf17018cf5524fff78359345ecab816c704bbc2",
+        "bytes": 644,
+        "compressedBytes": 405
+      },
+      "identical": false
+    },
+    "apex_build_info.pb": {
+      "stock": {
+        "sha256": "edf282d8a7b1e3f6d7058818d3bd729caa623f768d5f4fd4f19eb1153c9c2e10",
+        "bytes": 30639,
+        "compressedBytes": 3061
+      },
+      "KiProject": {
+        "sha256": "b1dc36ad8feb4700ca611320c61dcbcd43c635ef3c1f2de4104b6698e06331ad",
+        "bytes": 30639,
+        "compressedBytes": 3061
+      },
+      "identical": false
+    },
+    "apex_manifest.pb": {
+      "stock": {
+        "sha256": "041b9a73ccf530693ebe82982f9a62fd63d1d487a3985f2b58e78db4d83d5088",
+        "bytes": 24,
+        "compressedBytes": 26
+      },
+      "KiProject": {
+        "sha256": "041b9a73ccf530693ebe82982f9a62fd63d1d487a3985f2b58e78db4d83d5088",
+        "bytes": 24,
+        "compressedBytes": 26
+      },
+      "identical": true
+    },
+    "apex_payload.img": {
+      "stock": {
+        "sha256": "8948745de8d27cae3fbdf23f6185ae4b6aec680b6a6febf2a2f0eaba1ab59b9e",
+        "bytes": 114360320,
+        "compressedBytes": 114360320
+      },
+      "KiProject": {
+        "sha256": "11c7af15bb45ee63ace1ff2bc37ec569b3bd67b8a46728630795a200ceefb3ae",
+        "bytes": 114651136,
+        "compressedBytes": 114651136
+      },
+      "identical": false
+    },
+    "apex_pubkey": {
+      "stock": {
+        "sha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+        "bytes": 1032,
+        "compressedBytes": 1032
+      },
+      "KiProject": {
+        "sha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57",
+        "bytes": 1032,
+        "compressedBytes": 1032
+      },
+      "identical": true
+    },
+    "assets/NOTICE.html.gz": {
+      "stock": {
+        "sha256": "e4b79702a2949767058a67521c3fe249f2d8c1f56187e6e3390cbb6d5fe24a2e",
+        "bytes": 41842,
+        "compressedBytes": 41842
+      },
+      "KiProject": {
+        "sha256": "e4b79702a2949767058a67521c3fe249f2d8c1f56187e6e3390cbb6d5fe24a2e",
+        "bytes": 41842,
+        "compressedBytes": 41842
+      },
+      "identical": true
+    },
+    "resources.arsc": {
+      "stock": {
+        "sha256": "1fa3cb291285348ec1b33c85e7317d989467707f4791c4e5302f2d312d1e18c8",
+        "bytes": 40,
+        "compressedBytes": 40
+      },
+      "KiProject": {
+        "sha256": "1fa3cb291285348ec1b33c85e7317d989467707f4791c4e5302f2d312d1e18c8",
+        "bytes": 40,
+        "compressedBytes": 40
+      },
+      "identical": true
+    }
+  },
+  "elfComparison": {
+    "lib": {
+      "stockLibraryCount": 286,
+      "KiProjectLibraryCount": 286,
+      "stockOnly": [],
+      "KiProjectOnly": [],
+      "commonNames": 286,
+      "dependencyOrSonameDifferences": [
+        "libstagefright_bufferqueue_helper.so"
+      ],
+      "dependencyOrSonameDifferencesCount": 1
+    },
+    "lib64": {
+      "stockLibraryCount": 286,
+      "KiProjectLibraryCount": 286,
+      "stockOnly": [],
+      "KiProjectOnly": [],
+      "commonNames": 286,
+      "dependencyOrSonameDifferences": [
+        "libstagefright_bufferqueue_helper.so"
+      ],
+      "dependencyOrSonameDifferencesCount": 1
+    }
+  },
+  "limits": [
+    "ZIP CRC and payload/ELF structure do not verify AVB payload signatures or APEX APK certificate trust.",
+    "The presence of all VNDK30 library names does not establish linker namespaces or Android17 runtime activation.",
+    "No source ROM, APEX package, or device modified."
+  ]
+}

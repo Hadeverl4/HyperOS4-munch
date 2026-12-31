@@ -1,0 +1,70 @@
+{
+ "name": "system_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "591a408662485767e091a93f1e23d372cb255af893b05aeb63ec65e523608406",
+ "sourceBytes": 731705344,
+ "outputBytes": 769851392,
+ "outputSha256": "d5d4cdb0d9782cfdf0d8c562a8003b1bec1233ea287e586e93e89e6e66d79e10",
+ "inodesBefore": 3174,
+ "inodesAfter": 3167,
+ "overlay": [
+  {
+   "path": "apex/com.android.vndk.v30.apex",
+   "replaced": false,
+   "labelFrom": "apex/com.android.vndk.v34.apex",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "108029fcb708628f5114d6e53ec36877de6d7c95ea28bfe54445fc81ecb81865"
+  },
+  {
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": false,
+   "labelFrom": "etc/selinux/mapping/31.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0"
+  },
+  {
+   "path": "etc/selinux/mapping/30.0.compat.cil",
+   "replaced": false,
+   "labelFrom": "etc/selinux/mapping/31.0.compat.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2"
+  },
+  {
+   "path": "etc/vintf/manifest.xml",
+   "replaced": true,
+   "labelFrom": "etc/vintf/manifest.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5"
+  },
+  {
+   "path": "priv-app/Settings/Settings.apk",
+   "replaced": true,
+   "labelFrom": "priv-app/Settings/Settings.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "014165fd42ef294413baf8dd003ae000c9f469fe7f342658e41fd8e07a9220a8"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "priv-app/Settings/oat",
+   "inodes": 4
+  },
+  {
+   "path": "priv-app/com.qualcomm.location",
+   "inodes": 6
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7e755919-221a-5e68-95f3-78a357c59ed8"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7e755919-221a-5e68-95f3-78a357c59ed8 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

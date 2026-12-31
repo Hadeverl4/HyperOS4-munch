@@ -1,0 +1,36 @@
+{
+  "status": "M3_INDEPENDENT_AVB_PUBLIC_KEY_CPIO_AND_OEM_TRUST_VALIDATED_NOT_FLASHABLE",
+  "m3BootSha256": "92b3844968fa26c26714c32d34f04eb1e937429d71add37b775092a66b1f8963",
+  "m3BootBytes": 55803904,
+  "kernelSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "bootHeaderVersion": 3,
+  "m2OriginalAndroid17Entries": 24,
+  "m3Entries": 29,
+  "originalAndroid17CpioSha256": "d8961a2960a50ac593f7ad2f3ed844a4a4af8d8430e986f1c4fcf6ec4f273875",
+  "m3CpioSha256": "f02d0bb8efdbd4bb439aea2adfd9b24d78d71dbc860ffe38f46f5985aabbb6db",
+  "allOriginal24EntriesMetadataAndPayloadUnchanged": true,
+  "addedOriginalKeyAndDirectoryRecords": [
+    "first_stage_ramdisk",
+    "first_stage_ramdisk/avb",
+    "first_stage_ramdisk/avb/q-gsi.avbpubkey",
+    "first_stage_ramdisk/avb/r-gsi.avbpubkey",
+    "first_stage_ramdisk/avb/s-gsi.avbpubkey"
+  ],
+  "threeGsiPublicKeysExactlyMatchStockMunch": true,
+  "originalAndroid17InitSha256": "909fde50583983d7298133d1d2259406fe2061ffc61b9f308df74be708fbe4fc",
+  "oldBinarySelinuxAndE2fsckNotCopied": true,
+  "stockOemAvbDigestValidated": true,
+  "m3LabMatchesStockOemAvb": false,
+  "m3HypotheticalPaddedSaltedDigest": "3b73657bc2315139cdba74a106a3236ad07b2681a2019cd3d39645b057ea262e",
+  "stockOemBootDigest": "360f95d9f4c02b14b95600cbfd34891c60babf1cef964eeafd6dab1d467eacf3",
+  "stockVendorBootSha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4",
+  "stockVendorBootUnchanged": true,
+  "noAvbOrSelinuxDisabling": true,
+  "deviceBooted": false,
+  "flashable": false,
+  "notes": [
+    "Restored source-verbatim public-key records support static fstab path audit only; no GSI boot/runtime proof",
+    "OEM signature is not restored by copying PUBLIC keys; stock vbmeta still rejects M3 research image",
+    "Vendor SELinux mapping30 absent from A17 system, old Android14 sepolicy not copied, runtime not tested"
+  ]
+}

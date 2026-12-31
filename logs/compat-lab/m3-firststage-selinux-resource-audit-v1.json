@@ -1,0 +1,163 @@
+{
+  "status": "M3_FIRST_STAGE_POLICY_MAPPING_AND_AVB_RESOURCES_BLOCKED",
+  "sourceM2ImageSha256": "2ef6deef13f0ce67a2a21173b3901c5081938beef866c058ad47fed8e582436e",
+  "originalVendorSepolicyVersion": "30.0",
+  "originalVendorPolicy": {
+    "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/vendor_sepolicy.cil",
+    "bytes": 999539,
+    "sha256": "50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7"
+  },
+  "donorPlatformPolicy": {
+    "path": "work/compat-lab/donor-system-full/system/etc/selinux/plat_sepolicy.cil",
+    "bytes": 3301671,
+    "sha256": "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+  },
+  "originalPlatformPolicy": {
+    "path": "work/compat-lab/stock-system-full/system/etc/selinux/plat_sepolicy.cil",
+    "bytes": 2132842,
+    "sha256": "981af0dec17357fcb657f3e0511f12fe6b25a5d70bb842c6040d26baaa974a80"
+  },
+  "donorSystemMappings": [
+    "202404.cil",
+    "202404.compat.cil",
+    "202504.cil",
+    "202504.compat.cil",
+    "202604.cil",
+    "31.0.cil",
+    "31.0.compat.cil",
+    "32.0.cil",
+    "32.0.compat.cil",
+    "33.0.cil",
+    "33.0.compat.cil",
+    "34.0.cil",
+    "34.0.compat.cil"
+  ],
+  "requiredLegacyMappingInDonorSystemExists": false,
+  "requiredLegacyMappingInOriginalSystemExists": true,
+  "originalMapping": {
+    "path": "work/compat-lab/stock-system-full/system/etc/selinux/mapping/30.0.cil",
+    "bytes": 125382,
+    "sha256": "71e76e8c68fe9a2a7a0aae85222c4b4bf42de02a4d0ebde3523d623c949199a8"
+  },
+  "stockBootSelinuxAndContextFilesMissingFromM2": [
+    {
+      "path": "odm_file_contexts",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "odm_property_contexts",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "plat_file_contexts",
+      "bytes": 40789,
+      "sha256": "06b9f92719490303c81bdef847de5355521a34d89b0d36fd2d2ccb1a7e859fd7"
+    },
+    {
+      "path": "plat_property_contexts",
+      "bytes": 49383,
+      "sha256": "e6c615fa985e4094c2d162ea541cf847f65ac15189866e857a93407b214cee6c"
+    },
+    {
+      "path": "product_file_contexts",
+      "bytes": 107,
+      "sha256": "16b6ccd6047eeb6a0214a281b991eae16ed96dc704cb2f6757a90160eaa3396f"
+    },
+    {
+      "path": "product_property_contexts",
+      "bytes": 3349,
+      "sha256": "764b5ecf864a1efa6b00107ebe36b606cc1859e2234625b3d65c699a780d18c6"
+    },
+    {
+      "path": "sepolicy",
+      "bytes": 1010736,
+      "sha256": "0cf26447b90073fd5c3e03aa1d3d5946a43719460c4de7d3b04a471932ac8011"
+    },
+    {
+      "path": "system/lib64/libselinux.so",
+      "bytes": 102064,
+      "sha256": "1cfcef9d9a72eaf053760a7ed9a500a475aec6f9ca0603a4ea9cf3f6bce78451"
+    },
+    {
+      "path": "system_ext_file_contexts",
+      "bytes": 3349,
+      "sha256": "000ec2d83602c4fb197140b18762bddec79fce11e82a42a2b9c42945eb021449"
+    },
+    {
+      "path": "system_ext_property_contexts",
+      "bytes": 7315,
+      "sha256": "52c0b68afe5e0b76c4eb3b035b8302c777cc900c8fa7c8e1ebe2cb758683aa6d"
+    },
+    {
+      "path": "vendor_file_contexts",
+      "bytes": 104172,
+      "sha256": "4a7bfa20d2b3d1059d3811df5d8cfe49ad28042bb23c83c99e64d81036587c75"
+    },
+    {
+      "path": "vendor_property_contexts",
+      "bytes": 29514,
+      "sha256": "efa81b433b88bf23b56ddfc1381d636b0cf87090bbbe716e887699e4d74e0acd"
+    }
+  ],
+  "stockFstabReferencedGsiPublicKeysMissingFromM2": [
+    {
+      "path": "first_stage_ramdisk/avb/q-gsi.avbpubkey",
+      "bytes": 1032,
+      "sha256": "07b37325316fd483765d474aafcaca908b4de4773e16ed87aed415c15f71fb98"
+    },
+    {
+      "path": "first_stage_ramdisk/avb/r-gsi.avbpubkey",
+      "bytes": 1032,
+      "sha256": "4706b8d2ffd46c5759d9431b8bf95f5c0544f4f6c87bbe35ff591325eb1783f5"
+    },
+    {
+      "path": "first_stage_ramdisk/avb/s-gsi.avbpubkey",
+      "bytes": 1032,
+      "sha256": "ec60e13d92331e2c2d5d1372a5d7f2131861dc602815fd87c0637d14790b4538"
+    }
+  ],
+  "stockFirstStageFsckMissingFromM2": {
+    "path": "first_stage_ramdisk/system/bin/e2fsck",
+    "bytes": 1102712,
+    "sha256": "f8d904521f8e0941dd76520eff57943166ad2c9b500be25951283fa11a62d739"
+  },
+  "donorAndroid17PlatformSelinuxFiles": [
+    {
+      "path": "work/compat-lab/donor-system-full/system/etc/selinux/plat_sepolicy.cil",
+      "bytes": 3301671,
+      "sha256": "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+    },
+    {
+      "path": "work/compat-lab/donor-system-full/system/etc/selinux/plat_file_contexts",
+      "bytes": 50498,
+      "sha256": "608895445f9cd8bd7c83c2611cae1a5ed27c15cecf3e2ad8560edecbf5768fc6"
+    },
+    {
+      "path": "work/compat-lab/donor-system-full/system/etc/selinux/plat_property_contexts",
+      "bytes": 129260,
+      "sha256": "9d3baf56424ac8d7f8f62b29b51468a55fee38bc2089fa7a2c18287f2c84b257"
+    }
+  ],
+  "originalStockBootInitType": "symlink",
+  "m2DonorA17InitType": "file",
+  "targetVendorBootFirstStageFstabExists": true,
+  "incompatiblePuddingVendorBootModuleCount": 466,
+  "precompiledStockVendorPolicyInExaminedFolder": false,
+  "unknownFirstStagePolicyAssembly": true,
+  "safeToCopyOldBinaryPolicyIntoA17": false,
+  "safeToCopyPuddingModulesIntoMunch": false,
+  "AVBOrSelinuxDisabled": false,
+  "sourceImagesModified": false,
+  "phoneModified": false,
+  "notFlashable": true,
+  "interpretations": [
+    "Stock vendor says platform SELinux version 30.0 but A17 donor system mapping lacks 30.0.cil; original Android14 system has it. Proper platform-vendor mapping assembly is unresolved.",
+    "Missing older ramdisk sepolicy files do not prove boot failure: modern first-stage init can load split policies from mounted system/vendor. Verify actual code/policy version before any attempt.",
+    "Stock fstab points to three original GSI AVB public keys not in M2 generic ramdisk; this may affect fallback key lookup and requires analysis.",
+    "Original first-stage e2fsck is absent from M2 generic ramdisk; first-stage fs_mgr tool needs require validation.",
+    "Donor vendor_boot has 466 hardware modules from another SoC and cannot be transplanted blindly.",
+    "No compiled policy, trusted AVB or running K40S first-stage has been established."
+  ]
+}

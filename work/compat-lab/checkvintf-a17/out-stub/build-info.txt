@@ -1,0 +1,25 @@
+built_utc=2026-11-20T09:12:26Z
+compiler=Debian clang version 21.1.8 (13)
+cxxflags=-std=gnu++23 -stdlib=libc++ -O2 -g0 -D_FILE_OFFSET_BITS=64 -DFMT_HEADER_ONLY -w
+link=static, libc++ (Debian), glibc (Debian), zlib (Debian libz.a)
+libvintf_branch=android17-release
+hidl_metadata=EMPTY_STUB
+aidl_metadata=EMPTY_STUB (only used by --check-one)
+aidl_use_unfrozen=undefined (release configuration)
+xsdc=built from pinned source with Debian commons-cli /usr/share/java/commons-cli-1.11.0.jar; Main.java getOptionValue null args cast to (String) in build copy
+binary_sha256=68e688a03867f8345f3b53ce46349f055b6bfbdbb71374776fb9b81c03b2c9c0
+binary_file=ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, for GNU/Linux 3.2.0, BuildID[sha1]=73a61ee4a681be4d063132c75eb4ab28172ec6e5, stripped
+--- archives ---
+d02e30bc40b826186800d12ba2345171c97573417751c87bc87e2b868a8883fc  ApexInfoList.xsd
+6fb5e9191d7fe923d4e24fa828116ac5ed0981d3e3c97d6a669784d1c3bc7ae6  aidl-metadata.tar.gz
+5beb882655d3168f02a29e10ec24c2cb19a2ae4610d605485c00fac52f376707  fcm-exclude.tar.gz
+b0c8378548f27a98676084455069c6fd859ba7cd648adde31f312a2464e7c501  fmtlib.tar.gz
+2ee668592721e53d1d9434a3ae21e3f622bf20275e86e7913fe68c7bbdc52555  hidl.tar.gz
+6f39c6b8fa82b8957c764d2b44c11c24c1c383427ec91afd8a833a5f94cd9137  libbase.tar.gz
+429969591f657b68876ae967ff0d2ea611848673e1d8679390a277460ccbefe7  libcutils.tar.gz
+5b0c2c3098ede0a5b880c7f8abc6d7967dc2ff87d3b4ecf5d372ffe6e2e3f120  libkver.tar.gz
+ca5760e5094c0341262fa7dd319622b4ee17fa874662e05aaf7ffea6d8b8a52a  liblog.tar.gz
+900832280a424089792da6bb99738d99d06ba4a92e83feb69d0ee924a8765bab  libutils.tar.gz
+9a25eb7986b132fa0ba6f918a6fc694c9f1e8c3b166dbbb5e3e4fde6c6f22f05  libvintf.tar.gz
+54ebcb5abea03b1c9c6cfbccc535f30b4f787668492e7ebb962479bb12227636  tinyxml2.tar.gz
+076c98011a8ce237578edf65b680f6a5f08ec9e05d0747a1a853a2f6c325b07a  xsdc.tar.gz

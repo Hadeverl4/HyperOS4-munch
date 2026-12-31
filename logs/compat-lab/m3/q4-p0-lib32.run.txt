@@ -1,0 +1,7 @@
+gate PASS_STATIC | runtime for 32-bit: global
+A gl linker32 True gl bionic32 4 cn bionic32 4 | rt only_cn 0 only_gl 0 differ 0
+B layer files 824 bytes 287012704
+C objects 880 missing libs 6 objs w/ undefined syms 0 non-llndk system libs 104 sys libs used 119
+E apex 32-bit regressions: ['libandroidicu.so', 'libcom.android.tethering.connectivity_native.so']
+C2 roots 187 reachable 586 missing reachable {}
+E reachable regressions: []

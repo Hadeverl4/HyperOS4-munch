@@ -1,0 +1,901 @@
+{
+  "status": "OFFLINE_APEX_PAYLOAD_VINTF_ONLY_NO_ACTIVATION",
+  "checkvintfExecuted": false,
+  "apexdHostExecuted": false,
+  "deviceModified": false,
+  "vintfStagingModified": false,
+  "provenance": "logs/compat-lab/apex-odm-source-inventory.json",
+  "groups": {
+    "donor-system": [
+      {
+        "package": "com.android.adbd.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.adbd.capex",
+        "sourceSha256": "200d3401336ab823d8b00d7fb34c060c8bdd3fc1311990d8752cabcaa9500bd2",
+        "payload": {
+          "sha256": "42d68f85a84278e5a4d997ddcb86c1ae86d747c645d6d32448930af32b47d9ee",
+          "bytes": 11980800,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.adservices.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.adservices.capex",
+        "sourceSha256": "d554d172b3753c25c33d3e82c50ea33c1ce833facf6bd13206e2af137f529d64",
+        "payload": {
+          "sha256": "997d3701dd61ea9f4fd17731280287ee4de9394b7d11c93e224dc2340264d835",
+          "bytes": 16420864,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.apex.cts.shim.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.apex.cts.shim.apex",
+        "sourceSha256": "18451d0ac06a9532a0c75f2f89544a096ebb8b2a1b4ee7357b5747d972e60a42",
+        "payload": {
+          "sha256": "fb08e966a5fca9c872961586172e51bdc341e7ed43fa09073c6a87d841dcb05d",
+          "bytes": 274432,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.appsearch.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.appsearch.capex",
+        "sourceSha256": "baffc844df9de1012344624138dc88962583d04d1ba09d8201c0d68c22a997c5",
+        "payload": {
+          "sha256": "2df3a906006562c8251021dc8bfac797fad53233e6c47c5cf7cdebdfff918592",
+          "bytes": 4468736,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.art.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.art.capex",
+        "sourceSha256": "3a9f77369343a20731a1ac0a1dacf3a2c9f07b30aa1b0c9b22cda0d56ff929b5",
+        "payload": {
+          "sha256": "e2ec3e9706ffbeb41a45135456f5c21aaf1c5aba26359a5d24a55a4609b5db6b",
+          "bytes": 50249728,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.bt.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.bt.apex",
+        "sourceSha256": "173cf0849e9b9a733f8e46099bfa30e1f558b1937eebc9a85c1a4f50399fa567",
+        "payload": {
+          "sha256": "7ff1564bf85f2d11e4da145551c9f5d2fd2a3287977249874a4ee96c80689c8c",
+          "bytes": 32014336,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.configinfrastructure.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.configinfrastructure.capex",
+        "sourceSha256": "4e4cf39f6887fbc608e4fdb8969acec8254607b73a509765845333ba5660331c",
+        "payload": {
+          "sha256": "ec544733974d851156940157d3f14130d06c9d62b5179d7d6af9b4410d712c0a",
+          "bytes": 5849088,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.conscrypt.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.conscrypt.capex",
+        "sourceSha256": "20d0c09ef633870c931c749a41c67103bf6cfaa904edecaff88b890d16077950",
+        "payload": {
+          "sha256": "75217a5afa9438c6a0de8a64feebce310ee1d48854ff111d3067a0b4b7d6b0fd",
+          "bytes": 8433664,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.crashrecovery.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.crashrecovery.capex",
+        "sourceSha256": "c1babb552c0e161e7cbaa3b26c30e23a870f76f352a6e3c19a17f2e01a70131f",
+        "payload": {
+          "sha256": "7516643e27215109299c7d4988fbce83bde754a01cb784372b8ccf5af5ae335c",
+          "bytes": 380928,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.devicelock.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.devicelock.apex",
+        "sourceSha256": "fccc16c2264a592ecd16f2b0c7ae42ad785d1c125ed3288a3787e95f82c404ed",
+        "payload": {
+          "sha256": "6870907d1c76202d7fedbc9dd7fb3bc835613bf0dfab2f8bfbf7332271c6e9cf",
+          "bytes": 5443584,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.extservices.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.extservices.capex",
+        "sourceSha256": "ba877a6df9fc7b1240e52734cca84ccd59f34bab7dda7f03fc0961c0dd7de322",
+        "payload": {
+          "sha256": "a77b67909b0923d70beac65df81b45ecd723b705c6b4db03abbf9d60c5760a32",
+          "bytes": 18653184,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.healthfitness.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.healthfitness.apex",
+        "sourceSha256": "f6cde35784425dfc4ccfa73b07246233a8cfa7de7448477710de695ded1a28d3",
+        "payload": {
+          "sha256": "9a294f3d386d80f6079ba4944ff5eb87e8412dabebc99c1a1d96fd09e009e5e5",
+          "bytes": 9768960,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.i18n.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.i18n.apex",
+        "sourceSha256": "d57e8fde6ff250c640509bec2e1fafbde7f01f5d69e42294204874c39c9b65ec",
+        "payload": {
+          "sha256": "22b4d8468adb2fba605649b6d367446811f98f2e49b2eb83263033609b7a265d",
+          "bytes": 42909696,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.ipsec.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.ipsec.capex",
+        "sourceSha256": "c888b199c9fef4eef3f57c6a8360aa9349b339803bef2069d3c7389a0ad29489",
+        "payload": {
+          "sha256": "cdaf777f2f5fce1ddb6a799abd0836c67b6cb7cd00097f8e3bafbad4fc8a385c",
+          "bytes": 901120,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.media.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.media.capex",
+        "sourceSha256": "d5025ac47f55a976c4982eb1a3a9baf5a9128ddad7643525cc3120cfc0d633eb",
+        "payload": {
+          "sha256": "c63e305b82227ab7e3f6597d7580382e3c7e9fbef88ea7cd6402a540d3c37ff9",
+          "bytes": 7827456,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.media.swcodec.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.media.swcodec.capex",
+        "sourceSha256": "8fc8182a6084743afb4ea0abca73b2be2790e1642493ba73d16d28089efd8845",
+        "payload": {
+          "sha256": "5137d23a877370f89319252303acb41063c6e2e07e034e3dd2248ed76de85560",
+          "bytes": 48046080,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.mediaprovider.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.mediaprovider.capex",
+        "sourceSha256": "03fb34d8326b60d932c86d519991e3b16a61a9a616386e6be55a802ba57c31a0",
+        "payload": {
+          "sha256": "a6264112e709ea4c813462a3f8dcf917f7069ce7970cb162c2240325710b347e",
+          "bytes": 46403584,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.neuralnetworks.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.neuralnetworks.capex",
+        "sourceSha256": "72440627424e21399e917e2220a00693a78a55a558b23ce1df554c51710d6330",
+        "payload": {
+          "sha256": "9010e949aa1de9ba790b29e2deb566cf2c557b1520b51b8ce87174e5e7598733",
+          "bytes": 8011776,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.npumanager.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.npumanager.capex",
+        "sourceSha256": "183eef21263f9a19a5e15a9a02c6dabc366925714a8be6d890877d4cbbff5a7a",
+        "payload": {
+          "sha256": "bb8d9def44f9fbf696216097fbba5a2b7a1f7b8a3f4a396e27ffc92e15d545c6",
+          "bytes": 10571776,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.ondevicepersonalization.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.ondevicepersonalization.capex",
+        "sourceSha256": "ba22f5e9dada8c073ec0638a9edc4e5910c86d6996008f7a7469616685af1a11",
+        "payload": {
+          "sha256": "539902b9ecc40eeefd140b8060e1d0ad55dad5105a73d937a8012490c850f141",
+          "bytes": 14925824,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.os.statsd.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.os.statsd.apex",
+        "sourceSha256": "0719065b64a8a5f21abe8bfb9323af4c72cef23188abd25e10af373422cf27b4",
+        "payload": {
+          "sha256": "aded527f9977a7a0af0ba893c6a22d88f1a5b19bc614dbb8e4e93de487c518f7",
+          "bytes": 3829760,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.permission.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.permission.capex",
+        "sourceSha256": "01b529165ffef27d2e6b22efe04bca3b1c3bcd5d0c7d29815701e9b8b8e312d6",
+        "payload": {
+          "sha256": "697454e0c7bbc08711febbcaff82d6c28a9a3da4f481a032ffa37cfb7e067f5d",
+          "bytes": 23187456,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.profiling.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.profiling.capex",
+        "sourceSha256": "3d33397e55c291393fa6e9e852ff18f379b680a41554a093670aa11f0b9933ce",
+        "payload": {
+          "sha256": "fb0d867a42509845a1744cd55ada224803581c5ca26cc1a1d487314bad0fb789",
+          "bytes": 2486272,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.resolv.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.resolv.capex",
+        "sourceSha256": "653dc4cb45f596b898ec86c208b446a3aa2e0b5964a07bed87e5acc089ed0d83",
+        "payload": {
+          "sha256": "bae5aa498d0e0858a4552a5cbce4e5b8225d158aaf17ee7813690dc41e914ad4",
+          "bytes": 270336,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.rkpd.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.rkpd.apex",
+        "sourceSha256": "1aa2f82ec9945c4c74b413b382f95c7ddeed8bb4e8b598124e349d51f8cb67da",
+        "payload": {
+          "sha256": "13247691987edc9f2125a7a3087b6b6d2720dbc6aedb18121e219d987a25876f",
+          "bytes": 1388544,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.runtime.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.runtime.apex",
+        "sourceSha256": "021646695ba127260ea9cc96df6c924edfeb86ba783781a9cc276db232443fc4",
+        "payload": {
+          "sha256": "9776b642132872ce4931218694c345231ecaac4490ead5d7c2f7c24e17481c17",
+          "bytes": 12853248,
+          "filesystem": "erofs"
+        },
+        "status": "UNSCANNED_EROFS",
+        "vintf": []
+      },
+      {
+        "package": "com.android.scheduling.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.scheduling.capex",
+        "sourceSha256": "edef94cb727bd30ed644062eaaf86cdae2991dc17b1701fb787ab920cd98c507",
+        "payload": {
+          "sha256": "acc2d7b6af919dbc195191a4e1f707e41f611ae23efbca84a3c7f8802fe04f01",
+          "bytes": 274432,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.sdkext.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.sdkext.apex",
+        "sourceSha256": "ead816fb73302b73bc0f39a71e62bd3b22fded5123df4f16855dc1e0404dac56",
+        "payload": {
+          "sha256": "826c8009f86799a8a11be301ffbf82976b2f1cc54d0bd0fef4a85d1ee78e2b6e",
+          "bytes": 1216512,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.telephonycore.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.telephonycore.capex",
+        "sourceSha256": "be1a914b2342080799629541f5c6582a3a61ddc0431e54954405e0082db46ef9",
+        "payload": {
+          "sha256": "033c20c04003f61d0f9625213ea92d1b905dccaf6128adcf835277faf5da6ad5",
+          "bytes": 692224,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.tethering.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.tethering.capex",
+        "sourceSha256": "327c191797ac3cbfb4562df5423ae0129a68a4f02f4d91b7171a526e861b1a35",
+        "payload": {
+          "sha256": "2113920f4b3c255773f69940ff74beef8d84681aef7bafbb6bd05d797da45714",
+          "bytes": 36421632,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.tzdata.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.tzdata.apex",
+        "sourceSha256": "b01a08097a77e44a89302e09dc84d7a7c9a612fd148f1118e67fa551f2765f1c",
+        "payload": {
+          "sha256": "3119a1a4fa7bdc2bd56ff60f7636772a73ad2c61558e9b0927d1509fea184806",
+          "bytes": 872448,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.uprobestats.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.uprobestats.capex",
+        "sourceSha256": "5ac0ee8c688ce70f89faf0e0684deb29563885d9adb95a0b788fe7b3198b0617",
+        "payload": {
+          "sha256": "80cbefc3d9c03a49b2d7db3ab020ef0b62c3779d24d7447c2196446e6c42e188",
+          "bytes": 4116480,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.uwb.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.uwb.capex",
+        "sourceSha256": "1f20b98eb41f9b0c35810c0e5f9a460e503fe5ebc22ed98e928e2a6a4202800c",
+        "payload": {
+          "sha256": "53f9fffe17ff1cc899b5533390e88ae08591ad1e22d41569c00301e6c220e365",
+          "bytes": 6955008,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.virt.apex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.virt.apex",
+        "sourceSha256": "aebf8a999aed5e0da6eb5fba1f35db28d1d804499c3994b9ce7439911f927df4",
+        "payload": {
+          "sha256": "faa00c7ecc50b338f3cbb93af2129e6cd6bb412ee088a62295bf925e81cbcb1c",
+          "bytes": 93089792,
+          "filesystem": "erofs"
+        },
+        "status": "UNSCANNED_EROFS",
+        "vintf": []
+      },
+      {
+        "package": "com.android.webapp.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.webapp.capex",
+        "sourceSha256": "f6a5cd4d515f2ec7224e903dda45aa71ce0b9c5910dfae8a8e4abb5952a3e151",
+        "payload": {
+          "sha256": "92dbd55ba560f197fefa08feb4f32ef7c8ec56527b0e01ad85b4835aaad68ac6",
+          "bytes": 6004736,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.wifi.capex",
+        "source": "work/compat-lab/donor-system-full/system/apex/com.android.wifi.capex",
+        "sourceSha256": "3bf39f348f2ec4fab9b7cfad572ea2cf0b7a9c9ee283b5559248a95b635a1cab",
+        "payload": {
+          "sha256": "b47814e3d3b9ead68d2bbb3175bbcbcd2666120cf49269bf66f811be5edf8709",
+          "bytes": 18325504,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      }
+    ],
+    "donor-system_ext": [
+      {
+        "package": "com.android.art.compatible.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.art.compatible.apex",
+        "sourceSha256": "4cd5973a1ded1bf71fe70ea5481827f60ae754a8cd1eb55904c7f45f0ca01edc",
+        "payload": {
+          "sha256": "b5ffc9811d521cc54468ecd40009fc992a52ab129dad3f541168b3f19484734f",
+          "bytes": 52232192,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.compos.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.compos.apex",
+        "sourceSha256": "ba00cbfc389b2f919d0e37583e7684a429f3e85178bdb2d3ec2eda9196b9e31f",
+        "payload": {
+          "sha256": "d730a64a34b849c15f5222d269fdb546e27642105c29f307f746f5ebe0d2392d",
+          "bytes": 4775936,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.v34.apex",
+        "source": "work/compat-lab/donor-system_ext-full/apex/com.android.vndk.v34.apex",
+        "sourceSha256": "e6dce9a41f4709ccc90554609a9d10f9983f3fab7e0acc65ac0871e3e83f182d",
+        "payload": {
+          "sha256": "e3e309acf08af75a89a9bf8a445511e6aa7aec1fee56870436027cab734dff34",
+          "bytes": 42168320,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      }
+    ],
+    "stock-system": [
+      {
+        "package": "com.android.adbd.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.adbd.capex",
+        "sourceSha256": "a9f6894e5a9b302c3969768d62f8df40b99e03688e1981b83b5960aa685198b2",
+        "payload": {
+          "sha256": "1dd7c4efde6e7916167a09ff8b1bf47dcf850200ede609dd98e1f393e19e92c0",
+          "bytes": 8732672,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.adservices.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.adservices.capex",
+        "sourceSha256": "9983911d13ca0c1e677792afbfcb11a06dc8484abf5fd009ebf2b97a4d40b18b",
+        "payload": {
+          "sha256": "a3b0c407fa634f6856a00837e0c7f463b399e3cc3c3347c8d5014087436f0711",
+          "bytes": 17121280,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.apex.cts.shim.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.apex.cts.shim.apex",
+        "sourceSha256": "ed96d5d7c1172de6069cb76ddeae5ed4e9b3016c66058f53bd3d0b84e704bfb5",
+        "payload": {
+          "sha256": "8b920cf858ad005471361cf4ce629b7b11d193c9c0af4c59d1307a68087c4aed",
+          "bytes": 274432,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.appsearch.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.appsearch.capex",
+        "sourceSha256": "8d95e934b09575b0989ca99b7e7e4d621fa582c03ad25559856f90adf16b90ea",
+        "payload": {
+          "sha256": "5a693952b1634abb54dbd45575887ee293d151728d501358050ed9c9ce508970",
+          "bytes": 3821568,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.art.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.art.capex",
+        "sourceSha256": "b6e691a708aa09b5bb32377a7a2ad567ec46251c30538b91ffbaa678d44726e1",
+        "payload": {
+          "sha256": "f6083e1995c2fd16f8f6391a6c6ad14b14c5d08de1fb7e03179587cdf3ec2ba3",
+          "bytes": 52191232,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.configinfrastructure.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.configinfrastructure.capex",
+        "sourceSha256": "dcf0acfc59cf06d70d3d0963897eff91a9e3103e8d1a89ce1c9c450bbbde879d",
+        "payload": {
+          "sha256": "aa2b6da741ff2649c78c4bd66fbb68fe52c3e403fd9886f7ee6396b57c70518b",
+          "bytes": 274432,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.conscrypt.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.conscrypt.capex",
+        "sourceSha256": "d99f518c33a3579ef00f5e5d6da993d8d2317ff3549f6f6d3ccb8909bebcff43",
+        "payload": {
+          "sha256": "74988ec9b7352d15b7a2f7bc8c76bb0c6250bac0a5712bf813f6fb48f2e3d7b6",
+          "bytes": 6275072,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.devicelock.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.devicelock.apex",
+        "sourceSha256": "7c6b257b72b4c453b9d511e271b096a3849bce223928efb7dfeb11a69a0be183",
+        "payload": {
+          "sha256": "f6c675e2f416d84f9520de784cc284e2d094232a7887bbd2d532a38133b56cc6",
+          "bytes": 5169152,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.healthfitness.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.healthfitness.apex",
+        "sourceSha256": "b7108058567a8e2717e8dc614e88e2b9fda25d595776fbd24087683c3327c4ef",
+        "payload": {
+          "sha256": "b11c5c3ec37291c58480a5314f267656881875d69913c7bfc33f90678fefa51d",
+          "bytes": 6492160,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.i18n.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.i18n.apex",
+        "sourceSha256": "a9630a8c3b5692cb2234c180786ac15d14490e9408a2b25950188e9f488df0c5",
+        "payload": {
+          "sha256": "5eb26cb8119720fe4dfdf092f5359c2b11441f90606377ddf2a3d2163faa993b",
+          "bytes": 40361984,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.ipsec.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.ipsec.capex",
+        "sourceSha256": "f9b236697fcace75e6f3810853ea62005009a344ee15ee699adf9a77bcde875c",
+        "payload": {
+          "sha256": "2304a14b047f472255e7b1ed680abbdd08e423eea94bc6d8e23f82566f86b522",
+          "bytes": 831488,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.media.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.media.capex",
+        "sourceSha256": "c0e1a88b451870e28c7de7782cc6888c3863bb4fb3e2cb6df0479f7cd02b8d66",
+        "payload": {
+          "sha256": "df50d0704d52ff6759421ceffbd578ada220d735609b4797951b845471d5d4c1",
+          "bytes": 6713344,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.media.swcodec.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.media.swcodec.capex",
+        "sourceSha256": "e9a5e3026b68a3e5559a921add5a5a14aa8ab812c08e86606aff8638b200607e",
+        "payload": {
+          "sha256": "c0e6671bd78f922b4574348c68efb85d414998978fbe65876243aa89689cab30",
+          "bytes": 26918912,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.mediaprovider.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.mediaprovider.capex",
+        "sourceSha256": "2c880b1d275f60e3799c6fc222ec28778c79c5bbb403107a753cab8602bcd8e1",
+        "payload": {
+          "sha256": "54a8b5cc2b0cdb3a391c42d85826f7cfc7281fda699bdfa694a29e218f2b32fc",
+          "bytes": 8744960,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.neuralnetworks.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.neuralnetworks.capex",
+        "sourceSha256": "0a72178436efbc16693dc7cdc1a68bdafc5a300c924733d9d39a0d846c74a8c9",
+        "payload": {
+          "sha256": "1d88803806ef428104581a2981e5790dfe1fc8104dfd1e0e8ac32e6930cc2cc0",
+          "bytes": 8052736,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.ondevicepersonalization.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.ondevicepersonalization.capex",
+        "sourceSha256": "fbf33ac0c61aeb59982c2397afeec6202b4208ffe441a8d36efb178ebeea9e7f",
+        "payload": {
+          "sha256": "a47542360dbc165260e3a055d67483a1e9db8d35439e3e42d5a19947a7e9b270",
+          "bytes": 2351104,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.os.statsd.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.os.statsd.apex",
+        "sourceSha256": "2fcae984aada4b6337a40a2b3e1f0c2101bc9ed6d24cc9e06ef3b3d9a1cc412e",
+        "payload": {
+          "sha256": "a608c8380e05f974263cdb6e095568d4c367de40acb7bfda2b7a0a3099a5f854",
+          "bytes": 3506176,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.permission.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.permission.capex",
+        "sourceSha256": "a3e9f208f9b48ec23cc292f469d82c0f0fe6ca8b14d2ab07b42cd1f54de24fd4",
+        "payload": {
+          "sha256": "a90fa04c91e59b1130f4f08b5537f9c1352c3ed237b15b34c83f19b067e554d9",
+          "bytes": 10821632,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.resolv.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.resolv.capex",
+        "sourceSha256": "6353a37a0848313e90ffd7118fa5e6af87f966eb06704cd2273582af7b335784",
+        "payload": {
+          "sha256": "e3249b8a624aa41edde2b74d4d9b1508728b1dcda288b692bc6f9e498bb7b4a4",
+          "bytes": 4386816,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.rkpd.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.rkpd.apex",
+        "sourceSha256": "e8b12483ad4381c34a90dbae0a2ef7f78e6e0c02c4684e65a468986d075196bc",
+        "payload": {
+          "sha256": "893e51300279c323123576707a705318a775ff3e99f5a91fccb3fdc5dc910c13",
+          "bytes": 1089536,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.runtime.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.runtime.apex",
+        "sourceSha256": "6b4ffe1a565f1ed8cbcea298258a06f93cc546519cc68a2e68504592ecf7a654",
+        "payload": {
+          "sha256": "08602078ae5d7851b59ee1af95a36944eaefc676223309678da962b96a46d410",
+          "bytes": 11554816,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.scheduling.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.scheduling.capex",
+        "sourceSha256": "cf3c7be210c565f3660934264271e1e0ff3f42c52a2bedbb15e01e4896c85175",
+        "payload": {
+          "sha256": "00b2881ec7f0757c7dc1253065ca46614af40240f5c1e63a0b0faa12e61ac291",
+          "bytes": 274432,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.sdkext.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.sdkext.apex",
+        "sourceSha256": "0cacbbb21c2ce761cb55b03c73cca23a09acf6db0ddea5020f878a0de484db75",
+        "payload": {
+          "sha256": "b8bad9355c95d8b955cab597e36423a967b7d11c556013c2a94918959e3d20e0",
+          "bytes": 794624,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.tethering.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.tethering.capex",
+        "sourceSha256": "4acb716863d4c00bfb6f48ec1ea679151909534b7dff5c10aa34978b9f8b3099",
+        "payload": {
+          "sha256": "896a8136d5df16f98a01988c353763674291aba42c4368c48c37b68a8dec65d7",
+          "bytes": 23674880,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.tzdata.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.tzdata.apex",
+        "sourceSha256": "95a2b273ad5b351dd9d8b1d929f77f8cd61a4eb5d163ad327d16c644ee465895",
+        "payload": {
+          "sha256": "f27e425dccfbf644ebbcc949869e44f19837baa21e24c0a9095b07344e319be9",
+          "bytes": 827392,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.virt.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.virt.apex",
+        "sourceSha256": "edc753b0079038c5c7fec3429d17bc8394a11193343489c293589530fdc0abfb",
+        "payload": {
+          "sha256": "aa7aac1355b4380730d3654d70aa4c5d11b3e1cfdc18753481b5ad6fbb074a25",
+          "bytes": 356352,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.current.apex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.vndk.current.apex",
+        "sourceSha256": "928f6b8f34c35821a3fb8c754a9b9991c479fc02c1c85888b39c9e38f4edd830",
+        "payload": {
+          "sha256": "3013fbd6196a4802bf5026d6c53bbd053c649d63babc71a1f1489ff5021d48bd",
+          "bytes": 44236800,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.wifi.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.android.wifi.capex",
+        "sourceSha256": "db5b13e46873331d5d2f2c48b9eace72f73bf1a99c724a8667125601b8ff4d55",
+        "payload": {
+          "sha256": "34d04d4f470171b67f3c9248bcd5c4a42b6782e5f527ba3c8c8d80290c519ac7",
+          "bytes": 7639040,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.google.android.extservices.cn.capex",
+        "source": "work/compat-lab/stock-system-full/system/apex/com.google.android.extservices.cn.capex",
+        "sourceSha256": "40ad7ac26f8645b93b09c5ab9d1aeb4588abcde050e7ba8a318bd9e0a4f2d186",
+        "payload": {
+          "sha256": "9959028cefc25aacc0d5301aca4c99a3569f9ae28e250b183303ebf528c8534f",
+          "bytes": 11530240,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      }
+    ],
+    "stock-system_ext": [
+      {
+        "package": "com.android.art.compatible.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.art.compatible.apex",
+        "sourceSha256": "903efddd8d12528395a3215172d49aafb94f4a48517b70e4a4c967c03f0b320f",
+        "payload": {
+          "sha256": "a0d3500dc2bc122fc18cfb0fa847753e22e0850401eca895ca461255105e19ad",
+          "bytes": 51007488,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.v30.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v30.apex",
+        "sourceSha256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e",
+        "payload": {
+          "sha256": "8948745de8d27cae3fbdf23f6185ae4b6aec680b6a6febf2a2f0eaba1ab59b9e",
+          "bytes": 114360320,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.v31.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v31.apex",
+        "sourceSha256": "c6550e02fa950a576aadd5849d424989ede15f6fc236f7162173522980926477",
+        "payload": {
+          "sha256": "4ff2d28602ab0a1ccaebb4ac1443595af47bd9a83b2663ec905cbe61285fe874",
+          "bytes": 41787392,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.v32.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v32.apex",
+        "sourceSha256": "f910ed37a0488e6fa5d03e02c3d294ed3d32e990fe1e6589d58272594d0734f4",
+        "payload": {
+          "sha256": "893c38c57ac3dac9a79fe73097153d77c12a20cea693b05ef63a9ddb29edcfe0",
+          "bytes": 41906176,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      },
+      {
+        "package": "com.android.vndk.v33.apex",
+        "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v33.apex",
+        "sourceSha256": "0109c8ec19a0d77452a272e8b753c58e92fc08ff54c34d6f9b8687f260b7fcba",
+        "payload": {
+          "sha256": "f11e8e8fc3685759ac08021ec9e7d7e07caa15987c989d4fa97472e54accc561",
+          "bytes": 47206400,
+          "filesystem": "ext4"
+        },
+        "status": "NO_ETC_VINTF",
+        "vintf": []
+      }
+    ]
+  },
+  "totals": {
+    "archives": 73,
+    "xml": 0,
+    "withXml": 0,
+    "unscanned": 2,
+    "schedulerXmlMentions": 0
+  }
+}

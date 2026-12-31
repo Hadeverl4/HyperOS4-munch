@@ -1,0 +1,2920 @@
+{
+  "status": "READ_ONLY_GMSCORE_PERMISSION_COLLISION_PREFLIGHT_NOT_STAGED",
+  "sourceModule": "AppSet/Core/GmsCore.zip",
+  "officialOuterSha256": "bad7cc1627bc10388023bc61b016e6dc49cc68057e525aa93997b2681a4624ba",
+  "sourceApk": {
+    "packageName": "com.google.android.gms",
+    "targetSdk": "36",
+    "signerSha256": "5f2391277b1dbd489000467e4c2fa6af802430080457dce2f618992e9dfb5402",
+    "apkSha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9"
+  },
+  "donorGoogleCollisionPaths": [
+    {
+      "path": "priv-app/GooglePlayServicesUpdater/GooglePlayServicesUpdater.apk",
+      "package": "com.android.vending"
+    }
+  ],
+  "moduleEntries": [
+    {
+      "zipEntry": "___overlay/GmsCoreOverlay.apk",
+      "targetProductRelativePath": "overlay/GmsCoreOverlay.apk",
+      "bytes": 20818,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": true
+    },
+    {
+      "zipEntry": "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "targetProductRelativePath": "etc/default-permissions/default-permissions-nikgapps.xml",
+      "bytes": 15286,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "af3b7c091a3124c6eb50a88e4ed3fcb299d54e1c5d2cbb4ae6743834250ab2cd",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "exceptions",
+        "countElements": 159,
+        "permissionPackages": [
+          "com.google.android.GoogleCamera",
+          "com.google.android.adservices",
+          "com.google.android.apps.accessibility.voiceaccess",
+          "com.google.android.apps.actionsservice",
+          "com.google.android.apps.assistant",
+          "com.google.android.apps.camera.services",
+          "com.google.android.apps.cbrsnetworkmonitor",
+          "com.google.android.apps.diagnosticstool",
+          "com.google.android.apps.internal.betterbug",
+          "com.google.android.apps.mediashell",
+          "com.google.android.apps.pixel.agent",
+          "com.google.android.apps.pixel.creativeassistant",
+          "com.google.android.apps.pixel.customizationbundle",
+          "com.google.android.apps.pixel.dcservice",
+          "com.google.android.apps.pixel.psi",
+          "com.google.android.apps.pixel.relationships",
+          "com.google.android.apps.pixel.subzero",
+          "com.google.android.apps.pixel.support",
+          "com.google.android.apps.pixelmigrate",
+          "com.google.android.apps.privacy.wildlife",
+          "com.google.android.apps.restore",
+          "com.google.android.apps.safetyhub",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.stargate",
+          "com.google.android.apps.tachyon",
+          "com.google.android.apps.tips",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.wearables.maestro.companion",
+          "com.google.android.apps.weather",
+          "com.google.android.apps.work.oobconfig",
+          "com.google.android.deskclock",
+          "com.google.android.euicc",
+          "com.google.android.factorytest",
+          "com.google.android.marvin.talkback",
+          "com.google.android.mosey",
+          "com.google.android.projection.gearhead",
+          "com.google.android.settings.intelligence",
+          "com.google.android.wallpaper.effects",
+          "com.google.android.wfcactivation",
+          "com.google.euiccpixel",
+          "com.verizon.mips.services"
+        ],
+        "permissionNames": [
+          "android.permission.ACCESS_BACKGROUND_LOCATION",
+          "android.permission.ACCESS_COARSE_LOCATION",
+          "android.permission.ACCESS_FINE_LOCATION",
+          "android.permission.ACTIVITY_RECOGNITION",
+          "android.permission.BLUETOOTH_ADVERTISE",
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_SCAN",
+          "android.permission.CALL_PHONE",
+          "android.permission.CAMERA",
+          "android.permission.NEARBY_WIFI_DEVICES",
+          "android.permission.POST_NOTIFICATIONS",
+          "android.permission.PROCESS_OUTGOING_CALLS",
+          "android.permission.READ_CALENDAR",
+          "android.permission.READ_CALL_LOG",
+          "android.permission.READ_CONTACTS",
+          "android.permission.READ_EXTERNAL_STORAGE",
+          "android.permission.READ_MEDIA_IMAGES",
+          "android.permission.READ_PHONE_STATE",
+          "android.permission.READ_SMS",
+          "android.permission.RECEIVE_MMS",
+          "android.permission.RECEIVE_SMS",
+          "android.permission.RECEIVE_WAP_PUSH",
+          "android.permission.RECORD_AUDIO",
+          "android.permission.SEND_SMS",
+          "android.permission.WRITE_CALL_LOG",
+          "android.permission.WRITE_CONTACTS",
+          "android.permission.WRITE_EXTERNAL_STORAGE"
+        ],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "targetProductRelativePath": "etc/permissions/NikGapps-privapp-permissions-google-p.xml",
+      "bytes": 63581,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "b80124c97a1d4e691bfff0d604b30cd77cd8e31df49ad35953ae01ec1eff2add",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "permissions",
+        "countElements": 825,
+        "permissionPackages": [
+          "com.android.angle",
+          "com.android.hotwordenrollment.okgoogle",
+          "com.android.hotwordenrollment.xgoogle",
+          "com.android.systemui.clocks",
+          "com.android.vending",
+          "com.breel.wallpapers19",
+          "com.google.ambient.streaming",
+          "com.google.android.GoogleCamera",
+          "com.google.android.aicore",
+          "com.google.android.apps.aiwallpapers",
+          "com.google.android.apps.betterbug",
+          "com.google.android.apps.betterbug.partners",
+          "com.google.android.apps.camera.services",
+          "com.google.android.apps.carrier.carrierwifi",
+          "com.google.android.apps.carrier.log",
+          "com.google.android.apps.cbrsnetworkmonitor",
+          "com.google.android.apps.gcs",
+          "com.google.android.apps.gmm",
+          "com.google.android.apps.gmm.dev",
+          "com.google.android.apps.gmm.fishfood",
+          "com.google.android.apps.gmm.qp",
+          "com.google.android.apps.healthdata",
+          "com.google.android.apps.helprtc",
+          "com.google.android.apps.internal.betterbug",
+          "com.google.android.apps.kids.home",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.messaging",
+          "com.google.android.apps.nbu.files",
+          "com.google.android.apps.nest.dockmanager.app",
+          "com.google.android.apps.nexuslauncher",
+          "com.google.android.apps.overlay",
+          "com.google.android.apps.pixel.creativeassistant",
+          "com.google.android.apps.pixel.customizationbundle",
+          "com.google.android.apps.pixel.dcservice",
+          "com.google.android.apps.pixel.ensemble",
+          "com.google.android.apps.pixel.support",
+          "com.google.android.apps.privacy.wildlife",
+          "com.google.android.apps.restore",
+          "com.google.android.apps.retaildemo.preload",
+          "com.google.android.apps.safetyhub",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.security.securityhub",
+          "com.google.android.apps.tips",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.wearables.maestro.companion",
+          "com.google.android.apps.wellbeing",
+          "com.google.android.apps.work.oobconfig",
+          "com.google.android.as",
+          "com.google.android.as.oss",
+          "com.google.android.backuptransport",
+          "com.google.android.carrier",
+          "com.google.android.configupdater",
+          "com.google.android.deskclock",
+          "com.google.android.desktop.growth",
+          "com.google.android.dialer",
+          "com.google.android.euicc",
+          "com.google.android.feedback",
+          "com.google.android.gms",
+          "com.google.android.gms.supervision",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.hiddenmenu",
+          "com.google.android.ims",
+          "com.google.android.onetimeinitializer",
+          "com.google.android.partnersetup",
+          "com.google.android.pcs",
+          "com.google.android.projection.gearhead",
+          "com.google.android.retaildemo",
+          "com.google.android.settings.intelligence",
+          "com.google.android.setupwizard",
+          "com.google.android.tetheringentitlement",
+          "com.google.android.wallpaper.effects",
+          "com.google.android.wallpaper.weathereffects",
+          "com.google.android.wfcactivation",
+          "com.google.audio.hearing.visualization.accessibility.scribe",
+          "com.google.intelligence.sense",
+          "com.google.pixel.livewallpaper"
+        ],
+        "permissionNames": [
+          "android.permission.ACCESS_AMBIENT_CONTEXT_EVENT",
+          "android.permission.ACCESS_AMBIENT_LIGHT_STATS",
+          "android.permission.ACCESS_BACKGROUND_LOCATION",
+          "android.permission.ACCESS_BLOBS_ACROSS_USERS",
+          "android.permission.ACCESS_BROADCAST_RESPONSE_STATS",
+          "android.permission.ACCESS_CACHE_FILESYSTEM",
+          "android.permission.ACCESS_CONTEXT_HUB",
+          "android.permission.ACCESS_FINE_LOCATION",
+          "android.permission.ACCESS_FPS_COUNTER",
+          "android.permission.ACCESS_HIDDEN_PROFILES_FULL",
+          "android.permission.ACCESS_INSTANT_APPS",
+          "android.permission.ACCESS_LAUNCHER_DATA",
+          "android.permission.ACCESS_NETWORK_CONDITIONS",
+          "android.permission.ACCESS_NOTIFICATIONS",
+          "android.permission.ACCESS_TEXT_CLASSIFIER_BY_TYPE",
+          "android.permission.ACCESS_ULTRASOUND",
+          "android.permission.ACCESS_VIBRATOR_STATE",
+          "android.permission.ACTIVITY_EMBEDDING",
+          "android.permission.ACTIVITY_RECOGNITION",
+          "android.permission.ALLOCATE_AGGRESSIVE",
+          "android.permission.ALLOW_ANY_CODEC_FOR_PLAYBACK",
+          "android.permission.AMBIENT_WALLPAPER",
+          "android.permission.BACKUP",
+          "android.permission.BATTERY_PREDICTION",
+          "android.permission.BATTERY_STATS",
+          "android.permission.BIND_APPWIDGET",
+          "android.permission.BIND_INTRUSION_DETECTION_EVENT_TRANSPORT_SERVICE",
+          "android.permission.BIND_WALLPAPER",
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED",
+          "android.permission.BRIGHTNESS_SLIDER_USAGE",
+          "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
+          "android.permission.BYPASS_CONCURRENT_RECORD_AUDIO_RESTRICTION",
+          "android.permission.CALL_AUDIO_INTERCEPTION",
+          "android.permission.CALL_PRIVILEGED",
+          "android.permission.CAPTURE_AUDIO_HOTWORD",
+          "android.permission.CAPTURE_AUDIO_OUTPUT",
+          "android.permission.CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT",
+          "android.permission.CAPTURE_MEDIA_OUTPUT",
+          "android.permission.CAPTURE_SECURE_VIDEO_OUTPUT",
+          "android.permission.CAPTURE_VIDEO_OUTPUT",
+          "android.permission.CAPTURE_VOICE_COMMUNICATION_OUTPUT",
+          "android.permission.CHANGE_APP_IDLE_STATE",
+          "android.permission.CHANGE_APP_LAUNCH_TIME_ESTIMATE",
+          "android.permission.CHANGE_COMPONENT_ENABLED_STATE",
+          "android.permission.CHANGE_CONFIGURATION",
+          "android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST",
+          "android.permission.CHANGE_OVERLAY_PACKAGES",
+          "android.permission.CHANGE_WIFI_STATE",
+          "android.permission.CHECK_REMOTE_LOCKSCREEN",
+          "android.permission.CLEAR_APP_CACHE",
+          "android.permission.COMPANION_APPROVE_WIFI_CONNECTIONS",
+          "android.permission.CONFIGURE_DISPLAY_BRIGHTNESS",
+          "android.permission.CONFIGURE_FACTORY_RESET_PROTECTION",
+          "android.permission.CONFIGURE_WALLPAPERS",
+          "android.permission.CONNECTIVITY_INTERNAL",
+          "android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS",
+          "android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS",
+          "android.permission.CONTROL_DISPLAY_SATURATION",
+          "android.permission.CONTROL_INCALL_EXPERIENCE",
+          "android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS",
+          "android.permission.CONTROL_VPN",
+          "android.permission.DELETE_PACKAGES",
+          "android.permission.DISPATCH_PROVISIONING_MESSAGE",
+          "android.permission.DOMAIN_VERIFICATION_AGENT",
+          "android.permission.DUMP",
+          "android.permission.EMERGENCY_INSTALL_PACKAGES",
+          "android.permission.ENTER_CAR_MODE_PRIORITIZED",
+          "android.permission.EXECUTE_APP_FUNCTIONS",
+          "android.permission.EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS",
+          "android.permission.FORCE_STOP_PACKAGES",
+          "android.permission.GET_ACCOUNTS_PRIVILEGED",
+          "android.permission.GET_APP_OPS_STATS",
+          "android.permission.GET_BINDING_UID_IMPORTANCE",
+          "android.permission.GET_ROLE_HOLDERS",
+          "android.permission.GLOBAL_SEARCH",
+          "android.permission.HIDE_STATUS_BAR_NOTIFICATION",
+          "android.permission.INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE",
+          "android.permission.INSTALL_PACKAGES",
+          "android.permission.INSTALL_PACKAGE_UPDATES",
+          "android.permission.INTENT_FILTER_VERIFICATION_AGENT",
+          "android.permission.INTERACT_ACROSS_USERS",
+          "android.permission.INVOKE_CARRIER_SETUP",
+          "android.permission.KEYPHRASE_ENROLLMENT_APPLICATION",
+          "android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK",
+          "android.permission.LOADER_USAGE_STATS",
+          "android.permission.LOCAL_MAC_ADDRESS",
+          "android.permission.LOCATION_BYPASS",
+          "android.permission.LOCATION_HARDWARE",
+          "android.permission.LOCK_DEVICE",
+          "android.permission.LOG_COMPAT_CHANGE",
+          "android.permission.MANAGE_ACCESSIBILITY",
+          "android.permission.MANAGE_ADVANCED_PROTECTION_MODE",
+          "android.permission.MANAGE_CARRIER_OEM_UNLOCK_STATE",
+          "android.permission.MANAGE_CLOUDSEARCH",
+          "android.permission.MANAGE_DEVICE_ADMINS",
+          "android.permission.MANAGE_FACTORY_RESET_PROTECTION",
+          "android.permission.MANAGE_FINGERPRINT",
+          "android.permission.MANAGE_GAME_ACTIVITY",
+          "android.permission.MANAGE_GAME_MODE",
+          "android.permission.MANAGE_INTRUSION_DETECTION_STATE",
+          "android.permission.MANAGE_MUSIC_RECOGNITION",
+          "android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS",
+          "android.permission.MANAGE_ROLLBACKS",
+          "android.permission.MANAGE_SECURE_LOCK_DEVICE",
+          "android.permission.MANAGE_SOUND_TRIGGER",
+          "android.permission.MANAGE_SUBSCRIPTION_PLANS",
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION",
+          "android.permission.MANAGE_UI_TRANSLATION",
+          "android.permission.MANAGE_USB",
+          "android.permission.MANAGE_USERS",
+          "android.permission.MANAGE_VIRTUAL_MACHINE",
+          "android.permission.MANAGE_VOICE_KEYPHRASES",
+          "android.permission.MANAGE_WALLPAPER_EFFECTS_GENERATION",
+          "android.permission.MANAGE_WIFI_INTERFACES",
+          "android.permission.MANAGE_WIFI_NETWORK_SELECTION",
+          "android.permission.MASTER_CLEAR",
+          "android.permission.MEDIA_CONTENT_CONTROL",
+          "android.permission.MODIFY_AUDIO_ROUTING",
+          "android.permission.MODIFY_AUDIO_SETTINGS_PRIVILEGED",
+          "android.permission.MODIFY_DAY_NIGHT_MODE",
+          "android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS",
+          "android.permission.MODIFY_NETWORK_ACCOUNTING",
+          "android.permission.MODIFY_PHONE_STATE",
+          "android.permission.MODIFY_QUIET_MODE",
+          "android.permission.MONITOR_DEFAULT_SMS_PACKAGE",
+          "android.permission.NEARBY_WIFI_DEVICES",
+          "android.permission.NETWORK_CARRIER_PROVISIONING",
+          "android.permission.NETWORK_SCAN",
+          "android.permission.NOTIFICATION_DURING_SETUP",
+          "android.permission.NOTIFY_PENDING_SYSTEM_UPDATE",
+          "android.permission.OBSERVE_APP_USAGE",
+          "android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS",
+          "android.permission.OBSERVE_ROLE_HOLDERS",
+          "android.permission.OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD",
+          "android.permission.OVERRIDE_WIFI_CONFIG",
+          "android.permission.PACKAGE_USAGE_STATS",
+          "android.permission.PACKAGE_VERIFICATION_AGENT",
+          "android.permission.PACKET_KEEPALIVE_OFFLOAD",
+          "android.permission.PERFORM_CDMA_PROVISIONING",
+          "android.permission.POST_NOTIFICATIONS",
+          "android.permission.POWER_SAVER",
+          "android.permission.PREPARE_FACTORY_RESET",
+          "android.permission.PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE",
+          "android.permission.PROVIDE_REMOTE_CREDENTIALS",
+          "android.permission.PROVIDE_RESOLVER_RANKER_SERVICE",
+          "android.permission.PROVIDE_TRUST_AGENT",
+          "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+          "android.permission.QUERY_USERS",
+          "android.permission.READ_COMPAT_CHANGE_CONFIG",
+          "android.permission.READ_DEVICE_CONFIG",
+          "android.permission.READ_DREAM_STATE",
+          "android.permission.READ_DROPBOX_DATA",
+          "android.permission.READ_INTRUSION_DETECTION_STATE",
+          "android.permission.READ_LOGS",
+          "android.permission.READ_NEARBY_STREAMING_POLICY",
+          "android.permission.READ_NETWORK_USAGE_HISTORY",
+          "android.permission.READ_OEM_UNLOCK_STATE",
+          "android.permission.READ_PRECISE_PHONE_STATE",
+          "android.permission.READ_PRIVILEGED_PHONE_STATE",
+          "android.permission.READ_RESTRICTED_STATS",
+          "android.permission.READ_RUNTIME_PROFILES",
+          "android.permission.READ_SAFETY_CENTER_STATUS",
+          "android.permission.READ_SEARCH_INDEXABLES",
+          "android.permission.READ_SYSTEM_GRAMMATICAL_GENDER",
+          "android.permission.READ_SYSTEM_PREFERENCES",
+          "android.permission.READ_SYSTEM_UPDATE_INFO",
+          "android.permission.READ_WALLPAPER_INTERNAL",
+          "android.permission.READ_WIFI_CREDENTIAL",
+          "android.permission.REAL_GET_TASKS",
+          "android.permission.REBOOT",
+          "android.permission.RECEIVE_DATA_ACTIVITY_CHANGE",
+          "android.permission.RECEIVE_EMERGENCY_BROADCAST",
+          "android.permission.RECEIVE_SANDBOX_TRIGGER_AUDIO",
+          "android.permission.RECORD_AUDIO",
+          "android.permission.RECOVERY",
+          "android.permission.RECOVER_KEYSTORE",
+          "android.permission.REGISTER_CALL_PROVIDER",
+          "android.permission.REGISTER_CONNECTION_MANAGER",
+          "android.permission.REGISTER_STATS_PULL_ATOM",
+          "android.permission.REMOTE_DISPLAY_PROVIDER",
+          "android.permission.RENOUNCE_PERMISSIONS",
+          "android.permission.REQUEST_COMPANION_PROFILE_APP_STREAMING",
+          "android.permission.REQUEST_COMPANION_PROFILE_AUTOMOTIVE_PROJECTION",
+          "android.permission.REQUEST_COMPANION_PROFILE_COMPUTER",
+          "android.permission.REQUEST_COMPANION_SELF_MANAGED",
+          "android.permission.REQUEST_NETWORK_SCORES",
+          "android.permission.REQUEST_NOTIFICATION_ASSISTANT_SERVICE",
+          "android.permission.RESET_PASSWORD",
+          "android.permission.RESTART_IWLAN",
+          "android.permission.RESTART_WIFI_SUBSYSTEM",
+          "android.permission.SATELLITE_COMMUNICATION",
+          "android.permission.SCHEDULE_EXACT_ALARM",
+          "android.permission.SCHEDULE_PRIORITIZED_ALARM",
+          "android.permission.SCORE_NETWORKS",
+          "android.permission.SEND_DEVICE_CUSTOMIZATION_READY",
+          "android.permission.SEND_SAFETY_CENTER_UPDATE",
+          "android.permission.SEND_SMS_NO_CONFIRMATION",
+          "android.permission.SETUP_FSVERITY",
+          "android.permission.SET_BIOMETRIC_DIALOG_ADVANCED",
+          "android.permission.SET_LOW_POWER_STANDBY_PORTS",
+          "android.permission.SET_MEDIA_KEY_LISTENER",
+          "android.permission.SET_PREFERRED_APPLICATIONS",
+          "android.permission.SET_SYSTEM_AUDIO_CAPTION",
+          "android.permission.SET_TIME",
+          "android.permission.SET_TIME_ZONE",
+          "android.permission.SET_VOLUME_KEY_LONG_PRESS_LISTENER",
+          "android.permission.SET_WALLPAPER_COMPONENT",
+          "android.permission.SET_WALLPAPER_DIM_AMOUNT",
+          "android.permission.SHOW_KEYGUARD_MESSAGE",
+          "android.permission.SHUTDOWN",
+          "android.permission.SOUND_TRIGGER_RUN_IN_BATTERY_SAVER",
+          "android.permission.START_ACTIVITIES_FROM_BACKGROUND",
+          "android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND",
+          "android.permission.START_TASKS_FROM_RECENTS",
+          "android.permission.STATUS_BAR",
+          "android.permission.STOP_APP_SWITCHES",
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE",
+          "android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME",
+          "android.permission.SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON",
+          "android.permission.SUSPEND_APPS",
+          "android.permission.SYSTEM_ALERT_WINDOW",
+          "android.permission.SYSTEM_CAMERA",
+          "android.permission.TETHER_PRIVILEGED",
+          "android.permission.THREAD_NETWORK_PRIVILEGED",
+          "android.permission.TURN_SCREEN_ON",
+          "android.permission.UPDATE_APP_OPS_STATS",
+          "android.permission.UPDATE_CONFIG",
+          "android.permission.UPDATE_DEVICE_STATS",
+          "android.permission.UPDATE_FONTS",
+          "android.permission.USER_ACTIVITY",
+          "android.permission.USE_FULL_SCREEN_INTENT",
+          "android.permission.USE_ON_DEVICE_INTELLIGENCE",
+          "android.permission.USE_RESERVED_DISK",
+          "android.permission.UWB_PRIVILEGED",
+          "android.permission.WIFI_SET_DEVICE_MOBILITY_STATE",
+          "android.permission.WIFI_UPDATE_USABILITY_STATS_SCORE",
+          "android.permission.WRITE_APN_SETTINGS",
+          "android.permission.WRITE_DEVICE_CONFIG",
+          "android.permission.WRITE_DREAM_STATE",
+          "android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS",
+          "android.permission.WRITE_GSERVICES",
+          "android.permission.WRITE_SECURE_SETTINGS",
+          "android.permission.WRITE_SETTINGS",
+          "android.permission.WRITE_SETTINGS_HOMEPAGE_DATA",
+          "android.permission.WRITE_SYNC_SETTINGS",
+          "android.permission.WRITE_SYSTEM_PREFERENCES",
+          "android.permission.WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS",
+          "com.android.permission.INSTALL_EXISTING_PACKAGES",
+          "com.android.permission.USE_INSTALLER_V2",
+          "com.android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS",
+          "com.android.settings.BATTERY_DATA",
+          "com.android.settings.USE_BIOMETRIC_PROVIDER",
+          "com.android.systemui.permission.PLUGIN",
+          "com.android.voicemail.permission.READ_VOICEMAIL",
+          "com.android.voicemail.permission.WRITE_VOICEMAIL",
+          "com.google.android.apps.messaging.emergency.permission.START_ESOS_CONVERSATION",
+          "com.google.android.apps.scone.permission.BIND_CBRS_SERVICE",
+          "com.google.android.apps.stargate.endpointservice.ACCESS_ENDPOINT_SERVICE",
+          "com.google.android.apps.stargate.permission.END_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.END_NON_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.SEND_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.SEND_NON_EMERGENCY_INTENTS",
+          "com.google.android.apps.turbo.BATTERY_DATA",
+          "com.google.android.dialer.permission.RECEIVE_RING_STATE",
+          "com.google.android.modem.pms.permission.ACCESS_DEBUG",
+          "com.google.android.modem.pms.permission.USE_MODEM_SERVICE",
+          "com.google.android.permission.SET_WATCH_FACE_PRIVILEGED",
+          "com.google.android.permission.USE_GRIL",
+          "com.google.android.pixel.support.PERMISSION_ACCESS_BOOST_DATA_PSA_SERVICE",
+          "com.google.android.rilextension.permission.REPORT_RIL_ISSUE",
+          "com.google.android.settings.intelligence.BATTERY_DATA",
+          "com.google.android.settings.setup.dock.RUN_DOCK_SETUP",
+          "com.google.pixel.iwlan.permission.RESTART_IWLAN"
+        ],
+        "androidPrivapp": true
+      }
+    },
+    {
+      "zipEntry": "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "targetProductRelativePath": "etc/permissions/NikGapps-privapp-permissions-google-se.xml",
+      "bytes": 16362,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "689c38a289d63a7c945f74274b68acc96a865d238af0d290a4e1ccda32f59919",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "permissions",
+        "countElements": 214,
+        "permissionPackages": [
+          "com.android.emergency",
+          "com.android.hbmsvmanager",
+          "com.android.multiuser",
+          "com.android.pixeldisplayservice",
+          "com.android.refreshratecontrol",
+          "com.android.settings",
+          "com.android.systemui",
+          "com.android.yadayada",
+          "com.google.android.apps.magicportrait",
+          "com.google.android.apps.nest.castauth",
+          "com.google.android.apps.nexuslauncher",
+          "com.google.android.apps.overlay.companion",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.avatarpicker",
+          "com.google.android.carriersetup",
+          "com.google.android.connectivitymonitor",
+          "com.google.android.connectivitythermalpowermanager",
+          "com.google.android.desktop.setupwizard",
+          "com.google.android.devicedropmonitor",
+          "com.google.android.docksetup",
+          "com.google.android.feedback",
+          "com.google.android.gnsspixelmonitor",
+          "com.google.android.grilservice",
+          "com.google.android.gsf",
+          "com.google.android.iphealthmonitor",
+          "com.google.android.lily.setupwizard",
+          "com.google.android.partnersetup",
+          "com.google.android.pixel.setupwizard",
+          "com.google.android.storagemanager",
+          "com.google.android.turboadapter",
+          "com.google.android.uvexposurereporter",
+          "com.google.android.volta",
+          "com.google.oslo"
+        ],
+        "permissionNames": [
+          "android.permission.ACCESS_AMBIENT_CONTEXT_EVENT",
+          "android.permission.ACCESS_BACKGROUND_LOCATION",
+          "android.permission.ACCESS_CACHE_FILESYSTEM",
+          "android.permission.ACCESS_CONTEXTUAL_SEARCH",
+          "android.permission.ACCESS_CONTEXT_HUB",
+          "android.permission.ACCESS_FINE_LOCATION",
+          "android.permission.ACCESS_HIDDEN_PROFILES_FULL",
+          "android.permission.ACCESS_SMARTSPACE",
+          "android.permission.ALLOW_SLIPPERY_TOUCHES",
+          "android.permission.BACKUP",
+          "android.permission.BATTERY_STATS",
+          "android.permission.BIND_APPWIDGET",
+          "android.permission.BIND_WALLPAPER",
+          "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
+          "android.permission.CALL_PRIVILEGED",
+          "android.permission.CAPTURE_AUDIO_HOTWORD",
+          "android.permission.CHANGE_APP_IDLE_STATE",
+          "android.permission.CHANGE_COMPONENT_ENABLED_STATE",
+          "android.permission.CHANGE_CONFIGURATION",
+          "android.permission.CHANGE_OVERLAY_PACKAGES",
+          "android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS",
+          "android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS",
+          "android.permission.CONTROL_UI_TRACING",
+          "android.permission.CUSTOMIZE_SYSTEM_UI",
+          "android.permission.DELETE_PACKAGES",
+          "android.permission.DISPATCH_PROVISIONING_MESSAGE",
+          "android.permission.DUMP",
+          "android.permission.GET_ACCOUNTS_PRIVILEGED",
+          "android.permission.INSTALL_DYNAMIC_SYSTEM",
+          "android.permission.INTERACT_ACROSS_USERS",
+          "android.permission.INTERACT_ACROSS_USERS_FULL",
+          "android.permission.INVOKE_CARRIER_SETUP",
+          "android.permission.LOCATION_HARDWARE",
+          "android.permission.MANAGE_SOUND_TRIGGER",
+          "android.permission.MANAGE_USERS",
+          "android.permission.MANAGE_WALLPAPER_EFFECTS_GENERATION",
+          "android.permission.MASTER_CLEAR",
+          "android.permission.MEDIA_CONTENT_CONTROL",
+          "android.permission.MODIFY_AUDIO_ROUTING",
+          "android.permission.MODIFY_DAY_NIGHT_MODE",
+          "android.permission.MODIFY_PHONE_STATE",
+          "android.permission.MODIFY_QUIET_MODE",
+          "android.permission.PACKAGE_USAGE_STATS",
+          "android.permission.QUERY_ALL_PACKAGES",
+          "android.permission.QUERY_USERS",
+          "android.permission.READ_DEVICE_CONFIG",
+          "android.permission.READ_DREAM_STATE",
+          "android.permission.READ_LOGS",
+          "android.permission.READ_NETWORK_USAGE_HISTORY",
+          "android.permission.READ_PRECISE_PHONE_STATE",
+          "android.permission.READ_PRIVILEGED_PHONE_STATE",
+          "android.permission.READ_REMOTE_TASKS",
+          "android.permission.READ_SEARCH_INDEXABLES",
+          "android.permission.READ_SYSTEM_GRAMMATICAL_GENDER",
+          "android.permission.READ_WALLPAPER_INTERNAL",
+          "android.permission.REAL_GET_TASKS",
+          "android.permission.REBOOT",
+          "android.permission.RECEIVE_BOOT_COMPLETED",
+          "android.permission.RECEIVE_DATA_ACTIVITY_CHANGE",
+          "android.permission.RECORD_AUDIO",
+          "android.permission.RECOVERY",
+          "android.permission.REGISTER_STATS_PULL_ATOM",
+          "android.permission.REQUEST_NETWORK_SCORES",
+          "android.permission.REQUEST_TASK_HANDOFF",
+          "android.permission.SCHEDULE_EXACT_ALARM",
+          "android.permission.SET_TIME",
+          "android.permission.SET_UNRESTRICTED_KEEP_CLEAR_AREAS",
+          "android.permission.SET_WALLPAPER_COMPONENT",
+          "android.permission.SET_WALLPAPER_DIM_AMOUNT",
+          "android.permission.SHOW_KEYGUARD_MESSAGE",
+          "android.permission.SHUTDOWN",
+          "android.permission.START_ACTIVITIES_FROM_BACKGROUND",
+          "android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND",
+          "android.permission.START_TASKS_FROM_RECENTS",
+          "android.permission.STATUS_BAR",
+          "android.permission.STOP_APP_SWITCHES",
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE",
+          "android.permission.UPDATE_DEVICE_STATS",
+          "android.permission.USER_ACTIVITY",
+          "android.permission.USE_RESERVED_DISK",
+          "android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS",
+          "android.permission.WRITE_GSERVICES",
+          "android.permission.WRITE_SECURE_SETTINGS",
+          "com.google.pixel.exo.PUSH_STREAMING_CONTENT"
+        ],
+        "androidPrivapp": true
+      }
+    },
+    {
+      "zipEntry": "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "targetProductRelativePath": "etc/permissions/NikGapps-privapp-permissions-google.xml",
+      "bytes": 16515,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "46d65519b803529613723c6d93bdedbbed4488a8a738fed4af72835c4ee5ed1b",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "permissions",
+        "countElements": 210,
+        "permissionPackages": [
+          "com.android.hotwordenrollment.okgoogle",
+          "com.android.hotwordenrollment.xgoogle",
+          "com.google.SSRestartDetector",
+          "com.google.android.apps.diagnosticstool",
+          "com.google.android.apps.dreamliner",
+          "com.google.android.apps.pixel.agent",
+          "com.google.android.apps.pixel.dcservice",
+          "com.google.android.apps.pixel.psi",
+          "com.google.android.apps.pixel.subzero",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.stargate",
+          "com.google.android.apps.wellbeing",
+          "com.google.android.as",
+          "com.google.android.calendar",
+          "com.google.android.factoryota",
+          "com.google.android.gms",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.hardwareinfo",
+          "com.google.android.iwlan",
+          "com.google.android.modem.pms",
+          "com.google.android.mosey",
+          "com.google.android.odad",
+          "com.google.android.partnersetup",
+          "com.google.android.pixel.setupwizard",
+          "com.google.android.rilextension",
+          "com.google.android.tv.remote",
+          "com.google.android.verifier",
+          "com.google.euiccpixel",
+          "com.google.omadm.trigger",
+          "com.google.pixel.iwlan"
+        ],
+        "permissionNames": [
+          "android.permission.ACCESS_CACHE_FILESYSTEM",
+          "android.permission.ACCESS_CONTEXT_HUB",
+          "android.permission.ACCESS_NETWORK_STATE",
+          "android.permission.ACCESS_SMARTSPACE",
+          "android.permission.ACCESS_WIFI_STATE",
+          "android.permission.BIND_DIRECTORY_SEARCH",
+          "android.permission.BIND_JOB_SERVICE",
+          "android.permission.BIND_SATELLITE_GATEWAY_SERVICE",
+          "android.permission.BLUETOOTH",
+          "android.permission.BLUETOOTH_ADMIN",
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED",
+          "android.permission.CALL_PHONE",
+          "android.permission.CAPTURE_AUDIO_HOTWORD",
+          "android.permission.CAPTURE_AUDIO_OUTPUT",
+          "android.permission.CAPTURE_CONSENTLESS_BUGREPORT_DELEGATED_CONSENT",
+          "android.permission.CAPTURE_CONSENTLESS_BUGREPORT_ON_USERDEBUG_BUILD",
+          "android.permission.CAPTURE_MEDIA_OUTPUT",
+          "android.permission.CAPTURE_VOICE_COMMUNICATION_OUTPUT",
+          "android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST",
+          "android.permission.CHANGE_OVERLAY_PACKAGES",
+          "android.permission.CHANGE_WIFI_STATE",
+          "android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS",
+          "android.permission.CONTROL_INCALL_EXPERIENCE",
+          "android.permission.CREATE_APP_SPECIFIC_NETWORK",
+          "android.permission.DEVELOPER_VERIFICATION_AGENT",
+          "android.permission.DUMP",
+          "android.permission.EXEMPT_FROM_AUDIO_RECORD_RESTRICTIONS",
+          "android.permission.EXPAND_STATUS_BAR",
+          "android.permission.FACTORY_RESET",
+          "android.permission.FOREGROUND_SERVICE",
+          "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
+          "android.permission.GET_ACCOUNTS",
+          "android.permission.GET_ACCOUNTS_PRIVILEGED",
+          "android.permission.GET_APP_OPS_STATS",
+          "android.permission.GET_BACKGROUND_INSTALLED_PACKAGES",
+          "android.permission.GET_PACKAGE_SIZE",
+          "android.permission.INSTALL_PACKAGES",
+          "android.permission.INTERACT_ACROSS_USERS",
+          "android.permission.INTERNET",
+          "android.permission.KEYPHRASE_ENROLLMENT_APPLICATION",
+          "android.permission.LOCAL_MAC_ADDRESS",
+          "android.permission.LOCATION_BYPASS",
+          "android.permission.LOCATION_HARDWARE",
+          "android.permission.MANAGE_SOUND_TRIGGER",
+          "android.permission.MANAGE_USB",
+          "android.permission.MANAGE_USERS",
+          "android.permission.MANAGE_VIRTUAL_MACHINE",
+          "android.permission.MANAGE_VOICE_KEYPHRASES",
+          "android.permission.MANAGE_WIFI_INTERFACES",
+          "android.permission.MASTER_CLEAR",
+          "android.permission.MEDIA_CONTENT_CONTROL",
+          "android.permission.MODIFY_AUDIO_ROUTING",
+          "android.permission.MODIFY_AUDIO_SETTINGS",
+          "android.permission.MODIFY_PHONE_STATE",
+          "android.permission.MONITOR_DEFAULT_SMS_PACKAGE",
+          "android.permission.NETWORK_FACTORY",
+          "android.permission.NFC",
+          "android.permission.NFC_SET_CONTROLLER_ALWAYS_ON",
+          "android.permission.OVERRIDE_WIFI_CONFIG",
+          "android.permission.PACKAGE_USAGE_STATS",
+          "android.permission.POST_NOTIFICATIONS",
+          "android.permission.PROVIDE_TRUST_AGENT",
+          "android.permission.QUERY_ALL_PACKAGES",
+          "android.permission.READ_CALENDAR",
+          "android.permission.READ_CONTACTS",
+          "android.permission.READ_DEVICE_CONFIG",
+          "android.permission.READ_LOGS",
+          "android.permission.READ_OEM_UNLOCK_STATE",
+          "android.permission.READ_PHONE_STATE",
+          "android.permission.READ_PRECISE_PHONE_STATE",
+          "android.permission.READ_PRIVILEGED_PHONE_STATE",
+          "android.permission.REAL_GET_TASKS",
+          "android.permission.REBOOT",
+          "android.permission.RECEIVE_BOOT_COMPLETED",
+          "android.permission.REGISTER_CALL_PROVIDER",
+          "android.permission.REQUEST_NOTIFICATION_ASSISTANT_SERVICE",
+          "android.permission.SATELLITE_COMMUNICATION",
+          "android.permission.SCHEDULE_EXACT_ALARM",
+          "android.permission.SECURE_ELEMENT_PRIVILEGED_OPERATION",
+          "android.permission.SEND_SAFETY_CENTER_UPDATE",
+          "android.permission.START_ACTIVITIES_FROM_BACKGROUND",
+          "android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND",
+          "android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME",
+          "android.permission.SYSTEM_ALERT_WINDOW",
+          "android.permission.SYSTEM_APPLICATION_OVERLAY",
+          "android.permission.UPDATE_DEVICE_STATS",
+          "android.permission.USE_ON_DEVICE_INTELLIGENCE",
+          "android.permission.WAKE_LOCK",
+          "android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS",
+          "android.permission.WRITE_SECURE_SETTINGS",
+          "android.service.quicksettings.action.REQUEST_LISTENING",
+          "com.google.android.apps.messaging.emergency.permission.START_ESOS_CONVERSATION",
+          "com.google.android.apps.stargate.permission.END_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.END_NON_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.SEND_EMERGENCY_INTENTS",
+          "com.google.android.apps.stargate.permission.SEND_NON_EMERGENCY_INTENTS",
+          "com.google.android.c2dm.permission.RECEIVE",
+          "com.google.android.gms.permission.ACTIVITY_RECOGNITION",
+          "com.google.android.gms.permission.CAR",
+          "com.google.android.gms.permission.CAR_SPEED",
+          "com.google.android.gms.permission.GAMES_DEBUG_SETTINGS",
+          "com.google.android.hangouts.START_HANGOUT",
+          "com.google.android.providers.gsf.permission.READ_GSERVICES",
+          "com.google.android.providers.gsf.permission.WRITE_GSERVICES",
+          "com.google.android.repairmode.permission.DIAGNOSTICS_TOOL_BROADCAST",
+          "com.google.euiccpixel.permission.SECURE_ELEMENT"
+        ],
+        "androidPrivapp": true
+      }
+    },
+    {
+      "zipEntry": "___etc___permissions/NikGapps-split-permissions-google.xml",
+      "targetProductRelativePath": "etc/permissions/NikGapps-split-permissions-google.xml",
+      "bytes": 919,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "73a160b4ec5ee9fd7ebb3ad8947d37c699302732584a90cc6a03956005cada12",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "permissions",
+        "countElements": 3,
+        "permissionPackages": [],
+        "permissionNames": [
+          "android.permission.ACTIVITY_RECOGNITION",
+          "com.google.android.gms.permission.ACTIVITY_RECOGNITION"
+        ],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___security___fsverity/gms_fsverity_cert.der",
+      "targetProductRelativePath": "etc/security/fsverity/gms_fsverity_cert.der",
+      "bytes": 1484,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "1a78f5d70b87441c7d13384179e377f4f3105be25814eef05cd95d1b736775b9"
+    },
+    {
+      "zipEntry": "___etc___security___fsverity/play_store_fsi_cert.der",
+      "targetProductRelativePath": "etc/security/fsverity/play_store_fsi_cert.der",
+      "bytes": 1422,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "37aabd485044e3af6d84755268faf8392e226ca0d188be6a80335525ce0ec6ff"
+    },
+    {
+      "zipEntry": "___etc___sysconfig/GoogleCamera_6gb_or_more_ram.xml",
+      "targetProductRelativePath": "etc/sysconfig/GoogleCamera_6gb_or_more_ram.xml",
+      "bytes": 343,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "522147d25b84c8c63acc03ee4f4691fb361b617f5587630f42506d3d98cd174d",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [
+          "com.google.android.GoogleCamera"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "targetProductRelativePath": "etc/sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "bytes": 7101,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "e0b5ea148abc85b47b51b06226236541ed28b3c0ed6e5961b13d0ee4eb641404",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 93,
+        "permissionPackages": [
+          "android.car.cluster.maserati",
+          "com.android.apps.tag",
+          "com.android.auto.embedded.cts.verifier",
+          "com.android.car.bugreport",
+          "com.android.car.carlauncher",
+          "com.android.car.home",
+          "com.android.car.retaildemo",
+          "com.android.car.settingslib.robotests",
+          "com.android.car.setupwizardlib.robotests",
+          "com.android.cardock",
+          "com.android.connectivity.metrics",
+          "com.android.facelock",
+          "com.android.google.gce.gceservice",
+          "com.android.hotwordenrollment.okgoogle",
+          "com.android.hotwordenrollment.tgoogle",
+          "com.android.hotwordenrollment.xgoogle",
+          "com.android.inputmethod.latin",
+          "com.android.media.update",
+          "com.android.netspeed",
+          "com.android.onemedia",
+          "com.android.pixellogger",
+          "com.android.ramdump",
+          "com.android.settingslib.robotests",
+          "com.android.simappdialog",
+          "com.android.statsd.dogfood",
+          "com.android.statsd.loadtest",
+          "com.android.systemui.shared",
+          "com.android.test.power",
+          "com.android.test.voiceenrollment",
+          "com.android.tv.provision",
+          "com.google.SSRestartDetector",
+          "com.google.android.apps.nexuslauncher",
+          "com.google.android.apps.pixel.dcservice",
+          "com.google.android.apps.pixel.tabby",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.asdiv",
+          "com.google.android.athome.globalkeyinterceptor",
+          "com.google.android.car.defaultstoragemonitoringcompanionapp",
+          "com.google.android.car.diagnosticrecorder",
+          "com.google.android.car.diagnosticverifier",
+          "com.google.android.car.diskwriteapp",
+          "com.google.android.car.flashapp",
+          "com.google.android.car.kitchensink",
+          "com.google.android.car.obd2app",
+          "com.google.android.car.setupwizard",
+          "com.google.android.car.usb.aoap.host",
+          "com.google.android.car.vms.subscriber",
+          "com.google.android.carrier",
+          "com.google.android.carriersetup",
+          "com.google.android.connectivitymonitor",
+          "com.google.android.edu.harnesssettings",
+          "com.google.android.ext.services",
+          "com.google.android.factoryota",
+          "com.google.android.feedback",
+          "com.google.android.gsf",
+          "com.google.android.hardwareinfo",
+          "com.google.android.hiddenmenu",
+          "com.google.android.mosey",
+          "com.google.android.partner.provisioning",
+          "com.google.android.partnersetup",
+          "com.google.android.permissioncontroller",
+          "com.google.android.pixel.setupwizard",
+          "com.google.android.preloaded_drawable_viewer",
+          "com.google.android.printservice.recommendation",
+          "com.google.android.sampledeviceowner",
+          "com.google.android.sdksetup",
+          "com.google.android.setupwizard",
+          "com.google.android.storagemanager",
+          "com.google.android.tag",
+          "com.google.android.tungsten.setupwraith",
+          "com.google.android.tv.bugreportsender",
+          "com.google.android.tv.frameworkpackagestubs",
+          "com.google.android.vendorloggingservice",
+          "com.google.android.volta",
+          "com.google.android.wfcactivation",
+          "com.google.mds",
+          "com.google.modemservice",
+          "com.htc.omadm.trigger",
+          "com.qualcomm.qcrilmsgtunnel",
+          "com.ustwo.lwp",
+          "org.chromium.arc.accessibilityhelper",
+          "org.chromium.arc.apkcacheprovider",
+          "org.chromium.arc.applauncher",
+          "org.chromium.arc.backup_settings",
+          "org.chromium.arc.cast_receiver",
+          "org.chromium.arc.crash_collector",
+          "org.chromium.arc.file_system",
+          "org.chromium.arc.gms",
+          "org.chromium.arc.home",
+          "org.chromium.arc.intent_helper",
+          "org.chromium.arc.tts"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml",
+      "targetProductRelativePath": "etc/sysconfig/NikGapps-google-install-constraints-package-allowlist.xml",
+      "bytes": 3201,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "f86c08c073098ddee4c4d9d1ee82230157c8f0edf1b964e43c8b4f4cbf069dfe",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 31,
+        "permissionPackages": [
+          "com.android.apex.cts.shim",
+          "com.google.android.adbd",
+          "com.google.android.adservices",
+          "com.google.android.appsearch",
+          "com.google.android.art",
+          "com.google.android.captiveportallogin",
+          "com.google.android.cellbroadcast",
+          "com.google.android.conscrypt",
+          "com.google.android.documentsui",
+          "com.google.android.extservices",
+          "com.google.android.ipsec",
+          "com.google.android.media",
+          "com.google.android.media.swcodec",
+          "com.google.android.mediaprovider",
+          "com.google.android.modulemetadata",
+          "com.google.android.networkstack",
+          "com.google.android.neuralnetworks",
+          "com.google.android.ondevicepersonalization",
+          "com.google.android.os.statsd",
+          "com.google.android.permission",
+          "com.google.android.resolv",
+          "com.google.android.scheduling",
+          "com.google.android.sdkext",
+          "com.google.android.tethering",
+          "com.google.android.tzdata4",
+          "com.google.android.uwb",
+          "com.google.android.wifi",
+          "com.google.mainline.adservices",
+          "com.google.mainline.primary.libs",
+          "com.google.mainline.telemetry"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/NikGapps-google-staged-installer-whitelist.xml",
+      "targetProductRelativePath": "etc/sysconfig/NikGapps-google-staged-installer-whitelist.xml",
+      "bytes": 394,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "c074b60ed9d74bdf5f65145a47caf9565417099fbed1bc59c5f4966f126024e2",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 3,
+        "permissionPackages": [
+          "com.android.vending",
+          "com.google.android.GoogleCamera"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "targetProductRelativePath": "etc/sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "bytes": 12179,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "b1577ea94ca833c56bb9416dc893b606140a51910bac08036fd84588cf681913",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 150,
+        "permissionPackages": [
+          "android.autoinstalls.config.google.nexus",
+          "com.android.chrome",
+          "com.android.vending",
+          "com.android.wallpaper.livepicker",
+          "com.google.android.GoogleCamera",
+          "com.google.android.apps.adm",
+          "com.google.android.apps.ai.icons",
+          "com.google.android.apps.betterbug",
+          "com.google.android.apps.chromecast.app",
+          "com.google.android.apps.docs",
+          "com.google.android.apps.dreamliner",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.messaging",
+          "com.google.android.apps.nbu.files",
+          "com.google.android.apps.nexuslauncher",
+          "com.google.android.apps.photos",
+          "com.google.android.apps.pixel.agent",
+          "com.google.android.apps.pixel.creativeassistant",
+          "com.google.android.apps.safetyhub",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.apps.wallpaper.nexus",
+          "com.google.android.apps.warp",
+          "com.google.android.apps.weather",
+          "com.google.android.apps.wellbeing",
+          "com.google.android.calculator",
+          "com.google.android.calendar",
+          "com.google.android.contacts",
+          "com.google.android.deskclock",
+          "com.google.android.dialer",
+          "com.google.android.documentsui",
+          "com.google.android.dreamlinerupdater",
+          "com.google.android.gm",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.projection.gearhead",
+          "com.google.android.videos",
+          "com.google.android.youtube"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/adaptivecharging.xml",
+      "targetProductRelativePath": "etc/sysconfig/adaptivecharging.xml",
+      "bytes": 334,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "8ec9cff3169211edec332fa82f9bc95be6714804a2b981c0b7d9d7a809b5b247",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/contextual_search.xml",
+      "targetProductRelativePath": "etc/sysconfig/contextual_search.xml",
+      "bytes": 470,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "097e93f6e3caed31b452b2125a3301b2e941e7cb5a50f7110547ccc38bdee004",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 3,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/d2d_cable_migration_feature.xml",
+      "targetProductRelativePath": "etc/sysconfig/d2d_cable_migration_feature.xml",
+      "bytes": 136,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "364372d5bb87bbf22b2628b14e2b56d521fb17ce27df804713c6fbea2eb2088c",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/dreamliner.xml",
+      "targetProductRelativePath": "etc/sysconfig/dreamliner.xml",
+      "bytes": 321,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "8c787652f092a131930f8f467965d96110fede91443f126abc9b3c0bcf9d65dc",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/google.xml",
+      "targetProductRelativePath": "etc/sysconfig/google.xml",
+      "bytes": 9341,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "1aba0a352cdd11cbf1afca71ee6afcfea0ab73f4a0ffd5aeb9e01fffb72da499",
+      "sourceXmlSha256": "35190e56363438ad257c4b95d8943467b60afbac149e44ecba87e1a18bcc7e25",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 72,
+        "permissionPackages": [
+          "com.android.phone",
+          "com.android.vending",
+          "com.google.android.apps.automotive.templates.host",
+          "com.google.android.apps.docs",
+          "com.google.android.apps.docs.editors.docs",
+          "com.google.android.apps.docs.editors.sheets",
+          "com.google.android.apps.docs.editors.slides",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.photos",
+          "com.google.android.apps.plus",
+          "com.google.android.apps.safetyhub",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.tips",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.tycho",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.apps.work.oobconfig",
+          "com.google.android.apps.youtube.music",
+          "com.google.android.calendar",
+          "com.google.android.cellbroadcastreceiver",
+          "com.google.android.devicelockcontroller",
+          "com.google.android.dialer",
+          "com.google.android.gms",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.ims",
+          "com.google.android.rkpdapp",
+          "com.google.android.setupwizard",
+          "com.google.android.talk",
+          "com.google.android.verifier",
+          "com.google.android.videos",
+          "com.google.android.volta",
+          "com.google.android.youtube"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      },
+      "existingXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 55,
+        "permissionPackages": [
+          "com.android.vending",
+          "com.google.ambient.streaming",
+          "com.google.android.apps.docs",
+          "com.google.android.apps.docs.editors.docs",
+          "com.google.android.apps.docs.editors.sheets",
+          "com.google.android.apps.docs.editors.slides",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.photos",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.apps.youtube.music",
+          "com.google.android.calendar",
+          "com.google.android.devicelockcontroller",
+          "com.google.android.dialer",
+          "com.google.android.gms",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.setupwizard",
+          "com.google.android.talk",
+          "com.google.android.verifier",
+          "com.google.android.videos",
+          "com.google.android.youtube"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/google_build.xml",
+      "targetProductRelativePath": "etc/sysconfig/google_build.xml",
+      "bytes": 1106,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "724875dc95f7fb7eb950714f9a474a9a304e081626d9364647e02409e4bdae9c",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 4,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/nexus.xml",
+      "targetProductRelativePath": "etc/sysconfig/nexus.xml",
+      "bytes": 4145,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "d0340b9bfa36c17ba32d6437992c791edf5f29b688578f48a28aa66762ec738a",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 33,
+        "permissionPackages": [
+          "com.android.ramdump",
+          "com.google.SSRestartDetector",
+          "com.google.android.apps.carrier.carrierwifi",
+          "com.google.android.apps.carrier.log",
+          "com.google.android.apps.tycho",
+          "com.google.android.carrier",
+          "com.google.android.connectivitymonitor",
+          "com.google.android.connectivitythermalpowermanager",
+          "com.google.android.gnsspixelmonitor",
+          "com.google.android.iwlan",
+          "com.google.android.tetheringentitlement",
+          "com.google.android.wfcactivation",
+          "com.qualcomm.atfwd",
+          "com.qualcomm.embms",
+          "com.qualcomm.ltebc",
+          "com.qualcomm.ltebc_vzw",
+          "com.qualcomm.qti.ims",
+          "com.qualcomm.qti.radioconfiginterface",
+          "com.qualcomm.qti.telephonyservice",
+          "com.qulacomm.qcrilmsgtunnel"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/nga.xml",
+      "targetProductRelativePath": "etc/sysconfig/nga.xml",
+      "bytes": 327,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "c08f3701474733fbe7bcba47a2dcee0b18145cc267556b2ad8f9661b9d5b18a7",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/pixel_experience_2017.xml",
+      "targetProductRelativePath": "etc/sysconfig/pixel_experience_2017.xml",
+      "bytes": 4192,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "1fc804cd5d3c76d08156997a131e1eb15e63438945fe040c383cfbf18c53de4b",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 35,
+        "permissionPackages": [
+          "com.android.omadm.service",
+          "com.android.sdm.plugins.connmo",
+          "com.android.sdm.plugins.dcmo",
+          "com.android.sdm.plugins.diagmon",
+          "com.android.sdm.plugins.usccdm",
+          "com.android.settings",
+          "com.android.vzwomatrigger",
+          "com.google.ambient.streaming",
+          "com.google.android.apps.betterbug",
+          "com.google.android.apps.betterbug.partners",
+          "com.google.android.apps.internal.betterbug",
+          "com.google.android.apps.nbu.files",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.work.oobconfig",
+          "com.google.android.desktop.feedback",
+          "com.google.android.documentsui",
+          "com.google.android.flipendo",
+          "com.google.android.marvin.talkback",
+          "com.google.android.storagemanager",
+          "com.google.mds",
+          "com.google.modemservice",
+          "com.google.pixel.exo",
+          "com.google.pixel.gate.android.daemon",
+          "com.google.pixel.gate.android.pysupport"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___etc___sysconfig/quick_tap.xml",
+      "targetProductRelativePath": "etc/sysconfig/quick_tap.xml",
+      "bytes": 303,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "0ad849297d36a9686380630dec52b768cf856dae0ef1ec4f0c52c5c4011e09d1",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 2,
+        "permissionPackages": [],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    },
+    {
+      "zipEntry": "___framework/com.google.android.dialer.support.jar",
+      "targetProductRelativePath": "framework/com.google.android.dialer.support.jar",
+      "bytes": 942,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false
+    },
+    {
+      "zipEntry": "___framework/com.google.android.maps.jar",
+      "targetProductRelativePath": "framework/com.google.android.maps.jar",
+      "bytes": 323685,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false
+    },
+    {
+      "zipEntry": "___lib/libjni_latinimegoogle.so",
+      "targetProductRelativePath": "lib/libjni_latinimegoogle.so",
+      "bytes": 943652,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false
+    },
+    {
+      "zipEntry": "___lib64/libgdx.so",
+      "targetProductRelativePath": "lib64/libgdx.so",
+      "bytes": 291152,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false
+    },
+    {
+      "zipEntry": "___lib64/libjni_latinimegoogle.so",
+      "targetProductRelativePath": "lib64/libjni_latinimegoogle.so",
+      "bytes": 1112352,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false
+    },
+    {
+      "zipEntry": "___priv-app___PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+      "targetProductRelativePath": "priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+      "bytes": 191214429,
+      "existingTarget": false,
+      "parentAlreadyExists": false,
+      "isApk": true
+    },
+    {
+      "zipEntry": "___etc___permissions/com.google.android.gms.xml",
+      "targetProductRelativePath": "etc/permissions/com.google.android.gms.xml",
+      "bytes": 27269,
+      "existingTarget": false,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "sourceXmlSha256": "3bc6ae1059098b062f8d842366639dc87cbe734ff42566b61bfa0a12277982e5",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "permissions",
+        "countElements": 390,
+        "permissionPackages": [
+          "com.google.android.gms"
+        ],
+        "permissionNames": [
+          "android.car.permission.CAR_ENERGY",
+          "android.car.permission.CAR_ENERGY_PORTS",
+          "android.car.permission.CAR_EXTERIOR_LIGHTS",
+          "android.car.permission.CAR_INFO",
+          "android.car.permission.CAR_MILEAGE",
+          "android.car.permission.CAR_POWER",
+          "android.car.permission.CAR_POWERTRAIN",
+          "android.car.permission.CAR_TIRES",
+          "android.car.permission.CONTROL_CAR_CLIMATE",
+          "android.car.permission.CONTROL_CAR_DOORS",
+          "android.car.permission.CONTROL_CAR_EXTERIOR_LIGHTS",
+          "android.car.permission.CONTROL_CAR_MIRRORS",
+          "android.car.permission.CONTROL_CAR_SEATS",
+          "android.car.permission.CONTROL_CAR_WINDOWS",
+          "android.car.permission.READ_CAR_DISPLAY_UNITS",
+          "android.permission.ACCESS_ADSERVICES_STATE",
+          "android.permission.ACCESS_ADSERVICES_STATE_COMPAT",
+          "android.permission.ACCESS_BACKGROUND_LOCATION",
+          "android.permission.ACCESS_BROADCAST_RESPONSE_STATS",
+          "android.permission.ACCESS_CACHE_FILESYSTEM",
+          "android.permission.ACCESS_COARSE_LOCATION",
+          "android.permission.ACCESS_CONTEXT_HUB",
+          "android.permission.ACCESS_DOWNLOAD_MANAGER",
+          "android.permission.ACCESS_DOWNLOAD_MANAGER_ADVANCED",
+          "android.permission.ACCESS_FINE_LOCATION",
+          "android.permission.ACCESS_FPS_COUNTER",
+          "android.permission.ACCESS_LOCATION_EXTRA_COMMANDS",
+          "android.permission.ACCESS_MEDIA_LOCATION",
+          "android.permission.ACCESS_NETWORK_CONDITIONS",
+          "android.permission.ACCESS_NETWORK_STATE",
+          "android.permission.ACCESS_NOTIFICATION_POLICY",
+          "android.permission.ACCESS_VIBRATOR_STATE",
+          "android.permission.ACCESS_WIFI_STATE",
+          "android.permission.ACTIVITY_EMBEDDING",
+          "android.permission.ACTIVITY_RECOGNITION",
+          "android.permission.ALLOCATE_AGGRESSIVE",
+          "android.permission.AUTHENTICATE_ACCOUNTS",
+          "android.permission.BACKUP",
+          "android.permission.BLUETOOTH",
+          "android.permission.BLUETOOTH_ADMIN",
+          "android.permission.BLUETOOTH_ADVERTISE",
+          "android.permission.BLUETOOTH_CONNECT",
+          "android.permission.BLUETOOTH_PRIVILEGED",
+          "android.permission.BLUETOOTH_SCAN",
+          "android.permission.BODY_SENSORS",
+          "android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS",
+          "android.permission.BROADCAST_STICKY",
+          "android.permission.CALL_AUDIO_INTERCEPTION",
+          "android.permission.CALL_PHONE",
+          "android.permission.CALL_PRIVILEGED",
+          "android.permission.CAMERA",
+          "android.permission.CAPTURE_AUDIO_HOTWORD",
+          "android.permission.CAPTURE_AUDIO_OUTPUT",
+          "android.permission.CAPTURE_SECURE_VIDEO_OUTPUT",
+          "android.permission.CAPTURE_VIDEO_OUTPUT",
+          "android.permission.CHANGE_COMPONENT_ENABLED_STATE",
+          "android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST",
+          "android.permission.CHANGE_NETWORK_STATE",
+          "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+          "android.permission.CHANGE_WIFI_STATE",
+          "android.permission.CHECK_REMOTE_LOCKSCREEN",
+          "android.permission.COMPANION_APPROVE_WIFI_CONNECTIONS",
+          "android.permission.CONFIGURE_FACTORY_RESET_PROTECTION",
+          "android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS",
+          "android.permission.CONTROL_DISPLAY_SATURATION",
+          "android.permission.CONTROL_INCALL_EXPERIENCE",
+          "android.permission.CONTROL_KEYGUARD",
+          "android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS",
+          "android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS",
+          "android.permission.CREDENTIAL_MANAGER_SET_ORIGIN",
+          "android.permission.DISABLE_KEYGUARD",
+          "android.permission.DISPATCH_PROVISIONING_MESSAGE",
+          "android.permission.DOMAIN_VERIFICATION_AGENT",
+          "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
+          "android.permission.DUMP",
+          "android.permission.EMERGENCY_INSTALL_PACKAGES",
+          "android.permission.FLASHLIGHT",
+          "android.permission.FORCE_STOP_PACKAGES",
+          "android.permission.FOREGROUND_SERVICE",
+          "android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE",
+          "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
+          "android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION",
+          "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+          "android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED",
+          "android.permission.GET_ACCOUNTS",
+          "android.permission.GET_APP_OPS_STATS",
+          "android.permission.GET_PACKAGE_SIZE",
+          "android.permission.GET_ROLE_HOLDERS",
+          "android.permission.GET_TASKS",
+          "android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS",
+          "android.permission.HIGH_SAMPLING_RATE_SENSORS",
+          "android.permission.INSTALL_DEPENDENCY_SHARED_LIBRARIES",
+          "android.permission.INSTALL_LOCATION_TIME_ZONE_PROVIDER_SERVICE",
+          "android.permission.INTENT_FILTER_VERIFICATION_AGENT",
+          "android.permission.INTERACT_ACROSS_USERS",
+          "android.permission.INTERNET",
+          "android.permission.INVOKE_CARRIER_SETUP",
+          "android.permission.KILL_BACKGROUND_PROCESSES",
+          "android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK",
+          "android.permission.LOCAL_MAC_ADDRESS",
+          "android.permission.LOCATION_BYPASS",
+          "android.permission.LOCATION_HARDWARE",
+          "android.permission.LOCK_DEVICE",
+          "android.permission.MANAGE_ACCOUNTS",
+          "android.permission.MANAGE_ACTIVITY_STACKS",
+          "android.permission.MANAGE_ADVANCED_PROTECTION_MODE",
+          "android.permission.MANAGE_DEVICE_ADMINS",
+          "android.permission.MANAGE_FACTORY_RESET_PROTECTION",
+          "android.permission.MANAGE_GAME_ACTIVITY",
+          "android.permission.MANAGE_GAME_MODE",
+          "android.permission.MANAGE_INTRUSION_DETECTION_STATE",
+          "android.permission.MANAGE_ROLLBACKS",
+          "android.permission.MANAGE_SECURE_LOCK_DEVICE",
+          "android.permission.MANAGE_SOUND_TRIGGER",
+          "android.permission.MANAGE_SUBSCRIPTION_PLANS",
+          "android.permission.MANAGE_TIME_AND_ZONE_DETECTION",
+          "android.permission.MANAGE_USB",
+          "android.permission.MANAGE_USERS",
+          "android.permission.MANAGE_VOICE_KEYPHRASES",
+          "android.permission.MANAGE_WIFI_INTERFACES",
+          "android.permission.MANAGE_WIFI_NETWORK_SELECTION",
+          "android.permission.MASTER_CLEAR",
+          "android.permission.MEDIA_CONTENT_CONTROL",
+          "android.permission.MODIFY_ADSERVICES_STATE",
+          "android.permission.MODIFY_ADSERVICES_STATE_COMPAT",
+          "android.permission.MODIFY_AUDIO_ROUTING",
+          "android.permission.MODIFY_AUDIO_SETTINGS",
+          "android.permission.MODIFY_DAY_NIGHT_MODE",
+          "android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS",
+          "android.permission.MODIFY_NETWORK_ACCOUNTING",
+          "android.permission.MODIFY_PHONE_STATE",
+          "android.permission.NEARBY_WIFI_DEVICES",
+          "android.permission.NFC",
+          "android.permission.NFC_TRANSACTION_EVENT",
+          "android.permission.NOTIFY_PENDING_SYSTEM_UPDATE",
+          "android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS",
+          "android.permission.OBSERVE_ROLE_HOLDERS",
+          "android.permission.OVERRIDE_WIFI_CONFIG",
+          "android.permission.PACKAGE_USAGE_STATS",
+          "android.permission.PERSISTENT_ACTIVITY",
+          "android.permission.POST_NOTIFICATIONS",
+          "android.permission.PREPARE_FACTORY_RESET",
+          "android.permission.PRE_FACTORY_RESET",
+          "android.permission.PROCESS_OUTGOING_CALLS",
+          "android.permission.PROVIDE_DEFAULT_ENABLED_CREDENTIAL_SERVICE",
+          "android.permission.PROVIDE_REMOTE_CREDENTIALS",
+          "android.permission.PROVIDE_RESOLVER_RANKER_SERVICE",
+          "android.permission.PROVIDE_TRUST_AGENT",
+          "android.permission.QUERY_ADVANCED_PROTECTION_MODE",
+          "android.permission.QUERY_ALL_PACKAGES",
+          "android.permission.READ_CALL_LOG",
+          "android.permission.READ_CONTACTS",
+          "android.permission.READ_DEVICE_CONFIG",
+          "android.permission.READ_DREAM_STATE",
+          "android.permission.READ_DROPBOX_DATA",
+          "android.permission.READ_EXTERNAL_STORAGE",
+          "android.permission.READ_INTRUSION_DETECTION_STATE",
+          "android.permission.READ_LOGS",
+          "android.permission.READ_MEDIA_AUDIO",
+          "android.permission.READ_MEDIA_IMAGES",
+          "android.permission.READ_MEDIA_VIDEO",
+          "android.permission.READ_NEARBY_STREAMING_POLICY",
+          "android.permission.READ_NETWORK_USAGE_HISTORY",
+          "android.permission.READ_OEM_UNLOCK_STATE",
+          "android.permission.READ_PHONE_STATE",
+          "android.permission.READ_PRIVILEGED_PHONE_STATE",
+          "android.permission.READ_PROFILE",
+          "android.permission.READ_SMS",
+          "android.permission.READ_SYNC_SETTINGS",
+          "android.permission.READ_SYNC_STATS",
+          "android.permission.READ_SYSTEM_GRAMMATICAL_GENDER",
+          "android.permission.READ_WIFI_CREDENTIAL",
+          "android.permission.REAL_GET_TASKS",
+          "android.permission.REBOOT",
+          "android.permission.RECEIVE_BOOT_COMPLETED",
+          "android.permission.RECEIVE_DATA_ACTIVITY_CHANGE",
+          "android.permission.RECEIVE_MMS",
+          "android.permission.RECEIVE_SMS",
+          "android.permission.RECORD_AUDIO",
+          "android.permission.RECOVERY",
+          "android.permission.RECOVER_KEYSTORE",
+          "android.permission.REMOTE_DISPLAY_PROVIDER",
+          "android.permission.RENOUNCE_PERMISSIONS",
+          "android.permission.REORDER_TASKS",
+          "android.permission.REQUEST_COMPANION_PROFILE_COMPUTER",
+          "android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND",
+          "android.permission.REQUEST_COMPANION_SELF_MANAGED",
+          "android.permission.REQUEST_DELETE_PACKAGES",
+          "android.permission.RESET_PASSWORD",
+          "android.permission.SATELLITE_COMMUNICATION",
+          "android.permission.SCHEDULE_PRIORITIZED_ALARM",
+          "android.permission.SCORE_NETWORKS",
+          "android.permission.SEND_SAFETY_CENTER_UPDATE",
+          "android.permission.SEND_SMS",
+          "android.permission.SEND_SMS_NO_CONFIRMATION",
+          "android.permission.SETUP_FSVERITY",
+          "android.permission.SET_BIOMETRIC_DIALOG_ADVANCED",
+          "android.permission.SET_DEFAULT_ACCOUNT_FOR_CONTACTS",
+          "android.permission.SET_LOW_POWER_STANDBY_PORTS",
+          "android.permission.SET_TIME",
+          "android.permission.SET_TIME_ZONE",
+          "android.permission.START_ACTIVITIES_FROM_BACKGROUND",
+          "android.permission.START_TASKS_FROM_RECENTS",
+          "android.permission.STATUS_BAR",
+          "android.permission.SUBSCRIBED_FEEDS_READ",
+          "android.permission.SUBSCRIBED_FEEDS_WRITE",
+          "android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE",
+          "android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME",
+          "android.permission.SUBSTITUTE_SHARE_TARGET_APP_NAME_AND_ICON",
+          "android.permission.SYSTEM_ALERT_WINDOW",
+          "android.permission.TETHER_PRIVILEGED",
+          "android.permission.THREAD_NETWORK_PRIVILEGED",
+          "android.permission.TURN_SCREEN_ON",
+          "android.permission.UPDATE_APP_OPS_STATS",
+          "android.permission.UPDATE_DEVICE_STATS",
+          "android.permission.UPDATE_FONTS",
+          "android.permission.UPDATE_PRIVILEGED_AD_ID",
+          "android.permission.UPDATE_PRIVILEGED_AD_ID_COMPAT",
+          "android.permission.USER_ACTIVITY",
+          "android.permission.USE_BIOMETRIC",
+          "android.permission.USE_CREDENTIALS",
+          "android.permission.USE_FINGERPRINT",
+          "android.permission.USE_FULL_SCREEN_INTENT",
+          "android.permission.UWB",
+          "android.permission.UWB_PRIVILEGED",
+          "android.permission.UWB_RANGING",
+          "android.permission.VIBRATE",
+          "android.permission.WAKE_LOCK",
+          "android.permission.WRITE_CALL_LOG",
+          "android.permission.WRITE_CONTACTS",
+          "android.permission.WRITE_DEVICE_CONFIG",
+          "android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS",
+          "android.permission.WRITE_EXTERNAL_STORAGE",
+          "android.permission.WRITE_GSERVICES",
+          "android.permission.WRITE_PROFILE",
+          "android.permission.WRITE_SECURE_SETTINGS",
+          "android.permission.WRITE_SETTINGS",
+          "android.permission.WRITE_SYNC_SETTINGS",
+          "android.permission.WRITE_VERIFICATION_STATE_E2EE_CONTACT_KEYS",
+          "android.permission.health.READ_HEALTH_DATA_IN_BACKGROUND",
+          "android.permission.health.READ_HEART_RATE",
+          "com.android.chrome.TOS_ACKED",
+          "com.android.launcher.permission.INSTALL_SHORTCUT",
+          "com.android.vending.APP_ERRORS_SERVICE",
+          "com.android.vending.INTENT_VENDING_ONLY",
+          "com.android.vending.TOS_ACKED",
+          "com.android.vending.billing.ADD_CREDIT_CARD",
+          "com.android.vending.billing.BILLING_ACCOUNT_SERVICE",
+          "com.android.vending.billing.IBillingAccountService.BIND2",
+          "com.android.vending.p2p.APP_INSTALL_API",
+          "com.android.vending.setup.PLAY_SETUP_SERVICE",
+          "com.felicanetworks.mfc.mfi.permission.MFI_ACCESS",
+          "com.felicanetworks.mfc.permission.MFC_ACCESS",
+          "com.google.android.apps.enterprise.dmagent.permission.AutoSyncPermission",
+          "com.google.android.apps.nest.CAST_AUTH_SERVICE",
+          "com.google.android.apps.nest.DOCK_MANAGER_SERVICE",
+          "com.google.android.apps.now.OPT_IN_WIZARD",
+          "com.google.android.c2dm.permission.RECEIVE",
+          "com.google.android.c2dm.permission.SEND",
+          "com.google.android.clockwork.settings.SHOW_FACTORY_RESET_CONFIRMATION",
+          "com.google.android.finsky.permission.ACCESS_INSTANT_APP_NOTIFICATION_ENFORCEMENT",
+          "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+          "com.google.android.finsky.permission.DEVELOPER_GROUP_ID_INFO",
+          "com.google.android.finsky.permission.GEARHEAD_SERVICE",
+          "com.google.android.finsky.permission.INSTANT_APP_STATE",
+          "com.google.android.gms.DRIVE",
+          "com.google.android.gms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+          "com.google.android.gms.WRITE_VERIFY_APPS_CONSENT",
+          "com.google.android.gms.auth.api.phone.permission.SEND",
+          "com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION",
+          "com.google.android.gms.auth.authzen.permission.DEVICE_SYNC_FINISHED",
+          "com.google.android.gms.auth.authzen.permission.GCM_DEVICE_PROXIMITY",
+          "com.google.android.gms.auth.authzen.permission.KEY_REGISTRATION_FINISHED",
+          "com.google.android.gms.auth.cryptauth.permission.CABLEV2_SERVER_LINK",
+          "com.google.android.gms.auth.cryptauth.permission.KEY_CHANGE",
+          "com.google.android.gms.auth.permission.FACE_UNLOCK",
+          "com.google.android.gms.auth.permission.GOOGLE_ACCOUNT_CHANGE",
+          "com.google.android.gms.auth.permission.POST_SIGN_IN_ACCOUNT",
+          "com.google.android.gms.auth.proximity.permission.SMS_CONNECT_SETUP_REQUESTED",
+          "com.google.android.gms.carsetup.DRIVING_MODE_MANAGER",
+          "com.google.android.gms.chimera.permission.CONFIG_CHANGE",
+          "com.google.android.gms.chimera.permission.QUERY_MODULES",
+          "com.google.android.gms.chromesync.permission.CONTENT_PROVIDER_ACCESS",
+          "com.google.android.gms.chromesync.permission.METADATA_UPDATED",
+          "com.google.android.gms.cloudsave.BIND_EVENT_BROADCAST",
+          "com.google.android.gms.common.internal.SHARED_PREFERENCES_PERMISSION",
+          "com.google.android.gms.contextmanager.CONTEXT_MANAGER_RESTARTED_BROADCAST",
+          "com.google.android.gms.dck.permission.DIGITAL_KEY_PRIVILEGED",
+          "com.google.android.gms.dck.permission.DIGITAL_KEY_READ",
+          "com.google.android.gms.dck.permission.DIGITAL_KEY_WRITE",
+          "com.google.android.gms.dck.permission.SE_APPLET_NOTIFICATION",
+          "com.google.android.gms.dtdi.permission.START_COMPONENTS",
+          "com.google.android.gms.findmydevice.spot.permission.DEVICE_CHANGES",
+          "com.google.android.gms.game.notifications.permission.WRITE",
+          "com.google.android.gms.googlehelp.LAUNCH_SUPPORT_SCREENSHARE",
+          "com.google.android.gms.home.matter.BIND_MATTER_COMMISSIONING_SERVICE",
+          "com.google.android.gms.learning.permission.LAUNCH_IN_APP_PROXY",
+          "com.google.android.gms.locationsharingreporter.periodic.STATUS_UPDATE",
+          "com.google.android.gms.magictether.permission.CLIENT_TETHERING_PREFERENCE_CHANGED",
+          "com.google.android.gms.magictether.permission.CONNECTED_HOST_CHANGED",
+          "com.google.android.gms.magictether.permission.DISABLE_SOFT_AP",
+          "com.google.android.gms.magictether.permission.SCANNED_DEVICE",
+          "com.google.android.gms.matchstick.permission.BROADCAST_LIGHTER_WEB_INFO",
+          "com.google.android.gms.nearby.exposurenotification.EXPOSURE_CALLBACK",
+          "com.google.android.gms.people.permission.contactssync.BACKUP_SYNC_STATE_UPDATE_BROADCAST",
+          "com.google.android.gms.permission.ACCESS_MULTIPACKAGE_COMPONENT",
+          "com.google.android.gms.permission.ACCESS_NEARBY_SHARE_API",
+          "com.google.android.gms.permission.ACTIVITY_RECOGNITION",
+          "com.google.android.gms.permission.AD_ID",
+          "com.google.android.gms.permission.AD_ID_NOTIFICATION",
+          "com.google.android.gms.permission.APPINDEXING",
+          "com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE",
+          "com.google.android.gms.permission.BIND_PAYMENTS_CALLBACK_SERVICE",
+          "com.google.android.gms.permission.BIOAUTH_CONSENT",
+          "com.google.android.gms.permission.BROADCAST_TO_GOOGLEHELP",
+          "com.google.android.gms.permission.C2D_MESSAGE",
+          "com.google.android.gms.permission.CAR",
+          "com.google.android.gms.permission.CAR_FUEL",
+          "com.google.android.gms.permission.CAR_MILEAGE",
+          "com.google.android.gms.permission.CAR_SPEED",
+          "com.google.android.gms.permission.CAR_VENDOR_EXTENSION",
+          "com.google.android.gms.permission.CHECKIN_NOW",
+          "com.google.android.gms.permission.CONTACTS_SYNC_DELEGATION",
+          "com.google.android.gms.permission.GOOGLE_PAY",
+          "com.google.android.gms.permission.GRANT_WALLPAPER_PERMISSIONS",
+          "com.google.android.gms.permission.GROWTH",
+          "com.google.android.gms.permission.INTERNAL_BROADCAST",
+          "com.google.android.gms.permission.NEARBY_START_DISCOVERER",
+          "com.google.android.gms.permission.PHENOTYPE_OVERRIDE_FLAGS",
+          "com.google.android.gms.permission.PHENOTYPE_UPDATE_BROADCAST",
+          "com.google.android.gms.permission.READ_VALUABLES_IMAGES",
+          "com.google.android.gms.permission.REPORT_TAP",
+          "com.google.android.gms.permission.REQUEST_SCREEN_LOCK_COMPLEXITY",
+          "com.google.android.gms.permission.SAFETY_NET",
+          "com.google.android.gms.permission.SEND_ANDROID_PAY_DATA",
+          "com.google.android.gms.permission.SHOW_PAYMENT_CARD_DETAILS",
+          "com.google.android.gms.permission.SHOW_TRANSACTION_RECEIPT",
+          "com.google.android.gms.permission.SHOW_WARM_WELCOME_TAPANDPAY_APP",
+          "com.google.android.gms.permission.wearable.BUGREPORT_USER_CONSENT",
+          "com.google.android.gms.presencemanager.permission.PRESENCE_MANAGER_UPDATE_BROADCAST",
+          "com.google.android.gms.security.permission.BANK_SCAM_WARNING",
+          "com.google.android.gms.smartdevice.permission.NOTIFY_QUICK_START_STATUS",
+          "com.google.android.gms.time.permission.SEND_TRUSTED_TIME_SIGNAL",
+          "com.google.android.gms.trustagent.framework.model.DATA_ACCESS",
+          "com.google.android.gms.trustagent.framework.model.DATA_CHANGE_NOTIFICATION",
+          "com.google.android.gms.trustagent.permission.TRUSTAGENT_STATE",
+          "com.google.android.gms.vehicle.permission.SHARED_AUTO_SENSOR_DATA",
+          "com.google.android.googleapps.permission.ACCESS_GOOGLE_PASSWORD",
+          "com.google.android.googleapps.permission.GOOGLE_AUTH",
+          "com.google.android.googleapps.permission.GOOGLE_AUTH.ALL_SERVICES",
+          "com.google.android.googleapps.permission.GOOGLE_AUTH.YouTubeUser",
+          "com.google.android.googleapps.permission.GOOGLE_AUTH.mail",
+          "com.google.android.googleapps.permission.GOOGLE_AUTH.youtube",
+          "com.google.android.googleapps.permission.GOOGLE_MAIL_SWITCH",
+          "com.google.android.googlequicksearchbox.permission.PAUSE_HOTWORD",
+          "com.google.android.gsf.permission.C2D_MESSAGE",
+          "com.google.android.gsf.subscribedfeeds.permission.C2D_MESSAGE",
+          "com.google.android.gtalkservice.permission.GTALK_SERVICE",
+          "com.google.android.gtalkservice.permission.SEND_HEARTBEAT",
+          "com.google.android.hangouts.START_HANGOUT",
+          "com.google.android.launcher.permission.RECEIVE_LAUNCH_BROADCASTS",
+          "com.google.android.permission.ACCESSIBILITY_SCAN_SERVICE",
+          "com.google.android.permission.BROADCAST_DATA_MESSAGE",
+          "com.google.android.permission.USE_GRIL",
+          "com.google.android.providers.gsf.permission.READ_GSERVICES",
+          "com.google.android.providers.gsf.permission.WRITE_GSERVICES",
+          "com.google.android.providers.settings.permission.READ_GSETTINGS",
+          "com.google.android.providers.settings.permission.WRITE_GSETTINGS",
+          "com.google.android.setupwizard.READ_DEVICE_ORIGIN_FIRST_PARTY",
+          "com.google.android.setupwizard.SETUP_COMPAT_SERVICE",
+          "com.google.android.setupwizard.SETUP_PROGRESS_SERVICE",
+          "com.google.android.setupwizard.WRITE_DEVICE_ORIGIN",
+          "com.google.android.setupwizard.pairing.NEARBY_BACKUP_SERVICE",
+          "com.google.android.vending.verifier.ACCESS_VERIFIER",
+          "com.google.android.wearable.READ_SETTINGS",
+          "com.google.android.wearable.WRITE_SETTINGS",
+          "com.google.android.wearable.permission.URI_REDIRECT_TO_REMOTE",
+          "com.google.android.xmpp.permission.BROADCAST",
+          "com.google.android.xmpp.permission.XMPP_ENDPOINT_BROADCAST",
+          "com.google.firebase.auth.api.gms.permission.LAUNCH_FEDERATED_SIGN_IN",
+          "com.google.pixel.exo.BIND_TO_BOOTSTRAPPING",
+          "com.google.wear.permission.READ_BATTERY_SAVER",
+          "com.google.wear.permission.READ_DISPLAY_CONFIG",
+          "com.google.wear.permission.READ_FOCUS_MODES",
+          "com.sec.android.app.myfiles.permission.READ",
+          "com.sec.android.app.myfiles.permission.WRITE",
+          "com.sec.android.gallery3d.provider2.READ",
+          "com.sec.android.gallery3d.provider2.WRITE"
+        ],
+        "androidPrivapp": true
+      }
+    },
+    {
+      "zipEntry": "installer.sh",
+      "targetProductRelativePath": null,
+      "bytes": 7804,
+      "existingTarget": false,
+      "parentAlreadyExists": false,
+      "isApk": false
+    },
+    {
+      "zipEntry": "uninstaller.sh",
+      "targetProductRelativePath": null,
+      "bytes": 2501,
+      "existingTarget": false,
+      "parentAlreadyExists": false,
+      "isApk": false
+    }
+  ],
+  "existingPathConflicts": [
+    {
+      "zipEntry": "___etc___security___fsverity/gms_fsverity_cert.der",
+      "targetProductRelativePath": "etc/security/fsverity/gms_fsverity_cert.der",
+      "bytes": 1484,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "1a78f5d70b87441c7d13384179e377f4f3105be25814eef05cd95d1b736775b9"
+    },
+    {
+      "zipEntry": "___etc___security___fsverity/play_store_fsi_cert.der",
+      "targetProductRelativePath": "etc/security/fsverity/play_store_fsi_cert.der",
+      "bytes": 1422,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "37aabd485044e3af6d84755268faf8392e226ca0d188be6a80335525ce0ec6ff"
+    },
+    {
+      "zipEntry": "___etc___sysconfig/google.xml",
+      "targetProductRelativePath": "etc/sysconfig/google.xml",
+      "bytes": 9341,
+      "existingTarget": true,
+      "parentAlreadyExists": true,
+      "isApk": false,
+      "existingSha256": "1aba0a352cdd11cbf1afca71ee6afcfea0ab73f4a0ffd5aeb9e01fffb72da499",
+      "sourceXmlSha256": "35190e56363438ad257c4b95d8943467b60afbac149e44ecba87e1a18bcc7e25",
+      "sourceXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 72,
+        "permissionPackages": [
+          "com.android.phone",
+          "com.android.vending",
+          "com.google.android.apps.automotive.templates.host",
+          "com.google.android.apps.docs",
+          "com.google.android.apps.docs.editors.docs",
+          "com.google.android.apps.docs.editors.sheets",
+          "com.google.android.apps.docs.editors.slides",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.photos",
+          "com.google.android.apps.plus",
+          "com.google.android.apps.safetyhub",
+          "com.google.android.apps.scone",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.tips",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.tycho",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.apps.work.oobconfig",
+          "com.google.android.apps.youtube.music",
+          "com.google.android.calendar",
+          "com.google.android.cellbroadcastreceiver",
+          "com.google.android.devicelockcontroller",
+          "com.google.android.dialer",
+          "com.google.android.gms",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.ims",
+          "com.google.android.rkpdapp",
+          "com.google.android.setupwizard",
+          "com.google.android.talk",
+          "com.google.android.verifier",
+          "com.google.android.videos",
+          "com.google.android.volta",
+          "com.google.android.youtube"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      },
+      "existingXml": {
+        "parsed": true,
+        "rootTag": "config",
+        "countElements": 55,
+        "permissionPackages": [
+          "com.android.vending",
+          "com.google.ambient.streaming",
+          "com.google.android.apps.docs",
+          "com.google.android.apps.docs.editors.docs",
+          "com.google.android.apps.docs.editors.sheets",
+          "com.google.android.apps.docs.editors.slides",
+          "com.google.android.apps.maps",
+          "com.google.android.apps.photos",
+          "com.google.android.apps.setupwizard.searchselector",
+          "com.google.android.apps.turbo",
+          "com.google.android.apps.wallpaper",
+          "com.google.android.apps.youtube.music",
+          "com.google.android.calendar",
+          "com.google.android.devicelockcontroller",
+          "com.google.android.dialer",
+          "com.google.android.gms",
+          "com.google.android.googlequicksearchbox",
+          "com.google.android.setupwizard",
+          "com.google.android.talk",
+          "com.google.android.verifier",
+          "com.google.android.videos",
+          "com.google.android.youtube"
+        ],
+        "permissionNames": [],
+        "androidPrivapp": false
+      }
+    }
+  ],
+  "googlePermissionXmlRefs": {
+    "com.google.android.GoogleCamera": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/GoogleCamera_6gb_or_more_ram.xml",
+      "___etc___sysconfig/NikGapps-google-staged-installer-whitelist.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.adservices": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.apps.accessibility.voiceaccess": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.actionsservice": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.assistant": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.camera.services": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.cbrsnetworkmonitor": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.diagnosticstool": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.apps.internal.betterbug": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.apps.mediashell": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.pixel.agent": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.pixel.creativeassistant": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.pixel.customizationbundle": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.pixel.dcservice": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.apps.pixel.psi": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.apps.pixel.relationships": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.pixel.subzero": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.apps.pixel.support": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.pixelmigrate": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.privacy.wildlife": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.restore": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.safetyhub": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.scone": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/google.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.apps.setupwizard.searchselector": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.stargate": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.apps.tachyon": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.apps.tips": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.turbo": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.wearables.maestro.companion": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.weather": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.work.oobconfig": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/google.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.deskclock": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.euicc": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.factorytest": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.google.android.marvin.talkback": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.mosey": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.projection.gearhead": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.settings.intelligence": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.wallpaper.effects": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.wfcactivation": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.euiccpixel": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.verizon.mips.services": [
+      "___etc___default-permissions/default-permissions-nikgapps.xml"
+    ],
+    "com.android.angle": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.android.hotwordenrollment.okgoogle": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.hotwordenrollment.xgoogle": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.systemui.clocks": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.android.vending": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-staged-installer-whitelist.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.breel.wallpapers19": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.ambient.streaming": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.aicore": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.aiwallpapers": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.betterbug": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.apps.betterbug.partners": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.apps.carrier.carrierwifi": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.apps.carrier.log": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.apps.gcs": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.gmm": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.gmm.dev": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.gmm.fishfood": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.gmm.qp": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.healthdata": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.helprtc": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.kids.home": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.maps": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.messaging": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.nbu.files": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.apps.nest.dockmanager.app": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.nexuslauncher": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.overlay": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.pixel.ensemble": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.retaildemo.preload": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.security.securityhub": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.apps.wellbeing": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.as": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.as.oss": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.backuptransport": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.carrier": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.configupdater": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.desktop.growth": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.dialer": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.feedback": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.gms": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/google.xml",
+      "___etc___permissions/com.google.android.gms.xml"
+    ],
+    "com.google.android.gms.supervision": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.googlequicksearchbox": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.hiddenmenu": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.ims": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.onetimeinitializer": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.partnersetup": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.pcs": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.retaildemo": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.android.setupwizard": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.tetheringentitlement": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.wallpaper.weathereffects": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.audio.hearing.visualization.accessibility.scribe": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.intelligence.sense": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.google.pixel.livewallpaper": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-p.xml"
+    ],
+    "com.android.emergency": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.hbmsvmanager": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.multiuser": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.pixeldisplayservice": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.refreshratecontrol": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.settings": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.systemui": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.android.yadayada": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.apps.magicportrait": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.apps.nest.castauth": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.apps.overlay.companion": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.apps.wallpaper": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.avatarpicker": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.carriersetup": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.connectivitymonitor": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.connectivitythermalpowermanager": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.desktop.setupwizard": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.devicedropmonitor": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.docksetup": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.gnsspixelmonitor": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.grilservice": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.gsf": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.iphealthmonitor": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.lily.setupwizard": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.pixel.setupwizard": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.storagemanager": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.turboadapter": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.uvexposurereporter": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.android.volta": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.oslo": [
+      "___etc___permissions/NikGapps-privapp-permissions-google-se.xml"
+    ],
+    "com.google.SSRestartDetector": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.apps.dreamliner": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.calendar": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.factoryota": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.hardwareinfo": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.iwlan": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.modem.pms": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.odad": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.rilextension": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.tv.remote": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.android.verifier": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.omadm.trigger": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "com.google.pixel.iwlan": [
+      "___etc___permissions/NikGapps-privapp-permissions-google.xml"
+    ],
+    "android.car.cluster.maserati": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.apps.tag": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.auto.embedded.cts.verifier": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.bugreport": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.carlauncher": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.home": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.retaildemo": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.settingslib.robotests": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.car.setupwizardlib.robotests": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.cardock": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.connectivity.metrics": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.facelock": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.google.gce.gceservice": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.hotwordenrollment.tgoogle": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.inputmethod.latin": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.media.update": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.netspeed": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.onemedia": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.pixellogger": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.ramdump": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.android.settingslib.robotests": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.simappdialog": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.statsd.dogfood": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.statsd.loadtest": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.systemui.shared": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.test.power": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.test.voiceenrollment": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.tv.provision": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.apps.pixel.tabby": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.asdiv": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.athome.globalkeyinterceptor": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.defaultstoragemonitoringcompanionapp": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.diagnosticrecorder": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.diagnosticverifier": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.diskwriteapp": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.flashapp": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.kitchensink": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.obd2app": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.setupwizard": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.usb.aoap.host": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.car.vms.subscriber": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.edu.harnesssettings": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.ext.services": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.partner.provisioning": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.permissioncontroller": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.preloaded_drawable_viewer": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.printservice.recommendation": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.sampledeviceowner": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.sdksetup": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.tag": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.tungsten.setupwraith": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.tv.bugreportsender": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.tv.frameworkpackagestubs": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.android.vendorloggingservice": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.google.mds": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.modemservice": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.htc.omadm.trigger": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.qualcomm.qcrilmsgtunnel": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.ustwo.lwp": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.accessibilityhelper": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.apkcacheprovider": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.applauncher": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.backup_settings": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.cast_receiver": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.crash_collector": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.file_system": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.gms": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.home": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.intent_helper": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "org.chromium.arc.tts": [
+      "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml"
+    ],
+    "com.android.apex.cts.shim": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.adbd": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.appsearch": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.art": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.captiveportallogin": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.cellbroadcast": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.conscrypt": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.documentsui": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml",
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.extservices": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.ipsec": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.media": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.media.swcodec": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.mediaprovider": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.modulemetadata": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.networkstack": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.neuralnetworks": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.ondevicepersonalization": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.os.statsd": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.permission": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.resolv": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.scheduling": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.sdkext": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.tethering": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.tzdata4": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.uwb": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.android.wifi": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.mainline.adservices": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.mainline.primary.libs": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "com.google.mainline.telemetry": [
+      "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml"
+    ],
+    "android.autoinstalls.config.google.nexus": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.android.chrome": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.android.wallpaper.livepicker": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.adm": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.ai.icons": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.chromecast.app": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.docs": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.photos": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.wallpaper.nexus": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.apps.warp": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.calculator": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.contacts": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.dreamlinerupdater": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.gm": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml"
+    ],
+    "com.google.android.videos": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.youtube": [
+      "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.android.phone": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.automotive.templates.host": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.docs.editors.docs": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.docs.editors.sheets": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.docs.editors.slides": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.plus": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.apps.tycho": [
+      "___etc___sysconfig/google.xml",
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.google.android.apps.youtube.music": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.cellbroadcastreceiver": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.devicelockcontroller": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.rkpdapp": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.google.android.talk": [
+      "___etc___sysconfig/google.xml"
+    ],
+    "com.qualcomm.atfwd": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.embms": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.ltebc": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.ltebc_vzw": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.qti.ims": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.qti.radioconfiginterface": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qualcomm.qti.telephonyservice": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.qulacomm.qcrilmsgtunnel": [
+      "___etc___sysconfig/nexus.xml"
+    ],
+    "com.android.omadm.service": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.sdm.plugins.connmo": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.sdm.plugins.dcmo": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.sdm.plugins.diagmon": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.sdm.plugins.usccdm": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.android.vzwomatrigger": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.desktop.feedback": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.android.flipendo": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.pixel.exo": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.pixel.gate.android.daemon": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ],
+    "com.google.pixel.gate.android.pysupport": [
+      "___etc___sysconfig/pixel_experience_2017.xml"
+    ]
+  },
+  "imageModified": false,
+  "phoneModified": false,
+  "installerExecuted": false,
+  "approvedGmsCoreIntegration": false
+}

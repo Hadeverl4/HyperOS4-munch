@@ -1,0 +1,68 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "c2ed0cc716f5d77cf02d5aa46fdd56589335479b2e355024fac821332dd2313e",
+ "sourceBytes": 4297646080,
+ "outputBytes": 4297662464,
+ "outputSha256": "25e84adb2c3ca774959580baad51523379285adb010d186cc6080d4359b1b9cc",
+ "inodesBefore": 2281,
+ "inodesAfter": 2285,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "940e9bb858fe0a783256215c6830bbc77fa49d7ec7fba15e5cf52926b29a563b"
+  },
+  {
+   "path": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "replaced": false,
+   "labelFrom": "etc/displayconfig/display_id_4630946555188253075.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "18ad955e1b6badb3d9b1a3f9a43471fa9c0410a05ad5ee98ac443ec6eecef4da"
+  },
+  {
+   "path": "etc/init/init.miui.opconfig.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.miui.opconfig.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55af25559dfb2aeaea5a166c3aeea814560313cd3acb535915f2c79650c05818"
+  },
+  {
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": false,
+   "labelFrom": "etc/selinux/mapping/33.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "replaced": false,
+   "labelFrom": "overlay/DevicesAndroidOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8b2b938156aadd08d94316736ae339bb73e06d6a435ed374e4c178394c8bd924"
+  },
+  {
+   "path": "overlay/MunchDeviceMiuiOverlay2.apk",
+   "replaced": false,
+   "labelFrom": "overlay/DevicesAndroidOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b98ce8a725e4ab72975293a75b46439b5432d9a48525623749abbe33c7e108aa"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

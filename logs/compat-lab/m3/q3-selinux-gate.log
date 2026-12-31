@@ -1,0 +1,14 @@
+{"addedFrom31": 2, "definedTypesInA17Policy": 3693, "bridgeEntries": 1355, "bridgeStubs": 16, "membersMappedThroughBridge": 1104, "membersRenamedOrSplit": 9, "membersKeptDefined": 64, "membersDropped": 0, "oldStubsDropped": 5, "oldStubsKept": 49, "stubsAddedFromBridge": 9, "typeattributeDropped": 0, "setsEmptied": 0, "otherStatements": 0, "bridgeMembersUndefined": 0, "output": 3, "membersDroppedCount": 0}
+{"addedFrom31": 0, "definedTypesInA17Policy": 3693, "bridgeEntries": 1355, "bridgeStubs": 16, "membersMappedThroughBridge": 0, "membersRenamedOrSplit": 0, "membersKeptDefined": 0, "membersDropped": 0, "oldStubsDropped": 0, "oldStubsKept": 0, "stubsAddedFromBridge": 0, "typeattributeDropped": 0, "setsEmptied": 0, "otherStatements": 6, "addedFromCompat31": 5, "bridgeMembersUndefined": 0, "output": 3, "membersDroppedCount": 0}
+{"addedFrom31": 0, "definedTypesInA17Policy": 4835, "bridgeEntries": 47, "bridgeStubs": 0, "membersMappedThroughBridge": 30, "membersRenamedOrSplit": 0, "membersKeptDefined": 0, "membersDropped": 0, "oldStubsDropped": 0, "oldStubsKept": 0, "stubsAddedFromBridge": 0, "typeattributeDropped": 0, "setsEmptied": 0, "otherStatements": 0, "bridgeMembersUndefined": 0, "output": 3, "membersDroppedCount": 0}
+{"addedFrom31": 0, "definedTypesInA17Policy": 4835, "bridgeEntries": 47, "bridgeStubs": 0, "membersMappedThroughBridge": 0, "membersRenamedOrSplit": 0, "membersKeptDefined": 0, "membersDropped": 0, "oldStubsDropped": 0, "oldStubsKept": 0, "stubsAddedFromBridge": 0, "typeattributeDropped": 0, "setsEmptied": 0, "otherStatements": 0, "addedFromCompat31": 0, "bridgeMembersUndefined": 0, "output": 3, "membersDroppedCount": 0}
+{"addedFrom31": 0, "definedTypesInA17Policy": 4849, "bridgeEntries": 3, "bridgeStubs": 0, "membersMappedThroughBridge": 2, "membersRenamedOrSplit": 0, "membersKeptDefined": 2, "membersDropped": 0, "oldStubsDropped": 0, "oldStubsKept": 0, "stubsAddedFromBridge": 0, "typeattributeDropped": 0, "setsEmptied": 0, "otherStatements": 0, "bridgeMembersUndefined": 0, "output": 3, "membersDroppedCount": 0}
+A-project-map-stock-vendor: INIT_EQUIVALENT_EXIT=0 STRICT_NEVERALLOW_EXIT=255 STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS=321 
+B-m4-map-stock-vendor: INIT_EQUIVALENT_EXIT=0 STRICT_NEVERALLOW_EXIT=255 STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS=321 
+C-project-map-ki-vendor: INIT_EQUIVALENT_EXIT=0 STRICT_NEVERALLOW_EXIT=255 STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS=321 
+project attrs 1084 missing split pairs 0 split bases without _30_0 attribute 3
+m4 attrs 1084 missing split pairs 0 split bases without _30_0 attribute 3
+stockA14 attrs 1084 missing split pairs 16 split bases without _30_0 attribute 3
+official 34.0 split/renamed bases 12 pairs 19
+Q3_SELINUX_GATE_DONE
+EXIT 0

@@ -1,0 +1,2107 @@
+{
+ "tool": "q2-dt-audit.py",
+ "selection": {
+  "baseMsmId": "0x164 0x20001",
+  "overlayBoardId": "0x32"
+ },
+ "pairs": {
+  "stock": {
+   "base": {
+    "file": "work/compat-lab/m3-q2/unpack-vendor_boot/dtb",
+    "index": 0,
+    "bytes": 540035,
+    "sha256": "102fba3351351ea35efc927b1a114fc6e691035aaa18cf54906e21912cee6feb"
+   },
+   "overlay": {
+    "file": "work/compat-lab/m3-q2/stock-images/dtbo.img",
+    "index": 16,
+    "bytes": 476727,
+    "sha256": "ec57a0a8eea46eafb52d2f00a8e5fe6735f2beaeb2bbe4b763fa52cb6fe0e4d8",
+    "model": "Qualcomm Technologies, Inc. xiaomi munch"
+   },
+   "baseNodes": 3382,
+   "baseSymbols": 1672,
+   "overlayNodes": 1835,
+   "fixupLabels": 133,
+   "unresolvedLabels": [],
+   "fragments": 135,
+   "unresolvedFragments": [],
+   "applyGate": "PASS",
+   "mergedNodes": 4595,
+   "chargingNodes": 95
+  },
+  "ki_on_device": {
+   "base": {
+    "file": "work/compat-lab/m3-q2/unpack-ki-vendor_boot/dtb",
+    "index": 0,
+    "bytes": 547216,
+    "sha256": "954c0134f3e944cd9ac2aeb0440ca207bbdfba05a668f4c293fb4a161e18df0a"
+   },
+   "overlay": {
+    "file": "work/m3-backup/2026-11-26/dtbo_a.img",
+    "index": 19,
+    "bytes": 475589,
+    "sha256": "ff72d8eb1b28501cd0c13d0e704b8ae1da9501700710174e0ee864adbaeb4c6b",
+    "model": "Qualcomm Technologies, Inc. xiaomi munch"
+   },
+   "baseNodes": 3405,
+   "baseSymbols": 1690,
+   "overlayNodes": 1835,
+   "fixupLabels": 133,
+   "unresolvedLabels": [],
+   "fragments": 135,
+   "unresolvedFragments": [],
+   "applyGate": "PASS",
+   "mergedNodes": 4618,
+   "chargingNodes": 95
+  },
+  "lineage": {
+   "base": {
+    "file": "work/compat-lab/kernel-build-v6/dtb/kona-v2.1.dtb",
+    "index": 0,
+    "bytes": 477290,
+    "sha256": "3cfa0f247930cd437d9c17be6832a4cdf14bd0f88bdb6a706333da8b62ea7473"
+   },
+   "overlay": {
+    "file": "work/compat-lab/kernel-build-v6/dtb/munch-sm8250-overlay.dtbo",
+    "index": 0,
+    "bytes": 478559,
+    "sha256": "da6c4c9ff8461c70df556b8580428ca59e72d63c4f4ec7fd7e3453655d684ecc",
+    "model": "Qualcomm Technologies, Inc. xiaomi munch"
+   },
+   "baseNodes": 2896,
+   "baseSymbols": 1385,
+   "overlayNodes": 2423,
+   "fixupLabels": 135,
+   "unresolvedLabels": [],
+   "fragments": 280,
+   "unresolvedFragments": [],
+   "applyGate": "PASS",
+   "mergedNodes": 4105,
+   "chargingNodes": 88
+  },
+  "lineagebase_stockdtbo": {
+   "base": {
+    "file": "work/compat-lab/kernel-build-v6/dtb/kona-v2.1.dtb",
+    "index": 0,
+    "bytes": 477290,
+    "sha256": "3cfa0f247930cd437d9c17be6832a4cdf14bd0f88bdb6a706333da8b62ea7473"
+   },
+   "overlay": {
+    "file": "work/compat-lab/m3-q2/stock-images/dtbo.img",
+    "index": 16,
+    "bytes": 476727,
+    "sha256": "ec57a0a8eea46eafb52d2f00a8e5fe6735f2beaeb2bbe4b763fa52cb6fe0e4d8",
+    "model": "Qualcomm Technologies, Inc. xiaomi munch"
+   },
+   "baseNodes": 2896,
+   "baseSymbols": 1385,
+   "overlayNodes": 1835,
+   "fixupLabels": 133,
+   "unresolvedLabels": [],
+   "fragments": 135,
+   "unresolvedFragments": [],
+   "applyGate": "PASS",
+   "mergedNodes": 4109,
+   "chargingNodes": 95
+  }
+ },
+ "diffVsRef": {
+  "ki_on_device": {
+   "nodesOnlyInRef": [],
+   "nodesOnlyHere": [],
+   "nodes": {
+    "/soc/qcom,battery-data/qcom,psyche": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "qcom,cold-step-chg-ranges-1000": [
+       3000000,
+       4199000,
+       800000,
+       4200000,
+       4300000,
+       528000
+      ],
+      "qcom,cold-step-chg-ranges-600": [
+       3000000,
+       4199000,
+       1000000,
+       4200000,
+       4400000,
+       660000
+      ],
+      "qcom,cold-step-chg-ranges-800": [
+       3000000,
+       4199000,
+       1000000,
+       4200000,
+       4350000,
+       660000
+      ],
+      "qcom,jeita-fcc-ranges-1000": [
+       4294967196,
+       0,
+       800000,
+       1,
+       50,
+       1760000,
+       51,
+       100,
+       2464000,
+       101,
+       150,
+       4224000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fcc-ranges-600": [
+       4294967196,
+       0,
+       1000000,
+       1,
+       50,
+       2200000,
+       51,
+       100,
+       3080000,
+       101,
+       150,
+       5280000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fcc-ranges-800": [
+       4294967196,
+       0,
+       1000000,
+       1,
+       50,
+       2200000,
+       51,
+       100,
+       3080000,
+       101,
+       150,
+       5280000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fv-ranges-1000": [
+       4294967196,
+       0,
+       4295000,
+       1,
+       50,
+       4295000,
+       51,
+       100,
+       4295000,
+       101,
+       150,
+       4295000,
+       151,
+       479,
+       4320000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,jeita-fv-ranges-600": [
+       4294967196,
+       0,
+       4395000,
+       1,
+       50,
+       4395000,
+       51,
+       100,
+       4395000,
+       101,
+       150,
+       4395000,
+       151,
+       479,
+       4420000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,jeita-fv-ranges-800": [
+       4294967196,
+       0,
+       4345000,
+       1,
+       50,
+       4345000,
+       51,
+       100,
+       4345000,
+       101,
+       150,
+       4345000,
+       151,
+       479,
+       4370000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,step-chg-ranges-1000": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4320000,
+       5280000
+      ],
+      "qcom,step-chg-ranges-600": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4343000,
+       6600000,
+       4344000,
+       4420000,
+       5280000
+      ],
+      "qcom,step-chg-ranges-800": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4293000,
+       6600000,
+       4294000,
+       4370000,
+       5280000
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,cold-step-chg-ranges": {
+       "ref": [
+        3000000,
+        4199000,
+        1000000,
+        4200000,
+        4420000,
+        660000
+       ],
+       "here": [
+        3000000,
+        4199000,
+        1000000,
+        4200000,
+        4450000,
+        660000
+       ]
+      },
+      "qcom,jeita-fv-ranges": {
+       "ref": [
+        4294967196,
+        0,
+        4415000,
+        1,
+        50,
+        4415000,
+        51,
+        100,
+        4415000,
+        101,
+        150,
+        4415000,
+        151,
+        479,
+        4440000,
+        480,
+        580,
+        4090000
+       ],
+       "here": [
+        4294967196,
+        0,
+        4450000,
+        1,
+        50,
+        4450000,
+        51,
+        100,
+        4450000,
+        101,
+        150,
+        4450000,
+        151,
+        479,
+        4480000,
+        480,
+        580,
+        4090000
+       ]
+      },
+      "qcom,max-voltage-uv": {
+       "ref": [
+        4440000
+       ],
+       "here": [
+        4490000
+       ]
+      },
+      "qcom,step-chg-ranges": {
+       "ref": [
+        3000000,
+        3349000,
+        1000000,
+        3350000,
+        4193000,
+        12400000,
+        4194000,
+        4293000,
+        7920000,
+        4294000,
+        4363000,
+        6600000,
+        4364000,
+        4440000,
+        5280000
+       ],
+       "here": [
+        3000000,
+        3349000,
+        1000000,
+        3350000,
+        4200000,
+        12400000,
+        4201000,
+        4300000,
+        8220000,
+        4301000,
+        4400000,
+        6900000,
+        4401000,
+        4480000,
+        5580000
+       ]
+      }
+     }
+    },
+    "/soc/qcom,dp_display@ae90000": {
+     "status": [
+      "disabled",
+      "disabled"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {
+      "qcom,max-dp-dsc-blks": [
+       2
+      ],
+      "qcom,max-dp-dsc-input-width-pixs": [
+       2048
+      ]
+     },
+     "changed": {}
+    },
+    "/soc/qcom,spmi@c440000/qcom,pm8150b@2/qcom,qpnp-smb5": {
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,chg-term-current-ma": {
+       "ref": [
+        4294967066
+       ],
+       "here": [
+        4294967096
+       ]
+      }
+     }
+    },
+    "/soc/usbpd_pm": {
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "mi,cell-vol-high-threshold-mv": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4500
+       ]
+      },
+      "mi,cell-vol-max-threshold-mv": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4480
+       ]
+      },
+      "mi,pd-bat-volt-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4480
+       ]
+      },
+      "mi,pd-non-ffc-bat-volt-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4450
+       ]
+      },
+      "mi,step-charge-high-vol-curr-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4400
+       ]
+      }
+     }
+    }
+   },
+   "summary": {
+    "commonNodes": 95,
+    "nodesWithDifferences": 4,
+    "propsOnlyInRef": 12,
+    "propsOnlyHere": 2,
+    "propsChanged": 10
+   }
+  },
+  "lineage": {
+   "nodesOnlyInRef": [
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_36_02_0a_dsc_cmd",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_36_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_36_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@1",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0a_dsc_cmd",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0a_dsc_cmd/qcom,mdss-dsi-display-timings/timing@1",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0b_dsc_cmd",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0b_dsc_cmd/qcom,mdss-dsi-display-timings/timing@0",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l10a_42_02_0b_dsc_cmd/qcom,mdss-dsi-display-timings/timing@1"
+   ],
+   "nodesOnlyHere": [
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l81a_42_04_0a_dual_dphy_video",
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l81a_42_04_0a_dual_dphy_video/qcom,mdss-dsi-display-timings/timing@0"
+   ],
+   "nodes": {
+    "/soc/i2c@884000/bq25970-master@66": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "ti,bq2597x,bus-ocp-alarm-disable": [],
+      "ti,bq2597x,bus-ocp-disable": [],
+      "ti,bq2597x,bus-ovp-alarm-disable": []
+     },
+     "onlyHere": {},
+     "changed": {}
+    },
+    "/soc/i2c@884000/qcom,smb1390@10/qcom,charge_pump": {
+     "status": [
+      "disabled",
+      "disabled"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,pmic-revid": {
+       "ref": [
+        92
+       ],
+       "here": [
+        104
+       ]
+      }
+     }
+    },
+    "/soc/i2c@a8c000/bq25970-slave@66": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "ti,bq2597x,bus-ocp-alarm-disable": [],
+      "ti,bq2597x,bus-ocp-disable": [],
+      "ti,bq2597x,bus-ovp-alarm-disable": []
+     },
+     "onlyHere": {},
+     "changed": {}
+    },
+    "/soc/qcom,battery-data/qcom,psyche": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "qcom,cold-step-chg-ranges-1000": [
+       3000000,
+       4199000,
+       800000,
+       4200000,
+       4300000,
+       528000
+      ],
+      "qcom,cold-step-chg-ranges-600": [
+       3000000,
+       4199000,
+       1000000,
+       4200000,
+       4400000,
+       660000
+      ],
+      "qcom,cold-step-chg-ranges-800": [
+       3000000,
+       4199000,
+       1000000,
+       4200000,
+       4350000,
+       660000
+      ],
+      "qcom,jeita-fcc-ranges-1000": [
+       4294967196,
+       0,
+       800000,
+       1,
+       50,
+       1760000,
+       51,
+       100,
+       2464000,
+       101,
+       150,
+       4224000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fcc-ranges-600": [
+       4294967196,
+       0,
+       1000000,
+       1,
+       50,
+       2200000,
+       51,
+       100,
+       3080000,
+       101,
+       150,
+       5280000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fcc-ranges-800": [
+       4294967196,
+       0,
+       1000000,
+       1,
+       50,
+       2200000,
+       51,
+       100,
+       3080000,
+       101,
+       150,
+       5280000,
+       151,
+       480,
+       9920000,
+       481,
+       580,
+       2200000
+      ],
+      "qcom,jeita-fv-ranges-1000": [
+       4294967196,
+       0,
+       4295000,
+       1,
+       50,
+       4295000,
+       51,
+       100,
+       4295000,
+       101,
+       150,
+       4295000,
+       151,
+       479,
+       4320000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,jeita-fv-ranges-600": [
+       4294967196,
+       0,
+       4395000,
+       1,
+       50,
+       4395000,
+       51,
+       100,
+       4395000,
+       101,
+       150,
+       4395000,
+       151,
+       479,
+       4420000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,jeita-fv-ranges-800": [
+       4294967196,
+       0,
+       4345000,
+       1,
+       50,
+       4345000,
+       51,
+       100,
+       4345000,
+       101,
+       150,
+       4345000,
+       151,
+       479,
+       4370000,
+       480,
+       580,
+       4090000
+      ],
+      "qcom,step-chg-ranges-1000": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4320000,
+       5280000
+      ],
+      "qcom,step-chg-ranges-600": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4343000,
+       6600000,
+       4344000,
+       4420000,
+       5280000
+      ],
+      "qcom,step-chg-ranges-800": [
+       3000000,
+       3349000,
+       1000000,
+       3350000,
+       4143000,
+       9920000,
+       4144000,
+       4243000,
+       7920000,
+       4244000,
+       4293000,
+       6600000,
+       4294000,
+       4370000,
+       5280000
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,cold-step-chg-ranges": {
+       "ref": [
+        3000000,
+        4199000,
+        1000000,
+        4200000,
+        4420000,
+        660000
+       ],
+       "here": [
+        3000000,
+        4199000,
+        1000000,
+        4200000,
+        4450000,
+        660000
+       ]
+      },
+      "qcom,jeita-fcc-ranges": {
+       "ref": [
+        4294967196,
+        0,
+        1000000,
+        1,
+        50,
+        2200000,
+        51,
+        100,
+        3080000,
+        101,
+        150,
+        5280000,
+        151,
+        479,
+        12400000,
+        480,
+        580,
+        2200000
+       ],
+       "here": [
+        4294967196,
+        0,
+        1000000,
+        1,
+        50,
+        2200000,
+        51,
+        100,
+        3080000,
+        101,
+        150,
+        5280000,
+        151,
+        480,
+        12400000,
+        481,
+        580,
+        2200000
+       ]
+      },
+      "qcom,jeita-fv-ranges": {
+       "ref": [
+        4294967196,
+        0,
+        4415000,
+        1,
+        50,
+        4415000,
+        51,
+        100,
+        4415000,
+        101,
+        150,
+        4415000,
+        151,
+        479,
+        4440000,
+        480,
+        580,
+        4090000
+       ],
+       "here": [
+        4294967196,
+        0,
+        4450000,
+        1,
+        50,
+        4450000,
+        51,
+        100,
+        4450000,
+        101,
+        150,
+        4450000,
+        151,
+        480,
+        4480000,
+        481,
+        580,
+        4100000
+       ]
+      },
+      "qcom,jeita-too-hot": {
+       "ref": [
+        600
+       ],
+       "here": [
+        580
+       ]
+      },
+      "qcom,max-voltage-uv": {
+       "ref": [
+        4440000
+       ],
+       "here": [
+        4490000
+       ]
+      },
+      "qcom,step-chg-ranges": {
+       "ref": [
+        3000000,
+        3349000,
+        1000000,
+        3350000,
+        4193000,
+        12400000,
+        4194000,
+        4293000,
+        7920000,
+        4294000,
+        4363000,
+        6600000,
+        4364000,
+        4440000,
+        5280000
+       ],
+       "here": [
+        3000000,
+        3349000,
+        1000000,
+        3350000,
+        4200000,
+        12400000,
+        4201000,
+        4300000,
+        8220000,
+        4301000,
+        4400000,
+        6900000,
+        4401000,
+        4480000,
+        5580000
+       ]
+      }
+     }
+    },
+    "/soc/qcom,dp_display@ae90000": {
+     "status": [
+      "disabled",
+      "disabled"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {
+      "qcom,max-dp-dsc-blks": [
+       2
+      ],
+      "qcom,max-dp-dsc-input-width-pixs": [
+       2048
+      ]
+     },
+     "changed": {
+      "qcom,dp-usbpd-detection": {
+       "ref": [
+        10
+       ],
+       "here": [
+        23
+       ]
+      },
+      "qcom,ext-disp": {
+       "ref": [
+        74
+       ],
+       "here": [
+        60
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j11_38_08_0a_fhd_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1545
+       ],
+       "here": [
+        155
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        695
+       ],
+       "here": [
+        70
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        37
+       ],
+       "here": [
+        114
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j1s_42_02_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "mi,mdss-dsi-pan-enable-smart-fps": [],
+      "mi,mdss-dsi-smart-fps-max_framerate": [
+       120
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        35
+       ],
+       "here": [
+        112
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j1s_42_02_0a_mp_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "mi,mdss-dsi-pan-enable-smart-fps": [],
+      "mi,mdss-dsi-smart-fps-max_framerate": [
+       120
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        35
+       ],
+       "here": [
+        112
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j1s_42_02_0a_p1_1_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "mi,mdss-dsi-pan-enable-smart-fps": [],
+      "mi,mdss-dsi-smart-fps-max_framerate": [
+       120
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        35
+       ],
+       "here": [
+        112
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j1t_38_0c_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j1u_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_38_0c_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_mp_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_p1_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_p2_1_38_0c_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2_p2_1_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2s_mp_42_02_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        34
+       ],
+       "here": [
+        111
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j2s_mp_42_02_0b_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1537
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        710
+       ],
+       "here": [
+        71
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        39
+       ],
+       "here": [
+        117
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_j3s_37_02_0a_dsc_video": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "mi,mdss-dsi-pan-enable-smart-fps": []
+     },
+     "onlyHere": {
+      "qcom,mdss-dsi-qsync-min-refresh-rate": [
+       60
+      ]
+     },
+     "changed": {
+      "qcom,dsi-supported-dfps-list": {
+       "ref": [
+        144,
+        120,
+        90,
+        60,
+        50,
+        48,
+        30
+       ],
+       "here": [
+        144,
+        120,
+        90,
+        60
+       ]
+      },
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1544
+       ],
+       "here": [
+        154
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        695
+       ],
+       "here": [
+        70
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        38
+       ],
+       "here": [
+        115
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_k11a_38_08_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1546
+       ],
+       "here": [
+        155
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        695
+       ],
+       "here": [
+        70
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        36
+       ],
+       "here": [
+        113
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_k81_35_02_0b_dual_cphy_video": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        2359
+       ],
+       "here": [
+        236
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        1474
+       ],
+       "here": [
+        147
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        42
+       ],
+       "here": [
+        116
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_k81_42_02_0a_dual_cphy_video": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        2359
+       ],
+       "here": [
+        236
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        1474
+       ],
+       "here": [
+        147
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        42
+       ],
+       "here": [
+        116
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l11r_38_08_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {
+      "mi,mdss-dsi-panel-dc-type": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "mi,panel-id": [
+       1278292306,
+       3672064
+      ]
+     },
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1546
+       ],
+       "here": [
+        155
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        695
+       ],
+       "here": [
+        70
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        36
+       ],
+       "here": [
+        113
+       ]
+      }
+     }
+    },
+    "/soc/qcom,mdss_mdp@ae00000/qcom,mdss_dsi_l3a_mp_42_02_0a_dsc_cmd": {
+     "status": [
+      "okay",
+      "okay"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,mdss-pan-physical-height-dimension": {
+       "ref": [
+        1454
+       ],
+       "here": [
+        145
+       ]
+      },
+      "qcom,mdss-pan-physical-width-dimension": {
+       "ref": [
+        654
+       ],
+       "here": [
+        65
+       ]
+      },
+      "qcom,panel-supply-entries": {
+       "ref": [
+        40
+       ],
+       "here": [
+        118
+       ]
+      }
+     }
+    },
+    "/soc/qcom,spmi@c440000/qcom,pm8150b@2/qcom,qpnp-smb5": {
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,chg-term-current-ma": {
+       "ref": [
+        4294967066
+       ],
+       "here": [
+        4294967096
+       ]
+      },
+      "qcom,pmic-revid": {
+       "ref": [
+        7
+       ],
+       "here": [
+        4
+       ]
+      },
+      "qcom,thermal-fcc-pps-bq": {
+       "ref": [
+        12400000,
+        11000000,
+        10000000,
+        8800000,
+        8000000,
+        7500000,
+        7000000,
+        6500000,
+        6000000,
+        5500000,
+        5000000,
+        4000000,
+        2650000,
+        2000000,
+        1000000,
+        500000
+       ],
+       "here": [
+        12400000,
+        10000000,
+        8800000,
+        8000000,
+        7000000,
+        6000000,
+        5600000,
+        5000000,
+        4100000,
+        3500000,
+        3000000,
+        2400000,
+        2000000,
+        1500000,
+        1000000,
+        500000
+       ]
+      },
+      "qcom,usbpd-phandle": {
+       "ref": [
+        10
+       ],
+       "here": [
+        23
+       ]
+      }
+     }
+    },
+    "/soc/qcom,spmi@c440000/qcom,pm8150b@2/qpnp,fg": {
+     "status": [
+      "disabled",
+      "disabled"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "qcom,pmic-pbs": {
+       "ref": [
+        14
+       ],
+       "here": [
+        5
+       ]
+      },
+      "qcom,pmic-revid": {
+       "ref": [
+        7
+       ],
+       "here": [
+        4
+       ]
+      }
+     }
+    },
+    "/soc/usbpd_pm": {
+     "status": [
+      "ok",
+      "ok"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {},
+     "changed": {
+      "mi,cell-vol-high-threshold-mv": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4500
+       ]
+      },
+      "mi,cell-vol-max-threshold-mv": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4480
+       ]
+      },
+      "mi,pd-bat-volt-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4480
+       ]
+      },
+      "mi,pd-non-ffc-bat-volt-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4450
+       ]
+      },
+      "mi,step-charge-high-vol-curr-max": {
+       "ref": [
+        4440
+       ],
+       "here": [
+        4400
+       ]
+      }
+     }
+    }
+   },
+   "summary": {
+    "commonNodes": 86,
+    "nodesWithDifferences": 28,
+    "propsOnlyInRef": 27,
+    "propsOnlyHere": 3,
+    "propsChanged": 79
+   }
+  },
+  "lineagebase_stockdtbo": {
+   "nodesOnlyInRef": [],
+   "nodesOnlyHere": [],
+   "nodes": {
+    "/soc/qcom,dp_display@ae90000": {
+     "status": [
+      "disabled",
+      "disabled"
+     ],
+     "onlyInRef": {},
+     "onlyHere": {
+      "qcom,max-dp-dsc-blks": [
+       2
+      ],
+      "qcom,max-dp-dsc-input-width-pixs": [
+       2048
+      ]
+     },
+     "changed": {}
+    }
+   },
+   "summary": {
+    "commonNodes": 95,
+    "nodesWithDifferences": 1,
+    "propsOnlyInRef": 0,
+    "propsOnlyHere": 2,
+    "propsChanged": 0
+   }
+  }
+ },
+ "image": {
+  "bytes": 55658512,
+  "sha256": "cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6"
+ },
+ "builtinDriverCoverage": {
+  "stock": {
+   "enabledNodesWithCompatible": 886,
+   "nodesWithoutBuiltinDriver": 83,
+   "undrivenCompatibles": [
+    "android,firmware",
+    "android,fstab",
+    "android,vbmeta",
+    "android,vendor",
+    "arm,arch-cache",
+    "awinic,aw8697_haptic",
+    "modem,md-testing-mode",
+    "qcom,btfmslim_slave",
+    "qcom,core-hang-detect",
+    "qcom,coresight-csr",
+    "qcom,coresight-dummy",
+    "qcom,coresight-hwevent",
+    "qcom,coresight-remote-etm",
+    "qcom,debugfs-qmp-client",
+    "qcom,demux",
+    "qcom,haptics",
+    "qcom,ipcc-self-ping",
+    "qcom,jtagv8-mm",
+    "qcom,kona-debugcc",
+    "qcom,kryo",
+    "qcom,mem-offline",
+    "qcom,msm-compr-dsp",
+    "qcom,msm-geni-console",
+    "qcom,msm-hdmi-dba-codec-rx",
+    "qcom,msm-imem",
+    "qcom,msm-rtb",
+    "qcom,msm_tspp",
+    "qcom,smb1390-slave",
+    "qcom,smp2p-interrupt-qvrexternal-5-out",
+    "qcom,smp2p-interrupt-rdbg-2-in",
+    "qcom,smp2p-interrupt-rdbg-2-out",
+    "qcom,smp2p-interrupt-rdbg-5-in",
+    "qcom,smp2p-interrupt-rdbg-5-out",
+    "qcom,tz-log",
+    "qcom,wil6210"
+   ]
+  },
+  "ki_on_device": {
+   "enabledNodesWithCompatible": 796,
+   "nodesWithoutBuiltinDriver": 81,
+   "undrivenCompatibles": [
+    "android,firmware",
+    "android,fstab",
+    "android,vbmeta",
+    "android,vendor",
+    "arm,arch-cache",
+    "awinic,aw8697_haptic",
+    "modem,md-testing-mode",
+    "qcom,audio-pkt",
+    "qcom,audio-pkt-core-platform",
+    "qcom,audio_prm",
+    "qcom,btfmslim_slave",
+    "qcom,core-hang-detect",
+    "qcom,coresight-csr",
+    "qcom,coresight-dummy",
+    "qcom,coresight-remote-etm",
+    "qcom,debugfs-qmp-client",
+    "qcom,demux",
+    "qcom,gpr",
+    "qcom,haptics",
+    "qcom,ipcc-self-ping",
+    "qcom,kona-debugcc",
+    "qcom,kryo",
+    "qcom,mem-offline",
+    "qcom,msm-compr-dsp",
+    "qcom,msm-geni-console",
+    "qcom,msm-hdmi-dba-codec-rx",
+    "qcom,msm-imem",
+    "qcom,msm-rtb",
+    "qcom,msm_tspp",
+    "qcom,smb1390-slave",
+    "qcom,smp2p-interrupt-qvrexternal-5-out",
+    "qcom,smp2p-interrupt-rdbg-2-in",
+    "qcom,smp2p-interrupt-rdbg-2-out",
+    "qcom,smp2p-interrupt-rdbg-5-in",
+    "qcom,smp2p-interrupt-rdbg-5-out",
+    "qcom,spf-core-platform",
+    "qcom,spf_core",
+    "qcom,tz-log",
+    "qcom,voice_mhi_gpr",
+    "qcom,wil6210"
+   ]
+  },
+  "lineage": {
+   "enabledNodesWithCompatible": 767,
+   "nodesWithoutBuiltinDriver": 72,
+   "undrivenCompatibles": [
+    "android,firmware",
+    "android,fstab",
+    "android,vbmeta",
+    "android,vendor",
+    "arm,arch-cache",
+    "awinic,aw8697_haptic",
+    "modem,md-testing-mode",
+    "qcom,audio-pkt",
+    "qcom,audio-pkt-core-platform",
+    "qcom,audio_prm",
+    "qcom,btfmslim_slave",
+    "qcom,core-hang-detect",
+    "qcom,debugfs-qmp-client",
+    "qcom,demux",
+    "qcom,gpr",
+    "qcom,haptics",
+    "qcom,ipcc-self-ping",
+    "qcom,kona-debugcc",
+    "qcom,kryo",
+    "qcom,msm-compr-dsp",
+    "qcom,msm-geni-console",
+    "qcom,msm-hdmi-dba-codec-rx",
+    "qcom,msm-imem",
+    "qcom,msm-rtb",
+    "qcom,msm_tspp",
+    "qcom,smb1390-slave",
+    "qcom,smp2p-interrupt-qvrexternal-5-out",
+    "qcom,smp2p-interrupt-rdbg-2-in",
+    "qcom,smp2p-interrupt-rdbg-2-out",
+    "qcom,smp2p-interrupt-rdbg-5-in",
+    "qcom,smp2p-interrupt-rdbg-5-out",
+    "qcom,spf-core-platform",
+    "qcom,spf_core",
+    "qcom,tz-log",
+    "qcom,voice_mhi_gpr",
+    "qcom,wil6210"
+   ]
+  },
+  "lineagebase_stockdtbo": {
+   "enabledNodesWithCompatible": 766,
+   "nodesWithoutBuiltinDriver": 72,
+   "undrivenCompatibles": [
+    "android,firmware",
+    "android,fstab",
+    "android,vbmeta",
+    "android,vendor",
+    "arm,arch-cache",
+    "awinic,aw8697_haptic",
+    "modem,md-testing-mode",
+    "qcom,audio-pkt",
+    "qcom,audio-pkt-core-platform",
+    "qcom,audio_prm",
+    "qcom,btfmslim_slave",
+    "qcom,core-hang-detect",
+    "qcom,debugfs-qmp-client",
+    "qcom,demux",
+    "qcom,gpr",
+    "qcom,haptics",
+    "qcom,ipcc-self-ping",
+    "qcom,kona-debugcc",
+    "qcom,kryo",
+    "qcom,msm-compr-dsp",
+    "qcom,msm-geni-console",
+    "qcom,msm-hdmi-dba-codec-rx",
+    "qcom,msm-imem",
+    "qcom,msm-rtb",
+    "qcom,msm_tspp",
+    "qcom,smb1390-slave",
+    "qcom,smp2p-interrupt-qvrexternal-5-out",
+    "qcom,smp2p-interrupt-rdbg-2-in",
+    "qcom,smp2p-interrupt-rdbg-2-out",
+    "qcom,smp2p-interrupt-rdbg-5-in",
+    "qcom,smp2p-interrupt-rdbg-5-out",
+    "qcom,spf-core-platform",
+    "qcom,spf_core",
+    "qcom,tz-log",
+    "qcom,voice_mhi_gpr",
+    "qcom,wil6210"
+   ]
+  }
+ },
+ "undrivenDelta": {
+  "stock_minus_ki_on_device": [
+   "qcom,coresight-hwevent",
+   "qcom,jtagv8-mm"
+  ],
+  "stock_minus_lineage": [
+   "qcom,coresight-csr",
+   "qcom,coresight-dummy",
+   "qcom,coresight-hwevent",
+   "qcom,coresight-remote-etm",
+   "qcom,jtagv8-mm",
+   "qcom,mem-offline"
+  ],
+  "stock_minus_lineagebase_stockdtbo": [
+   "qcom,coresight-csr",
+   "qcom,coresight-dummy",
+   "qcom,coresight-hwevent",
+   "qcom,coresight-remote-etm",
+   "qcom,jtagv8-mm",
+   "qcom,mem-offline"
+  ],
+  "ki_on_device_minus_stock": [
+   "qcom,audio-pkt",
+   "qcom,audio-pkt-core-platform",
+   "qcom,audio_prm",
+   "qcom,gpr",
+   "qcom,spf-core-platform",
+   "qcom,spf_core",
+   "qcom,voice_mhi_gpr"
+  ],
+  "ki_on_device_minus_lineage": [
+   "qcom,coresight-csr",
+   "qcom,coresight-dummy",
+   "qcom,coresight-remote-etm",
+   "qcom,mem-offline"
+  ],
+  "ki_on_device_minus_lineagebase_stockdtbo": [
+   "qcom,coresight-csr",
+   "qcom,coresight-dummy",
+   "qcom,coresight-remote-etm",
+   "qcom,mem-offline"
+  ],
+  "lineage_minus_stock": [
+   "qcom,audio-pkt",
+   "qcom,audio-pkt-core-platform",
+   "qcom,audio_prm",
+   "qcom,gpr",
+   "qcom,spf-core-platform",
+   "qcom,spf_core",
+   "qcom,voice_mhi_gpr"
+  ],
+  "lineage_minus_ki_on_device": [],
+  "lineage_minus_lineagebase_stockdtbo": [],
+  "lineagebase_stockdtbo_minus_stock": [
+   "qcom,audio-pkt",
+   "qcom,audio-pkt-core-platform",
+   "qcom,audio_prm",
+   "qcom,gpr",
+   "qcom,spf-core-platform",
+   "qcom,spf_core",
+   "qcom,voice_mhi_gpr"
+  ],
+  "lineagebase_stockdtbo_minus_ki_on_device": [],
+  "lineagebase_stockdtbo_minus_lineage": []
+ }
+}

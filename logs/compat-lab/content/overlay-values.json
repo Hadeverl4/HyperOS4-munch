@@ -1,0 +1,689 @@
+{
+ "DevicesAndroidOverlay.apk": {
+  "sharedDefault": 19,
+  "different": 7,
+  "same": 12,
+  "configs": [
+   "(default)",
+   "440dpi",
+   "ar",
+   "bo-rCN",
+   "de",
+   "es",
+   "es-rUS",
+   "fr",
+   "ja",
+   "ko",
+   "land",
+   "pt-rBR"
+  ],
+  "diff": {
+   "dimen/rounded_corner_radius": {
+    "donor": [
+     "t=0x05 d=0x0000be00 (s=0x0008 r=0x00)",
+     "(dimension) 190.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00006a00 (s=0x0008 r=0x00)",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/rounded_corner_radius_bottom": {
+    "donor": [
+     "t=0x05 d=0x0000be00 (s=0x0008 r=0x00)",
+     "(dimension) 190.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00006a00 (s=0x0008 r=0x00)",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/rounded_corner_radius_top": {
+    "donor": [
+     "t=0x05 d=0x0000be00 (s=0x0008 r=0x00)",
+     "(dimension) 190.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00006a00 (s=0x0008 r=0x00)",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/status_bar_height_default": {
+    "donor": [
+     "t=0x05 d=0x00009600 (s=0x0008 r=0x00)",
+     "(dimension) 150.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00005000 (s=0x0008 r=0x00)",
+     "(dimension) 80.000000px"
+    ]
+   },
+   "dimen/status_bar_height_portrait": {
+    "donor": [
+     "t=0x05 d=0x00009600 (s=0x0008 r=0x00)",
+     "(dimension) 150.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00005000 (s=0x0008 r=0x00)",
+     "(dimension) 80.000000px"
+    ]
+   },
+   "string/config_dozeComponent": {
+    "donor": [
+     "t=0x03 d=0x00000002 (s=0x0008 r=0x00)",
+     "(string8) \"com.android.systemui/com.android.keyguard.doze.MiuiDozeService\""
+    ],
+    "stock": [
+     "t=0x03 d=0x00000000 (s=0x0008 r=0x00)",
+     "(string8) \"com.android.systemui/com.android.systemui.doze.DozeService\""
+    ]
+   },
+   "string/config_mainBuiltInDisplayCutout": {
+    "donor": [
+     "t=0x03 d=0x00000000 (s=0x0008 r=0x00)",
+     "(string8) \"M 0,0 H -37 V 150 H 37 V 0 H 0 Z\""
+    ],
+    "stock": [
+     "t=0x03 d=0x00000003 (s=0x0008 r=0x00)",
+     "(string8) \"M 0,0 H -27 V 80 H 27 V 0 H 0 Z\""
+    ]
+   }
+  },
+  "stockOnly": [],
+  "donorOnlyCount": 5
+ },
+ "DevicesOverlay.apk": {
+  "sharedDefault": 4,
+  "different": 1,
+  "same": 3,
+  "configs": [
+   "(default)",
+   "440dpi",
+   "land",
+   "nodpi",
+   "port",
+   "sw600dp-land",
+   "sw600dp-port",
+   "sw720dp-land",
+   "sw720dp-port",
+   "xxhdpi"
+  ],
+  "diff": {
+   "dimen/rounded_corner_content_padding": {
+    "donor": [
+     "t=0x05 d=0x00006400 (s=0x0008 r=0x00)",
+     "(dimension) 100.000000px"
+    ],
+    "stock": [
+     "t=0x05 d=0x00003400 (s=0x0008 r=0x00)",
+     "(dimension) 52.000000px"
+    ]
+   }
+  },
+  "stockOnly": [
+   "bool/new_round_corner_size",
+   "dimen/new_round_height_bottom",
+   "dimen/new_round_height_top",
+   "dimen/notch_height",
+   "dimen/notch_width",
+   "drawable/screen_round_corner_bottom",
+   "drawable/screen_round_corner_bottom_rot180",
+   "drawable/screen_round_corner_bottom_rot270",
+   "drawable/screen_round_corner_bottom_rot90",
+   "drawable/screen_round_corner_top",
+   "drawable/screen_round_corner_top_rot180",
+   "drawable/screen_round_corner_top_rot270",
+   "drawable/screen_round_corner_top_rot90",
+   "integer/flash_force_off_light_state",
+   "raw/wireless_strong"
+  ],
+  "donorOnlyCount": 1617
+ },
+ "MiuiFrameworkResOverlay.apk": {
+  "sharedDefault": 41,
+  "different": 21,
+  "same": 20,
+  "configs": [
+   "(default)"
+  ],
+  "diff": {
+   "array/config_hightGrayBrightnessLevels": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=5",
+     "#0 (Key=0x01000001): (color) #00000258",
+     "#1 (Key=0x01000002): (color) #000007d0",
+     "#2 (Key=0x01000003): (color) #000012c0",
+     "#3 (Key=0x01000004): (color) #00001770",
+     "#4 (Key=0x01000005): (color) #00001fff"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=5",
+     "#0 (Key=0x01000001): (color) #00000096",
+     "#1 (Key=0x01000002): (color) #000001f4",
+     "#2 (Key=0x01000003): (color) #000004b0",
+     "#3 (Key=0x01000004): (color) #000005dc",
+     "#4 (Key=0x01000005): (color) #000007ff"
+    ]
+   },
+   "array/config_lowGrayBrightnessLevels": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=5",
+     "#0 (Key=0x01000001): (color) #00000190",
+     "#1 (Key=0x01000002): (color) #00000258",
+     "#2 (Key=0x01000003): (color) #00000af0",
+     "#3 (Key=0x01000004): (color) #00000c80",
+     "#4 (Key=0x01000005): (color) #00001fff"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=5",
+     "#0 (Key=0x01000001): (color) #00000064",
+     "#1 (Key=0x01000002): (color) #00000096",
+     "#2 (Key=0x01000003): (color) #000002bc",
+     "#3 (Key=0x01000004): (color) #00000320",
+     "#4 (Key=0x01000005): (color) #000007ff"
+    ]
+   },
+   "array/config_touch_cover_protection_rect": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=4",
+     "#0 (Key=0x01000001): (color) #00000000",
+     "#1 (Key=0x01000002): (color) #00000000",
+     "#2 (Key=0x01000003): (color) #000005a0",
+     "#3 (Key=0x01000004): (color) #000002ee"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=4",
+     "#0 (Key=0x01000001): (color) #00000000",
+     "#1 (Key=0x01000002): (color) #00000000",
+     "#2 (Key=0x01000003): (color) #00000438",
+     "#3 (Key=0x01000004): (color) #00000226"
+    ]
+   },
+   "bool/config_frontcamera_circle_black": {
+    "donor": [
+     "t=0x12 d=0x00000000 (s=0x0008 r=0x00)",
+     "(color) #00000000"
+    ],
+    "stock": [
+     "t=0x12 d=0xffffffff (s=0x0008 r=0x00)",
+     "(color) #ffffffff"
+    ]
+   },
+   "dimen/config_GammaLinearConvertAValue": {
+    "donor": [
+     "t=0x04 d=0x3e5bbfed (s=0x0008 r=0x00)",
+     "(float) 0.214599"
+    ],
+    "stock": [
+     "t=0x04 d=0x3ea0c49c (s=0x0008 r=0x00)",
+     "(float) 0.314"
+    ]
+   },
+   "dimen/config_GammaLinearConvertBValue": {
+    "donor": [
+     "t=0x04 d=0x3e91c020 (s=0x0008 r=0x00)",
+     "(float) 0.284669"
+    ],
+    "stock": [
+     "t=0x04 d=0x3d75c28f (s=0x0008 r=0x00)",
+     "(float) 0.06"
+    ]
+   },
+   "dimen/config_GammaLinearConvertCValue": {
+    "donor": [
+     "t=0x04 d=0x3ef19bf2 (s=0x0008 r=0x00)",
+     "(float) 0.471893"
+    ],
+    "stock": [
+     "t=0x04 d=0x3e624dd3 (s=0x0008 r=0x00)",
+     "(float) 0.221"
+    ]
+   },
+   "dimen/config_GammaLinearConvertRValue": {
+    "donor": [
+     "t=0x04 d=0x3ecccccd (s=0x0008 r=0x00)",
+     "(float) 0.4"
+    ],
+    "stock": [
+     "t=0x04 d=0x3e4ccccd (s=0x0008 r=0x00)",
+     "(float) 0.2"
+    ]
+   },
+   "integer/config_auto_brightness_rates_slow": {
+    "donor": [
+     "t=0x10 d=0x00000010 (s=0x0008 r=0x00)",
+     "(color) #00000010"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000008 (s=0x0008 r=0x00)",
+     "(color) #00000008"
+    ]
+   },
+   "integer/config_autobrightness_dark_brightness": {
+    "donor": [
+     "t=0x10 d=0x000000c4 (s=0x0008 r=0x00)",
+     "(color) #000000c4"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000062 (s=0x0008 r=0x00)",
+     "(color) #00000062"
+    ]
+   },
+   "integer/config_autobrightness_dark_rate": {
+    "donor": [
+     "t=0x10 d=0x00000028 (s=0x0008 r=0x00)",
+     "(color) #00000028"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000014 (s=0x0008 r=0x00)",
+     "(color) #00000014"
+    ]
+   },
+   "integer/config_back_tap_touch_event_debounce": {
+    "donor": [
+     "t=0x10 d=0x000003e8 (s=0x0008 r=0x00)",
+     "(color) #000003e8"
+    ],
+    "stock": [
+     "t=0x10 d=0x000007d0 (s=0x0008 r=0x00)",
+     "(color) #000007d0"
+    ]
+   },
+   "integer/config_backlightBit": {
+    "donor": [
+     "t=0x10 d=0x0000000e (s=0x0008 r=0x00)",
+     "(color) #0000000e"
+    ],
+    "stock": [
+     "t=0x10 d=0x0000000c (s=0x0008 r=0x00)",
+     "(color) #0000000c"
+    ]
+   },
+   "integer/config_brightness_brightening_rate": {
+    "donor": [
+     "t=0x10 d=0x00000384 (s=0x0008 r=0x00)",
+     "(color) #00000384"
+    ],
+    "stock": [
+     "t=0x10 d=0x000001c2 (s=0x0008 r=0x00)",
+     "(color) #000001c2"
+    ]
+   },
+   "integer/config_dynamicdebounce1": {
+    "donor": [
+     "t=0x10 d=0x00002710 (s=0x0008 r=0x00)",
+     "(color) #00002710"
+    ],
+    "stock": [
+     "t=0x10 d=0x00001388 (s=0x0008 r=0x00)",
+     "(color) #00001388"
+    ]
+   },
+   "integer/config_hbmBacklightBit": {
+    "donor": [
+     "t=0x10 d=0x0000000d (s=0x0008 r=0x00)",
+     "(color) #0000000d"
+    ],
+    "stock": [
+     "t=0x10 d=0x0000000c (s=0x0008 r=0x00)",
+     "(color) #0000000c"
+    ]
+   },
+   "integer/config_hbm_maxnit": {
+    "donor": [
+     "t=0x10 d=0x000001f4 (s=0x0008 r=0x00)",
+     "(color) #000001f4"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000190 (s=0x0008 r=0x00)",
+     "(color) #00000190"
+    ]
+   },
+   "integer/config_nightLightBrightnessMinimum": {
+    "donor": [
+     "t=0x10 d=0x00000004 (s=0x0008 r=0x00)",
+     "(color) #00000004"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000005 (s=0x0008 r=0x00)",
+     "(color) #00000005"
+    ]
+   },
+   "integer/config_nightLightColorDefault": {
+    "donor": [
+     "t=0x10 d=0x00000023 (s=0x0008 r=0x00)",
+     "(color) #00000023"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000046 (s=0x0008 r=0x00)",
+     "(color) #00000046"
+    ]
+   },
+   "integer/config_nightLightColorMaximum": {
+    "donor": [
+     "t=0x10 d=0x0000002c (s=0x0008 r=0x00)",
+     "(color) #0000002c"
+    ],
+    "stock": [
+     "t=0x10 d=0x00000058 (s=0x0008 r=0x00)",
+     "(color) #00000058"
+    ]
+   },
+   "integer/config_nightLightColorMinimum": {
+    "donor": [
+     "t=0x10 d=0x0000001f (s=0x0008 r=0x00)",
+     "(color) #0000001f"
+    ],
+    "stock": [
+     "t=0x10 d=0x0000003e (s=0x0008 r=0x00)",
+     "(color) #0000003e"
+    ]
+   }
+  },
+  "stockOnly": [
+   "array/config_hbm_backlight_levels",
+   "array/config_hbm_lux_levels",
+   "array/config_hbm_nit_levels",
+   "bool/config_nightLightSupported",
+   "bool/is_dirac_supported"
+  ],
+  "donorOnlyCount": 37
+ },
+ "AospFrameworkResOverlay.apk": {
+  "sharedDefault": 27,
+  "different": 10,
+  "same": 17,
+  "configs": [
+   "(default)",
+   "440dpi",
+   "ar-rXB",
+   "en-rXA",
+   "xhdpi",
+   "xxhdpi",
+   "xxxhdpi"
+  ],
+  "diff": {
+   "array/config_ambientBrighteningThresholds": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=8",
+     "#0 (Key=0x01000001): (color) #00000002",
+     "#1 (Key=0x01000002): (color) #00000006",
+     "#2 (Key=0x01000003): (color) #0000000a",
+     "#3 (Key=0x01000004): (color) #0000001e",
+     "#4 (Key=0x01000005): (color) #00000064",
+     "#5 (Key=0x01000006): (color) #00000190",
+     "#6 (Key=0x01000007): (color) #00000258",
+     "#7 (Key=0x01000008): (color) #000003e8"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=8",
+     "#0 (Key=0x01000001): (color) #00000004",
+     "#1 (Key=0x01000002): (color) #00000005",
+     "#2 (Key=0x01000003): (color) #0000000a",
+     "#3 (Key=0x01000004): (color) #0000001e",
+     "#4 (Key=0x01000005): (color) #00000064",
+     "#5 (Key=0x01000006): (color) #00000190",
+     "#6 (Key=0x01000007): (color) #00000258",
+     "#7 (Key=0x01000008): (color) #000003e8"
+    ]
+   },
+   "array/config_autoBrightnessDisplayValuesNits": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=133",
+     "#0 (Key=0x01000001): (color) #00000001",
+     "#1 (Key=0x01000002): (float) 6.43",
+     "#2 (Key=0x01000003): (float) 10.87",
+     "#3 (Key=0x01000004): (float) 15.3",
+     "#4 (Key=0x01000005): (float) 19.73",
+     "#5 (Key=0x01000006): (float) 24.17",
+     "#6 (Key=0x01000007): (float) 28.6",
+     "#7 (Key=0x01000008): (float) 30.84",
+     "#8 (Key=0x01000009): (float) 32.07",
+     "#9 (Key=0x0100000a): (float) 33.54"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=108",
+     "#0 (Key=0x01000001): (float) 3.5",
+     "#1 (Key=0x01000002): (float) 4.3",
+     "#2 (Key=0x01000003): (float) 5",
+     "#3 (Key=0x01000004): (float) 17",
+     "#4 (Key=0x01000005): (float) 24",
+     "#5 (Key=0x01000006): (float) 31",
+     "#6 (Key=0x01000007): (float) 34",
+     "#7 (Key=0x01000008): (float) 46",
+     "#8 (Key=0x01000009): (float) 59",
+     "#9 (Key=0x0100000a): (float) 76"
+    ]
+   },
+   "array/config_autoBrightnessLcdBacklightValues": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=133",
+     "#0 (Key=0x01000001): (color) #00000005",
+     "#1 (Key=0x01000002): (color) #0000001e",
+     "#2 (Key=0x01000003): (color) #00000033",
+     "#3 (Key=0x01000004): (color) #00000048",
+     "#4 (Key=0x01000005): (color) #0000005c",
+     "#5 (Key=0x01000006): (color) #00000071",
+     "#6 (Key=0x01000007): (color) #00000086",
+     "#7 (Key=0x01000008): (color) #00000090",
+     "#8 (Key=0x01000009): (color) #00000096",
+     "#9 (Key=0x0100000a): (color) #0000009d"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=108",
+     "#0 (Key=0x01000001): (color) #0000000e",
+     "#1 (Key=0x01000002): (color) #00000011",
+     "#2 (Key=0x01000003): (color) #00000014",
+     "#3 (Key=0x01000004): (color) #00000047",
+     "#4 (Key=0x01000005): (color) #00000066",
+     "#5 (Key=0x01000006): (color) #00000079",
+     "#6 (Key=0x01000007): (color) #0000008b",
+     "#7 (Key=0x01000008): (color) #000000bc",
+     "#8 (Key=0x01000009): (color) #000000f1",
+     "#9 (Key=0x0100000a): (color) #00000137"
+    ]
+   },
+   "array/config_autoBrightnessLevels": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=132",
+     "#0 (Key=0x01000001): (color) #00000001",
+     "#1 (Key=0x01000002): (color) #00000002",
+     "#2 (Key=0x01000003): (color) #00000003",
+     "#3 (Key=0x01000004): (color) #00000004",
+     "#4 (Key=0x01000005): (color) #00000005",
+     "#5 (Key=0x01000006): (color) #00000006",
+     "#6 (Key=0x01000007): (color) #00000007",
+     "#7 (Key=0x01000008): (color) #00000008",
+     "#8 (Key=0x01000009): (color) #00000009",
+     "#9 (Key=0x0100000a): (color) #0000000a"
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=107",
+     "#0 (Key=0x01000001): (color) #00000001",
+     "#1 (Key=0x01000002): (color) #00000002",
+     "#2 (Key=0x01000003): (color) #00000004",
+     "#3 (Key=0x01000004): (color) #00000006",
+     "#4 (Key=0x01000005): (color) #00000008",
+     "#5 (Key=0x01000006): (color) #0000000a",
+     "#6 (Key=0x01000007): (color) #0000000f",
+     "#7 (Key=0x01000008): (color) #00000014",
+     "#8 (Key=0x01000009): (color) #00000019",
+     "#9 (Key=0x0100000a): (color) #0000001e"
+    ]
+   },
+   "bool/config_adaptive_sleep_available": {
+    "donor": [
+     "t=0x12 d=0xffffffff (s=0x0008 r=0x00)",
+     "(color) #ffffffff"
+    ],
+    "stock": [
+     "t=0x12 d=0x00000000 (s=0x0008 r=0x00)",
+     "(color) #00000000"
+    ]
+   },
+   "dimen/config_screenBrightnessDimFloat": {
+    "donor": [
+     "t=0x04 d=0x39c0060c (s=0x0008 r=0x00)",
+     "(float) 0.000366256"
+    ],
+    "stock": [
+     "t=0x04 d=0x3a801006 (s=0x0008 r=0x00)",
+     "(float) 0.00097704"
+    ]
+   },
+   "dimen/config_screenBrightnessSettingDefaultFloat": {
+    "donor": [
+     "t=0x04 d=0x3d64c726 (s=0x0008 r=0x00)",
+     "(float) 0.055854"
+    ],
+    "stock": [
+     "t=0x04 d=0x3d991322 (s=0x0008 r=0x00)",
+     "(float) 0.0747435"
+    ]
+   },
+   "dimen/config_screenBrightnessSettingMinimumFloat": {
+    "donor": [
+     "t=0x04 d=0x39c0060c (s=0x0008 r=0x00)",
+     "(float) 0.000366256"
+    ],
+    "stock": [
+     "t=0x04 d=0x3a801006 (s=0x0008 r=0x00)",
+     "(float) 0.00097704"
+    ]
+   },
+   "integer/config_brightness_ramp_rate_fast": {
+    "donor": [
+     "t=0x10 d=0x00001344 (s=0x0008 r=0x00)",
+     "(color) #00001344"
+    ],
+    "stock": [
+     "t=0x10 d=0x000009a2 (s=0x0008 r=0x00)",
+     "(color) #000009a2"
+    ]
+   },
+   "integer/config_brightness_ramp_rate_slow": {
+    "donor": [
+     "t=0x10 d=0x00000f6a (s=0x0008 r=0x00)",
+     "(color) #00000f6a"
+    ],
+    "stock": [
+     "t=0x10 d=0x000007b5 (s=0x0008 r=0x00)",
+     "(color) #000007b5"
+    ]
+   }
+  },
+  "stockOnly": [
+   "array/correct_brightness_video",
+   "bool/config_allowAllRotations",
+   "dimen/CameraCircleBlackView_height",
+   "dimen/CameraCircleBlackView_radius",
+   "dimen/CameraCircleBlackView_width",
+   "integer/config_screenBrightnessDim",
+   "integer/config_screenBrightnessSettingDefault",
+   "integer/config_screenBrightnessSettingMaximum",
+   "integer/config_screenBrightnessSettingMinimum"
+  ],
+  "donorOnlyCount": 24
+ },
+ "SettingsRroDeviceHideStatusBarOverlay.apk": {
+  "sharedDefault": 1,
+  "different": 0,
+  "same": 1,
+  "configs": [
+   "(default)",
+   "440dpi",
+   "night",
+   "night-440dpi",
+   "night-xhdpi",
+   "night-xxhdpi",
+   "night-xxxhdpi",
+   "xhdpi",
+   "xxhdpi",
+   "xxxhdpi"
+  ],
+  "diff": {},
+  "stockOnly": [],
+  "donorOnlyCount": 10
+ },
+ "SettingsRroDeviceTypeOverlay.apk": {
+  "sharedDefault": 1,
+  "different": 0,
+  "same": 1,
+  "configs": [
+   "(default)",
+   "440dpi",
+   "night-440dpi",
+   "night-xhdpi",
+   "night-xxhdpi",
+   "night-xxxhdpi",
+   "xhdpi",
+   "xxhdpi",
+   "xxxhdpi"
+  ],
+  "diff": {},
+  "stockOnly": [],
+  "donorOnlyCount": 4
+ },
+ "SettingsRroDeviceConfigOverlay.apk": {
+  "sharedDefault": 1,
+  "different": 1,
+  "same": 0,
+  "configs": [
+   "(default)"
+  ],
+  "diff": {
+   "array/TIME_STAMP": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=1",
+     "#0 (Key=0x01000001): (string8) \"1747300510\""
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=1",
+     "#0 (Key=0x01000001): (string8) \"1631932935\""
+    ]
+   }
+  },
+  "stockOnly": [],
+  "donorOnlyCount": 1
+ },
+ "MiuiBtRRODeviceConfigOverlay.apk": {
+  "sharedDefault": 1,
+  "different": 1,
+  "same": 0,
+  "configs": [
+   "(default)"
+  ],
+  "diff": {
+   "array/TIME_STAMP": {
+    "donor": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=1",
+     "#0 (Key=0x01000001): (string8) \"1747300510\""
+    ],
+    "stock": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=1",
+     "#0 (Key=0x01000001): (string8) \"1631932935\""
+    ]
+   }
+  },
+  "stockOnly": [],
+  "donorOnlyCount": 1
+ }
+}

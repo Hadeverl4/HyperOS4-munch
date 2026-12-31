@@ -1,0 +1,34 @@
+{
+  "status": "OFFLINE_STAGING_ONLY_INCOMPLETE_APEX_NOT_CHECKVINTF",
+  "sourceInputs": 86,
+  "shippingApiLevel": 31,
+  "kernelRelease": "4.19.157-perf-ge7d64d2c1baa",
+  "sourceAospCommit": "AOSP platform/system/libvintf 9a095008eaf2b4ac7cb6e9d2da6aeca596f04062",
+  "missingData": [
+    "APEX VINTF fragments not activated by apexd_host or fully extracted from all donor/vendor APEX packages",
+    "Original ODM VINTF manifests and vendor SKU-specific manifests not fully audited",
+    "Runtime kernel and HAL service state not measured on physical phone",
+    "Official checkvintf (android17-release build) was run separately on these inputs: INCOMPATIBLE, see logs/compat-lab/checkvintf-a17-report.md; /odm and /apex were mapped to empty directories"
+  ],
+  "inputDirectory": "work/compat-lab/checkvintf-input-v1",
+  "recordedCommand": [
+    "checkvintf",
+    "--check-compat",
+    "--dirmap",
+    "/system:/stage/root/system",
+    "--dirmap",
+    "/vendor:/stage/root/vendor",
+    "--dirmap",
+    "/product:/stage/root/product",
+    "--dirmap",
+    "/system_ext:/stage/root/system_ext",
+    "--dirmap",
+    "/odm:/empty/odm",
+    "--dirmap",
+    "/apex:/empty/apex",
+    "--kernel",
+    "4.19.157:/stage/kernel/config",
+    "--property",
+    "ro.product.first_api_level=31"
+  ]
+}

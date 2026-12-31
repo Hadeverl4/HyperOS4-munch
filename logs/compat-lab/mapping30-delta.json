@@ -1,0 +1,35 @@
+[
+  {
+    "partition": "system",
+    "stockSHA256": "71e76e8c68fe9a2a7a0aae85222c4b4bf42de02a4d0ebde3523d623c949199a8",
+    "referenceSHA256": "a3197210272b2f8636f361355bdc8aeb582ad3d6853f00b2bd574d569967c956",
+    "addedLines": 39,
+    "removedLines": 8,
+    "files": [
+      "logs/vintf/unpacked/munch-system/system/etc/selinux/mapping/30.0.cil",
+      "logs/reference-ki/unpacked/ki-system/system/etc/selinux/mapping/30.0.cil"
+    ]
+  },
+  {
+    "partition": "system_ext",
+    "stockSHA256": "691d60368e79414f66de79f6e76ee3beda6ad4c01239abc16e9709a40aac8f38",
+    "referenceSHA256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0",
+    "addedLines": 96,
+    "removedLines": 0,
+    "files": [
+      "logs/vintf/unpacked/munch-system_ext/etc/selinux/mapping/30.0.cil",
+      "logs/reference-ki/unpacked/ki-system_ext/etc/selinux/mapping/30.0.cil"
+    ]
+  },
+  {
+    "partition": "product",
+    "stockSHA256": "c8aecba13b2c97b48675a21e72f87f748d4a7556733c320d5d0d57537f40ba2b",
+    "referenceSHA256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef",
+    "addedLines": 6,
+    "removedLines": 0,
+    "files": [
+      "logs/vintf/unpacked/munch-product/etc/selinux/mapping/30.0.cil",
+      "logs/reference-ki/unpacked/ki-product/etc/selinux/mapping/30.0.cil"
+    ]
+  }
+]

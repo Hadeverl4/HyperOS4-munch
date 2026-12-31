@@ -1,0 +1,40 @@
+{
+ "status": "PASS",
+ "problems": [],
+ "notes": [],
+ "product.img": {
+  "bytes": 3242008576,
+  "sha256": "09283baad0aa4eb17650e0b9272658d27b2b86e465f41f73b62d49e2db97a91e"
+ },
+ "system_ext.img": {
+  "bytes": 856018944,
+  "sha256": "93ac1289e4710ec08e4b286a0a2ac835a8f7ea6487b58ab41eb3294d73728a23"
+ },
+ "stagedFilesChecked": 227,
+ "productPackages": 116,
+ "privAppsChecked": 32,
+ "privAppsNotFullyAllowlisted": [],
+ "removableListPathsMissingInImage": [
+  "/product/data-app/wps-lite/wps-lite.apk",
+  "/product/data-app/BaiduIME/BaiduIME.apk",
+  "/product/data-app/iFlytekIME/iFlytekIME.apk",
+  "/product/data-app/MIUIMiDrive/MIUIMiDrive.apk",
+  "/product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk",
+  "/product/data-app/VoiceAssistProxy/VoiceAssistProxy.apk",
+  "/product/data-app/LogMaster_T/LogMaster_T.apk",
+  "/product/data-app/MIUIXiaoAiSpeechEngine/MIUIXiaoAiSpeechEngine.apk",
+  "/product/data-app/OS4VipAccount/OS4VipAccount.apk"
+ ],
+ "removableListPackagesNotInProduct": [
+  "cn.wps.moffice_eng.xiaomi.lite",
+  "com.baidu.input_mi",
+  "com.iflytek.inputmethod.miui",
+  "com.miui.newmidrive",
+  "com.miui.virtualsim",
+  "com.miui.voiceassistProxy",
+  "com.xiaomi.logmaster",
+  "com.xiaomi.mibrain.speech",
+  "com.xiaomi.vipaccount"
+ ],
+ "systemExtRegionFolders": 232
+}

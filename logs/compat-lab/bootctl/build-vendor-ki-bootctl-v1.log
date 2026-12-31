@@ -1,0 +1,19 @@
+=== start 2026-12-08T00:50:49+07:00
+{
+ "name": "vendor-ki-bootctl-v1",
+ "sourceBytes": 1113554944,
+ "outputBytes": 1113579520,
+ "inodesBefore": 4053,
+ "inodesAfter": 4056,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              419941bf-190e-e1d3-d9ba-7d17f327f29d"
+ ]
+}
+OK vendor-ki-bootctl-v1
+EXIT 0 2026-12-08T01:12:10+07:00

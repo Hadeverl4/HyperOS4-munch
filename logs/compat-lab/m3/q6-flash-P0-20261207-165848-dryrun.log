@@ -1,0 +1,24 @@
+﻿[16:58:48] === flash-munch-base.ps1 Target=P0 Execute=False Wipe=Erase ===
+[16:58:48] OK sha256+size work\m3-backup\2026-11-26\boot_a.img -> boot_a (201,326,592 B)
+[16:58:48] OK sha256+size work\m3-backup\2026-11-26\vendor_boot_a.img -> vendor_boot_a (100,663,296 B)
+[16:58:48] OK sha256+size work\m3-backup\2026-11-26\dtbo_a.img -> dtbo_a (33,554,432 B)
+[16:58:48] OK sha256+size work\m3-backup\2026-11-26\vbmeta_a.img -> vbmeta_a (131,072 B)
+[16:58:48] OK sha256+size work\m3-backup\2026-11-26\vbmeta_system_a.img -> vbmeta_system_a (131,072 B)
+[16:59:24] OK sha256+size work\m3-backup\2026-11-26\super.img -> super (9,126,805,504 B)
+[16:59:24] WARNING: -Wipe Erase deletes ALL user data on the phone, including photos and files (/data/media). Back them up first.
+[16:59:24] device mode: none
+[16:59:24] DRY-RUN: no device connected (ok for a dry run)
+[16:59:24] DRY-RUN would reboot to bootloader and wait (from 'none')
+[16:59:24] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:59:24] DRY-RUN would run: fastboot.exe flash super D:\HyperOS4-munch\work\m3-backup\2026-11-26\super.img
+[16:59:24] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:59:24] DRY-RUN would run: fastboot.exe flash boot_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\boot_a.img
+[16:59:24] DRY-RUN would run: fastboot.exe flash vendor_boot_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vendor_boot_a.img
+[16:59:24] DRY-RUN would run: fastboot.exe flash dtbo_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\dtbo_a.img
+[16:59:24] DRY-RUN would run: fastboot.exe flash vbmeta_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vbmeta_a.img
+[16:59:24] DRY-RUN would run: fastboot.exe flash vbmeta_system_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vbmeta_system_a.img
+[16:59:24] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:59:24] DRY-RUN would run: fastboot.exe erase metadata
+[16:59:24] DRY-RUN would run: fastboot.exe erase userdata
+[16:59:24] DRY-RUN would run: fastboot.exe reboot
+[16:59:24] === done (P0, Execute=False, Wipe=Erase). First boot after a wipe can take several minutes. Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-P0-20261207-165848-dryrun.log ===

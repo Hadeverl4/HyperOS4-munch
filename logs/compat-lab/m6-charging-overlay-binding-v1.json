@@ -1,0 +1,193 @@
+{
+  "status": "M6_SOURCE_FDT_FRAGMENT_LINKS_EXTRACTED_RUNTIME_UNRESOLVED_NO_GO",
+  "source": {
+    "path": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/dtbo.img",
+    "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+    "verifiedEntries": 27,
+    "selectedIndex": 16,
+    "selectedEntrySha256": "ec57a0a8eea46eafb52d2f00a8e5fe6735f2beaeb2bbe4b763fa52cb6fe0e4d8"
+  },
+  "trial": {
+    "path": "work/compat-lab/kernel-build-v1/dt/munch-sm8250-overlay.dtbo",
+    "sha256": "da6c4c9ff8461c70df556b8580428ca59e72d63c4f4ec7fd7e3453655d684ecc",
+    "missing15ChargingPropertyNames": true
+  },
+  "inspectedSelectedFdtNodeCount": 1835,
+  "inspectedTrialFdtNodeCount": 2423,
+  "sourceFixupsSymbolCount": 133,
+  "sourceLocalFixupNodeCount": 319,
+  "chargerFragmentCount": 3,
+  "fragments": [
+    {
+      "fragment": "/fragment@113",
+      "targetPropertyBytes": 4,
+      "targetPhandleBE": 4294967295,
+      "targetPath": [],
+      "fixupReferences": [
+        {
+          "symbol": "qupv3_se15_i2c",
+          "reference": "/fragment@113:target:0"
+        }
+      ],
+      "chargerNodePaths": [
+        "/fragment@113/__overlay__/bq25970-master@66"
+      ],
+      "chargingPropertyInstances": 3,
+      "chargingPropertyNames": [
+        "ti,bq2597x,bus-ovp-alarm-disable",
+        "ti,bq2597x,bus-ocp-disable",
+        "ti,bq2597x,bus-ocp-alarm-disable"
+      ],
+      "batteryTableLengths": [],
+      "booleanChargingFlags": [
+        {
+          "name": "ti,bq2597x,bus-ovp-alarm-disable",
+          "bytes": 0
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-disable",
+          "bytes": 0
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-alarm-disable",
+          "bytes": 0
+        }
+      ],
+      "targetResolvedAgainstLiveBaseDtb": false
+    },
+    {
+      "fragment": "/fragment@116",
+      "targetPropertyBytes": 4,
+      "targetPhandleBE": 4294967295,
+      "targetPath": [],
+      "fixupReferences": [
+        {
+          "symbol": "qupv3_se11_i2c",
+          "reference": "/fragment@116:target:0"
+        }
+      ],
+      "chargerNodePaths": [
+        "/fragment@116/__overlay__/bq25970-slave@66"
+      ],
+      "chargingPropertyInstances": 3,
+      "chargingPropertyNames": [
+        "ti,bq2597x,bus-ovp-alarm-disable",
+        "ti,bq2597x,bus-ocp-disable",
+        "ti,bq2597x,bus-ocp-alarm-disable"
+      ],
+      "batteryTableLengths": [],
+      "booleanChargingFlags": [
+        {
+          "name": "ti,bq2597x,bus-ovp-alarm-disable",
+          "bytes": 0
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-disable",
+          "bytes": 0
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-alarm-disable",
+          "bytes": 0
+        }
+      ],
+      "targetResolvedAgainstLiveBaseDtb": false
+    },
+    {
+      "fragment": "/fragment@118",
+      "targetPropertyBytes": 4,
+      "targetPhandleBE": 4294967295,
+      "targetPath": [],
+      "fixupReferences": [
+        {
+          "symbol": "soc",
+          "reference": "/fragment@118:target:0"
+        }
+      ],
+      "chargerNodePaths": [
+        "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche"
+      ],
+      "chargingPropertyInstances": 12,
+      "chargingPropertyNames": [
+        "qcom,jeita-fcc-ranges-600",
+        "qcom,jeita-fcc-ranges-800",
+        "qcom,jeita-fcc-ranges-1000",
+        "qcom,jeita-fv-ranges-600",
+        "qcom,jeita-fv-ranges-800",
+        "qcom,jeita-fv-ranges-1000",
+        "qcom,step-chg-ranges-600",
+        "qcom,step-chg-ranges-800",
+        "qcom,step-chg-ranges-1000",
+        "qcom,cold-step-chg-ranges-600",
+        "qcom,cold-step-chg-ranges-800",
+        "qcom,cold-step-chg-ranges-1000"
+      ],
+      "batteryTableLengths": [
+        {
+          "name": "qcom,jeita-fcc-ranges-600",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,jeita-fcc-ranges-800",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,jeita-fcc-ranges-1000",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-600",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-800",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-1000",
+          "bytes": 72
+        },
+        {
+          "name": "qcom,step-chg-ranges-600",
+          "bytes": 60
+        },
+        {
+          "name": "qcom,step-chg-ranges-800",
+          "bytes": 60
+        },
+        {
+          "name": "qcom,step-chg-ranges-1000",
+          "bytes": 48
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-600",
+          "bytes": 24
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-800",
+          "bytes": 24
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-1000",
+          "bytes": 24
+        }
+      ],
+      "booleanChargingFlags": [],
+      "targetResolvedAgainstLiveBaseDtb": false
+    }
+  ],
+  "sourceChargingPropertyInstances": 18,
+  "sourceUniqueChargingPropertyNames": 15,
+  "sourceBatteryTableInstances": 12,
+  "sourceZeroByteBooleanFlags": 6,
+  "driverBindingSourceMatched": false,
+  "baseDtbAndOverlayMerged": false,
+  "selectedRealDeviceBatteryProfile": false,
+  "deviceRuntimeValidated": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_FDT_TARGET_REQUIRES_BASE_DTB_BINDING_AND_BATTERY_VARIANT_PROOF",
+  "nextSteps": [
+    "Resolve fragment target phandles and fixup symbols against the actual K40S base DTB and board selector (not nearest structural match)",
+    "Verify compatible charger drivers and battery data table formats from exact kernel source, then compare trial kernel bindings",
+    "Keep stock/vendor module ABI and OEM AVB boot trust veto until separately resolved"
+  ]
+}

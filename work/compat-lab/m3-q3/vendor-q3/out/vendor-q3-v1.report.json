@@ -1,0 +1,91 @@
+{
+ "name": "vendor-q3-v1",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "tool": "q3-build-vendor.py",
+ "source": "/img/vendor_a.img",
+ "sourceSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+ "sourceBytes": 1127686144,
+ "outputBytes": 1093128192,
+ "outputSha256": "503aa908680cffb4bbd7bbf47aec497f2e6b9b05bf8e1d6a7cc788300926eb14",
+ "inodesBefore": 4057,
+ "inodesAfter": 4059,
+ "inodeCountOk": true,
+ "changes": [
+  {
+   "kind": "file",
+   "path": "etc/fstab.qcom",
+   "replaced": true,
+   "labelFrom": "etc/fstab.qcom",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "0629c5c14d5363dcf8a83fa4d4556db4be83184a4b33d7acafc15be59473dce2"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/exfat.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/exfat.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "7d2861a96b6fa391fb981cb0f0ddf188bbbe1f2b3ff21665edeede2c72a093f4"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/init.fpc1540_ko.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.fpc1540_ko.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "6154f3c55b045d58249602ec2f06f97603cc5fe55b679958c6be99f3f695f679"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/init.gf_spi_ko.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.gf_spi_ko.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "9d04b716bf466f4f680b881fe91033ceddc2c1a44095091b031ab61d54a03ac0"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/netmgrd.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/netmgrd.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "b7719d8715cadfc3075c467a65de6597d00430ea0858c27192b7a5657c1e0651"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/hw/init.target.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/hw/init.target.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "ef7cc0c38ce15afe35e85b80435d360dd0d0d9450489ad543876dd05ec8d0a56"
+  },
+  {
+   "kind": "file",
+   "path": "etc/wifi/WCNSS_qcom_cfg.ini",
+   "replaced": false,
+   "labelFrom": "etc/wifi/qca6390/WCNSS_qcom_cfg.ini",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "d1b16a63ecda374d90140f7ce82679927b6444438815037906e42dafeec61372"
+  },
+  {
+   "kind": "symlink",
+   "path": "firmware/wlan/qca_cld/wlan_mac.bin",
+   "target": "/mnt/vendor/persist/wlan/wlan_mac.bin",
+   "labelFrom": "firmware/wlan/qca_cld/qca6390/wlan_mac.bin",
+   "selinux": "u:object_r:vendor_firmware_file:s0"
+  }
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "removedStillPresent": [],
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              ec69daa2-1294-52fb-ac87-31aab81723df"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U ec69daa2-1294-52fb-ac87-31aab81723df -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

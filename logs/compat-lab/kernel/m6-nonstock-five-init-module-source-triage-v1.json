@@ -1,0 +1,225 @@
+{
+  "status": "M6_FIVE_NON_VENDOR_KO_INIT_REFERENCES_ALL_TRIAGED_NOT_DEVICE_READY",
+  "boundedAuditDefinition": "Classify all five names absent from original 44 stock vendor KO list using exact source init rows, config and linked System.map symbols; do not infer compatible module loading",
+  "sourceListNames": 5,
+  "classifiedNames": 5,
+  "classificationCoveragePercent": 100,
+  "linkedConfigAndSymbolCandidates": 3,
+  "unresolvedDirectSupportNames": [
+    "pronto_wlan.ko",
+    "rmnet_offload.ko"
+  ],
+  "directKernelRuntimeCompatibleNames": 0,
+  "originalVendorKoNameSetSourceSha256": "070e52d8c73e2aaf51c99f5718d1d400f6f87fc54f230a45762645797bd299a0",
+  "sourceMatrixSha256": "cd93cec62310ef382fcb18f34c84eb4b3a38f19db82e85696ee9160a3bb5babb",
+  "kernelImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "trialSystemMapSha256": "b2dd522dbc966d093d3f7e59fcde37e6940a127809e7509735b7ef94440d7eb7",
+  "rows": [
+    {
+      "requestedModule": "pronto_wlan.ko",
+      "status": "EXPLICIT_SYSTEM_PATH_NOT_CURRENTLY_STAGED",
+      "exactModuleSourcePathOrModprobeSearchRoot": [
+        "/system/lib/modules/pronto/pronto_wlan.ko"
+      ],
+      "configuredOption": null,
+      "configuredValue": null,
+      "linkedSymbolEvidence": [],
+      "actionReferences": [
+        {
+          "source": "etc/init/hw/init.qcom.rc",
+          "line": 727,
+          "phase": "PROPERTY_CONDITIONAL",
+          "trigger": "on property:vendor.wifi.ftmd.load=true",
+          "action": "load",
+          "command": "insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5"
+        }
+      ],
+      "actionCount": 1,
+      "hasLoadParameterAction": true,
+      "sourceClassificationComplete": true,
+      "originalStockVendorKoExists": false,
+      "actualOnDeviceSystemKoExistenceVerified": false,
+      "modprobeEquivalentProven": false,
+      "kernelHardwareRuntimeVerified": false,
+      "reason": "FTM property on vendor init calls /system/lib/modules/pronto/pronto_wlan.ko con_mode=5; not in vendor 44, system image path existence and tool behavior are unverified"
+    },
+    {
+      "requestedModule": "qca_cld3_wlan.ko",
+      "status": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+      "exactModuleSourcePathOrModprobeSearchRoot": [
+        "modprobe -d /vendor/lib/modules/"
+      ],
+      "configuredOption": "CONFIG_QCA_CLD_WLAN",
+      "configuredValue": "y",
+      "linkedSymbolEvidence": [
+        {
+          "symbol": "hdd_wlan_startup",
+          "address": "ffffff8010f9a5a0",
+          "type": "T"
+        }
+      ],
+      "actionReferences": [
+        {
+          "source": "etc/init/hw/init.target.rc",
+          "line": 159,
+          "phase": "BOOT",
+          "trigger": "on boot",
+          "action": "load",
+          "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_wlan"
+        }
+      ],
+      "actionCount": 1,
+      "hasLoadParameterAction": false,
+      "sourceClassificationComplete": true,
+      "originalStockVendorKoExists": false,
+      "actualOnDeviceSystemKoExistenceVerified": false,
+      "modprobeEquivalentProven": false,
+      "kernelHardwareRuntimeVerified": false,
+      "reason": "Trial config y and linked HDD WLAN startup, but no qca_cld3_wlan.ko in original 44 and driver probe/firmware path untested"
+    },
+    {
+      "requestedModule": "rmnet_core.ko",
+      "status": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+      "exactModuleSourcePathOrModprobeSearchRoot": [
+        "modprobe -d /vendor/lib/modules",
+        "modprobe -d /vendor/lib/modules/5.4-gki"
+      ],
+      "configuredOption": "CONFIG_RMNET",
+      "configuredValue": "y",
+      "linkedSymbolEvidence": [
+        {
+          "symbol": "rmnet_vnd_newlink",
+          "address": "ffffff8010bd5d38",
+          "type": "T"
+        }
+      ],
+      "actionReferences": [
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 17,
+          "phase": "BOOT",
+          "trigger": "on boot",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_core"
+        },
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 19,
+          "phase": "BOOT",
+          "trigger": "on boot",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_core"
+        }
+      ],
+      "actionCount": 2,
+      "hasLoadParameterAction": false,
+      "sourceClassificationComplete": true,
+      "originalStockVendorKoExists": false,
+      "actualOnDeviceSystemKoExistenceVerified": false,
+      "modprobeEquivalentProven": false,
+      "kernelHardwareRuntimeVerified": false,
+      "reason": "Trial CONFIG_RMNET=y with linked VND callback; original modprobe actions may need init semantics changes"
+    },
+    {
+      "requestedModule": "rmnet_ctl.ko",
+      "status": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+      "exactModuleSourcePathOrModprobeSearchRoot": [
+        "modprobe -d /vendor/lib/modules",
+        "modprobe -d /vendor/lib/modules/5.4-gki"
+      ],
+      "configuredOption": "CONFIG_RMNET_CTL",
+      "configuredValue": "y",
+      "linkedSymbolEvidence": [
+        {
+          "symbol": "rmnet_ctl_register_client",
+          "address": "ffffff8010917c08",
+          "type": "T"
+        }
+      ],
+      "actionReferences": [
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 16,
+          "phase": "BOOT",
+          "trigger": "on boot",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_ctl"
+        },
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 18,
+          "phase": "BOOT",
+          "trigger": "on boot",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_ctl"
+        }
+      ],
+      "actionCount": 2,
+      "hasLoadParameterAction": false,
+      "sourceClassificationComplete": true,
+      "originalStockVendorKoExists": false,
+      "actualOnDeviceSystemKoExistenceVerified": false,
+      "modprobeEquivalentProven": false,
+      "kernelHardwareRuntimeVerified": false,
+      "reason": "Trial CONFIG_RMNET_CTL=y with linked client registration; no full modem control-path runtime"
+    },
+    {
+      "requestedModule": "rmnet_offload.ko",
+      "status": "NO_MATCHING_KERNEL_CONFIG_OR_DIRECT_INIT_SYMBOL",
+      "exactModuleSourcePathOrModprobeSearchRoot": [
+        "modprobe -d /vendor/lib/modules",
+        "modprobe -d /vendor/lib/modules/5.4-gki"
+      ],
+      "configuredOption": "CONFIG_RMNET_OFFLOAD",
+      "configuredValue": "NOT_DECLARED",
+      "linkedSymbolEvidence": [],
+      "actionReferences": [
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 72,
+          "phase": "PROPERTY_CONDITIONAL",
+          "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_offload"
+        },
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 73,
+          "phase": "PROPERTY_CONDITIONAL",
+          "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+          "action": "load",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_offload"
+        },
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 76,
+          "phase": "PROPERTY_CONDITIONAL",
+          "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+          "action": "remove",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_offload"
+        },
+        {
+          "source": "etc/init/netmgrd.rc",
+          "line": 77,
+          "phase": "PROPERTY_CONDITIONAL",
+          "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+          "action": "remove",
+          "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_offload"
+        }
+      ],
+      "actionCount": 4,
+      "hasLoadParameterAction": false,
+      "sourceClassificationComplete": true,
+      "originalStockVendorKoExists": false,
+      "actualOnDeviceSystemKoExistenceVerified": false,
+      "modprobeEquivalentProven": false,
+      "kernelHardwareRuntimeVerified": false,
+      "reason": "Original conditional vendor offload module load/remove targets absent from 44 stock KOs; no matching CONFIG_RMNET_OFFLOAD or exact init symbol. Other offload implementations are not automatically equivalent"
+    }
+  ],
+  "loadActionsRuntimeValidated": 0,
+  "phoneAccess": false,
+  "originalImagesEdited": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_NONSTOCK_MODULE_NAMES_NOT_PROVEN_BOOT_OR_RUNTIME"
+}

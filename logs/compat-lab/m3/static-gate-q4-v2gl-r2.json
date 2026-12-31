@@ -1,0 +1,106 @@
+{
+ "label": "q4-v2gl-r2",
+ "privilegedPlatformPermissions": 393,
+ "privApps": {
+  "stock": 149,
+  "built": 144
+ },
+ "A_missingAllowlist_stock": [
+  "com.android.providers.calendar android.permission.SCHEDULE_EXACT_ALARM"
+ ],
+ "A_missingAllowlist_NEW": [],
+ "B_overlays": {
+  "stock": 110,
+  "built": 117
+ },
+ "B_badTarget_stock": [
+  "android.miui.overlay",
+  "android.miui.overlay.telephony",
+  "com.android.bluetooth.overlay",
+  "com.android.ncm.overlay.common",
+  "com.android.server.telecom.overlay.common",
+  "com.android.uwb.resources.overlay.common",
+  "com.android.wifi.resources.overlay.common",
+  "com.android.wifi.resources.xiaomi",
+  "com.gms.android.ncm.overlay.common",
+  "com.google.android.cellbroadcastreceiver.overlay.miui",
+  "com.google.android.cellbroadcastservice.overlay.miui",
+  "com.google.android.overlay.devicelockcontroller",
+  "com.google.android.overlay.modules.permissioncontroller",
+  "com.google.android.uwb.resources.overlay.common",
+  "com.google.android.wifi.resources.overlay.common",
+  "com.google.android.wifi.resources.xiaomi",
+  "com.miui.permissioncontroller.overlay",
+  "com.miui.safetycenter.res.overlay"
+ ],
+ "B_badTarget_NEW": [],
+ "packagesRemoved": [
+  "android.autoinstalls.config.Xiaomi.model",
+  "cn.wps.xiaomi.abroad.lite",
+  "com.dti.aone",
+  "com.dti.millicom",
+  "com.facebook.appmanager",
+  "com.facebook.services",
+  "com.facebook.system",
+  "com.miui.systemui.devices.overlay",
+  "com.qualcomm.location",
+  "com.xiaomi.mipicks"
+ ],
+ "packagesAdded": [
+  "com.hyperos4munch.overlay.android",
+  "com.hyperos4munch.overlay.android2",
+  "com.hyperos4munch.overlay.android3",
+  "com.hyperos4munch.overlay.android7",
+  "com.hyperos4munch.overlay.plugin4",
+  "com.hyperos4munch.overlay.settingslogo4",
+  "com.hyperos4munch.overlay.systemui",
+  "com.hyperos4munch.overlay.systemui3"
+ ],
+ "C_referencesToRemovedPackages": {
+  "cn.wps.xiaomi.abroad.lite": [
+   "system_ext/etc/forcedarkconfig/ForceDarkAppSettings.json",
+   "mi_ext/product/etc/miext_removable_apk_info.xml"
+  ],
+  "com.dti.aone": [
+   "mi_ext/product/etc/permissions/privapp-permissions-product-miext.xml",
+   "mi_ext/product/etc/permissions/permission_ignite_com.dti.aone.xml",
+   "mi_ext/product/etc/cust_features/cust_features.xml",
+   "mi_ext/product/etc/default-permissions/default-permissions-com.dti.aone.xml",
+   "mi_ext/product/etc/sysconfig/whitelist_com.dti.aone.xml",
+   "mi_ext/product/etc/sysconfig/carrier_apps_state.xml",
+   "mi_ext/product/opcust/A1/cust_features.xml"
+  ],
+  "com.dti.millicom": [
+   "mi_ext/product/etc/permissions/permission_ignite_com.dti.millicom.xml",
+   "mi_ext/product/etc/permissions/privapp-permissions-product-miext.xml",
+   "mi_ext/product/etc/cust_features/cust_features.xml",
+   "mi_ext/product/etc/default-permissions/default-permissions-gt_tg.xml",
+   "mi_ext/product/etc/sysconfig/whitelist_com.dti.millicom.xml",
+   "mi_ext/product/opcust/TG/cust_features.xml"
+  ],
+  "com.facebook.appmanager": [
+   "system/system/etc/default-permissions/default-permissions-meta.xml",
+   "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml",
+   "product/pangu/system/etc/permissions/facebook-miui.xml"
+  ],
+  "com.facebook.services": [
+   "system/system/etc/permissions/privapp-permissions-miui-system.xml",
+   "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml",
+   "product/pangu/system/etc/permissions/facebook-miui.xml"
+  ],
+  "com.facebook.system": [
+   "system/system/etc/permissions/privapp-permissions-miui-system.xml",
+   "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml"
+  ],
+  "com.qualcomm.location": [
+   "system/system/etc/sysconfig/qti_whitelist.xml",
+   "system_ext/etc/permissions/privapp-permissions-com.qualcomm.location.xml",
+   "system_ext/etc/permissions/com.qualcomm.location.xml",
+   "system_ext/etc/sysconfig/qti_whitelist_system_ext.xml"
+  ],
+  "com.xiaomi.mipicks": [
+   "mi_ext/product/etc/cust_features/cust_features.xml"
+  ]
+ },
+ "gate": "PASS_STATIC"
+}

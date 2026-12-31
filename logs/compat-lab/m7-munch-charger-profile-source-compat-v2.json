@@ -1,0 +1,367 @@
+{
+  "status": "M7_MUNCH_CHARGER_SOURCE_SELECTED_AND_STOCK_TRIAL_PROFILE_BYTES_AUDITED_NO_RUNTIME_GO",
+  "sourceBoardIdentityUniqueMunchBoard50": true,
+  "originalMunchEntryIndex": 16,
+  "pinnedKernelCommit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "pinnedSourceGitBlobCount": 7,
+  "trialKernelImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "trialSystemMapSha256": "b2dd522dbc966d093d3f7e59fcde37e6940a127809e7509735b7ef94440d7eb7",
+  "trialDtsiMunchIncludesPsycheProfile": true,
+  "profileSelectionMethod": "POWER_SUPPLY_PROP_RESISTANCE_ID in ohms / 1000 -> of_batterydata_get_best_profile",
+  "physicalBatteryIdMeasured": false,
+  "activeBatteryProfileVerified": false,
+  "originalPsycheProfilePath": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+  "trialPsycheProfilePath": "/fragment@242/__overlay__/qcom,battery-data/qcom,psyche",
+  "trialProfileCount": 1,
+  "trackedProfileProperties": [
+    {
+      "name": "qcom,batt-id-kohm",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 4,
+      "trialBytes": 4,
+      "stockSha256": "3655ca59b7d566ae06297c200f98d04da2e8e89812d627bc29297c25db60362d",
+      "trialSha256": "3655ca59b7d566ae06297c200f98d04da2e8e89812d627bc29297c25db60362d",
+      "byteIdentical": true
+    },
+    {
+      "name": "qcom,battery-type",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 13,
+      "trialBytes": 13,
+      "stockSha256": "4f369385625977c3a4d890e9bfcd0cbe649e4d35ade61d308c2b18a7edc04e0b",
+      "trialSha256": "4f369385625977c3a4d890e9bfcd0cbe649e4d35ade61d308c2b18a7edc04e0b",
+      "byteIdentical": true
+    },
+    {
+      "name": "qcom,max-voltage-uv",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 4,
+      "trialBytes": 4,
+      "stockSha256": "e869367638cf4cf63326740c661bfa905d1d5784071d52c2ef6e30c31cf7a766",
+      "trialSha256": "e2d4bad12d021793af58effccd26795ced1655452e35d782e247e9df9017a9cd",
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,fastchg-current-ma",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 4,
+      "trialBytes": 4,
+      "stockSha256": "996d5be318f043d50cff86b468a930c5504a41b77f11d7efd8dc219cfb93888d",
+      "trialSha256": "996d5be318f043d50cff86b468a930c5504a41b77f11d7efd8dc219cfb93888d",
+      "byteIdentical": true
+    },
+    {
+      "name": "qcom,jeita-fcc-ranges",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 72,
+      "trialBytes": 72,
+      "stockSha256": "826a84f70b262348dd2e50840b11f4e356634e5373c7237588ead266b9f5ad6b",
+      "trialSha256": "80c4e83727565a6f56d7030ec7aeda80d6a3e32d2c40b759e37a500a5a2dcd50",
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,jeita-fv-ranges",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 72,
+      "trialBytes": 72,
+      "stockSha256": "2f618340a3843ad9e51cca9b3d522fb9f7ba9e18cd5254f2aad1469438ed50c1",
+      "trialSha256": "f8697272c1f39667cfb4b21f4cee61ea27b8b3e3e53948102ff6af926ece073e",
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,step-chg-ranges",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 60,
+      "trialBytes": 60,
+      "stockSha256": "c4ce17ea939778c59d5961c810f029ed02c12b37955f9a95f9eaba5e6f791056",
+      "trialSha256": "0e770231c642b429d844c387e549dbdd4616f447d77bf863aae2ef3dd17c411a",
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,cold-step-chg-ranges",
+      "stockPresent": true,
+      "trialPresent": true,
+      "stockBytes": 24,
+      "trialBytes": 24,
+      "stockSha256": "0064cd1211a9f483d3ab1725455ff7d726f0250082f33d7f3859c59bb022587a",
+      "trialSha256": "0582f137e474bfd7b7818529aa306529e3fb179cca0a2f02ff8c59268c48d6a4",
+      "byteIdentical": false
+    }
+  ],
+  "identicalTrackedCount": 3,
+  "directlyDeclaredPinnedMunchBatteryDtsiPropertyCount": 5,
+  "pinnedSourceMatchedTrialProfilePropertyCount": 5,
+  "pinnedDtsiSourceVersusTrialFdt": [
+    {
+      "name": "qcom,jeita-fcc-ranges",
+      "sourceBytes": 72,
+      "trialBytes": 72,
+      "trialByteMatchesPinnedBatteryDtsi": true
+    },
+    {
+      "name": "qcom,jeita-fv-ranges",
+      "sourceBytes": 72,
+      "trialBytes": 72,
+      "trialByteMatchesPinnedBatteryDtsi": true
+    },
+    {
+      "name": "qcom,step-chg-ranges",
+      "sourceBytes": 60,
+      "trialBytes": 60,
+      "trialByteMatchesPinnedBatteryDtsi": true
+    },
+    {
+      "name": "qcom,cold-step-chg-ranges",
+      "sourceBytes": 24,
+      "trialBytes": 24,
+      "trialByteMatchesPinnedBatteryDtsi": true
+    },
+    {
+      "name": "qcom,max-voltage-uv",
+      "sourceBytes": 4,
+      "trialBytes": 4,
+      "trialByteMatchesPinnedBatteryDtsi": true
+    }
+  ],
+  "standardBatteryTableAndMaxVoltage32bitDrift": [
+    {
+      "name": "qcom,jeita-fcc-ranges",
+      "originalCellCount": 18,
+      "trialCellCount": 18,
+      "changedCellsCount": 2,
+      "changedCellIndices": [
+        13,
+        15
+      ],
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,jeita-fv-ranges",
+      "originalCellCount": 18,
+      "trialCellCount": 18,
+      "changedCellsCount": 8,
+      "changedCellIndices": [
+        2,
+        5,
+        8,
+        11,
+        13,
+        14,
+        15,
+        17
+      ],
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,step-chg-ranges",
+      "originalCellCount": 15,
+      "trialCellCount": 15,
+      "changedCellsCount": 10,
+      "changedCellIndices": [
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,cold-step-chg-ranges",
+      "originalCellCount": 6,
+      "trialCellCount": 6,
+      "changedCellsCount": 1,
+      "changedCellIndices": [
+        4
+      ],
+      "byteIdentical": false
+    },
+    {
+      "name": "qcom,max-voltage-uv",
+      "originalCellCount": 1,
+      "trialCellCount": 1,
+      "changedCellsCount": 1,
+      "changedCellIndices": [
+        0
+      ],
+      "byteIdentical": false
+    }
+  ],
+  "directStandardChargingTableReaders": [
+    {
+      "property": "qcom,jeita-fcc-ranges",
+      "directReaderFound": true,
+      "selectedFromMatchedBatteryProfile": true
+    },
+    {
+      "property": "qcom,jeita-fv-ranges",
+      "directReaderFound": true,
+      "selectedFromMatchedBatteryProfile": true
+    },
+    {
+      "property": "qcom,step-chg-ranges",
+      "directReaderFound": true,
+      "selectedFromMatchedBatteryProfile": true
+    },
+    {
+      "property": "qcom,cold-step-chg-ranges",
+      "directReaderFound": true,
+      "selectedFromMatchedBatteryProfile": true
+    }
+  ],
+  "fourStandardChargingTableByteMatches": 0,
+  "stockSuffixedProfilePropertyNames": [
+    "qcom,cold-step-chg-ranges-1000",
+    "qcom,cold-step-chg-ranges-600",
+    "qcom,cold-step-chg-ranges-800",
+    "qcom,jeita-fcc-ranges-1000",
+    "qcom,jeita-fcc-ranges-600",
+    "qcom,jeita-fcc-ranges-800",
+    "qcom,jeita-fv-ranges-1000",
+    "qcom,jeita-fv-ranges-600",
+    "qcom,jeita-fv-ranges-800",
+    "qcom,step-chg-ranges-1000",
+    "qcom,step-chg-ranges-600",
+    "qcom,step-chg-ranges-800"
+  ],
+  "stockSuffixedPropertyCount": 12,
+  "suffixNamesPresentInTrialProfile": 0,
+  "exactSuffixNamedReadersInExaminedMunchStepJeitaDriver": [],
+  "examinedMunchDriverOnlyNotAllPossibleReaderPaths": true,
+  "bqBooleanSafetyFlagNames": [
+    "ti,bq2597x,bus-ocp-disable",
+    "ti,bq2597x,bus-ovp-alarm-disable",
+    "ti,bq2597x,bus-ocp-alarm-disable"
+  ],
+  "bqBooleanFlagPresence": {
+    "original": [
+      {
+        "node": "/fragment@113/__overlay__/bq25970-master@66",
+        "props": [
+          {
+            "name": "ti,bq2597x,bus-ocp-disable",
+            "present": true,
+            "bytes": 0
+          },
+          {
+            "name": "ti,bq2597x,bus-ovp-alarm-disable",
+            "present": true,
+            "bytes": 0
+          },
+          {
+            "name": "ti,bq2597x,bus-ocp-alarm-disable",
+            "present": true,
+            "bytes": 0
+          }
+        ]
+      },
+      {
+        "node": "/fragment@116/__overlay__/bq25970-slave@66",
+        "props": [
+          {
+            "name": "ti,bq2597x,bus-ocp-disable",
+            "present": true,
+            "bytes": 0
+          },
+          {
+            "name": "ti,bq2597x,bus-ovp-alarm-disable",
+            "present": true,
+            "bytes": 0
+          },
+          {
+            "name": "ti,bq2597x,bus-ocp-alarm-disable",
+            "present": true,
+            "bytes": 0
+          }
+        ]
+      }
+    ],
+    "trial": [
+      {
+        "node": "/fragment@235/__overlay__/bq25970-master@66",
+        "props": [
+          {
+            "name": "ti,bq2597x,bus-ocp-disable",
+            "present": false,
+            "bytes": null
+          },
+          {
+            "name": "ti,bq2597x,bus-ovp-alarm-disable",
+            "present": false,
+            "bytes": null
+          },
+          {
+            "name": "ti,bq2597x,bus-ocp-alarm-disable",
+            "present": false,
+            "bytes": null
+          }
+        ]
+      },
+      {
+        "node": "/fragment@238/__overlay__/bq25970-slave@66",
+        "props": [
+          {
+            "name": "ti,bq2597x,bus-ocp-disable",
+            "present": false,
+            "bytes": null
+          },
+          {
+            "name": "ti,bq2597x,bus-ovp-alarm-disable",
+            "present": false,
+            "bytes": null
+          },
+          {
+            "name": "ti,bq2597x,bus-ocp-alarm-disable",
+            "present": false,
+            "bytes": null
+          }
+        ]
+      }
+    ]
+  },
+  "allStockBQ2597xMasterSlaveNodeCount": 3,
+  "bqDriverReadsAllThreeFlagNames": true,
+  "mismatchedSafetyBooleanRuntimeEffectUnverified": true,
+  "kernelMunchChargerConfigY": [
+    "CONFIG_QPNP_SMB5_MUNCH",
+    "CONFIG_BQ2597X_CHARGE_PUMP_STANDALONE_MUNCH"
+  ],
+  "trialLinkedKernelChargerSymbols": [
+    {
+      "symbol": "smb5_probe",
+      "present": true,
+      "matchingRows": 1
+    },
+    {
+      "symbol": "bq2597x_charger_probe",
+      "present": true,
+      "matchingRows": 1
+    },
+    {
+      "symbol": "read_range_data_from_node",
+      "present": true,
+      "matchingRows": 1
+    }
+  ],
+  "originalAndTrialProfileEquivalentAtRuntime": false,
+  "original44LegacyModulesCompatible": false,
+  "batteryChargeSafetyRuntimeValidated": false,
+  "noBatteryValuePorted": true,
+  "noChargerFlagsChanged": true,
+  "noFirmwareModified": true,
+  "phoneTouched": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_CHARGER_DRIVER_SOURCE_PROVEN_PROFILE_RUNTIME_AND_SAFETY_NOT_PROVEN"
+}

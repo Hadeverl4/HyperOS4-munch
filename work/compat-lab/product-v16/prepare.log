@@ -1,0 +1,35 @@
+com.android.deskclock                18.28.0                Clock              data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk             libs-missing=-
+com.miui.calculator                  17.3.0                 Calculator         data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk           libs-missing=-
+com.miui.compass                     17.1.4.0               Compass            data-app/MIUICompassGlobal/MIUICompassGlobal.apk                 libs-missing=-
+com.android.soundrecorder            8.1.6-056aff0d5        Recorder           data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk libs-missing=-
+com.miui.notes                       3.2.7.9                Notes              data-app/MIUINotes/MIUINotes.apk                                 libs-missing=-
+com.xiaomi.scanner                   13.2204.30             Scanner            data-app/MiuiScanner/MiuiScanner.apk                             libs-missing=-
+com.miui.mediaviewer                 v2104260902(MediaViewe Media viewer       app/MediaViewerGlobal/MediaViewerGlobal.apk                      libs-missing=-
+com.miuix.editor                     17                                        app/MiuixEditor_global/MiuixEditor_global.apk                    libs-missing=-
+com.mi.android.globalFileexplorer    V1-260304              File Manager       app/MIUIFileExplorerGlobal/MIUIFileExplorerGlobal.apk            libs-missing=-
+com.miui.android.fashiongallery      4.990.5                Wallpaper Carousel data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk libs-missing=-
+com.miui.miservice                   18.0.1.0.gb            Services & feedbac priv-app/MIServiceGlobal/MIServiceGlobal.apk                     libs-missing=-
+com.xiaomi.calendar                  G-18.0.7               Calendar           data-app/MiuiCalendarGlobal/MiuiCalendarGlobal.apk               libs-missing=-
+com.android.calendar                 17                                        app/Calendar/Calendar.apk                                        libs-missing=-
+com.miui.cloudservice                1.12.0.10.22           Xiaomi Cloud       app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk            libs-missing=-
+com.miui.cloudbackup                 1.12.1.6.52.2          Cloud backup       priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk         libs-missing=-
+com.miui.micloudsync                 1.12.0.2.00            MiCloudSync        app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk              libs-missing=-
+com.xiaomi.finddevice                20.0.8                 Find device        priv-app/MiuiFindDevice/MiuiFindDevice.apk                       libs-missing=-
+com.miui.mishare.connectivity        5.4.1.global_20260914_ Xiaomi Share       priv-app/MIShareGlobal/MIShareGlobal.apk                         libs-missing=-
+com.milink.service                   18.2.0.11.2608151637-g Interconnectivity  app/MiLinkOS4Global/MiLinkOS4Global.apk                          libs-missing=-
+com.xiaomi.simactivate.service       26.09.08-R             Xiaomi SIM Activat app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk libs-missing=-
+com.miui.guardprovider               3.0.1-20260708.1       System security co app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk          libs-missing=-
+com.miui.bugreport                   18.0.3.12              Feedback           app/MiBugReportOS4Global/MiBugReportOS4Global.apk                libs-missing=-
+com.xiaomi.xmsfkeeper                1.0.8                  Xiaomi Service Fra app/XMSFKeeperAll/XMSFKeeperAll.apk                              libs-missing=-
+com.xiaomi.aiasst.vision             5.14.4.60              Translate          app/AiAsstVision/AiAsstVision.apk                                libs-missing=-
+com.miui.misightservice              1.0.0.8.20260826001    System quality mon app/MiSightServiceGlobal/MiSightServiceGlobal.apk                libs-missing=-
+com.miui.securitycenter              13.6.8-261019.1.1      Security           priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk   libs-missing=-
+com.miui.securityadd                 9.12.12-260901.1.1     System service plu app/MIUISecurityAdd/MIUISecurityAdd.apk                          libs-missing=-
+  allowlist com.miui.miservice: platform signature|privileged permissions known=393 requested=0 allowlisted=0 missing=0
+  allowlist com.miui.cloudbackup: platform signature|privileged permissions known=393 requested=14 allowlisted=14 missing=0
+  allowlist com.xiaomi.finddevice: platform signature|privileged permissions known=393 requested=14 allowlisted=14 missing=0
+  allowlist com.miui.mishare.connectivity: platform signature|privileged permissions known=393 requested=13 allowlisted=13 missing=0
+  allowlist com.miui.securitycenter: platform signature|privileged permissions known=393 requested=25 allowlisted=25 missing=0
+product: 27 removals, 26 new files, 5 replaced in place ['app/MIUISecurityAdd/MIUISecurityAdd.apk', 'data-app/MIUINotes/MIUINotes.apk', 'data-app/MiuiScanner/MiuiScanner.apk', 'etc/removable_apk_info.xml', 'overlay/MiuiFrameworkResOverlay.apk']
+notes: []
+added bytes: 669 MB

@@ -1,0 +1,35 @@
+{
+    "status":  "RESEARCH_ONLY_EU_PARTITIONS_VERIFIED",
+    "source":  "work/compat-lab/hyperos3-ref/eu/super.raw.img",
+    "sourceRawSHA256":  "37cde01acfe9fd1eacd963d65013462943405ecc119ce0f28f5669d9c992dd6e",
+    "validatedAt":  "2026-11-21T11:14:59.0975934+07:00",
+    "fsckDockerImage":  "hyperos4-erofs:local",
+    "fsckMode":  "fsck.erofs IMAGE (without extraction)",
+    "partitions":  [
+                       {
+                           "name":  "system_a",
+                           "bytes":  850624512,
+                           "sha256":  "33480cf498a2fbd5080d45157d0565ec1f9b1b9b1d35b20349ead58668375204",
+                           "path":  "work\\compat-lab\\hyperos3-ref\\eu\\partitions\\system_a.img",
+                           "filesystem":  "EROFS",
+                           "fsckResult":  "PASS_EXIT_0"
+                       },
+                       {
+                           "name":  "system_ext_a",
+                           "bytes":  684228608,
+                           "sha256":  "8a5671dd2b8643eb6da342b37b4113866d75fc4831a735e3d19dd54488c3adde",
+                           "path":  "work\\compat-lab\\hyperos3-ref\\eu\\partitions\\system_ext_a.img",
+                           "filesystem":  "EROFS",
+                           "fsckResult":  "PASS_EXIT_0"
+                       },
+                       {
+                           "name":  "product_a",
+                           "bytes":  3663114240,
+                           "sha256":  "5227c722cdc7c19018209c320f484ce7e3307479042673ac5fad3d44905b8772",
+                           "path":  "work\\compat-lab\\hyperos3-ref\\eu\\partitions\\product_a.img",
+                           "filesystem":  "EROFS",
+                           "fsckResult":  "PASS_EXIT_0"
+                       }
+                   ],
+    "next":  "Compare contents with matched China system, system_ext, product; no ROM flash"
+}

@@ -1,0 +1,1 @@
+app/Calendar overlay/MunchDeviceAndroidOverlay7.apk=overlay/MunchDeviceAndroidOverlay3.apk

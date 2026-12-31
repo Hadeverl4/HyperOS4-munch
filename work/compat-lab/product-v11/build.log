@@ -1,0 +1,17 @@
+{
+ "name": "product",
+ "sourceBytes": 3637313536,
+ "outputBytes": 3750858752,
+ "inodesBefore": 2286,
+ "inodesAfter": 2249,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ]
+}
+OK product
+EXIT=0

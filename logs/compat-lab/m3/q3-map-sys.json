@@ -1,0 +1,161 @@
+{
+ "inputs": {
+  "old": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/stock-upper/system/etc/selinux/mapping/30.0.cil",
+   "71e76e8c68fe9a2a7a0aae85222c4b4bf42de02a4d0ebde3523d623c949199a8"
+  ],
+  "bridge": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system/etc/selinux/mapping/34.0.cil",
+   "d7bc36a0ac232eea5cd0e671e29a31e15c395d1a6c239494e9f5ed0323f705fd"
+  ],
+  "policy": [
+   [
+    "D:/HyperOS4-munch/work/compat-lab/m4-gates/sel/plat/plat_sepolicy.cil",
+    "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+   ]
+  ],
+  "also31": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system/etc/selinux/mapping/31.0.cil",
+   "09cc851b7559965eab108b4631e4e63c3852863952283a7b1eccf2bbf0312674"
+  ]
+ },
+ "addedFrom31": {
+  "persist_debug_prop_30_0": [
+   "system_user_mode_emulation_prop"
+  ],
+  "proc_fs_verity_30_0": [
+   "proc",
+   "proc_firmware_config"
+  ]
+ },
+ "definedTypesInA17Policy": 3693,
+ "bridgeEntries": 1355,
+ "bridgeStubs": 16,
+ "membersMappedThroughBridge": 1104,
+ "membersRenamedOrSplit": {
+  "device": [
+   "device",
+   "vfio_device"
+  ],
+  "oemfs": [
+   "bootanim_oem_file",
+   "oemfs"
+  ],
+  "platform_app": [
+   "platform_app",
+   "platform_app_36"
+  ],
+  "priv_app": [
+   "priv_app",
+   "priv_app_36"
+  ],
+  "proc": [
+   "proc",
+   "proc_firmware_config"
+  ],
+  "sysfs": [
+   "sysfs",
+   "sysfs_block",
+   "sysfs_mem_sleep",
+   "sysfs_powercap",
+   "sysfs_thunderbolt",
+   "sysfs_typec",
+   "sysfs_udc",
+   "sysfs_usb_pd",
+   "sysfs_usbcore"
+  ],
+  "untrusted_app": [
+   "untrusted_app",
+   "untrusted_app_34"
+  ],
+  "vendor_configs_file": [
+   "vendor_apex_metadata_file",
+   "vendor_configs_file"
+  ],
+  "vendor_file": [
+   "vendor_boot_ota_file",
+   "vendor_file"
+  ]
+ },
+ "membersKeptDefined": 64,
+ "membersDropped": {},
+ "oldStubsDropped": [
+  "apex_appsearch_data_file",
+  "apex_permission_data_file",
+  "apex_scheduling_data_file",
+  "apex_wifi_data_file",
+  "sysfs_block"
+ ],
+ "oldStubsKept": [
+  "cgroup_bpf",
+  "dice_maintenance_service",
+  "dice_node_service",
+  "diced",
+  "diced_exec",
+  "exported2_config_prop",
+  "exported2_default_prop",
+  "exported2_radio_prop",
+  "exported2_system_prop",
+  "exported2_vold_prop",
+  "exported3_default_prop",
+  "exported3_radio_prop",
+  "exported_audio_prop",
+  "exported_dalvik_prop",
+  "exported_ffs_prop",
+  "exported_fingerprint_prop",
+  "exported_radio_prop",
+  "exported_system_radio_prop",
+  "exported_vold_prop",
+  "exported_wifi_prop",
+  "ffs_prop",
+  "hal_dice_service",
+  "healthd_exec",
+  "iorap_inode2filename",
+  "iorap_inode2filename_exec",
+  "iorap_inode2filename_tmpfs",
+  "iorap_prefetcherd",
+  "iorap_prefetcherd_exec",
+  "iorap_prefetcherd_tmpfs",
+  "iorapd",
+  "iorapd_data_file",
+  "iorapd_exec",
+  "iorapd_service",
+  "iorapd_tmpfs",
+  "lowpan_service",
+  "nonplat_service_contexts_file",
+  "remotelyprovisionedkeypool_service",
+  "remoteprovisioning_service",
+  "system_radio_prop",
+  "thermalcallback_hwservice",
+  "timezone_service",
+  "tzdatacheck",
+  "tzdatacheck_exec",
+  "vr_hwc",
+  "vr_hwc_exec",
+  "wpantund",
+  "wpantund_exec",
+  "wpantund_service",
+  "zoneinfo_data_file"
+ ],
+ "stubsAddedFromBridge": [
+  "apk_verity_prop",
+  "mtp_exec",
+  "ota_data_file",
+  "otadexopt_service",
+  "postinstall_apex_mnt_dir",
+  "ppp_device",
+  "ppp_exec",
+  "racoon",
+  "racoon_exec"
+ ],
+ "typeattributeDropped": [],
+ "setsEmptied": [],
+ "otherStatements": 0,
+ "bridgeMembersUndefined": [],
+ "output": [
+  "D:/HyperOS4-munch/work/compat-lab/m3-q3/sel/map_sys/30.0.cil",
+  "39b6d14f3d566e929eaabb6d896a2b2124b21c332b1729f4011f4d587f58b60b",
+  2227
+ ],
+ "membersDroppedCount": 0
+}

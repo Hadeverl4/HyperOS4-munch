@@ -1,0 +1,2942 @@
+[
+ {
+  "path": "product/data-app/MIMediaEditorGlobal/MIMediaEditorGlobal.apk",
+  "package": "com.miui.mediaeditor",
+  "versionCode": "210994306",
+  "versionName": "2.10.43.0.6-global",
+  "bytes": 257698246
+ },
+ {
+  "path": "product/data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk",
+  "package": "com.miui.calculator",
+  "versionCode": "317000030",
+  "versionName": "17.3.0",
+  "bytes": 9885952
+ },
+ {
+  "path": "product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk",
+  "package": "com.miui.screenrecorder",
+  "versionCode": "41602090",
+  "versionName": "4.16.2.9.0",
+  "bytes": 4379668
+ },
+ {
+  "path": "product/data-app/MIUIWeatherGlobal/MIUIWeatherGlobal.apk",
+  "package": "com.miui.weather2",
+  "versionCode": "180000280",
+  "versionName": "G-18.0.0.28-R",
+  "bytes": 47552386
+ },
+ {
+  "path": "product/data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk",
+  "package": "com.miui.android.fashiongallery",
+  "versionCode": "49905000",
+  "versionName": "4.990.5",
+  "bytes": 32935603
+ },
+ {
+  "path": "product/data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk",
+  "package": "com.android.deskclock",
+  "versionCode": "1306002800",
+  "versionName": "18.28.0",
+  "bytes": 19350431
+ },
+ {
+  "path": "product/app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk",
+  "package": "com.xiaomi.simactivate.service",
+  "versionCode": "1260908",
+  "versionName": "26.09.08-R",
+  "bytes": 9643288
+ },
+ {
+  "path": "product/app/MSA-Global/MSA-Global.apk",
+  "package": "com.miui.msa.global",
+  "versionCode": "2026032500",
+  "versionName": "2026.03.25.00-release",
+  "bytes": 5464834
+ },
+ {
+  "path": "product/app/uimremoteclient/uimremoteclient.apk",
+  "package": "com.qualcomm.uimremoteclient",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 123359
+ },
+ {
+  "path": "product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
+  "package": "com.google.android.trichromelibrary",
+  "versionCode": "787118633",
+  "versionName": "150.0.7871.186",
+  "bytes": 206116066
+ },
+ {
+  "path": "product/app/Maps/Maps.apk",
+  "package": "com.google.android.apps.maps",
+  "versionCode": "1068609266",
+  "versionName": "26.23.01.924285238",
+  "bytes": 164965630
+ },
+ {
+  "path": "product/app/MIUIScreenshot/MIUIScreenshot.apk",
+  "package": "com.miui.screenshot",
+  "versionCode": "10603041",
+  "versionName": "RELEASE-1.6.3.41-09181700",
+  "bytes": 17185488
+ },
+ {
+  "path": "product/app/LyraSdkSpp/LyraSdkSpp.apk",
+  "package": "com.xiaomi.continuity.sdkapp",
+  "versionCode": "6000434",
+  "versionName": "6.0.434.10.0905144",
+  "bytes": 2293008
+ },
+ {
+  "path": "product/app/LatinImeGoogle/LatinImeGoogle.apk",
+  "package": "com.google.android.inputmethod.latin",
+  "versionCode": "175894542",
+  "versionName": "17.8.4.939743344-release-arm64-v8a",
+  "bytes": 79912262
+ },
+ {
+  "path": "product/app/Updater/Updater.apk",
+  "package": "com.android.updater",
+  "versionCode": "973",
+  "versionName": "9.7.3",
+  "bytes": 14900949
+ },
+ {
+  "path": "product/app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk",
+  "package": "com.miui.guardprovider",
+  "versionCode": "301",
+  "versionName": "3.0.1-20260708.1",
+  "bytes": 4553598
+ },
+ {
+  "path": "product/app/MiDevAuthService/MiDevAuthService.apk",
+  "package": "com.xiaomi.devauth",
+  "versionCode": "260831",
+  "versionName": "1.0.260831",
+  "bytes": 6764173
+ },
+ {
+  "path": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+  "package": "com.miui.qr",
+  "versionCode": "20260903",
+  "versionName": "2026_09_03_20_41",
+  "bytes": 2149686
+ },
+ {
+  "path": "product/app/Gmail2/Gmail2.apk",
+  "package": "com.google.android.gm",
+  "versionCode": "65924837",
+  "versionName": "2026.07.27.955297563.Release",
+  "bytes": 166075746
+ },
+ {
+  "path": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+  "package": "com.google.android.webview",
+  "versionCode": "787118103",
+  "versionName": "150.0.7871.181",
+  "bytes": 263128038
+ },
+ {
+  "path": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+  "package": "com.qualcomm.qti.remoteSimlockAuth",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8607
+ },
+ {
+  "path": "product/app/mi_connect_service/mi_connect_service.apk",
+  "package": "com.xiaomi.mi_connect_service",
+  "versionCode": "60004343",
+  "versionName": "6.0.434.10",
+  "bytes": 25522694
+ },
+ {
+  "path": "product/app/YouTube/YouTube.apk",
+  "package": "com.google.android.youtube",
+  "versionCode": "1561190189",
+  "versionName": "21.31.525",
+  "bytes": 129551535
+ },
+ {
+  "path": "product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+  "package": "com.miui.phrase",
+  "versionCode": "10274",
+  "versionName": "5.7.4",
+  "bytes": 5802493
+ },
+ {
+  "path": "product/app/Videos/Videos.apk",
+  "package": "com.google.android.videos",
+  "versionCode": "439775071",
+  "versionName": "4.39.4799.947482243.0-release",
+  "bytes": 29323539
+ },
+ {
+  "path": "product/app/SpeechServicesByGoogle/SpeechServicesByGoogle.apk",
+  "package": "com.google.android.tts",
+  "versionCode": "210654105",
+  "versionName": "googletts.google-speech-apk_20260618.00_p0.934173343",
+  "bytes": 74917114
+ },
+ {
+  "path": "product/app/PhotoTable/PhotoTable.apk",
+  "package": "com.android.dreams.phototable",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 518522
+ },
+ {
+  "path": "product/app/ThirdAppAssistantGlobal/ThirdAppAssistantGlobal.apk",
+  "package": "com.miui.thirdappassistant",
+  "versionCode": "1040",
+  "versionName": "5.8-global",
+  "bytes": 6310416
+ },
+ {
+  "path": "product/app/com.google.mainline.adservices/com.google.mainline.adservices.apk",
+  "package": "com.google.mainline.adservices",
+  "versionCode": "371005000",
+  "versionName": "2026-06-01T+",
+  "bytes": 21026
+ },
+ {
+  "path": "product/app/AiAsstVision/AiAsstVision.apk",
+  "package": "com.xiaomi.aiasst.vision",
+  "versionCode": "540140460",
+  "versionName": "5.14.4.60",
+  "bytes": 48316621
+ },
+ {
+  "path": "product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+  "package": "com.miui.securityadd",
+  "versionCode": "91212",
+  "versionName": "9.12.12-260901.1.1",
+  "bytes": 27682019
+ },
+ {
+  "path": "product/app/xdivert/xdivert.apk",
+  "package": "com.qti.xdivert",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 5477158
+ },
+ {
+  "path": "product/app/GlobalPackageInstaller/GlobalPackageInstaller.apk",
+  "package": "com.miui.global.packageinstaller",
+  "versionCode": "382",
+  "versionName": "3.8.2",
+  "bytes": 19455072
+ },
+ {
+  "path": "product/app/MiSightServiceGlobal/MiSightServiceGlobal.apk",
+  "package": "com.miui.misightservice",
+  "versionCode": "100000806",
+  "versionName": "1.0.0.8.20260826001",
+  "bytes": 8287630
+ },
+ {
+  "path": "product/app/uimremoteserver/uimremoteserver.apk",
+  "package": "com.qualcomm.uimremoteserver",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 115167
+ },
+ {
+  "path": "product/app/MiTrustService/MiTrustService.apk",
+  "package": "com.xiaomi.trustservice",
+  "versionCode": "12260825",
+  "versionName": "1.2.260825",
+  "bytes": 6618863
+ },
+ {
+  "path": "product/app/MiLinkOS4Global/MiLinkOS4Global.apk",
+  "package": "com.milink.service",
+  "versionCode": "1518020011",
+  "versionName": "18.2.0.11.2608151637-global",
+  "bytes": 72708268
+ },
+ {
+  "path": "product/app/MIS/MIS.apk",
+  "package": "com.xiaomi.mis",
+  "versionCode": "300000",
+  "versionName": "3.0.0-2026040919",
+  "bytes": 20573499
+ },
+ {
+  "path": "product/app/MIUISystemAppUpdater/MIUISystemAppUpdater.apk",
+  "package": "com.xiaomi.discover",
+  "versionCode": "2000880",
+  "versionName": "26.06.29.880",
+  "bytes": 19796878
+ },
+ {
+  "path": "product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+  "package": "com.miui.touchassistant",
+  "versionCode": "170000090",
+  "versionName": "17.0.0.9.0",
+  "bytes": 6359883
+ },
+ {
+  "path": "product/app/remotesimlockservice/remotesimlockservice.apk",
+  "package": "com.qualcomm.qti.uim",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 24990
+ },
+ {
+  "path": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+  "package": "com.miui.securitycore",
+  "versionCode": "40004444",
+  "versionName": "4.4.4.4-4-260914",
+  "bytes": 24240985
+ },
+ {
+  "path": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+  "package": "com.google.android.gms.location.history",
+  "versionCode": "3",
+  "versionName": "1.2",
+  "bytes": 2700122
+ },
+ {
+  "path": "product/app/PlayAutoInstallStubApp/PlayAutoInstallStubApp.apk",
+  "package": "android.autoinstalls.config.Xiaomi.model",
+  "versionCode": "1",
+  "versionName": "1",
+  "bytes": 12897
+ },
+ {
+  "path": "product/app/MiWallpaper/MiWallpaper.apk",
+  "package": "com.miui.miwallpaper",
+  "versionCode": "500713000",
+  "versionName": "7.1.3-ALPHA-09201915",
+  "bytes": 11569808
+ },
+ {
+  "path": "product/app/XMSFKeeperAll/XMSFKeeperAll.apk",
+  "package": "com.xiaomi.xmsfkeeper",
+  "versionCode": "10008",
+  "versionName": "1.0.8",
+  "bytes": 29354
+ },
+ {
+  "path": "product/app/RideModeAudio/RideModeAudio.apk",
+  "package": "com.qualcomm.qti.ridemodeaudio",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8321265
+ },
+ {
+  "path": "product/app/com.google.mainline.telemetry/com.google.mainline.telemetry.apk",
+  "package": "com.google.mainline.telemetry",
+  "versionCode": "371009000",
+  "versionName": "2026-06-01S+",
+  "bytes": 20958
+ },
+ {
+  "path": "product/app/SwitchAccess/SwitchAccess.apk",
+  "package": "com.google.android.accessibility.switchaccess",
+  "versionCode": "827",
+  "versionName": "1.17.0.892789133",
+  "bytes": 12206757
+ },
+ {
+  "path": "product/app/HyperGalleryPluginGlobal/HyperGalleryPluginGlobal.apk",
+  "package": "com.hyper.gallery.plugin",
+  "versionCode": "5040206",
+  "versionName": "5.4.2.6-global",
+  "bytes": 20191094
+ },
+ {
+  "path": "product/app/Calendar/Calendar.apk",
+  "package": "com.android.calendar",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2280823
+ },
+ {
+  "path": "product/app/MediaViewerGlobal/MediaViewerGlobal.apk",
+  "package": "com.miui.mediaviewer",
+  "versionCode": "2104260902",
+  "versionName": "v2104260902(MediaViewer-Global-ROM)",
+  "bytes": 48373338
+ },
+ {
+  "path": "product/app/YTMusic/YTMusic.apk",
+  "package": "com.google.android.apps.youtube.music",
+  "versionCode": "93151240",
+  "versionName": "9.31.51",
+  "bytes": 69066976
+ },
+ {
+  "path": "product/app/XmsCore/XmsCore.apk",
+  "package": "com.miui.core",
+  "versionCode": "1202513",
+  "versionName": "1.20.2.5-13",
+  "bytes": 4286582
+ },
+ {
+  "path": "product/app/com.google.android.modulemetadata/com.google.android.modulemetadata.apk",
+  "package": "com.google.android.modulemetadata",
+  "versionCode": "371088000",
+  "versionName": "2026-06-01S+",
+  "bytes": 49703
+ },
+ {
+  "path": "product/app/MiuixEditor_global/MiuixEditor_global.apk",
+  "package": "com.miuix.editor",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1133728
+ },
+ {
+  "path": "product/app/uimgbaservice/uimgbaservice.apk",
+  "package": "com.qualcomm.qti.uimGbaApp",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 24990
+ },
+ {
+  "path": "product/app/MiBugReportOS4Global/MiBugReportOS4Global.apk",
+  "package": "com.miui.bugreport",
+  "versionCode": "18000312",
+  "versionName": "18.0.3.12",
+  "bytes": 26430659
+ },
+ {
+  "path": "product/app/MiuiCit/MiuiCit.apk",
+  "package": "com.miui.cit",
+  "versionCode": "200",
+  "versionName": "2.0.0",
+  "bytes": 4696773
+ },
+ {
+  "path": "product/app/MIUINotificationCenter/MIUINotificationCenter.apk",
+  "package": "com.miui.notification",
+  "versionCode": "41030200",
+  "versionName": "4.1.3.2.0",
+  "bytes": 12377145
+ },
+ {
+  "path": "product/app/MiSound/MiSound.apk",
+  "package": "com.miui.misound",
+  "versionCode": "260917",
+  "versionName": "16-4.0-4-20260917",
+  "bytes": 19592068
+ },
+ {
+  "path": "product/app/MIUIGlobalLayout/MIUIGlobalLayout.apk",
+  "package": "com.mi.globallayout",
+  "versionCode": "3020018",
+  "versionName": "3.2.0.18",
+  "bytes": 3502002
+ },
+ {
+  "path": "product/app/MIUIFileExplorerGlobal/MIUIFileExplorerGlobal.apk",
+  "package": "com.mi.android.globalFileexplorer",
+  "versionCode": "20260304",
+  "versionName": "V1-260304",
+  "bytes": 26535006
+ },
+ {
+  "path": "product/app/XiaomiServiceFrameworkGlobal/XiaomiServiceFrameworkGlobal.apk",
+  "package": "com.xiaomi.xmsf",
+  "versionCode": "60002042",
+  "versionName": "6.2.42-G",
+  "bytes": 4056794
+ },
+ {
+  "path": "product/app/Chrome64/Chrome64.apk",
+  "package": "com.android.chrome",
+  "versionCode": "787118633",
+  "versionName": "150.0.7871.186",
+  "bytes": 57209832
+ },
+ {
+  "path": "product/app/ConferenceDialer/ConferenceDialer.apk",
+  "package": "com.qualcomm.qti.confdialer",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 3066551
+ },
+ {
+  "path": "product/app/CatchLog/CatchLog.apk",
+  "package": "com.bsp.catchlog",
+  "versionCode": "171",
+  "versionName": "1.7.1",
+  "bytes": 3360064
+ },
+ {
+  "path": "product/app/talkback/talkback.apk",
+  "package": "com.google.android.marvin.talkback",
+  "versionCode": "60215178",
+  "versionName": "17.0.1.926549743",
+  "bytes": 44435283
+ },
+ {
+  "path": "product/app/Photos/Photos.apk",
+  "package": "com.google.android.apps.photos",
+  "versionCode": "52137100",
+  "versionName": "7.86.0.956040398",
+  "bytes": 160953251
+ },
+ {
+  "path": "product/app/MIUIThemeManagerGlobal/MIUIThemeManagerGlobal.apk",
+  "package": "com.android.thememanager",
+  "versionCode": "3040125",
+  "versionName": "3.4.1.25-global",
+  "bytes": 66956674
+ },
+ {
+  "path": "product/app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk",
+  "package": "com.miui.micloudsync",
+  "versionCode": "112000200",
+  "versionName": "1.12.0.2.00",
+  "bytes": 1032006
+ },
+ {
+  "path": "product/app/CameraTools_beta/CameraTools_beta.apk",
+  "package": "com.xiaomi.cameratools",
+  "versionCode": "260622170",
+  "versionName": "26.06.22.17.0",
+  "bytes": 17575213
+ },
+ {
+  "path": "product/app/Meet/Meet.apk",
+  "package": "com.google.android.apps.tachyon",
+  "versionCode": "7458849",
+  "versionName": "370.0.954867028.duo.android_20260727.00_p2",
+  "bytes": 114741318
+ },
+ {
+  "path": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+  "package": "com.xiaomi.ugd",
+  "versionCode": "123",
+  "versionName": "1.2.3",
+  "bytes": 25392
+ },
+ {
+  "path": "product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+  "package": "miui.systemui.plugin",
+  "versionCode": "183025700",
+  "versionName": "18.3.2.57.0",
+  "bytes": 25293980
+ },
+ {
+  "path": "product/app/Drive/Drive.apk",
+  "package": "com.google.android.apps.docs",
+  "versionCode": "214582289",
+  "versionName": "2.26.307.6.all.alldpi",
+  "bytes": 64867013
+ },
+ {
+  "path": "product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+  "package": "com.google.android.syncadapters.calendar",
+  "versionCode": "2017706991",
+  "versionName": "2025.10.0-735189449-release",
+  "bytes": 3117863
+ },
+ {
+  "path": "product/app/MIUIXiaomiAccountGlobal/MIUIXiaomiAccountGlobal.apk",
+  "package": "com.xiaomi.account",
+  "versionCode": "326092400",
+  "versionName": "R-26.09.24.00",
+  "bytes": 27817604
+ },
+ {
+  "path": "product/app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk",
+  "package": "com.miui.cloudservice",
+  "versionCode": "112001022",
+  "versionName": "1.12.0.10.22",
+  "bytes": 23274571
+ },
+ {
+  "path": "product/app/AnalyticsCore/AnalyticsCore.apk",
+  "package": "com.miui.analytics",
+  "versionCode": "2026082100",
+  "versionName": "6.31.0",
+  "bytes": 1074479
+ },
+ {
+  "path": "product/priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+  "package": "com.android.providers.downloads.ui",
+  "versionCode": "260701106",
+  "versionName": "26.07.01.106",
+  "bytes": 12986588
+ },
+ {
+  "path": "product/priv-app/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.apk",
+  "package": "com.android.hotwordenrollment.xgoogle",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 312534
+ },
+ {
+  "path": "product/priv-app/VelvetCtS/VelvetCtS.apk",
+  "package": "com.google.android.googlequicksearchbox",
+  "versionCode": "301786722",
+  "versionName": "17.46.15.ve.arm64",
+  "bytes": 320264639
+ },
+ {
+  "path": "product/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+  "package": "com.google.android.partnersetup",
+  "versionCode": "17309",
+  "versionName": "100.966231907",
+  "bytes": 1661605
+ },
+ {
+  "path": "product/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+  "package": "com.android.settings.intelligence",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2819052
+ },
+ {
+  "path": "product/priv-app/AiCore/AiCore.apk",
+  "package": "com.google.android.aicore",
+  "versionCode": "395591",
+  "versionName": "0.stub.oem.stub_aicore_20260302.01_RC00.877448964",
+  "bytes": 21019
+ },
+ {
+  "path": "product/priv-app/MiuiHome/MiuiHome.apk",
+  "package": "com.miui.home",
+  "versionCode": "801029248",
+  "versionName": "RELEASE-8.01.02.9248-261013-11112305-R",
+  "bytes": 58883171
+ },
+ {
+  "path": "product/priv-app/Phonesky/Phonesky.apk",
+  "package": "com.android.vending",
+  "versionCode": "85262640",
+  "versionName": "52.6.26-34 [0] [PR] 959312099",
+  "bytes": 100207145
+ },
+ {
+  "path": "product/priv-app/MIUIAod/MIUIAod.apk",
+  "package": "com.miui.aod",
+  "versionCode": "22455101",
+  "versionName": "DEV-2455.1.0.1-09282249",
+  "bytes": 57622272
+ },
+ {
+  "path": "product/priv-app/MIUIAccessibility/MIUIAccessibility.apk",
+  "package": "com.miui.accessibility",
+  "versionCode": "426070120",
+  "versionName": "V0.9.3.GL",
+  "bytes": 4517094
+ },
+ {
+  "path": "product/priv-app/FamilyLinkParentalControls/FamilyLinkParentalControls.apk",
+  "package": "com.google.android.gms.supervision",
+  "versionCode": "106630",
+  "versionName": "1.0.881395152.phone",
+  "bytes": 31345884
+ },
+ {
+  "path": "product/priv-app/PersonalSafety/PersonalSafety.apk",
+  "package": "com.google.android.apps.safetyhub",
+  "versionCode": "100860725",
+  "versionName": "2026.06.25.937868381.0-release_gms",
+  "bytes": 26058991
+ },
+ {
+  "path": "product/priv-app/MIUIMusicGlobal/MIUIMusicGlobal.apk",
+  "package": "com.miui.player",
+  "versionCode": "5551",
+  "versionName": "9.41.02.090411i",
+  "bytes": 107131877
+ },
+ {
+  "path": "product/priv-app/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND.apk",
+  "package": "com.android.hotwordenrollment.okgoogle",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 353587
+ },
+ {
+  "path": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+  "package": "com.google.android.gms.policy_sidecar_aps",
+  "versionCode": "251330806",
+  "versionName": "251330800025.748366938.748366938",
+  "bytes": 29543426
+ },
+ {
+  "path": "product/priv-app/MIShareGlobal/MIShareGlobal.apk",
+  "package": "com.miui.mishare.connectivity",
+  "versionCode": "50401",
+  "versionName": "5.4.1.global_20260914_1648",
+  "bytes": 20945545
+ },
+ {
+  "path": "product/priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk",
+  "package": "com.miui.gallery",
+  "versionCode": "5040226",
+  "versionName": "5.4.2.26-1008-global",
+  "bytes": 111610822
+ },
+ {
+  "path": "product/priv-app/AndroidAutoStub/AndroidAutoStub.apk",
+  "package": "com.google.android.projection.gearhead",
+  "versionCode": "12566220",
+  "versionName": "1.2.566220-stub",
+  "bytes": 4097016
+ },
+ {
+  "path": "product/priv-app/ConfigUpdater/ConfigUpdater.apk",
+  "package": "com.google.android.configupdater",
+  "versionCode": "42",
+  "versionName": "36.0.6",
+  "bytes": 3778530
+ },
+ {
+  "path": "product/priv-app/DeviceIntegrationService/DeviceIntegrationService.apk",
+  "package": "com.microsoft.deviceintegrationservice",
+  "versionCode": "8010010",
+  "versionName": "2.26061.7.6.0",
+  "bytes": 3269248
+ },
+ {
+  "path": "product/priv-app/MIServiceGlobal/MIServiceGlobal.apk",
+  "package": "com.miui.miservice",
+  "versionCode": "18000100",
+  "versionName": "18.0.1.0.gb",
+  "bytes": 4960921
+ },
+ {
+  "path": "product/priv-app/LinkToWindows/LinkToWindows.apk",
+  "package": "com.microsoft.appmanager",
+  "versionCode": "7930760",
+  "versionName": "1.26052.191.0",
+  "bytes": 86340918
+ },
+ {
+  "path": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+  "package": "com.android.camera",
+  "versionCode": "670002800",
+  "versionName": "6.7.000280.0",
+  "bytes": 202325890
+ },
+ {
+  "path": "product/priv-app/AIService/AIService.apk",
+  "package": "com.xiaomi.aiservice",
+  "versionCode": "402012",
+  "versionName": "4.2.12_8560455_260910_exp",
+  "bytes": 11953907
+ },
+ {
+  "path": "product/priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk",
+  "package": "com.miui.cloudbackup",
+  "versionCode": "2120106522",
+  "versionName": "1.12.1.6.52.2",
+  "bytes": 9036114
+ },
+ {
+  "path": "product/priv-app/Wellbeing/Wellbeing.apk",
+  "package": "com.google.android.apps.wellbeing",
+  "versionCode": "856337",
+  "versionName": "1.45.943090596 (856337)",
+  "bytes": 30550057
+ },
+ {
+  "path": "product/priv-app/MISettings/MISettings.apk",
+  "package": "com.xiaomi.misettings",
+  "versionCode": "260921400",
+  "versionName": "16.4.260921.00",
+  "bytes": 28053954
+ },
+ {
+  "path": "product/priv-app/AndroidDeveloperVerifier/AndroidDeveloperVerifier.apk",
+  "package": "com.google.android.verifier",
+  "versionCode": "48099",
+  "versionName": "1.0.866414232",
+  "bytes": 3105111
+ },
+ {
+  "path": "product/priv-app/MiuiFindDevice/MiuiFindDevice.apk",
+  "package": "com.xiaomi.finddevice",
+  "versionCode": "2008",
+  "versionName": "20.0.8",
+  "bytes": 6131100
+ },
+ {
+  "path": "product/priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk",
+  "package": "com.miui.securitycenter",
+  "versionCode": "40001368",
+  "versionName": "13.6.8-261019.1.1",
+  "bytes": 109671978
+ },
+ {
+  "path": "product/priv-app/MirrorOS4/MirrorOS4.apk",
+  "package": "com.xiaomi.mirror",
+  "versionCode": "180107",
+  "versionName": "18.01.07-26.08.13.global",
+  "bytes": 27370972
+ },
+ {
+  "path": "product/priv-app/MIUIBarrage/MIUIBarrage.apk",
+  "package": "com.xiaomi.barrage",
+  "versionCode": "135",
+  "versionName": "1.1.13",
+  "bytes": 1649888
+ },
+ {
+  "path": "product/priv-app/MIUIAICR/MIUIAICR.apk",
+  "package": "com.xiaomi.aicr",
+  "versionCode": "2030041227",
+  "versionName": "4.12.27",
+  "bytes": 83278127
+ },
+ {
+  "path": "product/priv-app/ANGLE/ANGLE.apk",
+  "package": "com.android.angle",
+  "versionCode": "100",
+  "versionName": "100",
+  "bytes": 9307020
+ },
+ {
+  "path": "product/priv-app/MIUICleanMasterGlobal-cleaner/MIUICleanMasterGlobal-cleaner.apk",
+  "package": "com.miui.cleaner",
+  "versionCode": "101064",
+  "versionName": "1064.1.260916.release",
+  "bytes": 39696643
+ },
+ {
+  "path": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+  "package": "com.miui.extraphoto",
+  "versionCode": "202010001",
+  "versionName": "2.2.1.0.1-global",
+  "bytes": 102465942
+ },
+ {
+  "path": "product/priv-app/Backup/Backup.apk",
+  "package": "com.miui.backup",
+  "versionCode": "7211",
+  "versionName": "7.2.1.1-OS4",
+  "bytes": 15109625
+ },
+ {
+  "path": "product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk",
+  "package": "com.android.imsserviceentitlement",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 5647230
+ },
+ {
+  "path": "product/priv-app/GoogleRestore/GoogleRestore.apk",
+  "package": "com.google.android.apps.restore",
+  "versionCode": "1111718",
+  "versionName": "1.0.955827632",
+  "bytes": 31194150
+ },
+ {
+  "path": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+  "package": "com.android.deskclocklib.res20190812",
+  "versionCode": "2",
+  "versionName": "2.0",
+  "bytes": 33823302
+ },
+ {
+  "path": "product/pangu/system/app/facebook-appmanager/facebook-appmanager.apk",
+  "package": "com.facebook.appmanager",
+  "versionCode": "931008075",
+  "versionName": "132.0.26",
+  "bytes": 6230839
+ },
+ {
+  "path": "product/pangu/system/app/Nfc_st/Nfc_st.apk",
+  "package": "com.android.nfc",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 10089417
+ },
+ {
+  "path": "product/pangu/system/priv-app/facebook-services/facebook-services.apk",
+  "package": "com.facebook.services",
+  "versionCode": "951085227",
+  "versionName": "163.0.36",
+  "bytes": 3976495
+ },
+ {
+  "path": "product/pangu/system/priv-app/facebook-installer/facebook-installer.apk",
+  "package": "com.facebook.system",
+  "versionCode": "931008141",
+  "versionName": "132.0.26",
+  "bytes": 521504
+ },
+ {
+  "path": "product/overlay/AospBluetoothResOverlay.apk",
+  "package": "com.android.bluetooth.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/AospFrameworkResOverlay.apk",
+  "package": "android.aosp.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 6324962
+ },
+ {
+  "path": "product/overlay/AospFrameworkTelephonyResOverlay.apk",
+  "package": "android.aosp.overlay.telephony",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 16734
+ },
+ {
+  "path": "product/overlay/AospWifiResOverlay.apk",
+  "package": "com.android.wifi.resources.xiaomi",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/AospWifiResOverlay_mainline.apk",
+  "package": "com.google.android.wifi.resources.xiaomi",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/CaptivePortalLoginFrameworkOverlay.apk",
+  "package": "com.google.android.overlay.modules.captiveportallogin.forframework",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/CarrierConfigResCommon_Sys.apk",
+  "package": "com.android.carrierconfig.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 37278
+ },
+ {
+  "path": "product/overlay/CellBroadcastReceiverResCommon_Sys.apk",
+  "package": "com.android.cellbroadcastreceiver.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/CircleToSearchOverlay.apk",
+  "package": "com.android.overlay.circletosearch",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/CompanionDeviceManager__nosdcard__auto_generated_characteristics_rro.apk",
+  "package": "com.android.companiondevicemanager.auto_generated_characteristics_rro",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/DevicesAndroidOverlay.apk",
+  "package": "com.miui.systemui.overlay.devices.android",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 29180
+ },
+ {
+  "path": "product/overlay/DevicesOverlay.apk",
+  "package": "com.miui.systemui.devices.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 23757406
+ },
+ {
+  "path": "product/overlay/ElderlyNavigationBarOverlay.apk",
+  "package": "com.android.systemui.navigation.bar.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/FrameworksResCommonQva_Sys.apk",
+  "package": "android.qvaoverlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/FrameworksResCommon_Sys.apk",
+  "package": "android.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 29022
+ },
+ {
+  "path": "product/overlay/FrameworksResNonModem_Sys.apk",
+  "package": "com.qti.overlay.framework.nonmodem",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GestureLineOverlay.apk",
+  "package": "com.android.systemui.gesture.line.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayADVerifier.apk",
+  "package": "com.google.android.verifier.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayCommon.apk",
+  "package": "com.google.android.overlay.gmsconfig.common",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 29103
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayGSA.apk",
+  "package": "com.google.android.overlay.gmsconfig.gsa",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayGeotz.apk",
+  "package": "com.google.android.overlay.gmsconfig.geotz",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayPersonalSafety.apk",
+  "package": "com.google.android.overlay.gmsconfig.personalsafety",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsConfigOverlayPhotos.apk",
+  "package": "com.google.android.overlay.gmsconfig.photos",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsContactProviderOverlay.apk",
+  "package": "com.android.overlay.gmscontactprovider",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsSettingProviderOverlay.apk",
+  "package": "com.android.overlay.gmssettingprovider",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GmsSettingsOverlay.apk",
+  "package": "com.android.overlay.gmssettings",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/GmsSettingsOverlaySafetyCenter.apk",
+  "package": "com.google.android.overlay.settings.safetycenter",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 90462
+ },
+ {
+  "path": "product/overlay/GmsSystemUIOverlay.apk",
+  "package": "com.android.overlay.systemui",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/GoogleDeviceLockControllerOverlay.apk",
+  "package": "com.google.android.overlay.devicelockcontroller",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GoogleDocumentsUIOverlay.apk",
+  "package": "com.google.android.overlay.modules.documentsui",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GoogleExtServicesConfigOverlay.apk",
+  "package": "com.google.android.overlay.modules.ext.services",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GoogleHealthFitnessFrameworkOverlay.apk",
+  "package": "com.google.android.overlay.modules.healthfitness.forframework",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GooglePermissionControllerFrameworkOverlay.apk",
+  "package": "com.google.android.overlay.modules.permissioncontroller.forframework",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/GooglePermissionControllerOverlay.apk",
+  "package": "com.google.android.overlay.modules.permissioncontroller",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/H3gCotaResOverlay.apk",
+  "package": "com.miui.phone.carriers.overlay.h3g",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 24926
+ },
+ {
+  "path": "product/overlay/MIWallpaperOverlay.apk",
+  "package": "com.miui.miwallpaper.config.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/ManagedProvisioningResOverlay.apk",
+  "package": "com.android.managedprovisioning.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MccMncOverlay.apk",
+  "package": "com.miui.systemui.carriers.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 53598
+ },
+ {
+  "path": "product/overlay/MiTelephonyExtResOverlay.apk",
+  "package": "com.xiaomi.phone.overlay",
+  "versionCode": "34",
+  "versionName": "1.0.3",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiBtRRODeviceConfigOverlay.apk",
+  "package": "com.xiaomi.bluetooth.rro.device.config.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiCellBroadcastReceiverOverlay.apk",
+  "package": "com.google.android.cellbroadcastreceiver.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiCellBroadcastServiceOverlay.apk",
+  "package": "com.google.android.cellbroadcastservice.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiCustomizeLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay.customize",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiCustomizeWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay.customize",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiDefaultLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiDefaultWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiFrameworkResOverlay.apk",
+  "package": "android.miui.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 16815
+ },
+ {
+  "path": "product/overlay/MiuiFrameworkTelephonyResOverlay.apk",
+  "package": "android.miui.overlay.telephony",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/MiuiGlobalLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiGlobalWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiHomeLauncherResOverlay.apk",
+  "package": "android.miui.home.launcher.res",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiLundunLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay.lundun",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiLundunWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiPOCOLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiPOCOWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiPermissionControllerOverlay.apk",
+  "package": "com.miui.permissioncontroller.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 25884
+ },
+ {
+  "path": "product/overlay/MiuiPocoLauncherResOverlay.apk",
+  "package": "android.miui.poco.launcher.res",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiPowerInsightOverlay.apk",
+  "package": "com.miui.powerinsight.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 16895
+ },
+ {
+  "path": "product/overlay/MiuiQRLockscreenOverlay.apk",
+  "package": "com.miui.miwallpaper.overlay.qr",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiQRWallpaperOverlay.apk",
+  "package": "com.miui.wallpaper.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1106658
+ },
+ {
+  "path": "product/overlay/MiuiSecurityCoreOverlay.apk",
+  "package": "com.android.inputsettings.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 619226
+ },
+ {
+  "path": "product/overlay/MiuiSettingsResOverlay.apk",
+  "package": "com.android.settings.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiSystemSdkResOverlay.apk",
+  "package": "com.miui.system.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiSystemUIResOverlay.apk",
+  "package": "com.android.systemui.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/MiuiTelecomResOverlay.apk",
+  "package": "com.android.server.telecom.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 62270
+ },
+ {
+  "path": "product/overlay/MiuiTelephonyProviderResOverlay.apk",
+  "package": "com.android.providers.telephony.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/MiuiTelephonyResOverlay.apk",
+  "package": "com.android.phone.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 16734
+ },
+ {
+  "path": "product/overlay/MiuiThemeManagerGlobalOverlayTest.apk",
+  "package": "com.android.thememanager.customizethemeconfig.config.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "product/overlay/ModuleMetadataGoogleOverlay.apk",
+  "package": "com.google.android.overlay.modules.modulemetadata.forframework",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/NcmTetheringResCommonGMS_Sys.apk",
+  "package": "com.gms.android.ncm.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/NcmTetheringResCommon_Sys.apk",
+  "package": "com.android.ncm.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/NetworkStackOverlay.apk",
+  "package": "com.android.networkstack.overlay.miui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/SafetyCenterMiuiOverlay.apk",
+  "package": "com.miui.safetycenter.res.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8608
+ },
+ {
+  "path": "product/overlay/SettingsProviderCustResOverlay.apk",
+  "package": "com.android.providers.settings.overlay",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/SettingsResCommon_Sys.apk",
+  "package": "com.android.settings.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/SettingsRroCommonOverlay.apk",
+  "package": "com.miui.settings.rro.common.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 47290283
+ },
+ {
+  "path": "product/overlay/SettingsRroDeviceConfigOverlay.apk",
+  "package": "com.miui.settings.rro.device.config.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/SettingsRroDeviceHideStatusBarOverlay.apk",
+  "package": "com.miui.settings.rro.device.hide.statusbar.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 30764
+ },
+ {
+  "path": "product/overlay/SettingsRroDeviceSystemUiOverlay.apk",
+  "package": "com.miui.settings.rro.device.systemui.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 2286212
+ },
+ {
+  "path": "product/overlay/SettingsRroDeviceTypeOverlay.apk",
+  "package": "com.miui.settings.rro.device.type.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 3165203
+ },
+ {
+  "path": "product/overlay/SystemUIResCommon_Sys.apk",
+  "package": "com.android.systemui.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/TeleService__nosdcard__auto_generated_characteristics_rro.apk",
+  "package": "com.android.phone.auto_generated_characteristics_rro",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 21639
+ },
+ {
+  "path": "product/overlay/TelecommResCommon_Sys.apk",
+  "package": "com.android.server.telecom.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/TelephonyProvider__nosdcard__auto_generated_characteristics_rro.apk",
+  "package": "com.android.providers.telephony.auto_generated_characteristics_rro",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 435805
+ },
+ {
+  "path": "product/overlay/TelephonyResCommon_Sys.apk",
+  "package": "com.android.phone.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12715
+ },
+ {
+  "path": "product/overlay/UwbResCommonMainline_Sys.apk",
+  "package": "com.google.android.uwb.resources.overlay.common",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/UwbResCommon_Sys.apk",
+  "package": "com.android.uwb.resources.overlay.common",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/VodafoneCotaResOverlay.apk",
+  "package": "com.miui.phone.carriers.overlay.vodafone",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 29022
+ },
+ {
+  "path": "product/overlay/WifiResCommonMainline_Sys.apk",
+  "package": "com.google.android.wifi.resources.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/WifiResCommon_Sys.apk",
+  "package": "com.android.wifi.resources.overlay.common",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/framework-res__nosdcard__auto_generated_characteristics_rro.apk",
+  "package": "android.auto_generated_characteristics_rro",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 417533
+ },
+ {
+  "path": "product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk",
+  "package": "com.android.internal.systemui.navbar.gestural",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "product/overlay/MiuiServiceOverlay/MiuiServiceOverlay.apk",
+  "package": "com.miui.core.internal.services",
+  "versionCode": "2",
+  "versionName": "2.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk",
+  "package": "com.android.internal.display.cutout.emulation.corner",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk",
+  "package": "com.android.internal.systemui.navbar.transparent",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk",
+  "package": "com.android.theme.font.notoserifsource",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk",
+  "package": "com.android.internal.display.cutout.emulation.hole",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk",
+  "package": "com.android.internal.systemui.navbar.threebutton",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk",
+  "package": "com.android.role.notes.enabled",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk",
+  "package": "com.android.internal.display.cutout.emulation.tall",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk",
+  "package": "com.android.internal.display.cutout.emulation.waterfall",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk",
+  "package": "com.android.internal.display.cutout.emulation.double",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 20830
+ },
+ {
+  "path": "mi_ext/product/data-app/MIUIHuanjiGlobal/MIUIHuanjiGlobal.apk",
+  "package": "com.miui.huanji",
+  "versionCode": "46200",
+  "versionName": "4.6.2.0",
+  "bytes": 31902750
+ },
+ {
+  "path": "mi_ext/product/data-app/MiuiCalendarGlobal/MiuiCalendarGlobal.apk",
+  "package": "com.xiaomi.calendar",
+  "versionCode": "180007000",
+  "versionName": "G-18.0.7",
+  "bytes": 22055515
+ },
+ {
+  "path": "mi_ext/product/data-app/MIUICompassGlobal/MIUICompassGlobal.apk",
+  "package": "com.miui.compass",
+  "versionCode": "1701040",
+  "versionName": "17.1.4.0",
+  "bytes": 5202489
+ },
+ {
+  "path": "mi_ext/product/data-app/MIUINotes/MIUINotes.apk",
+  "package": "com.miui.notes",
+  "versionCode": "3279",
+  "versionName": "3.2.7.9",
+  "bytes": 85743426
+ },
+ {
+  "path": "mi_ext/product/data-app/XMRemoteController/XMRemoteController.apk",
+  "package": "com.duokan.phone.remotecontroller",
+  "versionCode": "6560",
+  "versionName": "7.2.5R",
+  "bytes": 35000689
+ },
+ {
+  "path": "mi_ext/product/data-app/MISTORE_OVERSEA/MISTORE_OVERSEA.apk",
+  "package": "com.mi.global.shop",
+  "versionCode": "43501",
+  "versionName": "4.35.1",
+  "bytes": 51665399
+ },
+ {
+  "path": "mi_ext/product/data-app/MICOMMUNITY_OVERSEA/MICOMMUNITY_OVERSEA.apk",
+  "package": "com.mi.global.bbs",
+  "versionCode": "500439",
+  "versionName": "5.4.39",
+  "bytes": 28316747
+ },
+ {
+  "path": "mi_ext/product/data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk",
+  "package": "com.android.soundrecorder",
+  "versionCode": "801060",
+  "versionName": "8.1.6-056aff0d5",
+  "bytes": 26638930
+ },
+ {
+  "path": "mi_ext/product/data-app/GlobalWPSLITE/GlobalWPSLITE.apk",
+  "package": "cn.wps.xiaomi.abroad.lite",
+  "versionCode": "269",
+  "versionName": "2.6.9",
+  "bytes": 9429281
+ },
+ {
+  "path": "mi_ext/product/data-app/SmartHome/SmartHome.apk",
+  "package": "com.xiaomi.smarthome",
+  "versionCode": "11010842",
+  "versionName": "11.1.842",
+  "bytes": 120348454
+ },
+ {
+  "path": "mi_ext/product/data-app/MiuiScanner/MiuiScanner.apk",
+  "package": "com.xiaomi.scanner",
+  "versionCode": "13220300",
+  "versionName": "13.2204.30",
+  "bytes": 16459132
+ },
+ {
+  "path": "mi_ext/product/app/XiaomiInCallUI/XiaomiInCallUI.apk",
+  "package": "com.xiaomi.incallui",
+  "versionCode": "3763",
+  "versionName": "1.0.0.8",
+  "bytes": 5154027
+ },
+ {
+  "path": "mi_ext/product/app/MiAONServiceW/MiAONServiceW.apk",
+  "package": "com.xiaomi.aon",
+  "versionCode": "131",
+  "versionName": "5.0.131",
+  "bytes": 17329991
+ },
+ {
+  "path": "mi_ext/product/app/GoogleOne_arm64/GoogleOne_arm64.apk",
+  "package": "com.google.android.apps.subscriptions.red",
+  "versionCode": "609278",
+  "versionName": "1.291.842200972",
+  "bytes": 28289333
+ },
+ {
+  "path": "mi_ext/product/app/MITSMClientGlobal/MITSMClientGlobal.apk",
+  "package": "com.miui.tsmclient",
+  "versionCode": "4177",
+  "versionName": "26.08.28.4.g",
+  "bytes": 4091832
+ },
+ {
+  "path": "mi_ext/product/app/GoogleContacts/GoogleContacts.apk",
+  "package": "com.google.android.contacts",
+  "versionCode": "3286109",
+  "versionName": "4.84.30.948689135",
+  "bytes": 23196964
+ },
+ {
+  "path": "mi_ext/product/app/Joyose/Joyose.apk",
+  "package": "com.xiaomi.joyose",
+  "versionCode": "532",
+  "versionName": "2.5.32",
+  "bytes": 2341790
+ },
+ {
+  "path": "mi_ext/product/app/MIUIMiPicks/MIUIMiPicks.apk",
+  "package": "com.xiaomi.mipicks",
+  "versionCode": "6021524",
+  "versionName": "602-15.2.4.0",
+  "bytes": 51695327
+ },
+ {
+  "path": "mi_ext/product/app/IFAAService/IFAAService.apk",
+  "package": "org.ifaa.aidl.manager",
+  "versionCode": "260928",
+  "versionName": "1.0.260928",
+  "bytes": 20997
+ },
+ {
+  "path": "mi_ext/product/app/SoterService/SoterService.apk",
+  "package": "com.tencent.soter.soterserver",
+  "versionCode": "260920",
+  "versionName": "2.0.260920",
+  "bytes": 45573
+ },
+ {
+  "path": "mi_ext/product/app/GameCenterGlobal/GameCenterGlobal.apk",
+  "package": "com.xiaomi.glgm",
+  "versionCode": "2024102017",
+  "versionName": "3.6.7.27",
+  "bytes": 19763626
+ },
+ {
+  "path": "mi_ext/product/app/Gemini_arm64/Gemini_arm64.apk",
+  "package": "com.google.android.apps.bard",
+  "versionCode": "317",
+  "versionName": "1.0.946899233",
+  "bytes": 5658595
+ },
+ {
+  "path": "mi_ext/product/priv-app/LatinCotaService/LatinCotaService.apk",
+  "package": "com.miui.cotaservice",
+  "versionCode": "30000",
+  "versionName": "3.0.0.ms",
+  "bytes": 152757
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIBrowserGlobal_builtin_before_2021/MIBrowserGlobal_builtin_before_2021.apk",
+  "package": "com.mi.globalbrowser",
+  "versionCode": "202604138",
+  "versionName": "14.54.0.8-gn",
+  "bytes": 218745385
+ },
+ {
+  "path": "mi_ext/product/priv-app/GoogleDialer_arm64/GoogleDialer_arm64.apk",
+  "package": "com.google.android.dialer",
+  "versionCode": "19933378",
+  "versionName": "231.0.952151464",
+  "bytes": 87074357
+ },
+ {
+  "path": "mi_ext/product/priv-app/CrossDeviceServices/CrossDeviceServices.apk",
+  "package": "com.google.ambient.streaming",
+  "versionCode": "1000002",
+  "versionName": "1.1.2",
+  "bytes": 33307
+ },
+ {
+  "path": "mi_ext/product/priv-app/Messages_arm64_xxxhdpi/Messages_arm64_xxxhdpi.apk",
+  "package": "com.google.android.apps.messaging",
+  "versionCode": "317865063",
+  "versionName": "messages.android_20260720_05_RC00.phone_dynamic",
+  "bytes": 189416457
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIUIYellowPageGlobal/MIUIYellowPageGlobal.apk",
+  "package": "com.miui.yellowpage",
+  "versionCode": "240260731",
+  "versionName": "24.0.260731",
+  "bytes": 6431224
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIUIEsimLPA/MIUIEsimLPA.apk",
+  "package": "com.miui.euicc",
+  "versionCode": "5121",
+  "versionName": "5.1.2.1",
+  "bytes": 9104609
+ },
+ {
+  "path": "mi_ext/product/priv-app/EuiccGoogle_arm64/EuiccGoogle_arm64.apk",
+  "package": "com.google.android.euicc",
+  "versionCode": "238140",
+  "versionName": "D.2.1.944346941-gms",
+  "bytes": 16726193
+ },
+ {
+  "path": "mi_ext/product/priv-app/AndroidSystemIntelligence_Features_arm64/AndroidSystemIntelligence_Features_arm64.apk",
+  "package": "com.google.android.as",
+  "versionCode": "16923242",
+  "versionName": "C.5.playstore.oemfull.948771517",
+  "bytes": 67830697
+ },
+ {
+  "path": "mi_ext/product/priv-app/PrivateComputeServices_arm64/PrivateComputeServices_arm64.apk",
+  "package": "com.google.android.as.oss",
+  "versionCode": "140795",
+  "versionName": "1.0.release.960885322",
+  "bytes": 39069261
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIUIGlobalMinusScreenWidget/MIUIGlobalMinusScreenWidget.apk",
+  "package": "com.mi.globalminusscreen",
+  "versionCode": "20250368",
+  "versionName": "13.33.52",
+  "bytes": 22406905
+ },
+ {
+  "path": "mi_ext/product/priv-app/com.dti.millicom/com.dti.millicom.apk",
+  "package": "com.dti.millicom",
+  "versionCode": "220000150",
+  "versionName": "22.0.15-436",
+  "bytes": 11555671
+ },
+ {
+  "path": "mi_ext/product/priv-app/MiuiMmsGlobal/MiuiMmsGlobal.apk",
+  "package": "com.android.mms",
+  "versionCode": "180000042",
+  "versionName": "18.0.0.42-gl",
+  "bytes": 31833841
+ },
+ {
+  "path": "mi_ext/product/priv-app/AppFinder/AppFinder.apk",
+  "package": "com.mi.appfinder",
+  "versionCode": "20260428",
+  "versionName": "1.22.5",
+  "bytes": 33165439
+ },
+ {
+  "path": "mi_ext/product/priv-app/com.dti.aone/com.dti.aone.apk",
+  "package": "com.dti.aone",
+  "versionCode": "220040310",
+  "versionName": "22.4.31-754",
+  "bytes": 12814460
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIUIVideoPlayer/MIUIVideoPlayer.apk",
+  "package": "com.miui.videoplayer",
+  "versionCode": "2025060199",
+  "versionName": "2025060109(MiVideo-GROM)",
+  "bytes": 99463643
+ },
+ {
+  "path": "mi_ext/product/priv-app/InCallUI/InCallUI.apk",
+  "package": "com.android.incallui",
+  "versionCode": "6034",
+  "versionName": "40.01.58",
+  "bytes": 9831282
+ },
+ {
+  "path": "mi_ext/product/priv-app/MIUIContactsTGlobal/MIUIContactsTGlobal.apk",
+  "package": "com.android.contacts",
+  "versionCode": "300060",
+  "versionName": "18.30.00.60",
+  "bytes": 19437998
+ },
+ {
+  "path": "mi_ext/product/overlay/AICoreConfigOverlay-release-unsigned.apk",
+  "package": "com.google.android.overlay.aicoreconfig",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 3492
+ },
+ {
+  "path": "mi_ext/product/overlay/EsimTransferOverlay.apk",
+  "package": "com.android.provision.esim.transfer.overlay",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 17006
+ },
+ {
+  "path": "mi_ext/product/overlay/GmsConfigOverlayASI_Features.apk",
+  "package": "com.google.android.overlay.gmsconfig.asi",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 12638
+ },
+ {
+  "path": "mi_ext/product/overlay/GmsConfigOverlayComms.apk",
+  "package": "com.google.android.overlay.gmsconfig.comms",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "mi_ext/product/overlay/GmsTelecommOverlay.apk",
+  "package": "com.android.overlay.gmstelecomm",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "mi_ext/product/overlay/GmsTelephonyOverlay.apk",
+  "package": "com.android.overlay.gmstelephony",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "mi_ext/product/overlay/MiuiStkResOverlay.apk",
+  "package": "com.android.stk.overlay.miui",
+  "versionCode": "34",
+  "versionName": "1.0.3",
+  "bytes": 201465
+ },
+ {
+  "path": "mi_ext/product/overlay/MiuiTelephonyResCustOverlay.apk",
+  "package": "com.android.phone.cust.overlay.miui",
+  "versionCode": "34",
+  "versionName": "1.0.3",
+  "bytes": 8542
+ },
+ {
+  "path": "system_ext/etc/security/fsverity/BuildManifestSystemExt.apk",
+  "package": "com.android.security.fsverity_metadata.system_ext",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 29092
+ },
+ {
+  "path": "system_ext/framework/framework-ext-res/framework-ext-res.apk",
+  "package": "com.miui.rom",
+  "versionCode": "1110000",
+  "versionName": "1.11.0.0",
+  "bytes": 7051747
+ },
+ {
+  "path": "system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+  "package": "com.miui.autoui.ext",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12695
+ },
+ {
+  "path": "system_ext/app/miuix/miuix.apk",
+  "package": "miuix.stub",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 2972408
+ },
+ {
+  "path": "system_ext/app/QCC/QCC.apk",
+  "package": "com.qti.qcc",
+  "versionCode": "6",
+  "versionName": "QCC17.0-20260527-b0d04e1",
+  "bytes": 1193537
+ },
+ {
+  "path": "system_ext/app/BluetoothExtension/BluetoothExtension.apk",
+  "package": "com.xiaomi.bluetooth",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 30950370
+ },
+ {
+  "path": "system_ext/app/ModemTestBox/ModemTestBox.apk",
+  "package": "com.xiaomi.mtb",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2684029
+ },
+ {
+  "path": "system_ext/app/imssettings/imssettings.apk",
+  "package": "com.qualcomm.qti.ims",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 5456371
+ },
+ {
+  "path": "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+  "package": "com.qualcomm.qti.poweroffalarm",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 41459
+ },
+ {
+  "path": "system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+  "package": "com.qualcomm.qti.powersavemode",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 29333
+ },
+ {
+  "path": "system_ext/app/colorservice/colorservice.apk",
+  "package": "com.qti.service.colorservice",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 41367
+ },
+ {
+  "path": "system_ext/app/miuisystem/miuisystem.apk",
+  "package": "com.miui.system",
+  "versionCode": "1150000",
+  "versionName": "1.15.0.0",
+  "bytes": 1621052
+ },
+ {
+  "path": "system_ext/app/MiuiWMShellResources-install/MiuiWMShellResources-install.apk",
+  "package": "com.android.wm.shell",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 3749359
+ },
+ {
+  "path": "system_ext/app/atfwd/atfwd.apk",
+  "package": "com.qualcomm.atfwd",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 53662
+ },
+ {
+  "path": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+  "package": "com.qualcomm.qti.server.wigig.tethering.rro",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+  "package": "vendor.qti.data.ntnsatapp",
+  "versionCode": "17",
+  "versionName": "17.1",
+  "bytes": 90526
+ },
+ {
+  "path": "system_ext/app/MiSightService/MiSightService.apk",
+  "package": "com.miui.misightservice",
+  "versionCode": "20220706",
+  "versionName": "0.9.5",
+  "bytes": 10237784
+ },
+ {
+  "path": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+  "package": "com.miui.powerkeeper",
+  "versionCode": "40200",
+  "versionName": "4.2.00",
+  "bytes": 10558306
+ },
+ {
+  "path": "system_ext/app/CameraMind/CameraMind.apk",
+  "package": "com.xiaomi.cameramind",
+  "versionCode": "1",
+  "versionName": "1.0.0",
+  "bytes": 4574067
+ },
+ {
+  "path": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+  "package": "vendor.qti.imsdatachannel",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 131486
+ },
+ {
+  "path": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+  "package": "com.miui.audiomonitor",
+  "versionCode": "20260603",
+  "versionName": "17.4.0.11",
+  "bytes": 9779344
+ },
+ {
+  "path": "system_ext/app/VsimCore/VsimCore.apk",
+  "package": "com.miui.vsimcore",
+  "versionCode": "114",
+  "versionName": "1.1.4",
+  "bytes": 1496522
+ },
+ {
+  "path": "system_ext/app/CrossDeviceServiceBroker/CrossDeviceServiceBroker.apk",
+  "package": "com.microsoftsdk.crossdeviceservicebroker",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 20965
+ },
+ {
+  "path": "system_ext/app/QColor/QColor.apk",
+  "package": "com.qualcomm.qti.qcolor",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 787089
+ },
+ {
+  "path": "system_ext/app/MiuiPrintSpooler/MiuiPrintSpooler.apk",
+  "package": "com.android.printspooler",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 9924704
+ },
+ {
+  "path": "system_ext/app/DeviceInfo/DeviceInfo.apk",
+  "package": "com.qti.qualcomm.deviceinfo",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 250354
+ },
+ {
+  "path": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+  "package": "com.qualcomm.qti.workloadclassifier",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 577950
+ },
+ {
+  "path": "system_ext/app/AccessibilityMenu/AccessibilityMenu.apk",
+  "package": "com.android.systemui.accessibility.accessibilitymenu",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2666433
+ },
+ {
+  "path": "system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+  "package": "com.qualcomm.qti.xrwifi",
+  "versionCode": "4",
+  "versionName": "0.1.3",
+  "bytes": 58099
+ },
+ {
+  "path": "system_ext/priv-app/dcf/dcf.apk",
+  "package": "com.qti.dcf",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 8542
+ },
+ {
+  "path": "system_ext/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk",
+  "package": "com.android.wifi.dialog",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 4662088
+ },
+ {
+  "path": "system_ext/priv-app/Provision/Provision.apk",
+  "package": "com.android.provision",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 18934084
+ },
+ {
+  "path": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+  "package": "com.qualcomm.qti.services.systemhelper",
+  "versionCode": "1",
+  "versionName": "1.1",
+  "bytes": 29086
+ },
+ {
+  "path": "system_ext/priv-app/MiIntentResolver/MiIntentResolver.apk",
+  "package": "com.android.intentresolver",
+  "versionCode": "",
+  "versionName": "2021-11",
+  "bytes": 11014748
+ },
+ {
+  "path": "system_ext/priv-app/CarrierStudioEcc/CarrierStudioEcc.apk",
+  "package": "com.xiaomi.ecc",
+  "versionCode": "4",
+  "versionName": "4.0.0",
+  "bytes": 25049
+ },
+ {
+  "path": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+  "package": "com.miui.powerinsight",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2880601
+ },
+ {
+  "path": "system_ext/priv-app/Entitlement/Entitlement.apk",
+  "package": "com.xiaomi.entitlement.o2",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 316589
+ },
+ {
+  "path": "system_ext/priv-app/AuthManager/AuthManager.apk",
+  "package": "com.lbe.security.miui",
+  "versionCode": "400",
+  "versionName": "4.0.0",
+  "bytes": 7740352
+ },
+ {
+  "path": "system_ext/priv-app/EmergencyInfoGms/EmergencyInfoGms.apk",
+  "package": "com.android.emergency",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 3755100
+ },
+ {
+  "path": "system_ext/priv-app/Xpan/Xpan.apk",
+  "package": "vendor.qti.bluetooth.xpan",
+  "versionCode": "1",
+  "versionName": "1.0.1",
+  "bytes": 213406
+ },
+ {
+  "path": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+  "package": "com.xiaomi.micloud.sdk",
+  "versionCode": "20",
+  "versionName": "2.0.0.0",
+  "bytes": 270821
+ },
+ {
+  "path": "system_ext/priv-app/QtiWifiService/QtiWifiService.apk",
+  "package": "com.qualcomm.qti.server.qtiwifi",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 327116
+ },
+ {
+  "path": "system_ext/priv-app/CarrierStudioApn/CarrierStudioApn.apk",
+  "package": "com.xiaomi.apn",
+  "versionCode": "26",
+  "versionName": "26.0.0",
+  "bytes": 103398
+ },
+ {
+  "path": "system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
+  "package": "com.google.android.gsf",
+  "versionCode": "37",
+  "versionName": "17-16114068",
+  "bytes": 1128492
+ },
+ {
+  "path": "system_ext/priv-app/QtiTelephony/QtiTelephony.apk",
+  "package": "com.qti.phone",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 496285
+ },
+ {
+  "path": "system_ext/priv-app/HyperComm/HyperComm.apk",
+  "package": "com.xiaomi.hypercomm",
+  "versionCode": "38",
+  "versionName": "15.0.0",
+  "bytes": 2007861
+ },
+ {
+  "path": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+  "package": "com.qti.ltebc",
+  "versionCode": "5406000",
+  "versionName": "MSDC_LA_5.4.06.00.0",
+  "bytes": 2391018
+ },
+ {
+  "path": "system_ext/priv-app/SetupWizard/SetupWizard.apk",
+  "package": "com.google.android.setupwizard",
+  "versionCode": "43715",
+  "versionName": "236.951275005",
+  "bytes": 19607420
+ },
+ {
+  "path": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+  "package": "com.qualcomm.qcrilmsgtunnel",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 668062
+ },
+ {
+  "path": "system_ext/priv-app/ConfigurationClient/ConfigurationClient.apk",
+  "package": "com.wdstechnology.android.kryten",
+  "versionCode": "1",
+  "versionName": "1.0.0",
+  "bytes": 437569
+ },
+ {
+  "path": "system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
+  "package": "com.qti.dpmserviceapp",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 78238
+ },
+ {
+  "path": "system_ext/priv-app/MiLiteRTServiceStub/MiLiteRTServiceStub.apk",
+  "package": "com.miui.server.litert",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 53655
+ },
+ {
+  "path": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+  "package": "com.qualcomm.location",
+  "versionCode": "17001",
+  "versionName": "17.2026.04.07",
+  "bytes": 745886
+ },
+ {
+  "path": "system_ext/priv-app/MiuiSystemUI/MiuiSystemUI.apk",
+  "package": "com.android.systemui",
+  "versionCode": "202602260",
+  "versionName": "17.03.260226.r",
+  "bytes": 62319920
+ },
+ {
+  "path": "system_ext/priv-app/ims/ims.apk",
+  "package": "org.codeaurora.ims",
+  "versionCode": "1",
+  "versionName": "1.0",
+  "bytes": 914699
+ },
+ {
+  "path": "system_ext/priv-app/CarrierStudioCarrierConfig/CarrierStudioCarrierConfig.apk",
+  "package": "com.xiaomi.carrierconfig",
+  "versionCode": "1",
+  "versionName": "1.0.0",
+  "bytes": 526751
+ },
+ {
+  "path": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+  "package": "com.qualcomm.qti.xrvd.service",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 86771
+ },
+ {
+  "path": "system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+  "package": "com.android.wallpapercropper",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 119650
+ },
+ {
+  "path": "system_ext/priv-app/HyperPhone/HyperPhone.apk",
+  "package": "com.xiaomi.phone",
+  "versionCode": "39",
+  "versionName": "15.0.3",
+  "bytes": 43220269
+ },
+ {
+  "path": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+  "package": "com.qualcomm.qti.xrcb",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 49907
+ },
+ {
+  "path": "system_ext/priv-app/MiuiVpnDialogs/MiuiVpnDialogs.apk",
+  "package": "com.android.vpndialogs",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 3651296
+ },
+ {
+  "path": "system_ext/priv-app/TouchService/TouchService.apk",
+  "package": "com.xiaomi.touchservice",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 49639
+ },
+ {
+  "path": "system_ext/priv-app/AvatarPicker/AvatarPicker.apk",
+  "package": "com.android.avatarpicker",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 4261433
+ },
+ {
+  "path": "system_ext/priv-app/WfdService/WfdService.apk",
+  "package": "com.qualcomm.wfd.service",
+  "versionCode": "2",
+  "versionName": "2.0",
+  "bytes": 139927
+ },
+ {
+  "path": "system_ext/priv-app/StorageManager/StorageManager.apk",
+  "package": "com.android.storagemanager",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 10936368
+ },
+ {
+  "path": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+  "package": "com.android.carrierconfig",
+  "versionCode": "1",
+  "versionName": "1.0.0",
+  "bytes": 312502
+ },
+ {
+  "path": "system_ext/priv-app/Settings/Settings.apk",
+  "package": "com.android.settings",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 183563186
+ },
+ {
+  "path": "system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk",
+  "package": "com.google.android.feedback",
+  "versionCode": "37",
+  "versionName": "17-16114068",
+  "bytes": 548748
+ },
+ {
+  "path": "system/etc/security/fsverity/BuildManifest.apk",
+  "package": "com.android.security.fsverity_metadata.system",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 20900
+ },
+ {
+  "path": "system/framework/framework-res.apk",
+  "package": "android",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 32899373
+ },
+ {
+  "path": "system/app/CompanionDeviceManager/CompanionDeviceManager.apk",
+  "package": "com.android.companiondevicemanager",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1466608
+ },
+ {
+  "path": "system/app/AppSearchAiSealConfig/AppSearchAiSealConfig.apk",
+  "package": "com.android.appsearch.aiseal.config",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8680
+ },
+ {
+  "path": "system/app/BasicDreams/BasicDreams.apk",
+  "package": "com.android.dreams.basic",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 189578
+ },
+ {
+  "path": "system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+  "package": "com.android.cameraextensions",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 61854
+ },
+ {
+  "path": "system/app/BookmarkProvider/BookmarkProvider.apk",
+  "package": "com.android.bookmarkprovider",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 25328
+ },
+ {
+  "path": "system/app/Traceur/Traceur.apk",
+  "package": "com.android.traceur",
+  "versionCode": "2",
+  "versionName": "1.0",
+  "bytes": 4125864
+ },
+ {
+  "path": "system/app/Stk/Stk.apk",
+  "package": "com.android.stk",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 8003469
+ },
+ {
+  "path": "system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+  "package": "com.android.carrierdefaultapp",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 169011
+ },
+ {
+  "path": "system/app/SecureElement/SecureElement.apk",
+  "package": "com.android.se",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 242941
+ },
+ {
+  "path": "system/app/KeyChain/KeyChain.apk",
+  "package": "com.android.keychain",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 3833965
+ },
+ {
+  "path": "system/app/GoogleExtShared/GoogleExtShared.apk",
+  "package": "com.google.android.ext.shared",
+  "versionCode": "1",
+  "versionName": "1",
+  "bytes": 16854
+ },
+ {
+  "path": "system/app/CertInstaller/CertInstaller.apk",
+  "package": "com.android.certinstaller",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 529390
+ },
+ {
+  "path": "system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+  "package": "com.google.android.printservice.recommendation",
+  "versionCode": "4",
+  "versionName": "1.3.0",
+  "bytes": 201324
+ },
+ {
+  "path": "system/app/SimAppDialog/SimAppDialog.apk",
+  "package": "com.android.simappdialog",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 430831
+ },
+ {
+  "path": "system/app/BluetoothMidiService/BluetoothMidiService.apk",
+  "package": "com.android.bluetoothmidiservice",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 29086
+ },
+ {
+  "path": "system/app/WallpaperBackup/WallpaperBackup.apk",
+  "package": "com.android.wallpaperbackup",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 37278
+ },
+ {
+  "path": "system/app/EasterEgg/EasterEgg.apk",
+  "package": "com.android.egg",
+  "versionCode": "12",
+  "versionName": "1.0",
+  "bytes": 2396576
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-hdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 49623
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-ldpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 45501
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-mdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 45501
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-tvdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 70131
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-xhdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 49658
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-xxhdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 57878
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle-xxxhdpi.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "",
+  "bytes": 57876
+ },
+ {
+  "path": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle.apk",
+  "package": "com.google.android.captiveportallogin",
+  "versionCode": "371020260",
+  "versionName": "17",
+  "bytes": 1559712
+ },
+ {
+  "path": "system/app/PacProcessor/PacProcessor.apk",
+  "package": "com.android.pacprocessor",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 12702
+ },
+ {
+  "path": "system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+  "package": "com.android.providers.userdictionary",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 33182
+ },
+ {
+  "path": "system/priv-app/TelephonyProvider/TelephonyProvider.apk",
+  "package": "com.android.providers.telephony",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 756779
+ },
+ {
+  "path": "system/priv-app/ONS/ONS.apk",
+  "package": "com.android.ons",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 102921
+ },
+ {
+  "path": "system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+  "package": "com.android.sharedstoragebackup",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 16798
+ },
+ {
+  "path": "system/priv-app/NetworkStackGoogle/NetworkStackGoogle-arm64_v8a.apk",
+  "package": "com.google.android.networkstack",
+  "versionCode": "371020700",
+  "versionName": "",
+  "bytes": 507109
+ },
+ {
+  "path": "system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk",
+  "package": "com.google.android.networkstack",
+  "versionCode": "371020700",
+  "versionName": "17",
+  "bytes": 1206797
+ },
+ {
+  "path": "system/priv-app/HTMLViewer/HTMLViewer.apk",
+  "package": "com.android.htmlviewer",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 37583154
+ },
+ {
+  "path": "system/priv-app/MmsService/MmsService.apk",
+  "package": "com.android.mms.service",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 304881
+ },
+ {
+  "path": "system/priv-app/CellBroadcastLegacyApp/CellBroadcastLegacyApp.apk",
+  "package": "com.android.cellbroadcastreceiver",
+  "versionCode": "300000000",
+  "versionName": "R-initial",
+  "bytes": 952105
+ },
+ {
+  "path": "system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+  "package": "com.android.dynsystem",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 127483
+ },
+ {
+  "path": "system/priv-app/InputDevices/InputDevices.apk",
+  "package": "com.android.inputdevices",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 343085
+ },
+ {
+  "path": "system/priv-app/Shell/Shell.apk",
+  "package": "com.android.shell",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 513420
+ },
+ {
+  "path": "system/priv-app/DownloadProvider/DownloadProvider.apk",
+  "package": "com.android.providers.downloads",
+  "versionCode": "260324108",
+  "versionName": "26.03.24.108",
+  "bytes": 3257857
+ },
+ {
+  "path": "system/priv-app/ContactsProvider/ContactsProvider.apk",
+  "package": "com.android.providers.contacts",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1436275
+ },
+ {
+  "path": "system/priv-app/Tag/Tag.apk",
+  "package": "com.android.apps.tag",
+  "versionCode": "101",
+  "versionName": "1.1",
+  "bytes": 795027
+ },
+ {
+  "path": "system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+  "package": "com.android.providers.contactkeys",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 29086
+ },
+ {
+  "path": "system/priv-app/MtpService/MtpService.apk",
+  "package": "com.android.mtp",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1219438
+ },
+ {
+  "path": "system/priv-app/BuiltInPrintService/BuiltInPrintService.apk",
+  "package": "com.android.bips",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2180209
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-hdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 77346
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-ldpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 188786
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-mdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 73223
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-tvdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 102143
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-xhdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 81474
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-xxhdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 89697
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-xxxhdpi.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "",
+  "bytes": 89696
+ },
+ {
+  "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk",
+  "package": "com.google.android.documentsui",
+  "versionCode": "371020480",
+  "versionName": "17",
+  "bytes": 9940828
+ },
+ {
+  "path": "system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+  "package": "com.android.providers.partnerbookmarks",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 78238
+ },
+ {
+  "path": "system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk",
+  "package": "com.android.devicediagnostics",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 5892796
+ },
+ {
+  "path": "system/priv-app/ManagedProvisioning/ManagedProvisioning.apk",
+  "package": "com.android.managedprovisioning",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 6208383
+ },
+ {
+  "path": "system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+  "package": "com.google.android.packageinstaller",
+  "versionCode": "37",
+  "versionName": "17-15544436",
+  "bytes": 3976288
+ },
+ {
+  "path": "system/priv-app/PrivateSpace/PrivateSpace.apk",
+  "package": "com.android.privatespace",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2643699
+ },
+ {
+  "path": "system/priv-app/CalendarProvider/CalendarProvider.apk",
+  "package": "com.android.providers.calendar",
+  "versionCode": "16000000",
+  "versionName": "16.0.0.0",
+  "bytes": 455450
+ },
+ {
+  "path": "system/priv-app/CallLogBackup/CallLogBackup.apk",
+  "package": "com.android.calllogbackup",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 41374
+ },
+ {
+  "path": "system/priv-app/SettingsProvider/SettingsProvider.apk",
+  "package": "com.android.providers.settings",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 533766
+ },
+ {
+  "path": "system/priv-app/EyeDropper/EyeDropper.apk",
+  "package": "com.android.eyedropper",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1875318
+ },
+ {
+  "path": "system/priv-app/MusicFX/MusicFX.apk",
+  "package": "com.android.musicfx",
+  "versionCode": "10400",
+  "versionName": "1.4",
+  "bytes": 361861
+ },
+ {
+  "path": "system/priv-app/SoundPicker/SoundPicker.apk",
+  "package": "com.android.soundpicker",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 1133070
+ },
+ {
+  "path": "system/priv-app/CredentialManager/CredentialManager.apk",
+  "package": "com.android.credentialmanager",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 6297159
+ },
+ {
+  "path": "system/priv-app/TeleService/TeleService.apk",
+  "package": "com.android.phone",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 19798043
+ },
+ {
+  "path": "system/priv-app/Telecom/Telecom.apk",
+  "package": "com.android.server.telecom",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 5685918
+ },
+ {
+  "path": "system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+  "package": "com.android.providers.blockednumber",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 49566
+ },
+ {
+  "path": "system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk",
+  "package": "com.android.wallpaper.livepicker",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 4250820
+ },
+ {
+  "path": "system/priv-app/LocalTransport/LocalTransport.apk",
+  "package": "com.android.localtransport",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 33182
+ },
+ {
+  "path": "system/priv-app/FusedLocation/FusedLocation.apk",
+  "package": "com.android.location.fused",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 33182
+ },
+ {
+  "path": "system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+  "package": "com.android.backupconfirm",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 426564
+ },
+ {
+  "path": "system/priv-app/ProxyHandler/ProxyHandler.apk",
+  "package": "com.android.proxyhandler",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 20894
+ },
+ {
+  "path": "system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+  "package": "com.android.externalstorage",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 57758
+ },
+ {
+  "path": "system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk",
+  "package": "com.android.DeviceAsWebcam",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 2239270
+ },
+ {
+  "path": "system/priv-app/TelecomUi/TelecomUi.apk",
+  "package": "com.android.server.telecomui",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 458084
+ },
+ {
+  "path": "system/priv-app/ContactsPicker/ContactsPicker.apk",
+  "package": "com.android.contactspicker",
+  "versionCode": "37",
+  "versionName": "17",
+  "bytes": 4205970
+ }
+]

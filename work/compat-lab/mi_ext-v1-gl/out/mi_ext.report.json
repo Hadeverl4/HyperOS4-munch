@@ -1,0 +1,50 @@
+{
+ "name": "mi_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/mi_ext.img",
+ "sourceSha256": "216fe97542b359b3dce083d32b18d5e5bb0a229dfdf18bb34cbb422abe54979c",
+ "sourceBytes": 1219350528,
+ "outputBytes": 1139179520,
+ "outputSha256": "422fa11095669deaaa5dab329870ac5fa5af092f6d27a841d1e245c9c83e4b52",
+ "inodesBefore": 351,
+ "inodesAfter": 343,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "509d539448b1db66a7e1311988e5769343a61ccc09fbaa22185a37a8eae3030a"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "product/data-app/GlobalWPSLITE",
+   "inodes": 2
+  },
+  {
+   "path": "product/priv-app/com.dti.aone",
+   "inodes": 2
+  },
+  {
+   "path": "product/priv-app/com.dti.millicom",
+   "inodes": 2
+  },
+  {
+   "path": "product/app/MIUIMiPicks",
+   "inodes": 2
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

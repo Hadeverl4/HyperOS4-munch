@@ -1,0 +1,7 @@
+FROM hyperos4-elf-lab:local
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update -qq \
+ && apt-get install -y --no-install-recommends openssl \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /workspace
+CMD ["bash"]

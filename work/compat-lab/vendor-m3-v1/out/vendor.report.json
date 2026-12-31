@@ -1,0 +1,61 @@
+{
+ "name": "vendor",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/vendor_a.img",
+ "sourceSha256": "a9a523e72608bdb8ec451e8886eea241871e0434741423d382eaba99fdc18fdb",
+ "sourceBytes": 1113554944,
+ "outputBytes": 1113415680,
+ "outputSha256": "171a5bb7f5c842e057d52eab9c49c60690404d7d914ad2fa6b325e17150ce93a",
+ "inodesBefore": 4053,
+ "inodesAfter": 4053,
+ "overlay": [
+  {
+   "path": "etc/init/exfat.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/exfat.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "7d2861a96b6fa391fb981cb0f0ddf188bbbe1f2b3ff21665edeede2c72a093f4"
+  },
+  {
+   "path": "etc/init/init.fpc1540_ko.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.fpc1540_ko.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "6154f3c55b045d58249602ec2f06f97603cc5fe55b679958c6be99f3f695f679"
+  },
+  {
+   "path": "etc/init/init.gf_spi_ko.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.gf_spi_ko.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "9d04b716bf466f4f680b881fe91033ceddc2c1a44095091b031ab61d54a03ac0"
+  },
+  {
+   "path": "etc/init/netmgrd.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/netmgrd.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "b7719d8715cadfc3075c467a65de6597d00430ea0858c27192b7a5657c1e0651"
+  },
+  {
+   "path": "etc/init/hw/init.target.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/hw/init.target.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "ef7cc0c38ce15afe35e85b80435d360dd0d0d9450489ad543876dd05ec8d0a56"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              419941bf-190e-e1d3-d9ba-7d17f327f29d"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 419941bf-190e-e1d3-d9ba-7d17f327f29d -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

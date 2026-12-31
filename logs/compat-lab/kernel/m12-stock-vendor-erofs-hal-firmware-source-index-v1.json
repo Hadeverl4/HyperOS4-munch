@@ -1,0 +1,1081 @@
+{
+  "status": "M12_STOCK_VENDOR_EROFS_FULL_BINARY_PATHS_AND_WIFI_FIRMWARE_INDEX_SOURCE_ONLY",
+  "sourceVendorAPath": "work/munch/partitions/vendor_a.img",
+  "sourceCopyImagePath": "work/compat-lab/m12-stock-vendor-source/vendor_a.img",
+  "originalStockVendorAPartitionSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "independentFromSuperVendorCopySha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "originalStockVendorAPartitionBytes": 1127686144,
+  "fsMetadata": {
+    "magic": "0xe0f5e1e2",
+    "blockBits": 12,
+    "blockBytes": 4096,
+    "rootNid": 54,
+    "metaBlock": 0,
+    "sourceCompressedRegularFilesNotDecompressed": true
+  },
+  "originalVendorHalManifestReportSha256": "d2989fe869888ab0dc175ec9a71935412533c458efda27270e2a5f53eab83843",
+  "rootEntries": [
+    {
+      "path": "app",
+      "kind": "directory",
+      "bytes": 304
+    },
+    {
+      "path": "bin",
+      "kind": "directory",
+      "bytes": 8027
+    },
+    {
+      "path": "bt_firmware",
+      "kind": "directory",
+      "bytes": 27
+    },
+    {
+      "path": "build.prop",
+      "kind": "file",
+      "bytes": 26689
+    },
+    {
+      "path": "default.prop",
+      "kind": "file",
+      "bytes": 937
+    },
+    {
+      "path": "dsp",
+      "kind": "directory",
+      "bytes": 27
+    },
+    {
+      "path": "etc",
+      "kind": "directory",
+      "bytes": 8812
+    },
+    {
+      "path": "firmware",
+      "kind": "directory",
+      "bytes": 12553
+    },
+    {
+      "path": "firmware_mnt",
+      "kind": "directory",
+      "bytes": 27
+    },
+    {
+      "path": "framework",
+      "kind": "directory",
+      "bytes": 69
+    },
+    {
+      "path": "lib",
+      "kind": "directory",
+      "bytes": 25723
+    },
+    {
+      "path": "lib64",
+      "kind": "directory",
+      "bytes": 28723
+    },
+    {
+      "path": "munch.build.prop",
+      "kind": "file",
+      "bytes": 542
+    },
+    {
+      "path": "munchg.build.prop",
+      "kind": "file",
+      "bytes": 539
+    },
+    {
+      "path": "munchin.build.prop",
+      "kind": "file",
+      "bytes": 545
+    },
+    {
+      "path": "odm",
+      "kind": "symlink",
+      "bytes": 4
+    },
+    {
+      "path": "overlay",
+      "kind": "directory",
+      "bytes": 91
+    },
+    {
+      "path": "radio",
+      "kind": "directory",
+      "bytes": 53
+    },
+    {
+      "path": "rfs",
+      "kind": "directory",
+      "bytes": 96
+    },
+    {
+      "path": "ueventd.rc",
+      "kind": "file",
+      "bytes": 29503
+    }
+  ],
+  "inspectedRoots": {
+    "bin": {
+      "path": "bin",
+      "nid": 56064,
+      "inodeOffset": 1794048,
+      "format": 4,
+      "mode": "0o40751",
+      "kind": "directory",
+      "layout": 2,
+      "size": 8027,
+      "rawBlock": 437,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "bin/hw": {
+      "path": "bin/hw",
+      "nid": 157696,
+      "inodeOffset": 5046272,
+      "format": 4,
+      "mode": "0o40751",
+      "kind": "directory",
+      "layout": 2,
+      "size": 3618,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "lib64": {
+      "path": "lib64",
+      "nid": 14080276,
+      "inodeOffset": 450568832,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 28723,
+      "rawBlock": 110051,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "lib64/hw": {
+      "path": "lib64/hw",
+      "nid": 15207552,
+      "inodeOffset": 486641664,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 3598,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 52
+    },
+    "lib": {
+      "path": "lib",
+      "nid": 8506839,
+      "inodeOffset": 272218848,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 25723,
+      "rawBlock": 66658,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "lib/hw": {
+      "path": "lib/hw",
+      "nid": 9246848,
+      "inodeOffset": 295899136,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 3651,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 52
+    },
+    "etc": {
+      "path": "etc",
+      "nid": 1487616,
+      "inodeOffset": 47603712,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 8812,
+      "rawBlock": 11620,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "etc/init": {
+      "path": "etc/init",
+      "nid": 6160768,
+      "inodeOffset": 197144576,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 6380,
+      "rawBlock": 48130,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "etc/vintf": {
+      "path": "etc/vintf",
+      "nid": 7157108,
+      "inodeOffset": 229027456,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 107,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "firmware": {
+      "path": "firmware",
+      "nid": 7160054,
+      "inodeOffset": 229121728,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 12553,
+      "rawBlock": 65607,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "firmware_mnt": {
+      "path": "firmware_mnt",
+      "nid": 8506830,
+      "inodeOffset": 272218560,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 27,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    },
+    "bt_firmware": {
+      "path": "bt_firmware",
+      "nid": 1452756,
+      "inodeOffset": 46488192,
+      "format": 4,
+      "mode": "0o40755",
+      "kind": "directory",
+      "layout": 2,
+      "size": 27,
+      "rawBlock": 4294967295,
+      "inodeBytes": 32,
+      "xattrBytes": 16
+    }
+  },
+  "exactOriginalVendorHalAndRcPaths": [
+    {
+      "path": "bin/hw/android.hardware.biometrics.fingerprint@2.1-service",
+      "entry": {
+        "path": "bin/hw/android.hardware.biometrics.fingerprint@2.1-service",
+        "nid": 137587,
+        "inodeOffset": 4402784,
+        "format": 6,
+        "mode": "0o100755",
+        "kind": "file",
+        "layout": 3,
+        "size": 35016,
+        "rawBlock": 4,
+        "inodeBytes": 32,
+        "xattrBytes": 68
+      }
+    },
+    {
+      "path": "bin/hw/android.hardware.wifi@1.0-service",
+      "entry": {
+        "path": "bin/hw/android.hardware.wifi@1.0-service",
+        "nid": 218887,
+        "inodeOffset": 7004384,
+        "format": 6,
+        "mode": "0o100755",
+        "kind": "file",
+        "layout": 3,
+        "size": 463576,
+        "rawBlock": 61,
+        "inodeBytes": 32,
+        "xattrBytes": 60
+      }
+    },
+    {
+      "path": "etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc",
+      "entry": {
+        "path": "etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc",
+        "nid": 6160896,
+        "inodeOffset": 197148672,
+        "format": 4,
+        "mode": "0o100644",
+        "kind": "file",
+        "layout": 2,
+        "size": 2951,
+        "rawBlock": 4294967295,
+        "inodeBytes": 32,
+        "xattrBytes": 16
+      }
+    },
+    {
+      "path": "etc/init/android.hardware.wifi@1.0-service.rc",
+      "entry": {
+        "path": "etc/init/android.hardware.wifi@1.0-service.rc",
+        "nid": 6161264,
+        "inodeOffset": 197160448,
+        "format": 4,
+        "mode": "0o100644",
+        "kind": "file",
+        "layout": 2,
+        "size": 448,
+        "rawBlock": 4294967295,
+        "inodeBytes": 32,
+        "xattrBytes": 16
+      }
+    },
+    {
+      "path": "etc/init/init.fpc1540_ko.rc",
+      "entry": {
+        "path": "etc/init/init.fpc1540_ko.rc",
+        "nid": 6162677,
+        "inodeOffset": 197205664,
+        "format": 4,
+        "mode": "0o100644",
+        "kind": "file",
+        "layout": 2,
+        "size": 53,
+        "rawBlock": 4294967295,
+        "inodeBytes": 32,
+        "xattrBytes": 16
+      }
+    },
+    {
+      "path": "etc/init/init.gf_spi_ko.rc",
+      "entry": {
+        "path": "etc/init/init.gf_spi_ko.rc",
+        "nid": 6162681,
+        "inodeOffset": 197205792,
+        "format": 4,
+        "mode": "0o100644",
+        "kind": "file",
+        "layout": 2,
+        "size": 130,
+        "rawBlock": 4294967295,
+        "inodeBytes": 32,
+        "xattrBytes": 16
+      }
+    }
+  ],
+  "subtreeSearch": [
+    {
+      "root": "bin/hw",
+      "available": true,
+      "count": 71,
+      "items": [
+        {
+          "path": "bin/hw/android.hardware.biometrics.fingerprint@2.1-service",
+          "kind": "file",
+          "bytes": 35016,
+          "layout": 3,
+          "nid": 137587,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "bin/hw/android.hardware.wifi@1.0-service",
+          "kind": "file",
+          "bytes": 463576,
+          "layout": 3,
+          "nid": 218887,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "bin/hw/vendor.xiaomi.cit.wifi@1.0-service",
+          "kind": "file",
+          "bytes": 408008,
+          "layout": 3,
+          "nid": 270986,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "lib64/hw",
+      "available": true,
+      "count": 75,
+      "items": [
+        {
+          "path": "lib64/hw/fingerprint.fpc.so",
+          "kind": "file",
+          "bytes": 409936,
+          "layout": 3,
+          "nid": 15272308,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/hw/fingerprint.goodix.so",
+          "kind": "file",
+          "bytes": 30832,
+          "layout": 3,
+          "nid": 15272317,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "lib/hw",
+      "available": true,
+      "count": 76,
+      "items": [
+        {
+          "path": "lib/hw/fingerprint.fpc.so",
+          "kind": "file",
+          "bytes": 297056,
+          "layout": 3,
+          "nid": 9509604,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/hw/fingerprint.goodix.so",
+          "kind": "file",
+          "bytes": 20864,
+          "layout": 3,
+          "nid": 9509611,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "lib64",
+      "available": true,
+      "count": 802,
+      "items": [
+        {
+          "path": "lib64/libcld80211.so",
+          "kind": "file",
+          "bytes": 19688,
+          "layout": 3,
+          "nid": 17784697,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libgoodixhwfingerprint.so",
+          "kind": "file",
+          "bytes": 20904,
+          "layout": 3,
+          "nid": 20762459,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libGPreqcancel_svc.so",
+          "kind": "file",
+          "bytes": 24144,
+          "layout": 3,
+          "nid": 15776009,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libGPreqcancel.so",
+          "kind": "file",
+          "bytes": 20024,
+          "layout": 3,
+          "nid": 15776006,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libkeystore-engine-wifi-hidl.so",
+          "kind": "file",
+          "bytes": 20712,
+          "layout": 3,
+          "nid": 21021588,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libkeystore-wifi-hidl.so",
+          "kind": "file",
+          "bytes": 15920,
+          "layout": 3,
+          "nid": 21021591,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/liblowi_wifihal.so",
+          "kind": "file",
+          "bytes": 218240,
+          "layout": 3,
+          "nid": 22092517,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libwifi-hal-ctrl.so",
+          "kind": "file",
+          "bytes": 11320,
+          "layout": 3,
+          "nid": 30113726,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libwifi-hal-qcom.so",
+          "kind": "file",
+          "bytes": 450648,
+          "layout": 3,
+          "nid": 30113729,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libwifi-hal.so",
+          "kind": "file",
+          "bytes": 460800,
+          "layout": 3,
+          "nid": 30113739,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libxtwifi_server_protocol_uri_v3.so",
+          "kind": "file",
+          "bytes": 876816,
+          "layout": 3,
+          "nid": 30468956,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/libxtwifi_server_protocol.so",
+          "kind": "file",
+          "bytes": 624704,
+          "layout": 3,
+          "nid": 30468944,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.data.iwlan@1.0.so",
+          "kind": "file",
+          "bytes": 214288,
+          "layout": 3,
+          "nid": 33809877,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.hostapd@1.0.so",
+          "kind": "file",
+          "bytes": 141776,
+          "layout": 3,
+          "nid": 34021657,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.hostapd@1.1.so",
+          "kind": "file",
+          "bytes": 155680,
+          "layout": 3,
+          "nid": 34021662,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.hostapd@1.2.so",
+          "kind": "file",
+          "bytes": 117784,
+          "layout": 3,
+          "nid": 34021667,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.keystore@1.0.so",
+          "kind": "file",
+          "bytes": 76856,
+          "layout": 3,
+          "nid": 34021672,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.supplicant@2.0.so",
+          "kind": "file",
+          "bytes": 592328,
+          "layout": 3,
+          "nid": 34021676,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.supplicant@2.1.so",
+          "kind": "file",
+          "bytes": 165584,
+          "layout": 3,
+          "nid": 34021688,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.supplicant@2.2.so",
+          "kind": "file",
+          "bytes": 179528,
+          "layout": 3,
+          "nid": 34021693,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifi.wifilearner@1.0.so",
+          "kind": "file",
+          "bytes": 85600,
+          "layout": 3,
+          "nid": 34021699,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.qti.hardware.wifidisplaysession@1.0.so",
+          "kind": "file",
+          "bytes": 856224,
+          "layout": 3,
+          "nid": 34021703,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.xiaomi.cit.wifi@1.0.so",
+          "kind": "file",
+          "bytes": 141736,
+          "layout": 3,
+          "nid": 34076858,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib64/vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+          "kind": "file",
+          "bytes": 76120,
+          "layout": 3,
+          "nid": 34076899,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "lib",
+      "available": true,
+      "count": 719,
+      "items": [
+        {
+          "path": "lib/libcld80211.so",
+          "kind": "file",
+          "bytes": 10300,
+          "layout": 3,
+          "nid": 10164028,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libgoodixhwfingerprint.so",
+          "kind": "file",
+          "bytes": 13456,
+          "layout": 3,
+          "nid": 10237420,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libGPreqcancel_svc.so",
+          "kind": "file",
+          "bytes": 13944,
+          "layout": 3,
+          "nid": 9711431,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libGPreqcancel.so",
+          "kind": "file",
+          "bytes": 13352,
+          "layout": 3,
+          "nid": 9711428,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/liblowi_wifihal.so",
+          "kind": "file",
+          "bytes": 115948,
+          "layout": 3,
+          "nid": 10887134,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libwifi-hal-ctrl.so",
+          "kind": "file",
+          "bytes": 6268,
+          "layout": 2,
+          "nid": 12620032,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libwifi-hal-qcom.so",
+          "kind": "file",
+          "bytes": 258584,
+          "layout": 3,
+          "nid": 12619465,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libxtwifi_server_protocol_uri_v3.so",
+          "kind": "file",
+          "bytes": 611704,
+          "layout": 3,
+          "nid": 12620102,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/libxtwifi_server_protocol.so",
+          "kind": "file",
+          "bytes": 429764,
+          "layout": 3,
+          "nid": 12619502,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/vendor.qti.hardware.wifidisplaysession@1.0.so",
+          "kind": "file",
+          "bytes": 504460,
+          "layout": 3,
+          "nid": 13990963,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "lib/vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl.so",
+          "kind": "file",
+          "bytes": 42732,
+          "layout": 3,
+          "nid": 13990974,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "firmware",
+      "available": true,
+      "count": 571,
+      "items": [
+        {
+          "path": "firmware/168_fingerprintRecord_RTP.bin",
+          "kind": "file",
+          "bytes": 735,
+          "layout": 2,
+          "nid": 8405218,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/fingerprint_record_rtp.bin",
+          "kind": "file",
+          "bytes": 735,
+          "layout": 2,
+          "nid": 8484455,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/keyboard_clicky_down_rtp.bin",
+          "kind": "file",
+          "bytes": 998,
+          "layout": 2,
+          "nid": 8485851,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/keyboard_clicky_up_rtp.bin",
+          "kind": "file",
+          "bytes": 242,
+          "layout": 2,
+          "nid": 8490240,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/keyboard_linear_down_rtp.bin",
+          "kind": "file",
+          "bytes": 359,
+          "layout": 2,
+          "nid": 8490250,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/keyboard_linear_up_rtp.bin",
+          "kind": "file",
+          "bytes": 500,
+          "layout": 2,
+          "nid": 8490263,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/vibrator_firmware_aidl/168_fingerprintRecord_RTP.bin",
+          "kind": "file",
+          "bytes": 735,
+          "layout": 2,
+          "nid": 8511322,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan",
+          "kind": "directory",
+          "bytes": 46,
+          "layout": 2,
+          "nid": 8528872,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld",
+          "kind": "directory",
+          "bytes": 95,
+          "layout": 2,
+          "nid": 8528875,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6390",
+          "kind": "directory",
+          "bytes": 81,
+          "layout": 2,
+          "nid": 8528883,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6390/WCNSS_qcom_cfg.ini",
+          "kind": "symlink",
+          "bytes": 43,
+          "layout": 2,
+          "nid": 8528888,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6390/wlan_mac.bin",
+          "kind": "symlink",
+          "bytes": 37,
+          "layout": 2,
+          "nid": 8528891,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6490",
+          "kind": "directory",
+          "bytes": 81,
+          "layout": 2,
+          "nid": 8506816,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6490/WCNSS_qcom_cfg.ini",
+          "kind": "symlink",
+          "bytes": 43,
+          "layout": 2,
+          "nid": 8506821,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/qca6490/wlan_mac.bin",
+          "kind": "symlink",
+          "bytes": 37,
+          "layout": 2,
+          "nid": 8506824,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini",
+          "kind": "symlink",
+          "bytes": 35,
+          "layout": 2,
+          "nid": 8528880,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "firmware/wlanmdsp.otaupdate",
+          "kind": "symlink",
+          "bytes": 34,
+          "layout": 2,
+          "nid": 8506827,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "firmware_mnt",
+      "available": true,
+      "count": 0,
+      "items": []
+    },
+    {
+      "root": "bt_firmware",
+      "available": true,
+      "count": 0,
+      "items": []
+    },
+    {
+      "root": "etc/firmware",
+      "available": false,
+      "count": 0,
+      "items": []
+    },
+    {
+      "root": "etc/wifi",
+      "available": true,
+      "count": 10,
+      "items": [
+        {
+          "path": "etc/wifi/aoa_cldb_falcon.bin",
+          "kind": "file",
+          "bytes": 839856,
+          "layout": 3,
+          "nid": 7157484,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/aoa_cldb_swl14.bin",
+          "kind": "file",
+          "bytes": 839856,
+          "layout": 3,
+          "nid": 8348510,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/fstman.ini",
+          "kind": "file",
+          "bytes": 394,
+          "layout": 2,
+          "nid": 8348526,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/icm.conf",
+          "kind": "file",
+          "bytes": 2897,
+          "layout": 2,
+          "nid": 8396800,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/p2p_supplicant_overlay.conf",
+          "kind": "file",
+          "bytes": 97,
+          "layout": 2,
+          "nid": 7156603,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/passpointProfile.conf",
+          "kind": "file",
+          "bytes": 4760,
+          "layout": 3,
+          "nid": 7157373,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/qca6390",
+          "kind": "directory",
+          "bytes": 57,
+          "layout": 2,
+          "nid": 7157500,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/qca6390/WCNSS_qcom_cfg.ini",
+          "kind": "file",
+          "bytes": 11955,
+          "layout": 3,
+          "nid": 7159421,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/wpa_supplicant_overlay.conf",
+          "kind": "file",
+          "bytes": 203,
+          "layout": 2,
+          "nid": 7156984,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/wifi/wpa_supplicant.conf",
+          "kind": "file",
+          "bytes": 142,
+          "layout": 2,
+          "nid": 7155834,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    },
+    {
+      "root": "etc/init",
+      "available": true,
+      "count": 148,
+      "items": [
+        {
+          "path": "etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc",
+          "kind": "file",
+          "bytes": 2951,
+          "layout": 2,
+          "nid": 6160896,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/android.hardware.wifi.supplicant-service.rc",
+          "kind": "file",
+          "bytes": 1025,
+          "layout": 2,
+          "nid": 6161117,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/android.hardware.wifi@1.0-service.rc",
+          "kind": "file",
+          "bytes": 448,
+          "layout": 2,
+          "nid": 6161264,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/com.qualcomm.qti.wifidisplayhal@1.0-service.rc",
+          "kind": "file",
+          "bytes": 288,
+          "layout": 2,
+          "nid": 6161311,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/init.fpc1540_ko.rc",
+          "kind": "file",
+          "bytes": 53,
+          "layout": 2,
+          "nid": 6162677,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc",
+          "kind": "file",
+          "bytes": 421,
+          "layout": 2,
+          "nid": 6164041,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/vendor.xiaomi.cit.wifi@1.0-service.rc",
+          "kind": "file",
+          "bytes": 146,
+          "layout": 2,
+          "nid": 6164207,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        },
+        {
+          "path": "etc/init/wlanramdumpcollector.rc",
+          "kind": "file",
+          "bytes": 135,
+          "layout": 2,
+          "nid": 6164602,
+          "nodePresentOnlyNotDecompressedOrELFValidated": true
+        }
+      ]
+    }
+  ],
+  "boundedInodeCount": 2497,
+  "boundedDirectoryCount": 20,
+  "originalImageReadOnly": true,
+  "originalVendorHalBinaryMetadataChecked": true,
+  "originalVendorHalExecutableELFNeededDependenciesVerified": false,
+  "originalVendorWlanFirmwareCalibrationFileContentsVerified": false,
+  "actualLiveHalBootedOrLoaded": false,
+  "actualSelectedHardwareVariantUnknown": true,
+  "allOld44KOsAbiCompatible": false,
+  "allOriginal28InitActionsRuntimeMigrated": false,
+  "originalOrTrialFirmwareImageModified": false,
+  "deviceTouched": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_VENDOR_HAL_BINARY_DEPENDENCIES_AND_WIFI_FIRMWARE_UNVERIFIED"
+}

@@ -1,0 +1,5 @@
+system {'files_cn': 4515, 'files_gl': 3390, 'same': 2931, 'differ': 385, 'only_cn': 1199, 'only_gl': 74}
+system_ext {'files_cn': 3431, 'files_gl': 2681, 'same': 1986, 'differ': 425, 'only_cn': 1020, 'only_gl': 270}
+product {'files_cn': 1660, 'files_gl': 1644, 'same': 1121, 'differ': 181, 'only_cn': 358, 'only_gl': 342}
+mi_ext {'files_cn': 82, 'files_gl': 176, 'same': 41, 'differ': 22, 'only_cn': 19, 'only_gl': 113}
+written /o/cn-vs-global-v1.json

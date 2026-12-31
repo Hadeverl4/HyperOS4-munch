@@ -1,0 +1,12 @@
+﻿[16:57:40] === flash-munch-base.ps1 Target=M3Base Execute=True Wipe=Erase ===
+[16:57:40] OK sha256+size work\compat-lab\m3-bootlab-v3\out\boot.img -> boot_a (74,338,304 B)
+[16:57:40] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vendor_boot.img -> vendor_boot_a (1,433,600 B)
+[16:57:40] OK sha256+size work\compat-lab\m3-bootlab-v3\out\dtbo.img -> dtbo_a (33,554,432 B)
+[16:57:40] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta.img -> vbmeta_a (4,096 B)
+[16:57:40] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img -> vbmeta_system_a (4,096 B)
+[16:57:44] OK sha256+size work\compat-lab\m3-q3\vendor-q3\out\vendor-q3-v1.img -> vendor_a (1,093,128,192 B)
+[16:57:48] OK sha256+size work\compat-lab\m3-q4\system-v2-gl\out\system-v2-gl.img -> system_a (912,646,144 B)
+[16:57:51] OK sha256+size work\compat-lab\m3-q4\system_ext-v2-gl\out\system_ext-v2-gl.img -> system_ext_a (769,851,392 B)
+[16:58:05] OK sha256+size work\compat-lab\m3-q4\product-v2-gl\out\product-v2-gl.img -> product_a (3,816,583,168 B)
+[16:58:05] OK sha256+size work\munch\partitions\odm_a.img -> odm_a (134,217,728 B)
+[16:58:05] STOPPED: Target M3Base needs an explicit choice: -Wipe Erase (deletes ALL data incl. photos) or -Wipe None

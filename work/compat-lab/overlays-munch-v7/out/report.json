@@ -1,0 +1,13 @@
+{
+ "status": "PC_TEST_OVERLAY_TEST_KEY_NOT_FOR_RELEASE",
+ "file": "MunchDeviceAndroidOverlay7.apk",
+ "package": "com.hyperos4munch.overlay.android7",
+ "target": "android",
+ "priority": 3010,
+ "isStatic": true,
+ "values": {
+  "integer/config_screenBrightnessSettingMaximum_hyper": 4095
+ },
+ "bytes": 8530,
+ "sha256": "b4e01ea4dbb3c249aabb44c1cec7c798b6665a9602c15b378cb11bd52b75eec8"
+}

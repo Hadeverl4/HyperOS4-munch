@@ -1,0 +1,1683 @@
+{
+  "status": "M9_44_STOCK_KO_AND_28_VENDOR_INIT_SOURCE_DECISION_MATRIX_NOT_RUNTIME_READY",
+  "sourceReportSha256": {
+    "matrix": "cd93cec62310ef382fcb18f34c84eb4b3a38f19db82e85696ee9160a3bb5babb",
+    "inventory": "070e52d8c73e2aaf51c99f5718d1d400f6f87fc54f230a45762645797bd299a0",
+    "init": "9f1dc2ccfd9ffae27847635051236fbe9a3acffbda0377b7c298902856fc1775",
+    "triggers": "89823e924a61f360fdc96a4a519a90ef2beaddcf4a7466caf9df658bd49df95b",
+    "audio": "7b812dc35de2e868ccfcc53935a7a7f18dc1b54cf7e8394bad654c9434659bd9",
+    "extras": "11c433a8619cd677f5c3c478365da12f94eec510df6990544f0175e20316b522",
+    "nonstock": "5077b17e6939e14bcb299cbe8c8602fc16f984251d94617ba959bd5fdac3b7ae"
+  },
+  "originalInitFileSha256": {
+    "etc/init/exfat.rc": "03dd228d8973528c69889f77334533657c34c22aee8535a2b1866a4250071827",
+    "etc/init/hw/init.qcom.rc": "3916d17d009bcee3ee012fea6b5dbb6556d4263df882c6b90f872cbed755fc19",
+    "etc/init/hw/init.target.rc": "ac20b451eb8e91ded30da321055e4ac5d2d40c12744e64d4c30ca97a19bf49d3",
+    "etc/init/init.fpc1540_ko.rc": "dafa63152b351df996d0e0392bc48340f613223bf5faff86be9051c5f03bc399",
+    "etc/init/init.gf_spi_ko.rc": "1862f07726529833abec2493d98c2ca41d4e7d4c757d06ffcef0fde4d05509ce",
+    "etc/init/netmgrd.rc": "568143f3edf386dda7a13503cea2df6cc03904cfa798e14dfab5487aa8e6403b",
+    "etc/init/slad.rc": "671f135c94091f107cfd6ca9d3a214efdd246e8c9cadd2683d4f75b6740cc11c"
+  },
+  "trialImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "trialSystemMapSha256": "b2dd522dbc966d093d3f7e59fcde37e6940a127809e7509735b7ef94440d7eb7",
+  "definitionOf100Percent": "Exactly 44 source inventory names and 28 stock init action rows have deterministic decisions; no runtime migration or boot proof",
+  "boundedSourceTriagePercent": 100,
+  "hardwareRuntimeValidatedPercent": 0,
+  "summary": {
+    "stockKoCount": 44,
+    "legacyKoAbiCompatible": 0,
+    "sourceClassifiedStockKo": 44,
+    "sourceCandidate29AudioPlus3Builtin": 32,
+    "stockKoExactSourceUnresolved": 12,
+    "sourceClassifiedInitActions": 28,
+    "moduleInitReferences": 54,
+    "explicitlyReferencedStockKoNames": 34,
+    "phases": {
+      "EARLY_INIT": 1,
+      "BOOT": 6,
+      "POST_FS": 4,
+      "PROPERTY_CONDITIONAL": 17
+    },
+    "insmod": 5,
+    "modprobe": 23,
+    "remove": 6,
+    "builtinRmnetRemove": 4,
+    "rmnetPerfParamLoads": 4,
+    "prontoFactoryParamLoads": 1,
+    "legacy54GkiRootRequests": 10,
+    "sourceRootCounts": {
+      "/vendor/lib/modules": 17,
+      "/vendor/lib/modules/5.4-gki": 10,
+      "/system/lib/modules/pronto": 1
+    },
+    "nonVendorKoInitNames": 5,
+    "runtimeReadyActions": 0
+  },
+  "modules": [
+    {
+      "name": "audio_adsp_loader.ko",
+      "sha256": "6ca7536ea40a03d0580af778af0b0a7eb3cf24734f186f1e32c9e5f5375930a5",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 4,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/adsp-loader.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_apr.ko",
+      "sha256": "af307a539ebc625d1b609ea5fe459ee3892b7a8a23c260f92048e0d47a92808a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 3,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/ipc/apr.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_bolero_cdc.ko",
+      "sha256": "9254c10d3b14d7a3de46c72d92ce2aa1c995082ec69d0fbaecf8527281bffbc6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/bolero/bolero-cdc.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_cs35l41.ko",
+      "sha256": "4c75e42335a380ab5fbc99c5f44a400611b41b281de544116ac8d226c1275d46",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "INDIRECT_KONA_SYMBOL_AND_OBJECT_PRESENT",
+        "candidateObject": "techpack/audio/asoc/kona.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_hdmi.ko",
+      "sha256": "e72d51914979e52c435d9c711690486ea4eb9884cf10bba8fa689cb70c061f15",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/msm_hdmi_codec_rx.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_machine_kona.ko",
+      "sha256": "33d25822ab2f2a664a8e488d308c3ff7be129998b499acc1b68f0f681a441a88",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 15,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "INDIRECT_KONA_SYMBOL_AND_OBJECT_PRESENT",
+        "candidateObject": "techpack/audio/asoc/kona.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_mbhc.ko",
+      "sha256": "4d6a92995a76c2ce9520977c55f4da0f858815857a78131aa1e2af28e8c066b4",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 10,
+      "sourceCategory": "PINNED_AUDIO_TRANSITIVE_SOURCE_ONLY",
+      "evidence": [
+        "techpack/audio/asoc/codecs/wcd-mbhc-v2.o",
+        "techpack/audio/asoc/codecs/wcd-mbhc-adc.o"
+      ],
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_native.ko",
+      "sha256": "9e371a12ce6f1039f1bae87524e38395a4651eb10a89ed89955957f2d649ff53",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 6,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/codecs/audio_native.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_pinctrl_lpi.ko",
+      "sha256": "d718fd9e737832af988812e0758f140c6c15e1fda88218e87f7223a70679515a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/soc/pinctrl-lpi.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_pinctrl_wcd.ko",
+      "sha256": "fe9af5f06d6966e47b26ae6d444483e95fb404f76b0b1a9b41d05d8d353dee78",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/soc/pinctrl-wcd.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_platform.ko",
+      "sha256": "f6548cb3fa316ac974d0932bba9ca5fe4aa68e185543c3f34be084e7dec75682",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/platform_init.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_q6.ko",
+      "sha256": "ac854fcad00b5d352592f7e5bdffcf7c33a6ddca97fd3a6dc2ee8770ca6f6bb6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 4,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/q6audio-v2.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_q6_notifier.ko",
+      "sha256": "3f5153464905dbd493c8379907e54e7f14a7d21b8d1753f9e276ba0400353f33",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 1,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/audio_notifier.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_q6_pdr.ko",
+      "sha256": "d9173442dd779371a5879401473ba195105e5dc5e45e36ac8c68505b71342e23",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/audio_pdr.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_rx_macro.ko",
+      "sha256": "9d8682e9c291e1b52713983d4a9868e441af72b0d4074f1dec0aa90978bc0cd1",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 9,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/bolero/rx-macro.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_snd_event.ko",
+      "sha256": "9b5a7f00921c42b419f257b8b9d8bf9602a5baf832c9c19a9cb3223f75b48a6a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/soc/snd_event.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_stub.ko",
+      "sha256": "a38d7e6ca3349f48229767e3d3b1d3e4c58366d562122376ebd590dd0e969d97",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/msm_stub.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_swr.ko",
+      "sha256": "5bece4b940f0d0e86d10a21f99b365ee1b8c0329372c955e1741eb5bfb7c02b6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/soc/soundwire.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_swr_ctrl.ko",
+      "sha256": "f18707895c5b96b9b17522619056a778ff0255b727e52b667ce09bb8e3fc2f12",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 6,
+      "sourceCategory": "PINNED_AUDIO_TRANSITIVE_SOURCE_ONLY",
+      "evidence": [
+        "techpack/audio/soc/swr-mstr-ctrl.o"
+      ],
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_tfa98xx.ko",
+      "sha256": "5f48c0940b40508ebf8ec65c443ac1386f4c2bf18bd9851503a5fb2bf834cfee",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/tfa9874/src/tfa98xx.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_tx_macro.ko",
+      "sha256": "3b3c85bfd3a5bb0a2c49a3e776eb1b83d6ff011a1612eda10842981798a20648",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 9,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/bolero/tx-macro.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_usf.ko",
+      "sha256": "0fa5acd5807fdd53f5f82465fd6518c82a831f8b994d38ae463ea3142b815c05",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/dsp/usf.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_va_macro.ko",
+      "sha256": "67e98e953dd4fa1fe409530ced0185ab0c9e0112573ac87412441d537ea75f54",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 9,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/bolero/va-macro.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wcd938x.ko",
+      "sha256": "74143e8354b31c46262abf4b0bde29f5c1aee2467ae82609acb79e8b4954ed11",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 12,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/wcd938x/wcd938x.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wcd938x_slave.ko",
+      "sha256": "ae7cfca9c1b9fc9f4ab51f282502d79e1cc18683b490e607522127e0a049b576",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 1,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/wcd938x/wcd938x-slave.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wcd9xxx.ko",
+      "sha256": "96a797aee993346ee4390da9e58940c5f1276c00e4414feebf0bca25cc4f8c23",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 5,
+      "sourceCategory": "PINNED_AUDIO_TRANSITIVE_SOURCE_ONLY",
+      "evidence": [
+        "techpack/audio/asoc/codecs/wcd9xxx-soc-init.o",
+        "techpack/audio/asoc/codecs/wcd9xxx-core-init.o"
+      ],
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wcd_core.ko",
+      "sha256": "c52955d6708ec9775fdc66999a4bff407404661b73442dcfc206aa7f821d9cf9",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/wcd9xxx-core-init.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wsa881x.ko",
+      "sha256": "6cf02cd0a77fdc06d89c80765d91fccf7a2853783a461e3dfdf874129f178c8c",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 2,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/wsa881x.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "audio_wsa_macro.ko",
+      "sha256": "95ed4644291f8a8c6ef10a7793afba982499e3738a66b0ecd4d8ddb66583448b",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 9,
+      "sourceCategory": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+      "evidence": {
+        "status": "OBJECT_IN_BUILTIN_ARCHIVE",
+        "candidateObject": "techpack/audio/asoc/codecs/bolero/wsa-macro.o"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "exfat.ko",
+      "sha256": "e7ec9170986ee668b34984ce3aa6729afa2db33f7ae49ccc3fbae724e87502b3",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+      "evidence": {
+        "name": "exfat.ko",
+        "config": "CONFIG_EXFAT_FS",
+        "symbol": "exfat_fill_super"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "fpc1540.ko",
+      "sha256": "b4c0988f90298f9b9bdee9f146f5ad0d80edf640e328f15947f80cc7ddfabe91",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "fragmentize.ko",
+      "sha256": "92ff061abf9769cec4b2a8d891e9f64d3333ac2c6a8651f7843f8f005b82994d",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "gf_spi.ko",
+      "sha256": "31d6bccce7b19610356e3671372bbbee09b51325eb85e4818a1babecf9c6cc39",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "gspca_main.ko",
+      "sha256": "bc6c9c41803de7a2782fde53dba88a6b234de1810fe658274cf80bfe8271d37f",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "lcd.ko",
+      "sha256": "b2a351cb7d0955172c3e784a9d447f064d8623bc677ef8c0a4cdbee57812078f",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "llcc_perfmon.ko",
+      "sha256": "39839e9acbb3937d353f965813fd65d2e903e0f34d8bfa09601cf4b1e098ea75",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "mpq-adapter.ko",
+      "sha256": "e1eec3e925933a5181c4869693096e56b54a716cd509bf04117fc738d60fe7ab",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "mpq-dmx-hw-plugin.ko",
+      "sha256": "eec81918e65cb57c624c8916b412c15315c9642e430b37d4a5e3e19bf3ddd3f1",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 1,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "qca_cld3_qca6390.ko",
+      "sha256": "611820fa8e07ad2941118e25485d633ed97b942d0cd2be6b50da60b865f965d2",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "qca_cld3_qca6490.ko",
+      "sha256": "b0b4a595ef956fb561267b7175fc3a16a9470e63097f13f412848e90c3484b5a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "rdbg.ko",
+      "sha256": "c7483874b9fbbb18a95b5ee1547227e6215705303ac9a3a07622253c2a2da517",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 0,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "rmnet_perf.ko",
+      "sha256": "0c4b61adb74412e5b4087aec8926640b20523d9f163ee730b1105343f5032759",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 8,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+      "evidence": {
+        "name": "rmnet_perf.ko",
+        "config": "CONFIG_RMNET_PERF",
+        "symbol": "rmnet_perf_init"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "rmnet_shs.ko",
+      "sha256": "9285facabccb56c763e7394859b6eeb730afcc385d408226dfed77f7b9eff6eb",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 4,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+      "evidence": {
+        "name": "rmnet_shs.ko",
+        "config": "CONFIG_RMNET_SHS",
+        "symbol": "rmnet_shs_init"
+      },
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    },
+    {
+      "name": "sla.ko",
+      "sha256": "fc9f6e215166bd4f1b27b524159b1eae17c9a83ab19ebdde4f93db9571e87a04",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "originalInitReferences": 1,
+      "originalDirectDepCount": 0,
+      "sourceCategory": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+      "evidence": null,
+      "originalKoAbiCompatible": false,
+      "trialRuntimeEquivalent": false
+    }
+  ],
+  "initActions": [
+    {
+      "id": "etc/init/hw/init.target.rc:38",
+      "file": "etc/init/hw/init.target.rc",
+      "line": 38,
+      "phase": "EARLY_INIT",
+      "trigger": "on early-init",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "audio_q6_pdr",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_q6_notifier",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_snd_event",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_apr",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_adsp_loader",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_q6",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_native",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_usf",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_pinctrl_wcd",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_pinctrl_lpi",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_swr",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_platform",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_hdmi",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_stub",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_wcd_core",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_wsa881x",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_bolero_cdc",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_wsa_macro",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_va_macro",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_rx_macro",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_tx_macro",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_wcd938x",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_wcd938x_slave",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_cs35l41",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_tfa98xx",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "audio_machine_kona",
+          "originalVendorKo": true,
+          "sourceClass": "PINNED_AUDIO_EARLY_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules audio_q6_pdr audio_q6_notifier audio_snd_event audio_apr audio_adsp_loader audio_q6 audio_native audio_usf audio_pinctrl_wcd audio_pinctrl_lpi audio_swr audio_platform audio_hdmi audio_stub audio_wcd_core audio_wsa881x audio_bolero_cdc audio_wsa_macro audio_va_macro audio_rx_macro audio_tx_macro audio_wcd938x audio_wcd938x_slave audio_cs35l41 audio_tfa98xx audio_machine_kona",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "26_AUDIO_REQUESTS_29_DEPENDENCY_CLOSURE",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/hw/init.target.rc:159",
+      "file": "etc/init/hw/init.target.rc",
+      "line": 159,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_BACKGROUND",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "qca_cld3_wlan",
+          "originalVendorKo": false,
+          "sourceClass": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_wlan",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "WLAN_VARIANT_KO_VS_GENERIC_BUILTIN_UNVERIFIED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/hw/init.target.rc:188",
+      "file": "etc/init/hw/init.target.rc",
+      "line": 188,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_BACKGROUND",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "qca_cld3_qca6390",
+          "originalVendorKo": true,
+          "sourceClass": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+          "provenRuntimeEquivalent": false
+        },
+        {
+          "requested": "qca_cld3_qca6490",
+          "originalVendorKo": true,
+          "sourceClass": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_qca6390 qca_cld3_qca6490",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "WLAN_VARIANT_KO_VS_GENERIC_BUILTIN_UNVERIFIED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:16",
+      "file": "etc/init/netmgrd.rc",
+      "line": 16,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_ctl",
+          "originalVendorKo": false,
+          "sourceClass": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_ctl",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:17",
+      "file": "etc/init/netmgrd.rc",
+      "line": 17,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_core",
+          "originalVendorKo": false,
+          "sourceClass": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_core",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:18",
+      "file": "etc/init/netmgrd.rc",
+      "line": 18,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_ctl",
+          "originalVendorKo": false,
+          "sourceClass": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_ctl",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:19",
+      "file": "etc/init/netmgrd.rc",
+      "line": 19,
+      "phase": "BOOT",
+      "trigger": "on boot",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_core",
+          "originalVendorKo": false,
+          "sourceClass": "BUILTIN_CANDIDATE_NOT_MODPROBE_EQUIVALENT",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_core",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/exfat.rc:2",
+      "file": "etc/init/exfat.rc",
+      "line": 2,
+      "phase": "POST_FS",
+      "trigger": "on post-fs",
+      "method": "insmod",
+      "action": "load",
+      "execMode": "INIT_INSMOD",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "exfat",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "insmod /vendor/lib/modules/exfat.ko",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/init.fpc1540_ko.rc:2",
+      "file": "etc/init/init.fpc1540_ko.rc",
+      "line": 2,
+      "phase": "POST_FS",
+      "trigger": "on post-fs",
+      "method": "insmod",
+      "action": "load",
+      "execMode": "INIT_INSMOD",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "fpc1540",
+          "originalVendorKo": true,
+          "sourceClass": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "insmod /vendor/lib/modules/fpc1540.ko",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "FINGERPRINT_DRIVER_AND_VENDOR_HAL_UNVERIFIED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/init.gf_spi_ko.rc:2",
+      "file": "etc/init/init.gf_spi_ko.rc",
+      "line": 2,
+      "phase": "POST_FS",
+      "trigger": "on post-fs",
+      "method": "insmod",
+      "action": "load",
+      "execMode": "INIT_INSMOD",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "gf_spi",
+          "originalVendorKo": true,
+          "sourceClass": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "insmod /vendor/lib/modules/gf_spi.ko",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "FINGERPRINT_DRIVER_AND_VENDOR_HAL_UNVERIFIED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/slad.rc:17",
+      "file": "etc/init/slad.rc",
+      "line": 17,
+      "phase": "POST_FS",
+      "trigger": "on post-fs-data",
+      "method": "insmod",
+      "action": "load",
+      "execMode": "INIT_INSMOD",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "sla",
+          "originalVendorKo": true,
+          "sourceClass": "EXACT_BUILTIN_EQUIVALENCE_NOT_PROVEN",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "insmod /vendor/lib/modules/sla.ko",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/hw/init.qcom.rc:727",
+      "file": "etc/init/hw/init.qcom.rc",
+      "line": 727,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:vendor.wifi.ftmd.load=true",
+      "method": "insmod",
+      "action": "load",
+      "execMode": "INIT_INSMOD",
+      "sourceModuleRoot": "/system/lib/modules/pronto",
+      "modules": [
+        {
+          "requested": "pronto_wlan",
+          "originalVendorKo": false,
+          "sourceClass": "EXPLICIT_SYSTEM_PATH_NOT_CURRENTLY_STAGED",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5",
+      "hasModprobeInsertionParameter": true,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": true,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "PRONTO_SYSTEM_FACTORY_MODULE_UNKNOWN"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:48",
+      "file": "etc/init/netmgrd.rc",
+      "line": 48,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.shs_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_shs",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_shs",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:49",
+      "file": "etc/init/netmgrd.rc",
+      "line": 49,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.shs_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_shs",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:52",
+      "file": "etc/init/netmgrd.rc",
+      "line": 52,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.shs_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_shs",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_shs",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "BUILTIN_RMNET_CANNOT_BE_REMOVED_BY_MODPROBE"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:53",
+      "file": "etc/init/netmgrd.rc",
+      "line": 53,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.shs_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_shs",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "BUILTIN_RMNET_CANNOT_BE_REMOVED_BY_MODPROBE"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:56",
+      "file": "etc/init/netmgrd.rc",
+      "line": 56,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=3",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_ingress_deag=N",
+      "hasModprobeInsertionParameter": true,
+      "hasRmnetPerfInsertionParameter": true,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "BUILTIN_RMNET_PERF_INSERTION_PARAM_NOT_EQUIVALENT"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:57",
+      "file": "etc/init/netmgrd.rc",
+      "line": 57,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=3",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_ingress_deag=N",
+      "hasModprobeInsertionParameter": true,
+      "hasRmnetPerfInsertionParameter": true,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "BUILTIN_RMNET_PERF_INSERTION_PARAM_NOT_EQUIVALENT"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:60",
+      "file": "etc/init/netmgrd.rc",
+      "line": 60,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=2",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "hasModprobeInsertionParameter": true,
+      "hasRmnetPerfInsertionParameter": true,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "BUILTIN_RMNET_PERF_INSERTION_PARAM_NOT_EQUIVALENT"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:61",
+      "file": "etc/init/netmgrd.rc",
+      "line": 61,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=2",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "hasModprobeInsertionParameter": true,
+      "hasRmnetPerfInsertionParameter": true,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "BUILTIN_RMNET_PERF_INSERTION_PARAM_NOT_EQUIVALENT"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:64",
+      "file": "etc/init/netmgrd.rc",
+      "line": 64,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_perf",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:65",
+      "file": "etc/init/netmgrd.rc",
+      "line": 65,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:68",
+      "file": "etc/init/netmgrd.rc",
+      "line": 68,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_perf",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "BUILTIN_RMNET_CANNOT_BE_REMOVED_BY_MODPROBE"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:69",
+      "file": "etc/init/netmgrd.rc",
+      "line": 69,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.perf_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_perf",
+          "originalVendorKo": true,
+          "sourceClass": "TRIAL_BUILTIN_CONFIG_AND_SYMBOL_SOURCE_ONLY",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "OLD_4_19_157_KO_NOT_LOADABLE_IN_TRIAL",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "BUILTIN_RMNET_CANNOT_BE_REMOVED_BY_MODPROBE"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:72",
+      "file": "etc/init/netmgrd.rc",
+      "line": 72,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_offload",
+          "originalVendorKo": false,
+          "sourceClass": "NO_MATCHING_KERNEL_CONFIG_OR_DIRECT_INIT_SYMBOL",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_offload",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "OFFLOAD_EXACT_DRIVER_UNRESOLVED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:73",
+      "file": "etc/init/netmgrd.rc",
+      "line": 73,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.offload_ko_load=1",
+      "method": "modprobe",
+      "action": "load",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_offload",
+          "originalVendorKo": false,
+          "sourceClass": "NO_MATCHING_KERNEL_CONFIG_OR_DIRECT_INIT_SYMBOL",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "OFFLOAD_EXACT_DRIVER_UNRESOLVED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:76",
+      "file": "etc/init/netmgrd.rc",
+      "line": 76,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules",
+      "modules": [
+        {
+          "requested": "rmnet_offload",
+          "originalVendorKo": false,
+          "sourceClass": "NO_MATCHING_KERNEL_CONFIG_OR_DIRECT_INIT_SYMBOL",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_offload",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": false,
+      "migrationHazards": [
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "OFFLOAD_EXACT_DRIVER_UNRESOLVED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    },
+    {
+      "id": "etc/init/netmgrd.rc:77",
+      "file": "etc/init/netmgrd.rc",
+      "line": 77,
+      "phase": "PROPERTY_CONDITIONAL",
+      "trigger": "on property:persist.vendor.data.offload_ko_load=0",
+      "method": "modprobe",
+      "action": "remove",
+      "execMode": "EXEC_SYNC",
+      "sourceModuleRoot": "/vendor/lib/modules/5.4-gki",
+      "modules": [
+        {
+          "requested": "rmnet_offload",
+          "originalVendorKo": false,
+          "sourceClass": "NO_MATCHING_KERNEL_CONFIG_OR_DIRECT_INIT_SYMBOL",
+          "provenRuntimeEquivalent": false
+        }
+      ],
+      "originalCommand": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "hasModprobeInsertionParameter": false,
+      "hasRmnetPerfInsertionParameter": false,
+      "hasProntoFactoryParameter": false,
+      "legacy54GkiPath": true,
+      "migrationHazards": [
+        "5_4_GKI_SEARCH_ROOT_NOT_VERIFIED",
+        "NOT_IN_44_VENDOR_KO_SOURCE_INVENTORY",
+        "MODULE_REMOVE_LIFECYCLE_REQUIRES_REVIEW",
+        "OFFLOAD_EXACT_DRIVER_UNRESOLVED"
+      ],
+      "sourceVerified": true,
+      "deviceRuntimeVerified": false,
+      "safeToRemoveOrEdit": false
+    }
+  ],
+  "sourceOnly": true,
+  "original44KoDirectlyAbiCompatible": false,
+  "originalInitSemanticsMigratedAndTested": false,
+  "legacyGkiPathExistenceVerified": false,
+  "systemProntoPathExistenceVerified": false,
+  "noChangesToInit": true,
+  "noKernelOrImagesModified": true,
+  "phoneAccess": false,
+  "noFlashApproval": true,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_44_LEGACY_KO_ABI_AND_28_ORIGINAL_INIT_SEMANTICS_UNVERIFIED"
+}

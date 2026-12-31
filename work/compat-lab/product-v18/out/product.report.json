@@ -1,0 +1,38 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "ee662cb2025cf3f3c1fe345fdb3aeaf07b0916a8a2f77ac29d64e5871097f180",
+ "sourceBytes": 3243438080,
+ "outputBytes": 3242008576,
+ "outputSha256": "09283baad0aa4eb17650e0b9272658d27b2b86e465f41f73b62d49e2db97a91e",
+ "inodesBefore": 2101,
+ "inodesAfter": 2100,
+ "overlay": [
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay7.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b4e01ea4dbb3c249aabb44c1cec7c798b6665a9602c15b378cb11bd52b75eec8"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "app/Calendar",
+   "inodes": 2
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

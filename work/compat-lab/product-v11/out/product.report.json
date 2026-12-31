@@ -1,0 +1,214 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "2c84a90d7e668e264e424705e594012ae6ec28aacb663722ee5786994868be46",
+ "sourceBytes": 3637313536,
+ "outputBytes": 3750858752,
+ "outputSha256": "f3d7989a13c05518fe51b173d10fd2d186bd14832b839d71b2ca04287584315e",
+ "inodesBefore": 2286,
+ "inodesAfter": 2249,
+ "overlay": [
+  {
+   "path": "app/Chrome64/Chrome64.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUIThemeManager/MIUIThemeManager.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cbd9c579f0ec623b5e50cb4c7231dc14f7bc32fb8ea6a81041aa06eabd505d68"
+  },
+  {
+   "path": "app/TrichromeLibrary64/TrichromeLibrary64.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUIThemeManager/MIUIThemeManager.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fc0301444f4d82346106aff2eea89e912614a5bc7b0315d049164534446650b0"
+  },
+  {
+   "path": "etc/default-permissions/default-permissions-google.xml",
+   "replaced": false,
+   "labelFrom": "etc/default-permissions/default-permissions-google-cn.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a793265314b5f4cb90279a8244961d92a335a709b519b9de71df9ec32c1ea925"
+  },
+  {
+   "path": "etc/device_features/munch.xml",
+   "replaced": true,
+   "labelFrom": "etc/device_features/munch.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0220bfc0ca07a26a5bdd9d9a30eecd3e42d54effd202c3151cd9eb41def7eb1b"
+  },
+  {
+   "path": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "replaced": true,
+   "labelFrom": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6d6faa4e94d29b1dc9b1f5d1c2e6dc830175beb37b2360a4057fa7984d0da747"
+  },
+  {
+   "path": "etc/permissions/privapp-permissions-gms-international-product.xml",
+   "replaced": false,
+   "labelFrom": "etc/permissions/privapp-permissions-product.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fbd19e799c78fe009258af3d81916fa6ba7eabdfbccb99457adb99c91561a51c"
+  },
+  {
+   "path": "etc/sysconfig/google-initial-package-stopped-states.xml",
+   "replaced": false,
+   "labelFrom": "etc/sysconfig/google.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "008e6385093c59a3322e261bd2aad3cb6290bb9093e6fea5cfbbf050e66b51d3"
+  },
+  {
+   "path": "etc/sysconfig/google-staged-installer-whitelist.xml",
+   "replaced": false,
+   "labelFrom": "etc/sysconfig/google.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "52b58ffefef0648023617426f877e8f53192f26e830f66824517830d88469c7b"
+  },
+  {
+   "path": "etc/sysconfig/sysconfig_contextual_search.xml",
+   "replaced": false,
+   "labelFrom": "etc/sysconfig/google.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4a739455ac43065b5162865190547486afacb7906c7c37c56f43df367e2364dc"
+  },
+  {
+   "path": "overlay/CircleToSearchOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0a2bd43bc0cf83e58fc7ab0c2f3b11c1812590cbb42e83dcea2037e2498bab74"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayADVerifier.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1cc74dcced708a9b519fa1c73b15f9b6edc867a5c39ac180aa337e757c360c2c"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayCommon.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e4f2b8894579fc6abe47932aeae053e7a3ecd79cb1dd85926f4f68b1bd84eb47"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayGeotz.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e243812d3e1ec7be96aacb29c602242943d1cde10fdfc570c241a84554c1d056"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayGSA.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "830c6b442ce0a077d43843db102fb74b3ecb5f9ea981599535b628a2c857980f"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayPersonalSafety.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1bc752250cbfe685980039d7780fa775046d08e45400ab6d12cd801544594192"
+  },
+  {
+   "path": "overlay/GmsConfigOverlayPhotos.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b0c7013d8d90599b797746ec2730c4d3ce40fba252be5b7cacb31276546e38f3"
+  },
+  {
+   "path": "overlay/GmsSettingsOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "44ff45a5dd261c536e2ca4effdf259268b03b12dda7b2745bff372eeedaab7e5"
+  },
+  {
+   "path": "overlay/GmsSystemUIOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a87af54366f75f3e4e4a7ccd6192f10244ce11f36e6bdeab5b7cff9db7e8b400"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8890e7ea7a8c08c95af81d39ee27f324efb153c801c1003de73c41b8f93d72bb"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "aa3db59bdad004fb5c27d5f5f3fe5a58b3453727fd824d444be43366053c1342"
+  },
+  {
+   "path": "priv-app/VelvetCtS/VelvetCtS.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "634cc392194bd7674ed43cd263225f2782aa413aedadeaba37557be72ba5c1ff"
+  }
+ ],
+ "newDirectories": [
+  "app/Chrome64",
+  "app/TrichromeLibrary64",
+  "priv-app/VelvetCtS"
+ ],
+ "removed": [
+  {
+   "path": "app/MIUISecurityInputMethod",
+   "inodes": 6
+  },
+  {
+   "path": "app/SogouIME",
+   "inodes": 38
+  },
+  {
+   "path": "app/MiType",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MIUIBrowser",
+   "inodes": 2
+  },
+  {
+   "path": "overlay/GmsCnConfigOverlay.apk",
+   "inodes": 1
+  },
+  {
+   "path": "overlay/GmsCnSettingsOverlay.apk",
+   "inodes": 1
+  },
+  {
+   "path": "overlay/GmsCnSystemUIOverlay.apk",
+   "inodes": 1
+  },
+  {
+   "path": "overlay/GmsCnTelecommOverlay.apk",
+   "inodes": 1
+  },
+  {
+   "path": "etc/permissions/cn.google.services.xml",
+   "inodes": 1
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

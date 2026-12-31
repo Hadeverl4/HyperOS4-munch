@@ -1,0 +1,1663 @@
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10533
+  (neverallow vold_30_0 base_typeattr_536_30_0 (binder (call)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29713
+      (allow vold keystore (binder (call)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10532
+  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22216
+      (allow gsid vold_service (service_manager (find)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10260
+  (neverallow vendor_init_30_0 base_typeattr_527_30_0 (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20928
+      (allow domain prng_seeder (unix_stream_socket (connectto)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9201
+  (neverallow base_typeattr_482_30_0 base_typeattr_492_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9811
+      (allow hal_audio audio_config_prop (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:11753
+      (allow hal_telephony_server telephony_config_prop (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20200
+      (allow charger_type charger_config_prop (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20201
+      (allow charger_type recovery_config_prop (file (read getattr map open)))
+    Only first 4 of 5 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9190
+  (neverallow base_typeattr_482_30_0 base_typeattr_483_30_0 (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20198
+      (allow charger_type charger_status_prop (property_service (set)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9175
+  (neverallow base_typeattr_474_30_0 base_typeattr_477_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:4090
+      (allow system_app_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:7621
+      (allow surfaceflinger_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8162
+      (allow audioserver_30_0 vendor_default_prop_30_0 (file (read getattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8194
+      (allow bluetooth_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9064
+  (neverallow base_typeattr_214_30_0 default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14711
+      (allow vendor_init audio_config_prop (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14747
+      (allow vendor_init build_config_prop (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15116
+      (allow vendor_init suspend_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9098
+      (allow vendor_init_30_0 exported_audio_prop_30_0 (property_service (set)))
+    Only first 4 of 5 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9014
+  (neverallow base_typeattr_214_30_0 bpf_progs_loaded_prop_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20011
+      (allow bpfdomain bpf_progs_loaded_prop (file (read getattr map open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8995
+  (neverallow base_typeattr_214_30_0 device_config_runtime_native_prop_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20866
+      (allow domain device_config_runtime_native_prop (file (read getattr map open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8994
+  (neverallow base_typeattr_214_30_0 device_config_runtime_native_boot_prop_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20865
+      (allow domain device_config_runtime_native_boot_prop (file (read getattr map open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8991
+  (neverallow base_typeattr_214_30_0 device_config_media_native_prop_30_0 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8941
+      (allow domain device_config_media_native_prop (file (read getattr map open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8264
+  (neverallow base_typeattr_455_30_0 iorapd_service_30_0 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15673
+      (allow shell base_typeattr_552 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15983
+      (allow traceur_app base_typeattr_561 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19514
+      (allow atrace base_typeattr_620 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:27405
+      (allow system_app base_typeattr_906 (service_manager (find)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8259
+  (neverallow base_typeattr_453_30_0 iorapd_data_file_30_0 (fifo_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12646
+      (allow init base_typeattr_519 (fifo_file (read create getattr setattr relabelfrom unlink open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8258
+  (neverallow base_typeattr_453_30_0 iorapd_data_file_30_0 (sock_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12645
+      (allow init base_typeattr_519 (sock_file (read create getattr setattr relabelfrom unlink open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8257
+  (neverallow base_typeattr_453_30_0 iorapd_data_file_30_0 (lnk_file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12647
+      (allow init base_typeattr_520 (lnk_file (create getattr setattr relabelfrom unlink)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8256
+  (neverallow base_typeattr_453_30_0 iorapd_data_file_30_0 (file (ioctl read write create setattr lock relabelfrom append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12642
+      (allow init base_typeattr_518 (file (read write create getattr setattr relabelfrom map unlink open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8254
+  (neverallow base_typeattr_451_30_0 iorapd_data_file_30_0 (dir (write lock relabelfrom append map unlink link rename execute quotaon mounton audit_access execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12641
+      (allow init base_typeattr_517 (dir (write relabelfrom add_name remove_name rmdir)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7957
+  (neverallow init_30_0 sysfs_30_0 (file (read write open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20843
+      (allow domain sysfs_fs_incfs_features (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22752
+      (allow init sysfs_type (file (read getattr)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:6849
+  (neverallow base_typeattr_352_30_0 hal_evs_hwservice_30_0 (hwservice_manager (add)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21623
+      (allow evsmanagerd hal_evs_hwservice (hwservice_manager (add)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:6723
+  (neverallow hal_configstore_server base_typeattr_342_30_0 (unix_stream_socket (ioctl read write create getattr setattr lock relabelfrom relabelto append map bind connect listen accept getopt setopt shutdown recvfrom sendto name_bind connectto)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20928
+      (allow domain prng_seeder (unix_stream_socket (connectto)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5766
+  (neverallow base_typeattr_300_30_0 sysfs_batteryinfo_30_0 (file (read open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17157
+      (allow apexd sysfs_type (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22752
+      (allow init sysfs_type (file (read getattr)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5750
+  (neverallow base_typeattr_179_30_0 base_typeattr_295_30_0 (system (module_load)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:13795
+      (allow modprobe system_dlkm_file (system (module_load)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5749
+  (neverallow base_typeattr_294_30_0 profman_exec_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19481
+      (allow artd profman_exec (file (read getattr map execute open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5741
+  (neverallow base_typeattr_289_30_0 shell_data_file_30_0 (file (open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19460
+      (allow artd app_data_file_type (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5740
+  (neverallow base_typeattr_288_30_0 shell_data_file_30_0 (dir (open search)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19459
+      (allow artd app_data_file_type (dir (ioctl read write create getattr setattr lock relabelfrom relabelto rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5739
+  (neverallow base_typeattr_287_30_0 shell_data_file_30_0 (dir (write create setattr relabelfrom link rename add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19459
+      (allow artd app_data_file_type (dir (ioctl read write create getattr setattr lock relabelfrom relabelto rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5737
+  (neverallow base_typeattr_285_30_0 privapp_data_file_30_0 (lnk_file (read)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19461
+      (allow artd privapp_data_file (lnk_file (read getattr)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5700
+  (neverallow base_typeattr_281_30_0 system_app_data_file_30_0 (dir (create unlink open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19459
+      (allow artd app_data_file_type (dir (ioctl read write create getattr setattr lock relabelfrom relabelto rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5699
+  (neverallow base_typeattr_281_30_0 system_app_data_file_30_0 (file (create unlink open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19460
+      (allow artd app_data_file_type (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5668
+  (neverallow base_typeattr_263_30_0 base_typeattr_271_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20857
+      (allow domain task_profiles_api_file (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8162
+      (allow iorap_inode2filename_30_0 sepolicy_file_30_0 (file (getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8166
+      (allow iorap_inode2filename_30_0 system_bootstrap_lib_file_30_0 (file (getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8175
+      (allow iorap_inode2filename_30_0 toolbox_exec_30_0 (file (getattr)))
+    Only first 4 of 7 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5667
+  (neverallow base_typeattr_269_30_0 base_typeattr_270_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15592
+      (allow servicemanager vendor_service_contexts_file (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22389
+      (allow heapprofd vendor_file_type (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26488
+      (allow secure_element vendor_uuid_mapping_config_file (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5664
+  (neverallow base_typeattr_263_30_0 base_typeattr_264_30_0 (file (execute execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8249
+      (allow iorapd_30_0 system_file_30_0 (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5655
+  (neverallow base_typeattr_259_30_0 system_data_file_30_0 (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8169
+      (allow iorap_inode2filename_30_0 system_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8210
+      (allow iorap_prefetcherd_30_0 system_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5652
+  (neverallow base_typeattr_253_30_0 base_typeattr_257_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8131
+      (allow iorap_inode2filename_30_0 apex_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8135
+      (allow iorap_inode2filename_30_0 apk_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8137
+      (allow iorap_inode2filename_30_0 app_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8139
+      (allow iorap_inode2filename_30_0 backup_data_file_30_0 (dir (read getattr open search)))
+    Only first 4 of 25 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5640
+  (neverallow base_typeattr_253_30_0 base_typeattr_254_30_0 (lnk_file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8171
+      (allow iorap_inode2filename_30_0 system_data_file_30_0 (lnk_file (read getattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8212
+      (allow iorap_prefetcherd_30_0 system_data_file_30_0 (lnk_file (read open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5639
+  (neverallow base_typeattr_253_30_0 base_typeattr_254_30_0 (file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8199
+      (allow iorap_prefetcherd_30_0 apk_data_file_30_0 (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8201
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8203
+      (allow iorap_prefetcherd_30_0 dalvikcache_data_file_30_0 (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8205
+      (allow iorap_prefetcherd_30_0 packages_list_file_30_0 (file (read open)))
+    Only first 4 of 18 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5628
+  (neverallow base_typeattr_246_30_0 coredomain_socket (sock_file (create setattr lock relabelfrom relabelto map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10559
+      (allow vr_hwc_30_0 pdx_display_client_endpoint_socket_type (sock_file (ioctl read write getattr lock append map open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5626
+  (neverallow base_typeattr_244_30_0 base_typeattr_245_30_0 (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20830
+      (allow base_typeattr_681 heapprofd (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20840
+      (allow base_typeattr_682 traced_perf (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20928
+      (allow domain prng_seeder (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8248
+      (allow iorapd_30_0 traced_30_0 (unix_stream_socket (connectto)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5506
+  (neverallow base_typeattr_238_30_0 base_typeattr_239_30_0 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10178
+      (allow hal_cas_client hal_cas_service (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10473
+      (allow hal_drm_client hal_drm_service (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10819
+      (allow hal_graphics_allocator_client hal_graphics_allocator_service (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10878
+      (allow hal_graphics_composer_client hal_graphics_composer_service (service_manager (find)))
+    Only first 4 of 8 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5505
+  (neverallow base_typeattr_236_30_0 base_typeattr_237_30_0 (service_manager (add)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9764
+      (allow hal_audio_server hal_audio_service (service_manager (add find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9834
+      (allow hal_audiocontrol_server hal_audiocontrol_service (service_manager (add find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9865
+      (allow hal_authsecret_server hal_authsecret_service (service_manager (add find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9902
+      (allow hal_bluetooth_server hal_bluetooth_service (service_manager (add find)))
+    Only first 4 of 43 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5496
+  (neverallow base_typeattr_234_30_0 misc_block_device_30_0 (blk_file (ioctl read write lock relabelfrom append link rename open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24003
+      (allow mtectrl misc_block_device (blk_file (ioctl read write getattr lock append map open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5479
+  (neverallow base_typeattr_178_30_0 default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14711
+      (allow vendor_init audio_config_prop (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14747
+      (allow vendor_init build_config_prop (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15116
+      (allow vendor_init suspend_prop (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26743
+      (allow shell sqlite_log_prop (property_service (set)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5476
+  (neverallow base_typeattr_223_30_0 default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26743
+      (allow shell sqlite_log_prop (property_service (set)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5450
+  (neverallow base_typeattr_178_30_0 vendor_file_type (dir (mounton)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24453
+      (allow otapreopt_chroot vendor_file (dir (mounton)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5443
+  (neverallow base_typeattr_178_30_0 system_file_type (dir (mounton)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24452
+      (allow otapreopt_chroot system_file (dir (mounton)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5379
+  (neverallow base_typeattr_193_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28667
+      (allow system_server_startup apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29846
+      (allow webview_zygote apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:30063
+      (allow zygote apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5360
+  (neverallow base_typeattr_219_30_0 hw_random_device_30_0 (chr_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25194
+      (allow prng_seeder hw_random_device (chr_file (read open)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4753
+  (neverallow system_app_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4752
+  (neverallow shared_relro_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4751
+  (neverallow radio_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4750
+  (neverallow nfc_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4749
+  (neverallow isolated_app_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4748
+  (neverallow bluetooth_30_0 base_typeattr_202_30_0 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17340
+      (allow appdomain apex_art_data_file (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4566
+  (neverallow appdomain domain (netlink_kobject_uevent_socket (write append)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24156
+      (allow network_stack self (netlink_kobject_uevent_socket (read write create getattr setattr lock append map bind connect getopt setopt shutdown)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4553
+  (neverallow appdomain video_device_30_0 (chr_file (read write)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20674
+      (allow device_as_webcam video_device (chr_file (ioctl read write getattr lock append map open watch watch_reads)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4338
+  (neverallow base_typeattr_182_30_0 apexd_30_0 (binder (call)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29403
+      (allow update_engine apexd (binder (call transfer)))
+
+neverallow check failed at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4337
+  (neverallow base_typeattr_181_30_0 apex_service_30_0 (service_manager (find)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29402
+      (allow update_engine apex_service (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29730 from system/sepolicy/private/vold.te:97
+  (neverallow base_typeattr_322 media_userdir_file (dir (write add_name remove_name)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4450
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7745
+      (allow init_30_0 base_typeattr_436_30_0 (dir (write relabelfrom add_name remove_name rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8029
+      (allow installd_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8300
+      (allow kernel_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    Only first 4 of 8 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29729 from system/sepolicy/private/vold.te:97
+  (neverallow base_typeattr_322 vendor_userdir_file (dir (write add_name remove_name)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7745
+      (allow init_30_0 base_typeattr_436_30_0 (dir (write relabelfrom add_name remove_name rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:3455
+      (allow vendor_wcnss_service vendor_data_file_30_0 (dir (read write setattr open add_name)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:3496
+      (allow airoha_anld vendor_data_file_30_0 (dir (write add_name)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:3535
+      (allow hal_nfc_default vendor_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search)))
+    Only first 4 of 12 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29728 from system/sepolicy/private/vold.te:97
+  (neverallow base_typeattr_322 system_userdir_file (dir (write add_name remove_name)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7745
+      (allow init_30_0 base_typeattr_436_30_0 (dir (write relabelfrom add_name remove_name rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8026
+      (allow installd_30_0 system_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9756
+      (allow toolbox_30_0 system_data_file_30_0 (dir (ioctl read write getattr lock open watch watch_reads add_name remove_name search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:29004 from system/sepolicy/private/traced_probes.te:156
+  (neverallow traced_probes base_typeattr_924 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28994 from system/sepolicy/private/traced_probes.te:149
+  (neverallow traced_probes base_typeattr_923 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5140
+      (allow domain zoneinfo_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28814 from system/sepolicy/private/traced.te:105
+  (neverallow traced base_typeattr_921 (file (ioctl read create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28804 from system/sepolicy/private/traced.te:98
+  (neverallow traced base_typeattr_920 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5140
+      (allow domain zoneinfo_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28630 from system/sepolicy/private/system_server.te:1515
+  (neverallow base_typeattr_292 boot_status_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4944
+      (allow charger_30_0 exported3_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7599
+      (allow healthd_30_0 exported3_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28603 from system/sepolicy/private/system_server.te:1496
+  (neverallow base_typeattr_292 userspace_reboot_metadata_file (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10011
+      (allow vendor_init_30_0 base_typeattr_519_30_0 (file (read write create getattr setattr relabelfrom map unlink open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:28598 from system/sepolicy/private/system_server.te:1495
+  (neverallow base_typeattr_292 userspace_reboot_metadata_file (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10005
+      (allow vendor_init_30_0 base_typeattr_518_30_0 (dir (ioctl read write create getattr setattr relabelfrom open add_name remove_name search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10016
+      (allow vendor_init_30_0 base_typeattr_522_30_0 (dir (relabelto)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26322 from system/sepolicy/private/sdk_sandbox_all.te:77
+  (neverallow sdk_sandbox_all tmpfs (dir (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4351
+      (allow appdomain tmpfs_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26317 from system/sepolicy/private/sdk_sandbox_all.te:75
+  (neverallow sdk_sandbox_all media_rw_data_file (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4442
+      (allow base_typeattr_184_30_0 media_rw_data_file_30_0 (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4451
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26312 from system/sepolicy/private/sdk_sandbox_all.te:74
+  (neverallow sdk_sandbox_all media_rw_data_file (dir (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4450
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26307 from system/sepolicy/private/sdk_sandbox_all.te:71
+  (neverallow sdk_sandbox_all privapp_data_file (file (ioctl write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4366
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26306 from system/sepolicy/private/sdk_sandbox_all.te:71
+  (neverallow sdk_sandbox_all app_data_file (file (ioctl write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4365
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26301 from system/sepolicy/private/sdk_sandbox_all.te:70
+  (neverallow sdk_sandbox_all privapp_data_file (dir (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4364
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26300 from system/sepolicy/private/sdk_sandbox_all.te:70
+  (neverallow sdk_sandbox_all app_data_file (dir (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4363
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26295 from system/sepolicy/private/sdk_sandbox_all.te:67
+  (neverallow sdk_sandbox_all proc_net (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4418
+      (allow base_typeattr_186_30_0 proc_net_type (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26290 from system/sepolicy/private/sdk_sandbox_all.te:63
+  (neverallow sdk_sandbox_all media_rw_data_file (dir (search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4450
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26289 from system/sepolicy/private/sdk_sandbox_all.te:63
+  (neverallow sdk_sandbox_all sdcard_type (dir (search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4448
+      (allow base_typeattr_187_30_0 sdcard_type (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26284 from system/sepolicy/private/sdk_sandbox_all.te:62
+  (neverallow sdk_sandbox_all media_rw_data_file (file (create open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4451
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:26283 from system/sepolicy/private/sdk_sandbox_all.te:62
+  (neverallow sdk_sandbox_all sdcard_type (file (create open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4449
+      (allow base_typeattr_187_30_0 sdcard_type (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25787 from system/sepolicy/private/property.te:610
+  (neverallow base_typeattr_251 build_config_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20868
+      (allow coredomain core_property_type (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20869
+      (allow shell core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25712 from system/sepolicy/private/property.te:501
+  (neverallow base_typeattr_847 telephony_status_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10108
+      (allow vendor_init_30_0 exported_radio_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25695 from system/sepolicy/private/property.te:475
+  (neverallow base_typeattr_292 retaildemo_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4944
+      (allow charger_30_0 exported3_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7599
+      (allow healthd_30_0 exported3_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25694 from system/sepolicy/private/property.te:475
+  (neverallow base_typeattr_292 provisioned_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4944
+      (allow charger_30_0 exported3_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7599
+      (allow healthd_30_0 exported3_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25683 from system/sepolicy/private/property.te:457
+  (neverallow base_typeattr_249 dalvik_runtime_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4940
+      (allow charger_30_0 exported2_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7595
+      (allow healthd_30_0 exported2_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25678 from system/sepolicy/private/property.te:450
+  (neverallow base_typeattr_249 zram_control_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4940
+      (allow charger_30_0 exported2_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7595
+      (allow healthd_30_0 exported2_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25662 from system/sepolicy/private/property.te:421
+  (neverallow base_typeattr_249 surfaceflinger_color_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4940
+      (allow charger_30_0 exported2_system_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7595
+      (allow healthd_30_0 exported2_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25591 from system/sepolicy/private/property.te:175
+  (neverallow base_typeattr_830 base_typeattr_840 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9811
+      (allow hal_audio audio_config_prop (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25513 from system/sepolicy/private/property.te:134
+  (neverallow base_typeattr_209 base_typeattr_828 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9264
+      (allow dumpstate property_type (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9811
+      (allow hal_audio audio_config_prop (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12533
+      (allow init property_type (file (read write create getattr setattr relabelto append map unlink rename open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14712
+      (allow vendor_init audio_config_prop (file (read getattr map open)))
+    Only first 4 of 24 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25498 from system/sepolicy/private/property.te:65
+  (neverallow base_typeattr_541 base_typeattr_826 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:4090
+      (allow system_app_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:7621
+      (allow surfaceflinger_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8162
+      (allow audioserver_30_0 vendor_default_prop_30_0 (file (read getattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8194
+      (allow bluetooth_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25483 from system/sepolicy/private/property.te:65
+  (neverallow domain base_typeattr_823 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9264
+      (allow dumpstate property_type (file (read getattr map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12533
+      (allow init property_type (file (read write create getattr setattr relabelto append map unlink rename open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:6019
+      (allow dumpstate_30_0 property_type (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7643
+      (allow init_30_0 property_type (file (read write create getattr setattr relabelto append map unlink rename open)))
+    Only first 4 of 90 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25438 from system/sepolicy/private/property.te:49
+  (neverallow base_typeattr_235 zygote_wrap_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25433 from system/sepolicy/private/property.te:48
+  (neverallow base_typeattr_235 verity_status_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25393 from system/sepolicy/private/property.te:40
+  (neverallow base_typeattr_235 setupwizard_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:25303 from system/sepolicy/private/property.te:22
+  (neverallow base_typeattr_235 init_service_status_private_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24610 from system/sepolicy/private/perfetto.te:135
+  (neverallow perfetto base_typeattr_809 (file (ioctl read create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24600 from system/sepolicy/private/perfetto.te:127
+  (neverallow perfetto base_typeattr_807 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5140
+      (allow domain zoneinfo_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24250 from system/sepolicy/private/network_stack.te:103
+  (neverallow base_typeattr_637 fs_bpf_tethering (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24245 from system/sepolicy/private/network_stack.te:102
+  (neverallow base_typeattr_637 fs_bpf_tethering (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24235 from system/sepolicy/private/network_stack.te:98
+  (neverallow base_typeattr_640 fs_bpf_netd_shared (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24230 from system/sepolicy/private/network_stack.te:97
+  (neverallow base_typeattr_640 fs_bpf_netd_shared (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24220 from system/sepolicy/private/network_stack.te:92
+  (neverallow base_typeattr_639 fs_bpf_netd_readonly (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24215 from system/sepolicy/private/network_stack.te:91
+  (neverallow base_typeattr_639 fs_bpf_netd_readonly (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24210 from system/sepolicy/private/network_stack.te:87
+  (neverallow base_typeattr_638 fs_bpf_net_shared (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24205 from system/sepolicy/private/network_stack.te:86
+  (neverallow base_typeattr_638 fs_bpf_net_shared (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24200 from system/sepolicy/private/network_stack.te:83
+  (neverallow base_typeattr_637 fs_bpf_net_private (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:24195 from system/sepolicy/private/network_stack.te:82
+  (neverallow base_typeattr_637 fs_bpf_net_private (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23974 from system/sepolicy/private/mlstrustedsubject.te:28
+  (neverallow base_typeattr_787 privapp_data_file (dir (read getattr search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4364
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8149
+      (allow iorap_inode2filename_30_0 privapp_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8206
+      (allow iorap_prefetcherd_30_0 privapp_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23973 from system/sepolicy/private/mlstrustedsubject.te:28
+  (neverallow base_typeattr_787 app_data_file (dir (read getattr search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4363
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8137
+      (allow iorap_inode2filename_30_0 app_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8200
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23968 from system/sepolicy/private/mlstrustedsubject.te:18
+  (neverallow base_typeattr_786 privapp_data_file (dir (ioctl write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4364
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8149
+      (allow iorap_inode2filename_30_0 privapp_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8206
+      (allow iorap_prefetcherd_30_0 privapp_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23967 from system/sepolicy/private/mlstrustedsubject.te:18
+  (neverallow base_typeattr_786 app_data_file (dir (ioctl write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4363
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8137
+      (allow iorap_inode2filename_30_0 app_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8200
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23962 from system/sepolicy/private/mlstrustedsubject.te:12
+  (neverallow base_typeattr_786 privapp_data_file (file (create setattr relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4366
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8207
+      (allow iorap_prefetcherd_30_0 privapp_data_file_30_0 (file (read open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23961 from system/sepolicy/private/mlstrustedsubject.te:12
+  (neverallow base_typeattr_786 app_data_file (file (create setattr relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4365
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8201
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (file (read open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23048 from system/sepolicy/private/isolated_app_all.te:85
+  (neverallow isolated_app_all usb_device (chr_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4452
+      (allow base_typeattr_187_30_0 usb_device_30_0 (chr_file (ioctl read write getattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23047 from system/sepolicy/private/isolated_app_all.te:85
+  (neverallow isolated_app_all usbaccessory_device (chr_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4453
+      (allow base_typeattr_187_30_0 usbaccessory_device_30_0 (chr_file (read write getattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23042 from system/sepolicy/private/isolated_app_all.te:82
+  (neverallow isolated_app_all fuse (file (ioctl create setattr relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4449
+      (allow base_typeattr_187_30_0 sdcard_type (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23041 from system/sepolicy/private/isolated_app_all.te:82
+  (neverallow isolated_app_all sdcard_type (file (ioctl create setattr relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4449
+      (allow base_typeattr_187_30_0 sdcard_type (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23018 from system/sepolicy/private/isolated_app_all.te:80
+  (neverallow isolated_app_all storage_file (lnk_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4445
+      (allow base_typeattr_187_30_0 storage_file_30_0 (lnk_file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23012 from system/sepolicy/private/isolated_app_all.te:80
+  (neverallow isolated_app_all mnt_user_file (lnk_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4447
+      (allow base_typeattr_187_30_0 mnt_user_file_30_0 (lnk_file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23006 from system/sepolicy/private/isolated_app_all.te:79
+  (neverallow isolated_app_all storage_file (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4444
+      (allow base_typeattr_187_30_0 storage_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23005 from system/sepolicy/private/isolated_app_all.te:79
+  (neverallow isolated_app_all mnt_user_file (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4446
+      (allow base_typeattr_187_30_0 mnt_user_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23004 from system/sepolicy/private/isolated_app_all.te:79
+  (neverallow isolated_app_all fuse (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4448
+      (allow base_typeattr_187_30_0 sdcard_type (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:23003 from system/sepolicy/private/isolated_app_all.te:79
+  (neverallow isolated_app_all sdcard_type (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4448
+      (allow base_typeattr_187_30_0 sdcard_type (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22988 from system/sepolicy/private/isolated_app_all.te:71
+  (neverallow isolated_app_all gpu_device (chr_file (ioctl read write getattr lock append map execute open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4420
+      (allow base_typeattr_184_30_0 gpu_device_30_0 (chr_file (ioctl read write getattr lock append map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22947 from system/sepolicy/private/isolated_app_all.te:41
+  (neverallow isolated_app_all privapp_data_file (file (open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4366
+      (allow base_typeattr_184_30_0 privapp_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22946 from system/sepolicy/private/isolated_app_all.te:41
+  (neverallow isolated_app_all app_data_file (file (open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4365
+      (allow base_typeattr_184_30_0 app_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22797 from system/sepolicy/private/init.te:93
+  (neverallow base_typeattr_208 vts_status_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9118
+      (allow vendor_init_30_0 exported3_default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10132
+      (allow vendor_init_30_0 exported3_default_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:22287 from system/sepolicy/private/gsid.te:183
+  (neverallow base_typeattr_745 base_typeattr_746 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10511
+      (allow vold_30_0 gsi_metadata_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21322 from system/sepolicy/private/domain.te:756
+  (neverallow base_typeattr_725 system_app_data_file (dir (create unlink open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8167
+      (allow iorap_inode2filename_30_0 system_app_data_file_30_0 (dir (read getattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21291 from system/sepolicy/private/domain.te:663
+  (neverallow base_typeattr_719 base_typeattr_720 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5910
+      (allow dumpstate_30_0 debugfs_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5912
+      (allow dumpstate_30_0 debugfs_mmc_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7761
+      (allow init_30_0 debugfs_30_0 (file (getattr relabelfrom)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21258 from system/sepolicy/private/domain.te:631
+  (neverallow domain mlsvendorcompat (process (fork)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:7731
+      (allow domain self (process (fork sigchld sigkill sigstop signull signal getsched setsched getsession getpgid setpgid getcap setcap getattr setrlimit)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5046
+      (allow domain self (process (fork sigchld sigkill sigstop signull signal getsched setsched getsession getpgid setpgid getcap setcap getattr setrlimit)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21136 from system/sepolicy/private/domain.te:501
+  (neverallow domain base_typeattr_706 (filesystem (mount remount relabelfrom relabelto)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7730
+      (allow init_30_0 fs_type (filesystem (mount remount unmount getattr relabelfrom associate quotamod quotaget watch)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21125 from system/sepolicy/private/domain.te:480
+  (neverallow base_typeattr_703 self (capability (dac_read_search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8130
+      (allow iorap_inode2filename_30_0 self (capability (dac_read_search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8196
+      (allow iorap_prefetcherd_30_0 self (capability (dac_read_search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21064 from system/sepolicy/private/domain.te:329
+  (neverallow base_typeattr_694 staging_data_file (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8164
+      (allow iorap_inode2filename_30_0 staging_data_file_30_0 (file (getattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21059 from system/sepolicy/private/domain.te:315
+  (neverallow base_typeattr_693 staging_data_file (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8163
+      (allow iorap_inode2filename_30_0 staging_data_file_30_0 (dir (read getattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21013 from system/sepolicy/private/domain.te:288
+  (neverallow base_typeattr_691 privapp_data_file (file (open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8207
+      (allow iorap_prefetcherd_30_0 privapp_data_file_30_0 (file (read open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:21007 from system/sepolicy/private/domain.te:288
+  (neverallow base_typeattr_691 app_data_file (file (open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8201
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (file (read open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20996 from system/sepolicy/private/domain.te:269
+  (neverallow base_typeattr_689 privapp_data_file (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8149
+      (allow iorap_inode2filename_30_0 privapp_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8206
+      (allow iorap_prefetcherd_30_0 privapp_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20995 from system/sepolicy/private/domain.te:269
+  (neverallow base_typeattr_689 app_data_file (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8137
+      (allow iorap_inode2filename_30_0 app_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8200
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20553 from system/sepolicy/private/crosvm.te:18
+  (neverallow base_typeattr_670 vm_manager_device_type (chr_file (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7799
+      (allow init_30_0 base_typeattr_443_30_0 (chr_file (setattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20533 from system/sepolicy/private/crosvm.te:11
+  (neverallow base_typeattr_667 kvm_device (chr_file (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7799
+      (allow init_30_0 base_typeattr_443_30_0 (chr_file (setattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10027
+      (allow vendor_init_30_0 base_typeattr_525_30_0 (chr_file (setattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20434 from system/sepolicy/private/coredomain.te:139
+  (neverallow base_typeattr_660 pstorefs (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7577
+      (allow healthd_30_0 pstorefs_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20419 from system/sepolicy/private/coredomain.te:139
+  (neverallow coredomain debugfs (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5910
+      (allow dumpstate_30_0 debugfs_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7761
+      (allow init_30_0 debugfs_30_0 (file (getattr relabelfrom)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20215 from system/sepolicy/private/charger_type.te:38
+  (neverallow base_typeattr_649 charger_status_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5089
+      (allow domain exported_system_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7592
+      (allow healthd_30_0 exported_system_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8649
+      (allow hal_camera_default exported_system_prop_30_0 (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20209 from system/sepolicy/private/charger_type.te:26
+  (neverallow base_typeattr_648 charger_status_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7591
+      (allow healthd_30_0 exported_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20145 from system/sepolicy/private/bpfloader.te:76
+  (neverallow base_typeattr_635 proc_bpf (file (write)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:7694
+      (allow dhcp proc_net_type (file (write)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12714
+      (allow init proc_net_type (file (write lock append map open)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:13845
+      (allow netd proc_net_type (file (ioctl read write getattr lock append map open watch watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:16267
+      (allow vendor_init proc_net_type (file (write lock append map open)))
+    Only first 4 of 22 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20128 from system/sepolicy/private/bpfloader.te:69
+  (neverallow base_typeattr_646 fs_bpf_vendor (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20108 from system/sepolicy/private/bpfloader.te:53
+  (neverallow base_typeattr_635 fs_bpf_loader (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20078 from system/sepolicy/private/bpfloader.te:43
+  (neverallow base_typeattr_637 fs_bpf_tethering (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20073 from system/sepolicy/private/bpfloader.te:42
+  (neverallow base_typeattr_640 fs_bpf_netd_shared (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20068 from system/sepolicy/private/bpfloader.te:41
+  (neverallow base_typeattr_639 fs_bpf_netd_readonly (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20063 from system/sepolicy/private/bpfloader.te:40
+  (neverallow base_typeattr_638 fs_bpf_net_shared (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20058 from system/sepolicy/private/bpfloader.te:39
+  (neverallow base_typeattr_637 fs_bpf_net_private (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20053 from system/sepolicy/private/bpfloader.te:38
+  (neverallow base_typeattr_635 fs_bpf_loader (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20048 from system/sepolicy/private/bpfloader.te:37
+  (neverallow base_typeattr_636 fs_bpf (file (read getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20043 from system/sepolicy/private/bpfloader.te:36
+  (neverallow base_typeattr_635 bpffs_type (file (create setattr map rename open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7782
+      (allow init_30_0 base_typeattr_441_30_0 (file (read setattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10025
+      (allow vendor_init_30_0 base_typeattr_523_30_0 (file (read setattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20028 from system/sepolicy/private/bpfloader.te:32
+  (neverallow domain bpffs_type (dir (ioctl read setattr lock relabelfrom relabelto append map unlink link rename execute quotaon audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads reparent rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7783
+      (allow init_30_0 base_typeattr_442_30_0 (dir (read setattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10026
+      (allow vendor_init_30_0 base_typeattr_524_30_0 (dir (read setattr open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20006 from system/sepolicy/private/bpfdomain.te:13
+  (neverallow base_typeattr_633 base_typeattr_209 (bpf (map_create map_read map_write prog_load prog_run)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10950
+      (allow hal_health_server bpfloader (bpf (prog_run)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19184 from system/sepolicy/private/app_neverallows.te:291
+  (neverallow base_typeattr_610 mdnsd (unix_stream_socket (connectto)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8758
+      (allow netdomain mdnsd_30_0 (unix_stream_socket (connectto)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19179 from system/sepolicy/private/app_neverallows.te:283
+  (neverallow base_typeattr_610 mdnsd_socket (sock_file (write)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8757
+      (allow netdomain mdnsd_socket_30_0 (sock_file (write)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19174 from system/sepolicy/private/app_neverallows.te:269
+  (neverallow base_typeattr_609 userdebug_or_eng_prop (file (read)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5091
+      (allow domain exported2_default_prop_30_0 (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19062 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app_25 protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19061 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app_27 protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19060 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app_29 protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19059 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app_30 protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19058 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:19052 from system/sepolicy/private/app_neverallows.te:232
+  (neverallow untrusted_app_all protected_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10080
+      (allow vendor_hal_qesdhal_client vendor_hal_qesdhal_hwservice (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:18728 from system/sepolicy/private/app_neverallows.te:167
+  (neverallow base_typeattr_602 base_typeattr_606 (dir (create unlink)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4450
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (dir (ioctl read write create getattr setattr lock rename open watch watch_reads add_name remove_name reparent search rmdir)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:18727 from system/sepolicy/private/app_neverallows.te:167
+  (neverallow base_typeattr_602 base_typeattr_606 (file (create unlink)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4416
+      (allow appdomain user_profile_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4451
+      (allow base_typeattr_187_30_0 media_rw_data_file_30_0 (file (ioctl read write create getattr setattr lock append map unlink rename open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:18705 from system/sepolicy/private/app_neverallows.te:132
+  (neverallow priv_app domain (netlink_route_socket (bind nlmsg_readpriv)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8752
+      (allow base_typeattr_467_30_0 self (netlink_route_socket (bind nlmsg_readpriv)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17610 from system/sepolicy/private/app.te:548
+  (neverallow base_typeattr_600 apk_data_file (file (watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4459
+      (allow appdomain apk_data_file_30_0 (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9489
+      (allow shell_30_0 apk_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17605 from system/sepolicy/private/app.te:540
+  (neverallow base_typeattr_600 apk_data_file (dir (watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:4458
+      (allow appdomain apk_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9488
+      (allow shell_30_0 apk_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17585 from system/sepolicy/private/app.te:512
+  (neverallow system_app base_typeattr_598 (file (execute execute_no_trans)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:7651
+      (allow system_app_30_0 system_data_file_30_0 (file (ioctl read getattr execute open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17344 from system/sepolicy/private/app.te:132
+  (neverallow appdomain tombstone_data_file (file (ioctl write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:11011
+      (allow xiaomimodemdebugservice_app tombstone_data_file_30_0 (file (read write create open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:17254 from system/sepolicy/private/apexd.te:194
+  (neverallow base_typeattr_210 apex_info_file (file (write create setattr relabelfrom append unlink link rename)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7746
+      (allow init_30_0 base_typeattr_437_30_0 (file (read write create getattr setattr relabelfrom map unlink open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10011
+      (allow vendor_init_30_0 base_typeattr_519_30_0 (file (read write create getattr setattr relabelfrom map unlink open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:16881 from system/sepolicy/public/vold.te:345
+  (neverallow vold base_typeattr_580 (binder (call)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:11094
+      (allow hal_keymaster_client hal_keymaster_server (binder (call transfer)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7015
+      (allow hal_keymaster_client hal_keymaster_server (binder (call transfer)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10478
+      (allow vold_30_0 healthd_30_0 (binder (call transfer)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15931 from system/sepolicy/public/system_suspend_internal_server.te:11
+  (neverallow base_typeattr_558 system_suspend_control_internal_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9559
+      (allow shell_30_0 base_typeattr_509_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15738 from system/sepolicy/public/shell.te:206
+  (neverallow shell hal_sharedsecret_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9559
+      (allow shell_30_0 base_typeattr_509_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15737 from system/sepolicy/public/shell.te:206
+  (neverallow shell hal_secureclock_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9559
+      (allow shell_30_0 base_typeattr_509_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15736 from system/sepolicy/public/shell.te:206
+  (neverallow shell hal_keymint_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9559
+      (allow shell_30_0 base_typeattr_509_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15307 from system/sepolicy/public/property.te:335
+  (neverallow base_typeattr_541 vendor_default_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:4090
+      (allow system_app_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:7621
+      (allow surfaceflinger_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8162
+      (allow audioserver_30_0 vendor_default_prop_30_0 (file (read getattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8194
+      (allow bluetooth_30_0 vendor_default_prop_30_0 (file (read getattr map open)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15287 from system/sepolicy/public/property.te:259
+  (neverallow base_typeattr_235 default_prop (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:20867
+      (allow appdomain core_property_type (file (read getattr map open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:15228 from system/sepolicy/public/property.te:191
+  (neverallow base_typeattr_244 vold_config_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10415
+      (allow vold_30_0 exported2_vold_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14575 from system/sepolicy/public/property.te:103
+  (neverallow base_typeattr_235 vts_status_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9118
+      (allow vendor_init_30_0 exported3_default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10132
+      (allow vendor_init_30_0 exported3_default_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14385 from system/sepolicy/public/property.te:65
+  (neverallow base_typeattr_235 build_bootimage_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9113
+      (allow vendor_init_30_0 exported_default_prop_30_0 (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10092
+      (allow vendor_init_30_0 exported_default_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:14365 from system/sepolicy/public/property.te:61
+  (neverallow base_typeattr_235 bootanim_system_prop (property_service (set)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:7993
+      (allow vendor_init_30_0 exported_system_prop_30_0 (property_service (set)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:13969 from system/sepolicy/public/netd.te:165
+  (neverallow base_typeattr_538 mdns_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9559
+      (allow shell_30_0 base_typeattr_509_30_0 (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:9771
+      (allow traceur_app_30_0 base_typeattr_514_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:13582 from system/sepolicy/public/mediaextractor.te:72
+  (neverallow mediaextractor data_file_type (file (open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12226 from system/sepolicy/public/hal_vibrator.te:6
+  (neverallow base_typeattr_498 hal_vibrator_service (service_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8175
+      (allow audioserver_30_0 hal_vibrator_service_30_0 (service_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:12214 from system/sepolicy/public/hal_vibrator.te:5
+  (neverallow base_typeattr_497 hal_vibrator_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:8165
+      (allow audioserver_30_0 hal_vibrator_hwservice_30_0 (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10335 from system/sepolicy/public/hal_configstore.te:45
+  (neverallow hal_configstore_server base_typeattr_365 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:10138 from system/sepolicy/public/hal_can.te:9
+  (neverallow base_typeattr_355 hal_can_bus_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:3250
+      (allow hal_vehicle_default hal_can_bus_hwservice_30_0 (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:9898 from system/sepolicy/public/hal_bluetooth.te:6
+  (neverallow base_typeattr_339 hal_bluetooth_hwservice (hwservice_manager (find)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/vendor_sepolicy.cil:10761
+      (allow wdsdaemon hal_bluetooth_hwservice_30_0 (hwservice_manager (find)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8918 from system/sepolicy/public/domain.te:1254
+  (neverallow base_typeattr_310 sysfs_batteryinfo (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7574
+      (allow healthd_30_0 sysfs_batteryinfo_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8692 from system/sepolicy/public/domain.te:958
+  (neverallow base_typeattr_279 base_typeattr_287 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8162
+      (allow iorap_inode2filename_30_0 sepolicy_file_30_0 (file (getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8166
+      (allow iorap_inode2filename_30_0 system_bootstrap_lib_file_30_0 (file (getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8175
+      (allow iorap_inode2filename_30_0 toolbox_exec_30_0 (file (getattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8183
+      (allow iorap_inode2filename_30_0 zygote_exec_30_0 (file (getattr)))
+    Only first 4 of 6 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8667 from system/sepolicy/public/domain.te:892
+  (neverallow base_typeattr_279 base_typeattr_280 (file (execute execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8249
+      (allow iorapd_30_0 system_file_30_0 (file (ioctl read getattr lock map execute open watch watch_reads execute_no_trans)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8642 from system/sepolicy/public/domain.te:845
+  (neverallow base_typeattr_275 system_data_file (dir (ioctl read write create setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8169
+      (allow iorap_inode2filename_30_0 system_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8210
+      (allow iorap_prefetcherd_30_0 system_data_file_30_0 (dir (read open search)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8632 from system/sepolicy/public/domain.te:813
+  (neverallow base_typeattr_271 base_typeattr_274 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5140
+      (allow domain zoneinfo_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5152
+      (allow domain system_data_file_30_0 (dir (search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10004
+      (allow vendor_init_30_0 system_data_file_30_0 (dir (getattr)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8627 from system/sepolicy/public/domain.te:813
+  (neverallow base_typeattr_270 base_typeattr_273 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5140
+      (allow domain zoneinfo_data_file_30_0 (dir (ioctl read getattr lock open watch watch_reads search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5152
+      (allow domain system_data_file_30_0 (dir (search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8131
+      (allow iorap_inode2filename_30_0 apex_data_file_30_0 (dir (read getattr open search)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8135
+      (allow iorap_inode2filename_30_0 apk_data_file_30_0 (dir (read getattr open search)))
+    Only first 4 of 33 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8612 from system/sepolicy/public/domain.te:789
+  (neverallow base_typeattr_271 base_typeattr_272 (file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8603 from system/sepolicy/public/domain.te:789
+  (neverallow base_typeattr_270 core_data_file_type (lnk_file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8171
+      (allow iorap_inode2filename_30_0 system_data_file_30_0 (lnk_file (read getattr open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8212
+      (allow iorap_prefetcherd_30_0 system_data_file_30_0 (lnk_file (read open)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8602 from system/sepolicy/public/domain.te:789
+  (neverallow base_typeattr_270 core_data_file_type (file (create setattr lock relabelfrom relabelto unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:5138
+      (allow domain zoneinfo_data_file_30_0 (file (ioctl read getattr lock map open watch watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8199
+      (allow iorap_prefetcherd_30_0 apk_data_file_30_0 (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8201
+      (allow iorap_prefetcherd_30_0 app_data_file_30_0 (file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:8203
+      (allow iorap_prefetcherd_30_0 dalvikcache_data_file_30_0 (file (read open)))
+    Only first 4 of 20 matching rules shown (use "-v" to show all)
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8571 from system/sepolicy/public/domain.te:703
+  (neverallow base_typeattr_263 coredomain_socket (sock_file (create setattr lock relabelfrom relabelto map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:10559
+      (allow vr_hwc_30_0 pdx_display_client_endpoint_socket_type (sock_file (ioctl read write getattr lock append map open watch watch_reads)))
+
+neverallow check failed at /src/stock_system/system/etc/selinux/plat_sepolicy.cil:8090 from system/sepolicy/public/domain.te:402
+  (neverallow base_typeattr_240 hw_random_device (chr_file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7789
+      (allow init_30_0 hw_random_device_30_0 (chr_file (read open)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7799
+      (allow init_30_0 base_typeattr_443_30_0 (chr_file (setattr)))
+    <root>
+    allow at /src/target_vendor/etc/selinux/plat_pub_versioned.cil:7913
+      (allow init_30_0 hw_random_device_30_0 (chr_file (ioctl read getattr lock map open watch watch_reads)))
+
+Failed to generate binary
+Failed to build policydb

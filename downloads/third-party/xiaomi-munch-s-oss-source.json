@@ -1,0 +1,17 @@
+{
+ "name": "Xiaomi kernel source for Redmi K40S (munch), Android S",
+ "source": "https://github.com/MiCode/Xiaomi_Kernel_OpenSource.git",
+ "branch": "munch-s-oss",
+ "commit": "9aba441cf6cd86f1e81ee6a2608e9102b05c52a7",
+ "commitDate": "2022-08-19 19:57:49 +0800",
+ "commitSubject": "Kernel: Xiaomi kernel changes for Redmi K40S Android S",
+ "kernelVersion": "4.19.157",
+ "license": "GPL-2.0",
+ "method": "git clone --depth 1 --single-branch --branch munch-s-oss --no-tags",
+ "packBytes": 207151593,
+ "treeBytes": 884060882,
+ "files": 61404,
+ "location": "docker volume hyperos4-ksrc:/xiaomi-munch-s-oss (not in the project folder)",
+ "downloaded": "2026-12-07",
+ "ownerConsent": "owner clicked 'Download' after name/source/size were shown (CP-0724 follow-up)"
+}

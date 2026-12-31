@@ -1,0 +1,101 @@
+{
+ "officialSplitOrRenamedBases": 12,
+ "officialSplitPairs": 19,
+ "candidates": {
+  "project": {
+   "attributes": 1084,
+   "missingPairs": 0,
+   "missing": [],
+   "splitBasesWithout30Attribute": [
+    "hidraw_device",
+    "virtual_face_hal_prop",
+    "virtual_fingerprint_hal_prop"
+   ]
+  },
+  "m4": {
+   "attributes": 1084,
+   "missingPairs": 0,
+   "missing": [],
+   "splitBasesWithout30Attribute": [
+    "hidraw_device",
+    "virtual_face_hal_prop",
+    "virtual_fingerprint_hal_prop"
+   ]
+  },
+  "stockA14": {
+   "attributes": 1084,
+   "missingPairs": 16,
+   "missing": [
+    {
+     "base": "device",
+     "member": "vfio_device"
+    },
+    {
+     "base": "oemfs",
+     "member": "bootanim_oem_file"
+    },
+    {
+     "base": "platform_app",
+     "member": "platform_app_36"
+    },
+    {
+     "base": "priv_app",
+     "member": "priv_app_36"
+    },
+    {
+     "base": "proc",
+     "member": "proc_firmware_config"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_block"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_mem_sleep"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_powercap"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_thunderbolt"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_typec"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_udc"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_usb_pd"
+    },
+    {
+     "base": "sysfs",
+     "member": "sysfs_usbcore"
+    },
+    {
+     "base": "untrusted_app",
+     "member": "untrusted_app_34"
+    },
+    {
+     "base": "vendor_configs_file",
+     "member": "vendor_apex_metadata_file"
+    },
+    {
+     "base": "vendor_file",
+     "member": "vendor_boot_ota_file"
+    }
+   ],
+   "splitBasesWithout30Attribute": [
+    "hidraw_device",
+    "virtual_face_hal_prop",
+    "virtual_fingerprint_hal_prop"
+   ]
+  }
+ }
+}

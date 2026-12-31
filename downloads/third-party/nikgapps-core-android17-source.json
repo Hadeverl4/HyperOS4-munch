@@ -1,0 +1,14 @@
+﻿{
+    "status":  "EXTERNAL_PACKAGE_SOURCE_HASH_VERIFIED_NOT_INSTALLED",
+    "source":  "https://downloads.sourceforge.net/project/nikgapps/Releases/Android-17/19-Nov-2026/NikGapps-core-arm64-17-20261119-signed.zip",
+    "sourceSha256Page":  "https://sourceforge.net/projects/nikgapps/files/Releases/Android-17/19-Nov-2026/NikGapps-core-arm64-17-20261119-signed.zip/download",
+    "expectedSha256":  "bad7cc1627bc10388023bc61b016e6dc49cc68057e525aa93997b2681a4624ba",
+    "observedSha256":  "bad7cc1627bc10388023bc61b016e6dc49cc68057e525aa93997b2681a4624ba",
+    "bytes":  143264315,
+    "sourceType":  "NikGapps official SourceForge release 2026-11-19, ARM64 Android17 Core",
+    "originalFirmwareModified":  false,
+    "imageModified":  false,
+    "installedOrExecuted":  false,
+    "requiresMetadataInspection":  true,
+    "explicitlyNotFlashablePort":  true
+}

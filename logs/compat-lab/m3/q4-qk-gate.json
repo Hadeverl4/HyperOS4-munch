@@ -1,0 +1,344 @@
+{
+ "tool": "q4-qk-gate.py",
+ "rule": "Rule: a regular file of the M3 set FAILS if its SHA256 equals a file of the KiProject reference\n(work/reference-ki) AND that SHA256 is found in none of the legitimate sources:\n  - official Global OS4.0.4.0 images (manifest-before of the M4 v1-gl builds: system, system_ext, product, mi_ext)\n  - CN pudding system.img (source of the 822 grafted 32-bit files)\n  - stock munch OS1.0.15.0 vendor_a / odm_a / system_a / system_ext_a / product_a (Android 14)\nNamed exceptions (owner decisions; listed in the report, never silent):\n  - product priv-app/MiuiCamera/**        MiuiCamera 6.7 built by KiProject, personal use (Q1, CP-0721)\n  - product pangu/system/app/XMNfcNci/**  Xiaomi-signed NFC app, unmodified, only source is the Ki image (Q4, CP-0755)",
+ "kiFiles": 11869,
+ "kiUniqueHashes": 11089,
+ "legitHashes": 16816,
+ "kiOnlyHashes": 1587,
+ "images": {
+  "system": {
+   "manifest": "work\\compat-lab\\m3-q4\\system-v2-gl\\out\\system-v2-gl.manifest-after.json",
+   "files": 3853,
+   "origin": {
+    "source": 3035,
+    "legit-other": 815,
+    "project": 3
+   },
+   "kiAlsoInLegit": 3171,
+   "kiOnlyHits": [],
+   "projectFiles": [
+    {
+     "path": "system/etc/selinux/mapping/30.0.cil",
+     "sha256": "39b6d14f3d566e929eaabb6d896a2b2124b21c332b1729f4011f4d587f58b60b",
+     "kiMatch": []
+    },
+    {
+     "path": "system/etc/selinux/mapping/30.0.compat.cil",
+     "sha256": "617318140021e584a7dae1e0bcfd46b6dc4dab9f9e325889d6f2ac1a37f61032",
+     "kiMatch": []
+    },
+    {
+     "path": "system/etc/vintf/compatibility_matrix.device.xml",
+     "sha256": "431670e58b4153f85356fcdb40b00411924bbffd85786bc70137474264dc0ad3",
+     "kiMatch": []
+    }
+   ]
+  },
+  "system_ext": {
+   "manifest": "work\\compat-lab\\m3-q4\\system_ext-v2-gl\\out\\system_ext-v2-gl.manifest-after.json",
+   "files": 2630,
+   "origin": {
+    "source": 2625,
+    "legit-other": 0,
+    "project": 5
+   },
+   "kiAlsoInLegit": 2100,
+   "kiOnlyHits": [],
+   "projectFiles": [
+    {
+     "path": "apex/com.android.vndk.v30.apex",
+     "sha256": "108029fcb708628f5114d6e53ec36877de6d7c95ea28bfe54445fc81ecb81865",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/selinux/mapping/30.0.cil",
+     "sha256": "939c5f231ec70ce0a366566644508af658068a3028310029fc048da7035405b2",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/selinux/mapping/30.0.compat.cil",
+     "sha256": "97ce346d81e05859d70c550075808293e346dfd67c0edfe7874e4a274fbb512c",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/vintf/manifest.xml",
+     "sha256": "30f929772c421a965fa9100ee5d5c1c724f9539fcd5500bc0279f36c67c0ab27",
+     "kiMatch": []
+    },
+    {
+     "path": "priv-app/Settings/Settings.apk",
+     "sha256": "014165fd42ef294413baf8dd003ae000c9f469fe7f342658e41fd8e07a9220a8",
+     "kiMatch": []
+    }
+   ]
+  },
+  "product": {
+   "manifest": "work\\compat-lab\\m3-q4\\product-v2-gl\\out\\product-v2-gl.manifest-after.json",
+   "files": 1640,
+   "origin": {
+    "source": 1622,
+    "legit-other": 2,
+    "project": 16
+   },
+   "kiAlsoInLegit": 1379,
+   "kiOnlyHits": [
+    {
+     "image": "product",
+     "path": "pangu/system/app/XMNfcNci/XMNfcNci.apk",
+     "sha256": "b3513118e5265d61ec96af22f6bebfd83a9ca359a7303aec20a3e1659f8fa0ce",
+     "kiMatch": [
+      "product:pangu/system/app/XMNfcNci/XMNfcNci.apk"
+     ],
+     "exception": "XMNfcNci NFC app, owner decision Q4 (CP-0755)"
+    },
+    {
+     "image": "product",
+     "path": "priv-app/MiuiCamera/MiuiCamera.apk",
+     "sha256": "bbe37bc083378f781ea7c5c9b6d3d5a889e7d0465475f1b63b74db96d67bdfb0",
+     "kiMatch": [
+      "product:priv-app/MiuiCamera/MiuiCamera.apk"
+     ],
+     "exception": "MiuiCamera 6.7, owner decision Q1 (CP-0721)"
+    }
+   ],
+   "projectFiles": [
+    {
+     "path": "etc/build.prop",
+     "sha256": "a5e51e018adae5d0c02f038cfe4b3b0da28a5b397860d6cc34e1278997ee05e9",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/device_features/munch.xml",
+     "sha256": "d82f0b936154adae1c783a4b296bbc244d9ba7fd43b6970d006ccf39a6ccf088",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/init.miui.opconfig.rc",
+     "sha256": "55af25559dfb2aeaea5a166c3aeea814560313cd3acb535915f2c79650c05818",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/selinux/mapping/30.0.cil",
+     "sha256": "5db019904c86e9c937b860d1e6388686a2a2597c9726ad2ca3eb825a53e53138",
+     "kiMatch": []
+    },
+    {
+     "path": "media/bootanimation.zip",
+     "sha256": "c130a3eef91ac70051afcaa49bf3ae2c8ab636633b2904c5d717cd0baf6d4a22",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MiuiFrameworkResOverlay.apk",
+     "sha256": "38493c566e852875dba553eb65a428e5ac21ab19536d514e27296aa991f26e01",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceAndroidOverlay.apk",
+     "sha256": "9f5cbae00ee58bb9c63cfb890c5b87ec57bb73fc5483639c6f683d640a1045a6",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceAndroidOverlay2.apk",
+     "sha256": "8b2b938156aadd08d94316736ae339bb73e06d6a435ed374e4c178394c8bd924",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+     "sha256": "8890e7ea7a8c08c95af81d39ee27f324efb153c801c1003de73c41b8f93d72bb",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceAndroidOverlay7.apk",
+     "sha256": "b4e01ea4dbb3c249aabb44c1cec7c798b6665a9602c15b378cb11bd52b75eec8",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDevicePluginOverlay4.apk",
+     "sha256": "836c9754dc51f97566167d14155290106aca31d9d6db57ae16e8478a501a7cf6",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceSystemUIOverlay.apk",
+     "sha256": "59551263821972162df1ddfff21b761c47c6207eda1c2a57280d23ef248edbc6",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+     "sha256": "aa3db59bdad004fb5c27d5f5f3fe5a58b3453727fd824d444be43366053c1342",
+     "kiMatch": []
+    },
+    {
+     "path": "overlay/MunchSettingsLogoOverlay4.apk",
+     "sha256": "1e07fcab00989e5bcf85bc68c62f3015a407f4651adfba61edb3db3ebe61fec4",
+     "kiMatch": []
+    },
+    {
+     "path": "pangu/system/app/XMNfcNci/XMNfcNci.apk",
+     "sha256": "b3513118e5265d61ec96af22f6bebfd83a9ca359a7303aec20a3e1659f8fa0ce",
+     "kiMatch": [
+      "product:pangu/system/app/XMNfcNci/XMNfcNci.apk"
+     ]
+    },
+    {
+     "path": "priv-app/MiuiCamera/MiuiCamera.apk",
+     "sha256": "bbe37bc083378f781ea7c5c9b6d3d5a889e7d0465475f1b63b74db96d67bdfb0",
+     "kiMatch": [
+      "product:priv-app/MiuiCamera/MiuiCamera.apk"
+     ]
+    }
+   ]
+  },
+  "mi_ext": {
+   "manifest": "work\\compat-lab\\mi_ext-v1-gl\\out\\mi_ext.manifest-after.json",
+   "files": 172,
+   "origin": {
+    "source": 171,
+    "legit-other": 0,
+    "project": 1
+   },
+   "kiAlsoInLegit": 99,
+   "kiOnlyHits": [],
+   "projectFiles": [
+    {
+     "path": "etc/build.prop",
+     "sha256": "509d539448b1db66a7e1311988e5769343a61ccc09fbaa22185a37a8eae3030a",
+     "kiMatch": []
+    }
+   ]
+  },
+  "vendor": {
+   "manifest": "work\\compat-lab\\m3-q3\\vendor-q3\\out\\vendor-q3-v1.manifest-after.json",
+   "files": 3632,
+   "origin": {
+    "source": 3625,
+    "legit-other": 1,
+    "project": 6
+   },
+   "kiAlsoInLegit": 3421,
+   "kiOnlyHits": [],
+   "projectFiles": [
+    {
+     "path": "etc/fstab.qcom",
+     "sha256": "0629c5c14d5363dcf8a83fa4d4556db4be83184a4b33d7acafc15be59473dce2",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/exfat.rc",
+     "sha256": "7d2861a96b6fa391fb981cb0f0ddf188bbbe1f2b3ff21665edeede2c72a093f4",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/hw/init.target.rc",
+     "sha256": "ef7cc0c38ce15afe35e85b80435d360dd0d0d9450489ad543876dd05ec8d0a56",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/init.fpc1540_ko.rc",
+     "sha256": "6154f3c55b045d58249602ec2f06f97603cc5fe55b679958c6be99f3f695f679",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/init.gf_spi_ko.rc",
+     "sha256": "9d04b716bf466f4f680b881fe91033ceddc2c1a44095091b031ab61d54a03ac0",
+     "kiMatch": []
+    },
+    {
+     "path": "etc/init/netmgrd.rc",
+     "sha256": "b7719d8715cadfc3075c467a65de6597d00430ea0858c27192b7a5657c1e0651",
+     "kiMatch": []
+    }
+   ]
+  },
+  "odm": {
+   "manifest": "work\\compat-lab\\m3-q4\\inv\\stock-odm.json",
+   "files": 21,
+   "origin": {
+    "source": 21,
+    "legit-other": 0,
+    "project": 0
+   },
+   "kiAlsoInLegit": 10,
+   "kiOnlyHits": [],
+   "projectFiles": []
+  }
+ },
+ "boot": {
+  "boot.img": {
+   "whole": {
+    "sha256": "2fef618d8f40b2261280b429b42c7d83de9354c76f6224f72335069eb7e260c7",
+    "kiMatch": [],
+    "stockMunch": false
+   },
+   "kernel": {
+    "sha256": "cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6",
+    "kiMatch": [],
+    "stockMunch": false
+   },
+   "ramdisk": {
+    "sha256": "32d413ed1eb88a8e202bc763be8e8fcbcf59d1eb4caa540b127e77d47d74817e",
+    "kiMatch": [],
+    "stockMunch": true
+   }
+  },
+  "vendor_boot.img": {
+   "whole": {
+    "sha256": "952ad67d9fe9025043a92ca009e7e9a4c08454a81f2a3f9db0163ab35f8fdc8d",
+    "kiMatch": [],
+    "stockMunch": false
+   },
+   "ramdisk": {
+    "sha256": "52de22e33c0f6c50145b71b3839ff7caaac9e05816a5f07ccd2ceaebca1b1cb8",
+    "kiMatch": [],
+    "stockMunch": false
+   },
+   "dtb": {
+    "sha256": "dc0dabd0671edb7a5e5b5db494f2471e1ba547255323c9afd9f3599ebe9ba5fd",
+    "kiMatch": [],
+    "stockMunch": false
+   }
+  },
+  "dtbo.img": {
+   "whole": {
+    "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+    "kiMatch": [],
+    "stockMunch": true
+   }
+  },
+  "vbmeta.img": {
+   "whole": {
+    "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33",
+    "kiMatch": [],
+    "stockMunch": false
+   }
+  },
+  "vbmeta_system.img": {
+   "whole": {
+    "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33",
+    "kiMatch": [],
+    "stockMunch": false
+   }
+  }
+ },
+ "fails": [],
+ "namedException": [
+  {
+   "image": "product",
+   "path": "pangu/system/app/XMNfcNci/XMNfcNci.apk",
+   "sha256": "b3513118e5265d61ec96af22f6bebfd83a9ca359a7303aec20a3e1659f8fa0ce",
+   "kiMatch": [
+    "product:pangu/system/app/XMNfcNci/XMNfcNci.apk"
+   ],
+   "exception": "XMNfcNci NFC app, owner decision Q4 (CP-0755)"
+  },
+  {
+   "image": "product",
+   "path": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "sha256": "bbe37bc083378f781ea7c5c9b6d3d5a889e7d0465475f1b63b74db96d67bdfb0",
+   "kiMatch": [
+    "product:priv-app/MiuiCamera/MiuiCamera.apk"
+   ],
+   "exception": "MiuiCamera 6.7, owner decision Q1 (CP-0721)"
+  }
+ ],
+ "result": "PASS"
+}

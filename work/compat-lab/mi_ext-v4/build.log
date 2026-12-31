@@ -1,0 +1,16 @@
+{
+ "name": "mi_ext",
+ "sourceBytes": 168828928,
+ "outputBytes": 168828928,
+ "inodesBefore": 190,
+ "inodesAfter": 193,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c"
+ ]
+}
+OK mi_ext

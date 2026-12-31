@@ -1,0 +1,17 @@
+     12 /sys/class/backlight/panel0-backlight/brightness
+      8 /sys/class/drm/card0-DSI-1/panel_info
+      6 /sys/class/backlight/panel0-backlight/max_brightness
+      5 /sys/class/leds/lcd-backlight/brightness
+      5 /sys/class/drm/card0-DSI-1/disp_param
+      4 /sys/class/leds/button-backlight/brightness
+      4 /sys/class/graphics/fb0/msm_fb_panel_info
+      4 /sys/class/backlight/panel0-backlight/brightness_clone
+      2 /sys/class/leds/lcd-backlight
+      2 /sys/class/leds/button-backlight2/brightness
+      2 /sys/class/leds/button-backlight1/brightness
+      2 /sys/class/drm/card0-DSI-1/doze_brightness
+      2 /sys/class/backlight/panel0-backlight/
+      2 /sys/class/backlight/panel%d-backlight/
+      1 /sys/class/mi_display/disp-DSI-0/brightness_clone
+      1 /sys/class/leds/lcd-backlight/max_brightness
+      1 /sys/class/backlight

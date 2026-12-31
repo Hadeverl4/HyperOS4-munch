@@ -1,0 +1,359 @@
+{
+  "status": "SOURCE_VERIFIED_GAPPS_DATA_ONLY_NOT_INSTALLED",
+  "source": "downloads/third-party/NikGapps-core-arm64-17-20261119-signed.zip",
+  "officialSha256": "bad7cc1627bc10388023bc61b016e6dc49cc68057e525aa93997b2681a4624ba",
+  "androidVersion": "17",
+  "arch": "arm64-v8a",
+  "sourceModified": false,
+  "imageModified": false,
+  "installerExecuted": false,
+  "apksInstalled": false,
+  "modules": [
+    {
+      "module": "GmsCore",
+      "source": "AppSet/Core/GmsCore.zip",
+      "zipSha256": "ac7b31b825a185ef0171fe00d578d1d669f977da36a4b8924e8f426361a94e3d",
+      "entries": [
+        {
+          "path": "___overlay/GmsCoreOverlay.apk",
+          "bytes": 20818,
+          "sha256": "8e9b3fc32b791795032ab1d71d77bf155175ce36e453b9589d255c3422cb95fe",
+          "manifest": {
+            "method": "aapt",
+            "package": "com.nikgapps.overlay.gmscore",
+            "versionCode": "37",
+            "versionName": "17",
+            "targetSdk": "37",
+            "certVerified": true,
+            "certSha256": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "___etc___default-permissions/default-permissions-nikgapps.xml",
+          "bytes": 15286
+        },
+        {
+          "path": "___etc___permissions/NikGapps-privapp-permissions-google-p.xml",
+          "bytes": 63581
+        },
+        {
+          "path": "___etc___permissions/NikGapps-privapp-permissions-google-se.xml",
+          "bytes": 16362
+        },
+        {
+          "path": "___etc___permissions/NikGapps-privapp-permissions-google.xml",
+          "bytes": 16515
+        },
+        {
+          "path": "___etc___permissions/NikGapps-split-permissions-google.xml",
+          "bytes": 919
+        },
+        {
+          "path": "___etc___security___fsverity/gms_fsverity_cert.der",
+          "bytes": 1484
+        },
+        {
+          "path": "___etc___security___fsverity/play_store_fsi_cert.der",
+          "bytes": 1422
+        },
+        {
+          "path": "___etc___sysconfig/GoogleCamera_6gb_or_more_ram.xml",
+          "bytes": 343
+        },
+        {
+          "path": "___etc___sysconfig/NikGapps-google-hiddenapi-package-whitelist.xml",
+          "bytes": 7101
+        },
+        {
+          "path": "___etc___sysconfig/NikGapps-google-install-constraints-package-allowlist.xml",
+          "bytes": 3201
+        },
+        {
+          "path": "___etc___sysconfig/NikGapps-google-staged-installer-whitelist.xml",
+          "bytes": 394
+        },
+        {
+          "path": "___etc___sysconfig/NikGapps-preinstalled-packages-product-pixel-2017-and-newer.xml",
+          "bytes": 12179
+        },
+        {
+          "path": "___etc___sysconfig/adaptivecharging.xml",
+          "bytes": 334
+        },
+        {
+          "path": "___etc___sysconfig/contextual_search.xml",
+          "bytes": 470
+        },
+        {
+          "path": "___etc___sysconfig/d2d_cable_migration_feature.xml",
+          "bytes": 136
+        },
+        {
+          "path": "___etc___sysconfig/dreamliner.xml",
+          "bytes": 321
+        },
+        {
+          "path": "___etc___sysconfig/google.xml",
+          "bytes": 9341
+        },
+        {
+          "path": "___etc___sysconfig/google_build.xml",
+          "bytes": 1106
+        },
+        {
+          "path": "___etc___sysconfig/nexus.xml",
+          "bytes": 4145
+        },
+        {
+          "path": "___etc___sysconfig/nga.xml",
+          "bytes": 327
+        },
+        {
+          "path": "___etc___sysconfig/pixel_experience_2017.xml",
+          "bytes": 4192
+        },
+        {
+          "path": "___etc___sysconfig/quick_tap.xml",
+          "bytes": 303
+        },
+        {
+          "path": "___framework/com.google.android.dialer.support.jar",
+          "bytes": 942
+        },
+        {
+          "path": "___framework/com.google.android.maps.jar",
+          "bytes": 323685
+        },
+        {
+          "path": "___lib/libjni_latinimegoogle.so",
+          "bytes": 943652
+        },
+        {
+          "path": "___lib64/libgdx.so",
+          "bytes": 291152
+        },
+        {
+          "path": "___lib64/libjni_latinimegoogle.so",
+          "bytes": 1112352
+        },
+        {
+          "path": "___priv-app___PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+          "bytes": 191214429,
+          "sha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9",
+          "manifest": {
+            "method": "aapt",
+            "package": "com.google.android.gms",
+            "versionCode": "253434035",
+            "versionName": "25.34.34 (260400-800653487)",
+            "targetSdk": "36",
+            "certVerified": true,
+            "certSha256": "5f2391277b1dbd489000467e4c2fa6af802430080457dce2f618992e9dfb5402",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "___etc___permissions/com.google.android.gms.xml",
+          "bytes": 27269
+        },
+        {
+          "path": "installer.sh",
+          "bytes": 7804
+        },
+        {
+          "path": "uninstaller.sh",
+          "bytes": 2501
+        }
+      ]
+    },
+    {
+      "module": "GooglePlayStore",
+      "source": "AppSet/Core/GooglePlayStore.zip",
+      "zipSha256": "e9aeb945a3bbf8e3e242482a45665d9e23d273decdb49e7750eedbd66012ccfd",
+      "entries": [
+        {
+          "path": "___priv-app___Phonesky/Phonesky.apk",
+          "bytes": 103896900,
+          "sha256": "114416015d1aca2c512c35037155d9b330c7455f97496cb7690a9384face82fc",
+          "manifest": {
+            "method": "aapt",
+            "package": "com.android.vending",
+            "versionCode": "85124430",
+            "versionName": "51.2.44-31 [0] [PR] 925419779",
+            "targetSdk": "36",
+            "certVerified": true,
+            "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "___etc___permissions/com.android.vending.xml",
+          "bytes": 10620
+        },
+        {
+          "path": "installer.sh",
+          "bytes": 1887
+        },
+        {
+          "path": "uninstaller.sh",
+          "bytes": 1142
+        }
+      ]
+    },
+    {
+      "module": "GoogleServicesFramework",
+      "source": "AppSet/Core/GoogleServicesFramework.zip",
+      "zipSha256": "e8582356b4dce2f2cc28056cd7481b67626373609ca9b4ee4272d6aec0ea82a7",
+      "entries": [
+        {
+          "path": "___priv-app___GoogleServicesFramework/GoogleServicesFramework.apk",
+          "bytes": 1124332,
+          "sha256": "34db105a84a1019b4989567cfb114c26121c29dfd777d35c5c9a72a621ed7eb4",
+          "manifest": {
+            "method": "aapt2",
+            "package": "com.google.android.gsf",
+            "targetSdk": "37",
+            "error": null,
+            "certVerified": true,
+            "certSha256": "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "___etc___permissions/com.google.android.gsf.xml",
+          "bytes": 8475
+        },
+        {
+          "path": "installer.sh",
+          "bytes": 2025
+        },
+        {
+          "path": "uninstaller.sh",
+          "bytes": 1201
+        }
+      ]
+    },
+    {
+      "module": "GoogleContactsSyncAdapter",
+      "source": "AppSet/Core/GoogleContactsSyncAdapter.zip",
+      "zipSha256": "bbf528746a6a0eccddeb2c89a14bcea9f05a5d432249453a294d837763cb61b2",
+      "entries": [
+        {
+          "path": "___app___GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk",
+          "bytes": 1571497,
+          "sha256": "b680052da895d9a198b856162148de78bc5ad550e46d92239ee9c9308c86ee04",
+          "manifest": {
+            "method": "aapt",
+            "package": "com.google.android.syncadapters.contacts",
+            "versionCode": "31",
+            "versionName": "12-8361351",
+            "targetSdk": "31",
+            "certVerified": true,
+            "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "installer.sh",
+          "bytes": 2024
+        },
+        {
+          "path": "uninstaller.sh",
+          "bytes": 1174
+        }
+      ]
+    },
+    {
+      "module": "GoogleCalendarSyncAdapter",
+      "source": "AppSet/Core/GoogleCalendarSyncAdapter.zip",
+      "zipSha256": "ac5bb8cf1497ea9921c5af9841ec0b0ad8f7b18b9c584e3299fb6f79b2255d42",
+      "entries": [
+        {
+          "path": "___app___GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+          "bytes": 2484539,
+          "sha256": "044cc57bce2f6ae3930c28fd784ae12a1781ff09d204db50e775093ecef12661",
+          "manifest": {
+            "method": "aapt",
+            "package": "com.google.android.syncadapters.calendar",
+            "versionCode": "2017039780",
+            "versionName": "2021.41.2-406147485-release",
+            "targetSdk": "31",
+            "certVerified": true,
+            "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+            "signatureError": null
+          }
+        },
+        {
+          "path": "installer.sh",
+          "bytes": 2024
+        },
+        {
+          "path": "uninstaller.sh",
+          "bytes": 1174
+        }
+      ]
+    }
+  ],
+  "apks": [
+    {
+      "module": "GmsCore",
+      "path": "___overlay/GmsCoreOverlay.apk",
+      "package": "com.nikgapps.overlay.gmscore",
+      "targetSdk": "37",
+      "signed": true,
+      "certSha256": "c8a2e9bccf597c2fb6dc66bee293fc13f2fc47ec77bc6b2b0d52c11f51192ab8",
+      "sha256": "8e9b3fc32b791795032ab1d71d77bf155175ce36e453b9589d255c3422cb95fe",
+      "method": "aapt"
+    },
+    {
+      "module": "GmsCore",
+      "path": "___priv-app___PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+      "package": "com.google.android.gms",
+      "targetSdk": "36",
+      "signed": true,
+      "certSha256": "5f2391277b1dbd489000467e4c2fa6af802430080457dce2f618992e9dfb5402",
+      "sha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9",
+      "method": "aapt"
+    },
+    {
+      "module": "GooglePlayStore",
+      "path": "___priv-app___Phonesky/Phonesky.apk",
+      "package": "com.android.vending",
+      "targetSdk": "36",
+      "signed": true,
+      "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+      "sha256": "114416015d1aca2c512c35037155d9b330c7455f97496cb7690a9384face82fc",
+      "method": "aapt"
+    },
+    {
+      "module": "GoogleServicesFramework",
+      "path": "___priv-app___GoogleServicesFramework/GoogleServicesFramework.apk",
+      "package": "com.google.android.gsf",
+      "targetSdk": "37",
+      "signed": true,
+      "certSha256": "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+      "sha256": "34db105a84a1019b4989567cfb114c26121c29dfd777d35c5c9a72a621ed7eb4",
+      "method": "aapt2"
+    },
+    {
+      "module": "GoogleContactsSyncAdapter",
+      "path": "___app___GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk",
+      "package": "com.google.android.syncadapters.contacts",
+      "targetSdk": "31",
+      "signed": true,
+      "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+      "sha256": "b680052da895d9a198b856162148de78bc5ad550e46d92239ee9c9308c86ee04",
+      "method": "aapt"
+    },
+    {
+      "module": "GoogleCalendarSyncAdapter",
+      "path": "___app___GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+      "package": "com.google.android.syncadapters.calendar",
+      "targetSdk": "31",
+      "signed": true,
+      "certSha256": "f0fd6c5b410f25cb25c3b53346c8972fae30f8ee7411df910480ad6b2d60db83",
+      "sha256": "044cc57bce2f6ae3930c28fd784ae12a1781ff09d204db50e775093ecef12661",
+      "method": "aapt"
+    }
+  ]
+}

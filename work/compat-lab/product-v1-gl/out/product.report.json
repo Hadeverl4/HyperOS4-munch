@@ -1,0 +1,183 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "506a5fb988200661f8ace1bee0c3402031262832eef3cb25648ef5b2e63a890a",
+ "sourceBytes": 3939577856,
+ "outputBytes": 3816583168,
+ "outputSha256": "4dc5202091ae510c502f9728609b5cdd7d5cf62d9bbc0b438a56ea65b3b09fb6",
+ "inodesBefore": 2212,
+ "inodesAfter": 2194,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6e4fc37ac02b046830d18c0a7faf1efcc49e50a6ccc0599d2bcc48b25b883094"
+  },
+  {
+   "path": "etc/device_features/munch.xml",
+   "replaced": false,
+   "labelFrom": "etc/device_features/pudding.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d82f0b936154adae1c783a4b296bbc244d9ba7fd43b6970d006ccf39a6ccf088"
+  },
+  {
+   "path": "etc/displayconfig/display_id_4630946736638489729.xml",
+   "replaced": false,
+   "labelFrom": "etc/displayconfig/display_id_4630946555188253075.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6d6faa4e94d29b1dc9b1f5d1c2e6dc830175beb37b2360a4057fa7984d0da747"
+  },
+  {
+   "path": "etc/init/init.miui.opconfig.rc",
+   "replaced": true,
+   "labelFrom": "etc/init/init.miui.opconfig.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55af25559dfb2aeaea5a166c3aeea814560313cd3acb535915f2c79650c05818"
+  },
+  {
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": false,
+   "labelFrom": "etc/selinux/mapping/31.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+  },
+  {
+   "path": "fonts/MiSansLatinVF.ttf",
+   "replaced": true,
+   "labelFrom": "fonts/MiSansLatinVF.ttf",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0ddef90648998900175cfdca9a6f087a2544c182f130b0ad4f7e94a03a115e79"
+  },
+  {
+   "path": "media/bootanimation.zip",
+   "replaced": true,
+   "labelFrom": "media/bootanimation.zip",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c130a3eef91ac70051afcaa49bf3ae2c8ab636633b2904c5d717cd0baf6d4a22"
+  },
+  {
+   "path": "overlay/MiuiFrameworkResOverlay.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MiuiFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "38493c566e852875dba553eb65a428e5ac21ab19536d514e27296aa991f26e01"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9f5cbae00ee58bb9c63cfb890c5b87ec57bb73fc5483639c6f683d640a1045a6"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8b2b938156aadd08d94316736ae339bb73e06d6a435ed374e4c178394c8bd924"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8890e7ea7a8c08c95af81d39ee27f324efb153c801c1003de73c41b8f93d72bb"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay7.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b4e01ea4dbb3c249aabb44c1cec7c798b6665a9602c15b378cb11bd52b75eec8"
+  },
+  {
+   "path": "overlay/MunchDevicePluginOverlay4.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "836c9754dc51f97566167d14155290106aca31d9d6db57ae16e8478a501a7cf6"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "59551263821972162df1ddfff21b761c47c6207eda1c2a57280d23ef248edbc6"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "aa3db59bdad004fb5c27d5f5f3fe5a58b3453727fd824d444be43366053c1342"
+  },
+  {
+   "path": "overlay/MunchSettingsLogoOverlay4.apk",
+   "replaced": false,
+   "labelFrom": "overlay/AospFrameworkResOverlay.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1e07fcab00989e5bcf85bc68c62f3015a407f4651adfba61edb3db3ebe61fec4"
+  },
+  {
+   "path": "pangu/system/app/XMNfcNci/XMNfcNci.apk",
+   "replaced": false,
+   "labelFrom": "app/MiSound/MiSound.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b3513118e5265d61ec96af22f6bebfd83a9ca359a7303aec20a3e1659f8fa0ce"
+  },
+  {
+   "path": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "replaced": true,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bbe37bc083378f781ea7c5c9b6d3d5a889e7d0465475f1b63b74db96d67bdfb0"
+  }
+ ],
+ "newDirectories": [
+  "pangu/system/app/XMNfcNci"
+ ],
+ "removed": [
+  {
+   "path": "overlay/DevicesOverlay.apk",
+   "inodes": 1
+  },
+  {
+   "path": "pangu/system/app/Nfc_st",
+   "inodes": 2
+  },
+  {
+   "path": "pangu/system/app/facebook-appmanager",
+   "inodes": 6
+  },
+  {
+   "path": "pangu/system/priv-app/facebook-installer",
+   "inodes": 6
+  },
+  {
+   "path": "pangu/system/priv-app/facebook-services",
+   "inodes": 6
+  },
+  {
+   "path": "app/PlayAutoInstallStubApp",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/MiuiCamera/oat",
+   "inodes": 4
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              b5f20179-7d47-5db9-9c1a-362bd3163268"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U b5f20179-7d47-5db9-9c1a-362bd3163268 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

@@ -1,0 +1,327 @@
+{
+ "status": "SYNTHESIZED_APEX_INFO_NOT_APEXD_NOT_FLASHABLE",
+ "assumptions": [
+  "every preinstalled APEX is active",
+  "no /data APEX updates",
+  "munch vendor_a/product_a and donor mi_ext have no /apex directory (dump.erofs listing); donor product APEX included when /product_apex is mounted",
+  "VINTF fragments only where the 73-archive payload audit found them"
+ ],
+ "modules": [
+  {
+   "moduleName": "com.android.adbd",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.adbd.capex",
+   "archiveSha256": "200d3401336ab823d8b00d7fb34c060c8bdd3fc1311990d8752cabcaa9500bd2"
+  },
+  {
+   "moduleName": "com.android.adservices",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.adservices.capex",
+   "archiveSha256": "d554d172b3753c25c33d3e82c50ea33c1ce833facf6bd13206e2af137f529d64"
+  },
+  {
+   "moduleName": "com.android.apex.cts.shim",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.apex.cts.shim.apex",
+   "archiveSha256": "18451d0ac06a9532a0c75f2f89544a096ebb8b2a1b4ee7357b5747d972e60a42"
+  },
+  {
+   "moduleName": "com.android.appsearch",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.appsearch.capex",
+   "archiveSha256": "baffc844df9de1012344624138dc88962583d04d1ba09d8201c0d68c22a997c5"
+  },
+  {
+   "moduleName": "com.android.art",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.art.capex",
+   "archiveSha256": "3a9f77369343a20731a1ac0a1dacf3a2c9f07b30aa1b0c9b22cda0d56ff929b5"
+  },
+  {
+   "moduleName": "com.android.bt",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.bt.apex",
+   "archiveSha256": "173cf0849e9b9a733f8e46099bfa30e1f558b1937eebc9a85c1a4f50399fa567"
+  },
+  {
+   "moduleName": "com.android.configinfrastructure",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.configinfrastructure.capex",
+   "archiveSha256": "4e4cf39f6887fbc608e4fdb8969acec8254607b73a509765845333ba5660331c"
+  },
+  {
+   "moduleName": "com.android.conscrypt",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.conscrypt.capex",
+   "archiveSha256": "20d0c09ef633870c931c749a41c67103bf6cfaa904edecaff88b890d16077950"
+  },
+  {
+   "moduleName": "com.android.crashrecovery",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.crashrecovery.capex",
+   "archiveSha256": "c1babb552c0e161e7cbaa3b26c30e23a870f76f352a6e3c19a17f2e01a70131f"
+  },
+  {
+   "moduleName": "com.android.devicelock",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.devicelock.apex",
+   "archiveSha256": "fccc16c2264a592ecd16f2b0c7ae42ad785d1c125ed3288a3787e95f82c404ed"
+  },
+  {
+   "moduleName": "com.android.extservices",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.extservices.capex",
+   "archiveSha256": "ba877a6df9fc7b1240e52734cca84ccd59f34bab7dda7f03fc0961c0dd7de322"
+  },
+  {
+   "moduleName": "com.android.healthfitness",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.healthfitness.apex",
+   "archiveSha256": "f6cde35784425dfc4ccfa73b07246233a8cfa7de7448477710de695ded1a28d3"
+  },
+  {
+   "moduleName": "com.android.i18n",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.i18n.apex",
+   "archiveSha256": "d57e8fde6ff250c640509bec2e1fafbde7f01f5d69e42294204874c39c9b65ec"
+  },
+  {
+   "moduleName": "com.android.ipsec",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.ipsec.capex",
+   "archiveSha256": "c888b199c9fef4eef3f57c6a8360aa9349b339803bef2069d3c7389a0ad29489"
+  },
+  {
+   "moduleName": "com.android.media",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.media.capex",
+   "archiveSha256": "d5025ac47f55a976c4982eb1a3a9baf5a9128ddad7643525cc3120cfc0d633eb"
+  },
+  {
+   "moduleName": "com.android.media.swcodec",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.media.swcodec.capex",
+   "archiveSha256": "8fc8182a6084743afb4ea0abca73b2be2790e1642493ba73d16d28089efd8845"
+  },
+  {
+   "moduleName": "com.android.mediaprovider",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.mediaprovider.capex",
+   "archiveSha256": "03fb34d8326b60d932c86d519991e3b16a61a9a616386e6be55a802ba57c31a0"
+  },
+  {
+   "moduleName": "com.android.neuralnetworks",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.neuralnetworks.capex",
+   "archiveSha256": "72440627424e21399e917e2220a00693a78a55a558b23ce1df554c51710d6330"
+  },
+  {
+   "moduleName": "com.android.npumanager",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.npumanager.capex",
+   "archiveSha256": "183eef21263f9a19a5e15a9a02c6dabc366925714a8be6d890877d4cbbff5a7a"
+  },
+  {
+   "moduleName": "com.android.ondevicepersonalization",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.ondevicepersonalization.capex",
+   "archiveSha256": "ba22f5e9dada8c073ec0638a9edc4e5910c86d6996008f7a7469616685af1a11"
+  },
+  {
+   "moduleName": "com.android.os.statsd",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.os.statsd.apex",
+   "archiveSha256": "0719065b64a8a5f21abe8bfb9323af4c72cef23188abd25e10af373422cf27b4"
+  },
+  {
+   "moduleName": "com.android.permission",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.permission.capex",
+   "archiveSha256": "01b529165ffef27d2e6b22efe04bca3b1c3bcd5d0c7d29815701e9b8b8e312d6"
+  },
+  {
+   "moduleName": "com.android.profiling",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.profiling.capex",
+   "archiveSha256": "3d33397e55c291393fa6e9e852ff18f379b680a41554a093670aa11f0b9933ce"
+  },
+  {
+   "moduleName": "com.android.resolv",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.resolv.capex",
+   "archiveSha256": "653dc4cb45f596b898ec86c208b446a3aa2e0b5964a07bed87e5acc089ed0d83"
+  },
+  {
+   "moduleName": "com.android.rkpd",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.rkpd.apex",
+   "archiveSha256": "1aa2f82ec9945c4c74b413b382f95c7ddeed8bb4e8b598124e349d51f8cb67da"
+  },
+  {
+   "moduleName": "com.android.runtime",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.runtime.apex",
+   "archiveSha256": "021646695ba127260ea9cc96df6c924edfeb86ba783781a9cc276db232443fc4"
+  },
+  {
+   "moduleName": "com.android.scheduling",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.scheduling.capex",
+   "archiveSha256": "edef94cb727bd30ed644062eaaf86cdae2991dc17b1701fb787ab920cd98c507"
+  },
+  {
+   "moduleName": "com.android.sdkext",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.sdkext.apex",
+   "archiveSha256": "ead816fb73302b73bc0f39a71e62bd3b22fded5123df4f16855dc1e0404dac56"
+  },
+  {
+   "moduleName": "com.android.telephonycore",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.telephonycore.capex",
+   "archiveSha256": "be1a914b2342080799629541f5c6582a3a61ddc0431e54954405e0082db46ef9"
+  },
+  {
+   "moduleName": "com.android.tethering",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.tethering.capex",
+   "archiveSha256": "327c191797ac3cbfb4562df5423ae0129a68a4f02f4d91b7171a526e861b1a35"
+  },
+  {
+   "moduleName": "com.android.tzdata",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.tzdata.apex",
+   "archiveSha256": "b01a08097a77e44a89302e09dc84d7a7c9a612fd148f1118e67fa551f2765f1c"
+  },
+  {
+   "moduleName": "com.android.uprobestats",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.uprobestats.capex",
+   "archiveSha256": "5ac0ee8c688ce70f89faf0e0684deb29563885d9adb95a0b788fe7b3198b0617"
+  },
+  {
+   "moduleName": "com.android.uwb",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.uwb.capex",
+   "archiveSha256": "1f20b98eb41f9b0c35810c0e5f9a460e503fe5ebc22ed98e928e2a6a4202800c"
+  },
+  {
+   "moduleName": "com.android.virt",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.virt.apex",
+   "archiveSha256": "aebf8a999aed5e0da6eb5fba1f35db28d1d804499c3994b9ce7439911f927df4",
+   "payloadScan": {
+    "fs": "erofs",
+    "payloadSha256": "faa00c7ecc50b338f3cbb93af2129e6cd6bb412ee088a62295bf925e81cbcb1c",
+    "vintfFiles": [
+     "virtualizationservice.xml"
+    ]
+   }
+  },
+  {
+   "moduleName": "com.android.webapp",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.webapp.capex",
+   "archiveSha256": "f6a5cd4d515f2ec7224e903dda45aa71ce0b9c5910dfae8a8e4abb5952a3e151"
+  },
+  {
+   "moduleName": "com.android.wifi",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.wifi.capex",
+   "archiveSha256": "3bf39f348f2ec4fab9b7cfad572ea2cf0b7a9c9ee283b5559248a95b635a1cab"
+  },
+  {
+   "moduleName": "com.android.art.compatible",
+   "versionCode": 340090000,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.art.compatible.apex",
+   "archiveSha256": "4cd5973a1ded1bf71fe70ea5481827f60ae754a8cd1eb55904c7f45f0ca01edc"
+  },
+  {
+   "moduleName": "com.android.compos",
+   "versionCode": 370399999,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.compos.apex",
+   "archiveSha256": "ba00cbfc389b2f919d0e37583e7684a429f3e85178bdb2d3ec2eda9196b9e31f"
+  },
+  {
+   "moduleName": "com.android.vndk.v30",
+   "versionCode": 1,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.vndk.v30.apex",
+   "archiveSha256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e"
+  },
+  {
+   "moduleName": "com.android.vndk.v34",
+   "versionCode": 1,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.vndk.v34.apex",
+   "archiveSha256": "e6dce9a41f4709ccc90554609a9d10f9983f3fab7e0acc65ac0871e3e83f182d"
+  },
+  {
+   "moduleName": "com.google.android.gmssystem",
+   "versionCode": 2632320,
+   "partition": "PRODUCT",
+   "modulePath": "/product/apex/com.google.android.gmssystem.prodvic.apex",
+   "archiveSha256": "fdf44ee609c5290e749f8cf1ed81b144155fe0530be90eca4c2a806ff51873fd",
+   "payloadScan": {
+    "fs": "erofs",
+    "payloadSha256": "1a5cd6ad67122bb9c249e03f6629aa0eb80be4c2e71848cda211bd53c65d629b",
+    "vintfFiles": []
+   }
+  }
+ ],
+ "fragments": [
+  "com.android.virt/etc/vintf/virtualizationservice.xml"
+ ],
+ "files": [
+  {
+   "path": "com.android.virt/etc/vintf/virtualizationservice.xml",
+   "sha256": "24fe8c0384583e2ba1cde204ac9083699650ebcd7199884c81cd1b30ce525d76",
+   "bytes": 367,
+   "source": "/sys_apex/com.android.virt.apex!apex_payload.img"
+  },
+  {
+   "path": "apex-info-list.xml",
+   "sha256": "0ba60042b637d1403994ee6fb5ad10809aa298ad97c45d9817723a95021e9a89",
+   "bytes": 12189,
+   "source": "synthesized from apex_manifest.pb of each archive"
+  }
+ ]
+}

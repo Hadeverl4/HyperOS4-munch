@@ -1,0 +1,11 @@
+built_utc=2026-12-07T04:20:42Z
+source=LineageOS/android_kernel_xiaomi_sm8250 @ 6b34d24765327d746074c8e53b5ad0d24a51acc7 (lineage-24.0) + BPF-loader uname patch
+compiler=Debian clang version 16.0.6 (15~deb12u1)
+extra=munch_profile driver + disp_param sysfs node
+style=lineage (drivers built in; vendor insmod lines to be removed in the vendor adaptation)
+kernelrelease=4.19.325-cip136-st20-perf
+image_sha256=cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6
+image_bytes=55658512
+config_sha256=b7a72dc78a580972c41ae26eb56e53a62073f8ab4161553fda9a8a85a22f26fc
+dtb_files=kona-v2.1.dtb kona-v2.dtb kona.dtb munch-sm8250-overlay.dtbo 
+status=PC_BUILD_V6_NOT_FOR_FLASHING (no boot.img/vendor_boot/dtbo image yet)

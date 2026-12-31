@@ -1,0 +1,33 @@
+{
+ "name": "system",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system.img",
+ "sourceSha256": "68b5a27a0fb3412eac58009f12745c5e50002223a9982c4d57717537754c90a7",
+ "sourceBytes": 958926848,
+ "outputBytes": 975257600,
+ "outputSha256": "94a2fadd9e65073f04c224ed0becfe8d11272d6eee9425f1639de133f973317c",
+ "inodesBefore": 4794,
+ "inodesAfter": 4794,
+ "overlay": [
+  {
+   "path": "system/fonts/Roboto-Regular.ttf",
+   "replaced": true,
+   "labelFrom": "system/fonts/Roboto-Regular.ttf",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0ddef90648998900175cfdca9a6f087a2544c182f130b0ad4f7e94a03a115e79"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              d0ba6468-3695-5432-ae44-04a15c44806b"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U d0ba6468-3695-5432-ae44-04a15c44806b -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

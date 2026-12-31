@@ -1,0 +1,17 @@
+UUID=7e755919-221a-5e68-95f3-78a357c59ed8
+{
+ "name": "system_ext",
+ "sourceBytes": 731705344,
+ "outputBytes": 769851392,
+ "inodesBefore": 3174,
+ "inodesAfter": 3167,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7e755919-221a-5e68-95f3-78a357c59ed8"
+ ]
+}
+OK system_ext

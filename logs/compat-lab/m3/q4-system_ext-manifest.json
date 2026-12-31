@@ -1,0 +1,22 @@
+{
+ "donor": "work/compat-lab/m3-q4/donor-ref/global-system_ext-manifest.xml",
+ "donorSha256": "14bf5e9ace4504695d6fe0067547d8ea7f51be335cdda37316641ff7083def9b",
+ "vendorMatrix": "work/compat-lab/m3-q3/stock-vendor/etc/vintf/compatibility_matrix.xml",
+ "vendorMatrixRequires": [
+  "30"
+ ],
+ "donorDeclares": [
+  "34"
+ ],
+ "added": [
+  "30"
+ ],
+ "apex": "work/compat-lab/system_ext-v1-gl/overlay/apex/com.android.vndk.v30.apex",
+ "out": "work/compat-lab/m3-q4/system_ext-overlay/etc/vintf/manifest.xml",
+ "outSha256": "30f929772c421a965fa9100ee5d5c1c724f9539fcd5500bc0279f36c67c0ab27",
+ "outBytes": 824,
+ "declaresAfter": [
+  "34",
+  "30"
+ ]
+}

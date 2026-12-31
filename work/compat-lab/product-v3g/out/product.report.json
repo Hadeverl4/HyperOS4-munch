@@ -1,0 +1,47 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "6305ac63bf1bc744d065e239622b973ff3538d5d36453a71dcdc78ef4eab9781",
+ "sourceBytes": 4216352768,
+ "outputBytes": 4216356864,
+ "outputSha256": "2fd8a13dc58e874bcf3a449611e37fbaece0a7af54a67a179f8ab0f18e395687",
+ "inodesBefore": 2282,
+ "inodesAfter": 2283,
+ "overlay": [
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b0da349bbfb123efb4e8144e7a144677baa138df484029f1ac3eaac14d52714f"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "aa3db59bdad004fb5c27d5f5f3fe5a58b3453727fd824d444be43366053c1342"
+  },
+  {
+   "path": "overlay/MunchDeviceSysUIPluginOverlay3.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "99656cadf7945869d96ea39e116afbbb855f3e20c6216d8014184150d72fc65f"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

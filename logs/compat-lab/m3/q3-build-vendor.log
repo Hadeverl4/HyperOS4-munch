@@ -1,0 +1,18 @@
+{
+ "name": "vendor-q3-v1",
+ "sourceBytes": 1127686144,
+ "outputBytes": 1093128192,
+ "inodesBefore": 4057,
+ "inodesAfter": 4059,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              ec69daa2-1294-52fb-ac87-31aab81723df"
+ ]
+}
+OK vendor-q3-v1
+EXIT 0

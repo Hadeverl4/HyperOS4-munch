@@ -1,0 +1,2507 @@
+{
+ "status": "SURVEY_ONLY_PATH_BASED_NOT_HASH_CHECKED",
+ "counts": {
+  "SAME_PATH": 165,
+  "CN_ONLY": 23,
+  "OTHER_FLAVOUR": 45,
+  "GLOBAL_ONLY": 79
+ },
+ "rows": [
+  {
+   "package": "android",
+   "class": "SAME_PATH",
+   "devicePath": "/system/framework/framework-res.apk",
+   "globalPath": "system/framework/framework-res.apk",
+   "globalVersion": "17",
+   "globalBytes": 32899373
+  },
+  {
+   "package": "android.ext.shared",
+   "class": "CN_ONLY",
+   "devicePath": "/system/app/ExtShared/ExtShared.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.DeviceAsWebcam",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk",
+   "globalPath": "system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk",
+   "globalVersion": "17",
+   "globalBytes": 2239270
+  },
+  {
+   "package": "com.android.apps.tag",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/Tag/Tag.apk",
+   "globalPath": "system/priv-app/Tag/Tag.apk",
+   "globalVersion": "1.1",
+   "globalBytes": 795027
+  },
+  {
+   "package": "com.android.appsearch.aiseal.config",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/AppSearchAiSealConfig/AppSearchAiSealConfig.apk",
+   "globalPath": "system/app/AppSearchAiSealConfig/AppSearchAiSealConfig.apk",
+   "globalVersion": "17",
+   "globalBytes": 8680
+  },
+  {
+   "package": "com.android.avatarpicker",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/AvatarPicker/AvatarPicker.apk",
+   "globalPath": "system_ext/priv-app/AvatarPicker/AvatarPicker.apk",
+   "globalVersion": "17",
+   "globalBytes": 4261433
+  },
+  {
+   "package": "com.android.backupconfirm",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+   "globalPath": "system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+   "globalVersion": "17",
+   "globalBytes": 426564
+  },
+  {
+   "package": "com.android.bips",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/BuiltInPrintService/BuiltInPrintService.apk",
+   "globalPath": "system/priv-app/BuiltInPrintService/BuiltInPrintService.apk",
+   "globalVersion": "17",
+   "globalBytes": 2180209
+  },
+  {
+   "package": "com.android.bluetoothmidiservice",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/BluetoothMidiService/BluetoothMidiService.apk",
+   "globalPath": "system/app/BluetoothMidiService/BluetoothMidiService.apk",
+   "globalVersion": "17",
+   "globalBytes": 29086
+  },
+  {
+   "package": "com.android.calendar",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUICalendar/base.apk",
+   "globalPath": "product/app/Calendar/Calendar.apk",
+   "globalVersion": "17",
+   "globalBytes": 2280823
+  },
+  {
+   "package": "com.android.calllogbackup",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/CallLogBackup/CallLogBackup.apk",
+   "globalPath": "system/priv-app/CallLogBackup/CallLogBackup.apk",
+   "globalVersion": "17",
+   "globalBytes": 41374
+  },
+  {
+   "package": "com.android.camera",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MiuiCamera/MiuiCamera.apk",
+   "globalPath": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+   "globalVersion": "6.7.000280.0",
+   "globalBytes": 202325890
+  },
+  {
+   "package": "com.android.cameraextensions",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+   "globalPath": "system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+   "globalVersion": "17",
+   "globalBytes": 61854
+  },
+  {
+   "package": "com.android.captiveportallogin",
+   "class": "CN_ONLY",
+   "devicePath": "/system/app/CaptivePortalLogin/CaptivePortalLogin.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.carrierconfig",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+   "globalPath": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+   "globalVersion": "1.0.0",
+   "globalBytes": 312502
+  },
+  {
+   "package": "com.android.carrierdefaultapp",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+   "globalPath": "system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+   "globalVersion": "17",
+   "globalBytes": 169011
+  },
+  {
+   "package": "com.android.cellbroadcastreceiver",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/system_ext/priv-app/CellBroadcastAppPlatform/CellBroadcastAppPlatform.apk",
+   "globalPath": "system/priv-app/CellBroadcastLegacyApp/CellBroadcastLegacyApp.apk",
+   "globalVersion": "R-initial",
+   "globalBytes": 952105
+  },
+  {
+   "package": "com.android.cellbroadcastservice",
+   "class": "CN_ONLY",
+   "devicePath": "/system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.certinstaller",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/CertInstaller/CertInstaller.apk",
+   "globalPath": "system/app/CertInstaller/CertInstaller.apk",
+   "globalVersion": "17",
+   "globalBytes": 529390
+  },
+  {
+   "package": "com.android.chrome",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/Chrome64/Chrome64.apk",
+   "globalPath": "product/app/Chrome64/Chrome64.apk",
+   "globalVersion": "150.0.7871.186",
+   "globalBytes": 57209832
+  },
+  {
+   "package": "com.android.companiondevicemanager",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/CompanionDeviceManager/CompanionDeviceManager.apk",
+   "globalPath": "system/app/CompanionDeviceManager/CompanionDeviceManager.apk",
+   "globalVersion": "17",
+   "globalBytes": 1466608
+  },
+  {
+   "package": "com.android.contacts",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIUIContactsT/MIUIContactsT.apk",
+   "globalPath": "mi_ext/product/priv-app/MIUIContactsTGlobal/MIUIContactsTGlobal.apk",
+   "globalVersion": "18.30.00.60",
+   "globalBytes": 19437998
+  },
+  {
+   "package": "com.android.contactspicker",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ContactsPicker/ContactsPicker.apk",
+   "globalPath": "system/priv-app/ContactsPicker/ContactsPicker.apk",
+   "globalVersion": "17",
+   "globalBytes": 4205970
+  },
+  {
+   "package": "com.android.credentialmanager",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiuiCredentialManager/MiuiCredentialManager.apk",
+   "globalPath": "system/priv-app/CredentialManager/CredentialManager.apk",
+   "globalVersion": "17",
+   "globalBytes": 6297159
+  },
+  {
+   "package": "com.android.deskclock",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUIDeskClock/base.apk",
+   "globalPath": "product/data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk",
+   "globalVersion": "18.28.0",
+   "globalBytes": 19350431
+  },
+  {
+   "package": "com.android.devicediagnostics",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk",
+   "globalPath": "system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk",
+   "globalVersion": "17",
+   "globalBytes": 5892796
+  },
+  {
+   "package": "com.android.dreams.basic",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/BasicDreams/BasicDreams.apk",
+   "globalPath": "system/app/BasicDreams/BasicDreams.apk",
+   "globalVersion": "17",
+   "globalBytes": 189578
+  },
+  {
+   "package": "com.android.dynsystem",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+   "globalPath": "system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+   "globalVersion": "17",
+   "globalBytes": 127483
+  },
+  {
+   "package": "com.android.egg",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/EasterEgg/EasterEgg.apk",
+   "globalPath": "system/app/EasterEgg/EasterEgg.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 2396576
+  },
+  {
+   "package": "com.android.email",
+   "class": "CN_ONLY",
+   "devicePath": "/data/app/MIUIEmail/base.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.emergency",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/system_ext/priv-app/EmergencyInfo/EmergencyInfo.apk",
+   "globalPath": "system_ext/priv-app/EmergencyInfoGms/EmergencyInfoGms.apk",
+   "globalVersion": "17",
+   "globalBytes": 3755100
+  },
+  {
+   "package": "com.android.externalstorage",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+   "globalPath": "system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 57758
+  },
+  {
+   "package": "com.android.eyedropper",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/EyeDropper/EyeDropper.apk",
+   "globalPath": "system/priv-app/EyeDropper/EyeDropper.apk",
+   "globalVersion": "17",
+   "globalBytes": 1875318
+  },
+  {
+   "package": "com.android.fileexplorer",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/MIUIFileExplorer/MIUIFileExplorer.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.htmlviewer",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/HTMLViewer/HTMLViewer.apk",
+   "globalPath": "system/priv-app/HTMLViewer/HTMLViewer.apk",
+   "globalVersion": "17",
+   "globalBytes": 37583154
+  },
+  {
+   "package": "com.android.imsserviceentitlement",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk",
+   "globalPath": "product/priv-app/ImsServiceEntitlement/ImsServiceEntitlement.apk",
+   "globalVersion": "17",
+   "globalBytes": 5647230
+  },
+  {
+   "package": "com.android.incallui",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/InCallUI/InCallUI.apk",
+   "globalPath": "mi_ext/product/priv-app/InCallUI/InCallUI.apk",
+   "globalVersion": "40.01.58",
+   "globalBytes": 9831282
+  },
+  {
+   "package": "com.android.inputdevices",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/InputDevices/InputDevices.apk",
+   "globalPath": "system/priv-app/InputDevices/InputDevices.apk",
+   "globalVersion": "17",
+   "globalBytes": 343085
+  },
+  {
+   "package": "com.android.intentresolver",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/MiIntentResolver/MiIntentResolver.apk",
+   "globalPath": "system_ext/priv-app/MiIntentResolver/MiIntentResolver.apk",
+   "globalVersion": "2021-11",
+   "globalBytes": 11014748
+  },
+  {
+   "package": "com.android.keychain",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/KeyChain/KeyChain.apk",
+   "globalPath": "system/app/KeyChain/KeyChain.apk",
+   "globalVersion": "17",
+   "globalBytes": 3833965
+  },
+  {
+   "package": "com.android.localtransport",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/LocalTransport/LocalTransport.apk",
+   "globalPath": "system/priv-app/LocalTransport/LocalTransport.apk",
+   "globalVersion": "17",
+   "globalBytes": 33182
+  },
+  {
+   "package": "com.android.location.fused",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/FusedLocation/FusedLocation.apk",
+   "globalPath": "system/priv-app/FusedLocation/FusedLocation.apk",
+   "globalVersion": "17",
+   "globalBytes": 33182
+  },
+  {
+   "package": "com.android.managedprovisioning",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ManagedProvisioning/ManagedProvisioning.apk",
+   "globalPath": "system/priv-app/ManagedProvisioning/ManagedProvisioning.apk",
+   "globalVersion": "17",
+   "globalBytes": 6208383
+  },
+  {
+   "package": "com.android.mms",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MiuiMmsGlobal/MiuiMmsGlobal.apk",
+   "globalPath": "mi_ext/product/priv-app/MiuiMmsGlobal/MiuiMmsGlobal.apk",
+   "globalVersion": "18.0.0.42-gl",
+   "globalBytes": 31833841
+  },
+  {
+   "package": "com.android.mms.service",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/MmsService/MmsService.apk",
+   "globalPath": "system/priv-app/MmsService/MmsService.apk",
+   "globalVersion": "17",
+   "globalBytes": 304881
+  },
+  {
+   "package": "com.android.modulemetadata",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/ModuleMetadata/ModuleMetadata.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.mtp",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/MtpService/MtpService.apk",
+   "globalPath": "system/priv-app/MtpService/MtpService.apk",
+   "globalVersion": "17",
+   "globalBytes": 1219438
+  },
+  {
+   "package": "com.android.musicfx",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/MusicFX/MusicFX.apk",
+   "globalPath": "system/priv-app/MusicFX/MusicFX.apk",
+   "globalVersion": "1.4",
+   "globalBytes": 361861
+  },
+  {
+   "package": "com.android.networkstack",
+   "class": "CN_ONLY",
+   "devicePath": "/system/priv-app/NetworkStack/NetworkStack.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.nfc",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/system/app/XMNfcNci/XMNfcNci.apk",
+   "globalPath": "product/pangu/system/app/Nfc_st/Nfc_st.apk",
+   "globalVersion": "17",
+   "globalBytes": 10089417
+  },
+  {
+   "package": "com.android.ons",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ONS/ONS.apk",
+   "globalPath": "system/priv-app/ONS/ONS.apk",
+   "globalVersion": "17",
+   "globalBytes": 102921
+  },
+  {
+   "package": "com.android.packageinstaller",
+   "class": "CN_ONLY",
+   "devicePath": "/system/priv-app/PackageInstaller/PackageInstaller.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.pacprocessor",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/PacProcessor/PacProcessor.apk",
+   "globalPath": "system/app/PacProcessor/PacProcessor.apk",
+   "globalVersion": "17",
+   "globalBytes": 12702
+  },
+  {
+   "package": "com.android.phone",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/TeleService/TeleService.apk",
+   "globalPath": "system/priv-app/TeleService/TeleService.apk",
+   "globalVersion": "17",
+   "globalBytes": 19798043
+  },
+  {
+   "package": "com.android.printservice.recommendation",
+   "class": "CN_ONLY",
+   "devicePath": "/system/app/PrintRecommendationService/PrintRecommendationService.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.android.printspooler",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/MiuiPrintSpooler/MiuiPrintSpooler.apk",
+   "globalPath": "system_ext/app/MiuiPrintSpooler/MiuiPrintSpooler.apk",
+   "globalVersion": "17",
+   "globalBytes": 9924704
+  },
+  {
+   "package": "com.android.providers.blockednumber",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+   "globalPath": "system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 49566
+  },
+  {
+   "package": "com.android.providers.calendar",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/CalendarProvider/CalendarProvider.apk",
+   "globalPath": "system/priv-app/CalendarProvider/CalendarProvider.apk",
+   "globalVersion": "16.0.0.0",
+   "globalBytes": 455450
+  },
+  {
+   "package": "com.android.providers.contactkeys",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+   "globalPath": "system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 29086
+  },
+  {
+   "package": "com.android.providers.contacts",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ContactsProvider/ContactsProvider.apk",
+   "globalPath": "system/priv-app/ContactsProvider/ContactsProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 1436275
+  },
+  {
+   "package": "com.android.providers.downloads",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/DownloadProvider/DownloadProvider.apk",
+   "globalPath": "system/priv-app/DownloadProvider/DownloadProvider.apk",
+   "globalVersion": "26.03.24.108",
+   "globalBytes": 3257857
+  },
+  {
+   "package": "com.android.providers.downloads.ui",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/DownloadProviderUi/base.apk",
+   "globalPath": "product/priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+   "globalVersion": "26.07.01.106",
+   "globalBytes": 12986588
+  },
+  {
+   "package": "com.android.providers.partnerbookmarks",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+   "globalPath": "system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 78238
+  },
+  {
+   "package": "com.android.providers.settings",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/SettingsProvider/SettingsProvider.apk",
+   "globalPath": "system/priv-app/SettingsProvider/SettingsProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 533766
+  },
+  {
+   "package": "com.android.providers.telephony",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/TelephonyProvider/TelephonyProvider.apk",
+   "globalPath": "system/priv-app/TelephonyProvider/TelephonyProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 756779
+  },
+  {
+   "package": "com.android.providers.userdictionary",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+   "globalPath": "system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 33182
+  },
+  {
+   "package": "com.android.provision",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/Provision/Provision.apk",
+   "globalPath": "system_ext/priv-app/Provision/Provision.apk",
+   "globalVersion": "17",
+   "globalBytes": 18934084
+  },
+  {
+   "package": "com.android.proxyhandler",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/ProxyHandler/ProxyHandler.apk",
+   "globalPath": "system/priv-app/ProxyHandler/ProxyHandler.apk",
+   "globalVersion": "17",
+   "globalBytes": 20894
+  },
+  {
+   "package": "com.android.se",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/SecureElement/SecureElement.apk",
+   "globalPath": "system/app/SecureElement/SecureElement.apk",
+   "globalVersion": "17",
+   "globalBytes": 242941
+  },
+  {
+   "package": "com.android.server.telecom",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/Telecom/Telecom.apk",
+   "globalPath": "system/priv-app/Telecom/Telecom.apk",
+   "globalVersion": "17",
+   "globalBytes": 5685918
+  },
+  {
+   "package": "com.android.server.telecomui",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/TelecomUi/TelecomUi.apk",
+   "globalPath": "system/priv-app/TelecomUi/TelecomUi.apk",
+   "globalVersion": "17",
+   "globalBytes": 458084
+  },
+  {
+   "package": "com.android.settings",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/Settings/Settings.apk",
+   "globalPath": "system_ext/priv-app/Settings/Settings.apk",
+   "globalVersion": "17",
+   "globalBytes": 183563186
+  },
+  {
+   "package": "com.android.settings.intelligence",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+   "globalPath": "product/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+   "globalVersion": "17",
+   "globalBytes": 2819052
+  },
+  {
+   "package": "com.android.sharedstoragebackup",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+   "globalPath": "system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+   "globalVersion": "17",
+   "globalBytes": 16798
+  },
+  {
+   "package": "com.android.shell",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/Shell/Shell.apk",
+   "globalPath": "system/priv-app/Shell/Shell.apk",
+   "globalVersion": "17",
+   "globalBytes": 513420
+  },
+  {
+   "package": "com.android.simappdialog",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/SimAppDialog/SimAppDialog.apk",
+   "globalPath": "system/app/SimAppDialog/SimAppDialog.apk",
+   "globalVersion": "17",
+   "globalBytes": 430831
+  },
+  {
+   "package": "com.android.soundpicker",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/SoundPicker/SoundPicker.apk",
+   "globalPath": "system/priv-app/SoundPicker/SoundPicker.apk",
+   "globalVersion": "17",
+   "globalBytes": 1133070
+  },
+  {
+   "package": "com.android.soundrecorder",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUISoundRecorderTargetSdk30/base.apk",
+   "globalPath": "mi_ext/product/data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk",
+   "globalVersion": "8.1.6-056aff0d5",
+   "globalBytes": 26638930
+  },
+  {
+   "package": "com.android.stk",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/Stk/Stk.apk",
+   "globalPath": "system/app/Stk/Stk.apk",
+   "globalVersion": "17",
+   "globalBytes": 8003469
+  },
+  {
+   "package": "com.android.storagemanager",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/StorageManager/StorageManager.apk",
+   "globalPath": "system_ext/priv-app/StorageManager/StorageManager.apk",
+   "globalVersion": "17",
+   "globalBytes": 10936368
+  },
+  {
+   "package": "com.android.systemui",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/MiuiSystemUI/MiuiSystemUI.apk",
+   "globalPath": "system_ext/priv-app/MiuiSystemUI/MiuiSystemUI.apk",
+   "globalVersion": "17.03.260226.r",
+   "globalBytes": 62319920
+  },
+  {
+   "package": "com.android.systemui.accessibility.accessibilitymenu",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/AccessibilityMenu/AccessibilityMenu.apk",
+   "globalPath": "system_ext/app/AccessibilityMenu/AccessibilityMenu.apk",
+   "globalVersion": "17",
+   "globalBytes": 2666433
+  },
+  {
+   "package": "com.android.thememanager",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUIThemeManagerGlobal/MIUIThemeManagerGlobal.apk",
+   "globalPath": "product/app/MIUIThemeManagerGlobal/MIUIThemeManagerGlobal.apk",
+   "globalVersion": "3.4.1.25-global",
+   "globalBytes": 66956674
+  },
+  {
+   "package": "com.android.traceur",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/Traceur/Traceur.apk",
+   "globalPath": "system/app/Traceur/Traceur.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 4125864
+  },
+  {
+   "package": "com.android.updater",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/Updater/Updater.apk",
+   "globalPath": "product/app/Updater/Updater.apk",
+   "globalVersion": "9.7.3",
+   "globalBytes": 14900949
+  },
+  {
+   "package": "com.android.vpndialogs",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/MiuiVpnDialogs/MiuiVpnDialogs.apk",
+   "globalPath": "system_ext/priv-app/MiuiVpnDialogs/MiuiVpnDialogs.apk",
+   "globalVersion": "17",
+   "globalBytes": 3651296
+  },
+  {
+   "package": "com.android.wallpaper.livepicker",
+   "class": "SAME_PATH",
+   "devicePath": "/system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk",
+   "globalPath": "system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk",
+   "globalVersion": "17",
+   "globalBytes": 4250820
+  },
+  {
+   "package": "com.android.wallpaperbackup",
+   "class": "SAME_PATH",
+   "devicePath": "/system/app/WallpaperBackup/WallpaperBackup.apk",
+   "globalPath": "system/app/WallpaperBackup/WallpaperBackup.apk",
+   "globalVersion": "17",
+   "globalBytes": 37278
+  },
+  {
+   "package": "com.android.wallpapercropper",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+   "globalPath": "system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+   "globalVersion": "17",
+   "globalBytes": 119650
+  },
+  {
+   "package": "com.android.wifi.dialog",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk",
+   "globalPath": "system_ext/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk",
+   "globalVersion": "17",
+   "globalBytes": 4662088
+  },
+  {
+   "package": "com.android.wm.shell",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/MiuiWMShellResources-install/MiuiWMShellResources-install.apk",
+   "globalPath": "system_ext/app/MiuiWMShellResources-install/MiuiWMShellResources-install.apk",
+   "globalVersion": "17",
+   "globalBytes": 3749359
+  },
+  {
+   "package": "com.bsp.catchlog",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/CatchLog/CatchLog.apk",
+   "globalPath": "product/app/CatchLog/CatchLog.apk",
+   "globalVersion": "1.7.1",
+   "globalBytes": 3360064
+  },
+  {
+   "package": "com.duokan.phone.remotecontroller",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/XMRemoteController/base.apk",
+   "globalPath": "mi_ext/product/data-app/XMRemoteController/XMRemoteController.apk",
+   "globalVersion": "7.2.5R",
+   "globalBytes": 35000689
+  },
+  {
+   "package": "com.fido.asm",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/FidoAuthen2/FidoAuthen2.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.google.android.accessibility.switchaccess",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/SwitchAccess/SwitchAccess.apk",
+   "globalPath": "product/app/SwitchAccess/SwitchAccess.apk",
+   "globalVersion": "1.17.0.892789133",
+   "globalBytes": 12206757
+  },
+  {
+   "package": "com.google.android.configupdater",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/ConfigUpdater/ConfigUpdater.apk",
+   "globalPath": "product/priv-app/ConfigUpdater/ConfigUpdater.apk",
+   "globalVersion": "36.0.6",
+   "globalBytes": 3778530
+  },
+  {
+   "package": "com.google.android.documentsui",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn.apk",
+   "globalPath": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk",
+   "globalVersion": "17",
+   "globalBytes": 9940828
+  },
+  {
+   "package": "com.google.android.ext.shared",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/GoogleExtShared/GoogleExtShared.apk",
+   "globalPath": "system/app/GoogleExtShared/GoogleExtShared.apk",
+   "globalVersion": "1",
+   "globalBytes": 16854
+  },
+  {
+   "package": "com.google.android.gms.location.history",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+   "globalPath": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+   "globalVersion": "1.2",
+   "globalBytes": 2700122
+  },
+  {
+   "package": "com.google.android.gms.policy_sidecar_aps",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+   "globalPath": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+   "globalVersion": "251330800025.748366938.748366938",
+   "globalBytes": 29543426
+  },
+  {
+   "package": "com.google.android.googlequicksearchbox",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/VelvetCtS/VelvetCtS.apk",
+   "globalPath": "product/priv-app/VelvetCtS/VelvetCtS.apk",
+   "globalVersion": "17.46.15.ve.arm64",
+   "globalBytes": 320264639
+  },
+  {
+   "package": "com.google.android.gsf",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
+   "globalPath": "system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
+   "globalVersion": "17-16114068",
+   "globalBytes": 1128492
+  },
+  {
+   "package": "com.google.android.inputmethod.latin",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/LatinImeGoogle/LatinImeGoogle.apk",
+   "globalPath": "product/app/LatinImeGoogle/LatinImeGoogle.apk",
+   "globalVersion": "17.8.4.939743344-release-arm64-v8a",
+   "globalBytes": 79912262
+  },
+  {
+   "package": "com.google.android.marvin.talkback",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/talkback/talkback.apk",
+   "globalPath": "product/app/talkback/talkback.apk",
+   "globalVersion": "17.0.1.926549743",
+   "globalBytes": 44435283
+  },
+  {
+   "package": "com.google.android.partnersetup",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+   "globalPath": "product/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+   "globalVersion": "100.966231907",
+   "globalBytes": 1661605
+  },
+  {
+   "package": "com.google.android.printservice.recommendation",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+   "globalPath": "system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+   "globalVersion": "1.3.0",
+   "globalBytes": 201324
+  },
+  {
+   "package": "com.google.android.setupwizard",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/SetupWizard/SetupWizard.apk",
+   "globalPath": "system_ext/priv-app/SetupWizard/SetupWizard.apk",
+   "globalVersion": "236.951275005",
+   "globalBytes": 19607420
+  },
+  {
+   "package": "com.google.android.webview",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/WebViewGoogle64/WebViewGoogle64.apk",
+   "globalPath": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+   "globalVersion": "150.0.7871.181",
+   "globalBytes": 263128038
+  },
+  {
+   "package": "com.hyper.gallery.plugin",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/HyperGalleryPluginGlobal/HyperGalleryPluginGlobal.apk",
+   "globalPath": "product/app/HyperGalleryPluginGlobal/HyperGalleryPluginGlobal.apk",
+   "globalVersion": "5.4.2.6-global",
+   "globalBytes": 20191094
+  },
+  {
+   "package": "com.lbe.security.miui",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/AuthManager/AuthManager.apk",
+   "globalPath": "system_ext/priv-app/AuthManager/AuthManager.apk",
+   "globalVersion": "4.0.0",
+   "globalBytes": 7740352
+  },
+  {
+   "package": "com.mfashiongallery.emag",
+   "class": "CN_ONLY",
+   "devicePath": "/data/app/MIGalleryLockscreen/base.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.milink.service",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiLinkOS4Cn/MiLinkOS4Cn.apk",
+   "globalPath": "product/app/MiLinkOS4Global/MiLinkOS4Global.apk",
+   "globalVersion": "18.2.0.11.2608151637-global",
+   "globalBytes": 72708268
+  },
+  {
+   "package": "com.miui.accessibility",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MIUIAccessibility/MIUIAccessibility.apk",
+   "globalPath": "product/priv-app/MIUIAccessibility/MIUIAccessibility.apk",
+   "globalVersion": "V0.9.3.GL",
+   "globalBytes": 4517094
+  },
+  {
+   "package": "com.miui.aod",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MIUIAod/MIUIAod.apk",
+   "globalPath": "product/priv-app/MIUIAod/MIUIAod.apk",
+   "globalVersion": "DEV-2455.1.0.1-09282249",
+   "globalBytes": 57622272
+  },
+  {
+   "package": "com.miui.audiomonitor",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+   "globalPath": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+   "globalVersion": "17.4.0.11",
+   "globalBytes": 9779344
+  },
+  {
+   "package": "com.miui.autoui.ext",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+   "globalPath": "system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+   "globalVersion": "17",
+   "globalBytes": 12695
+  },
+  {
+   "package": "com.miui.backup",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/Backup/Backup.apk",
+   "globalPath": "product/priv-app/Backup/Backup.apk",
+   "globalVersion": "7.2.1.1-OS4",
+   "globalBytes": 15109625
+  },
+  {
+   "package": "com.miui.bugreport",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiBugReportOS4/MiBugReportOS4.apk",
+   "globalPath": "product/app/MiBugReportOS4Global/MiBugReportOS4Global.apk",
+   "globalVersion": "18.0.3.12",
+   "globalBytes": 26430659
+  },
+  {
+   "package": "com.miui.calculator",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUICalculator/base.apk",
+   "globalPath": "product/data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk",
+   "globalVersion": "17.3.0",
+   "globalBytes": 9885952
+  },
+  {
+   "package": "com.miui.cit",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MiuiCit/MiuiCit.apk",
+   "globalPath": "product/app/MiuiCit/MiuiCit.apk",
+   "globalVersion": "2.0.0",
+   "globalBytes": 4696773
+  },
+  {
+   "package": "com.miui.cleaner",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MIUICleanMasterGlobal-cleaner/MIUICleanMasterGlobal-cleaner.apk",
+   "globalPath": "product/priv-app/MIUICleanMasterGlobal-cleaner/MIUICleanMasterGlobal-cleaner.apk",
+   "globalVersion": "1064.1.260916.release",
+   "globalBytes": 39696643
+  },
+  {
+   "package": "com.miui.cloudbackup",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIUICloudBackup/MIUICloudBackup.apk",
+   "globalPath": "product/priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk",
+   "globalVersion": "1.12.1.6.52.2",
+   "globalBytes": 9036114
+  },
+  {
+   "package": "com.miui.cloudservice",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MIUICloudService/MIUICloudService.apk",
+   "globalPath": "product/app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk",
+   "globalVersion": "1.12.0.10.22",
+   "globalBytes": 23274571
+  },
+  {
+   "package": "com.miui.compass",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUICompass/base.apk",
+   "globalPath": "mi_ext/product/data-app/MIUICompassGlobal/MIUICompassGlobal.apk",
+   "globalVersion": "17.1.4.0",
+   "globalBytes": 5202489
+  },
+  {
+   "package": "com.miui.contentcatcher",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/ContentCatcherOS4/ContentCatcherOS4.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.miui.core",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/XmsCore/XmsCore.apk",
+   "globalPath": "product/app/XmsCore/XmsCore.apk",
+   "globalVersion": "1.20.2.5-13",
+   "globalBytes": 4286582
+  },
+  {
+   "package": "com.miui.extraphoto",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+   "globalPath": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+   "globalVersion": "2.2.1.0.1-global",
+   "globalBytes": 102465942
+  },
+  {
+   "package": "com.miui.gallery",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk",
+   "globalPath": "product/priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk",
+   "globalVersion": "5.4.2.26-1008-global",
+   "globalBytes": 111610822
+  },
+  {
+   "package": "com.miui.guardprovider",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MIUIGuardProvider/MIUIGuardProvider.apk",
+   "globalPath": "product/app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk",
+   "globalVersion": "3.0.1-20260708.1",
+   "globalBytes": 4553598
+  },
+  {
+   "package": "com.miui.home",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MiuiHome/MiuiHome.apk",
+   "globalPath": "product/priv-app/MiuiHome/MiuiHome.apk",
+   "globalVersion": "RELEASE-8.01.02.9248-261013-11112305-R",
+   "globalBytes": 58883171
+  },
+  {
+   "package": "com.miui.huanji",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUIHuanjiGlobal/base.apk",
+   "globalPath": "mi_ext/product/data-app/MIUIHuanjiGlobal/MIUIHuanjiGlobal.apk",
+   "globalVersion": "4.6.2.0",
+   "globalBytes": 31902750
+  },
+  {
+   "package": "com.miui.mediaeditor",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIMediaEditorGlobal/base.apk",
+   "globalPath": "product/data-app/MIMediaEditorGlobal/MIMediaEditorGlobal.apk",
+   "globalVersion": "2.10.43.0.6-global",
+   "globalBytes": 257698246
+  },
+  {
+   "package": "com.miui.mediaviewer",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MediaViewer/MediaViewer.apk",
+   "globalPath": "product/app/MediaViewerGlobal/MediaViewerGlobal.apk",
+   "globalVersion": "v2104260902(MediaViewer-Global-ROM)",
+   "globalBytes": 48373338
+  },
+  {
+   "package": "com.miui.micloudsync",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MIUIMiCloudSync/MIUIMiCloudSync.apk",
+   "globalPath": "product/app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk",
+   "globalVersion": "1.12.0.2.00",
+   "globalBytes": 1032006
+  },
+  {
+   "package": "com.miui.miservice",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIService/base.apk",
+   "globalPath": "product/priv-app/MIServiceGlobal/MIServiceGlobal.apk",
+   "globalVersion": "18.0.1.0.gb",
+   "globalBytes": 4960921
+  },
+  {
+   "package": "com.miui.mishare.connectivity",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIShare/MIShare.apk",
+   "globalPath": "product/priv-app/MIShareGlobal/MIShareGlobal.apk",
+   "globalVersion": "5.4.1.global_20260914_1648",
+   "globalBytes": 20945545
+  },
+  {
+   "package": "com.miui.misightservice",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiSightServiceCn/MiSightServiceCn.apk",
+   "globalPath": "system_ext/app/MiSightService/MiSightService.apk",
+   "globalVersion": "0.9.5",
+   "globalBytes": 10237784
+  },
+  {
+   "package": "com.miui.misound",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MiSound/MiSound.apk",
+   "globalPath": "product/app/MiSound/MiSound.apk",
+   "globalVersion": "16-4.0-4-20260917",
+   "globalBytes": 19592068
+  },
+  {
+   "package": "com.miui.miwallpaper",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MiWallpaper/MiWallpaper.apk",
+   "globalPath": "product/app/MiWallpaper/MiWallpaper.apk",
+   "globalVersion": "7.1.3-ALPHA-09201915",
+   "globalBytes": 11569808
+  },
+  {
+   "package": "com.miui.notes",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUINotes/base.apk",
+   "globalPath": "mi_ext/product/data-app/MIUINotes/MIUINotes.apk",
+   "globalVersion": "3.2.7.9",
+   "globalBytes": 85743426
+  },
+  {
+   "package": "com.miui.notification",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUINotificationCenter/MIUINotificationCenter.apk",
+   "globalPath": "product/app/MIUINotificationCenter/MIUINotificationCenter.apk",
+   "globalVersion": "4.1.3.2.0",
+   "globalBytes": 12377145
+  },
+  {
+   "package": "com.miui.passwords",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/MiuiPasswords/MiuiPasswords.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.miui.personalassistant",
+   "class": "CN_ONLY",
+   "devicePath": "/product/priv-app/MIUIPersonalAssistantPhoneOS4/MIUIPersonalAssistantPhoneOS4.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.miui.phrase",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+   "globalPath": "product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+   "globalVersion": "5.7.4",
+   "globalBytes": 5802493
+  },
+  {
+   "package": "com.miui.powerinsight",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/PowerInsight/PowerInsight.apk",
+   "globalPath": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+   "globalVersion": "17",
+   "globalBytes": 2880601
+  },
+  {
+   "package": "com.miui.powerkeeper",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/PowerKeeper/PowerKeeper.apk",
+   "globalPath": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+   "globalVersion": "4.2.00",
+   "globalBytes": 10558306
+  },
+  {
+   "package": "com.miui.qr",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/DeviceInfoQR/DeviceInfoQR.apk",
+   "globalPath": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+   "globalVersion": "2026_09_03_20_41",
+   "globalBytes": 2149686
+  },
+  {
+   "package": "com.miui.rom",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/framework/framework-ext-res/framework-ext-res.apk",
+   "globalPath": "system_ext/framework/framework-ext-res/framework-ext-res.apk",
+   "globalVersion": "1.11.0.0",
+   "globalBytes": 7051747
+  },
+  {
+   "package": "com.miui.screenrecorder",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUIScreenRecorder/base.apk",
+   "globalPath": "product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk",
+   "globalVersion": "4.16.2.9.0",
+   "globalBytes": 4379668
+  },
+  {
+   "package": "com.miui.screenshot",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUIScreenshot/MIUIScreenshot.apk",
+   "globalPath": "product/app/MIUIScreenshot/MIUIScreenshot.apk",
+   "globalVersion": "RELEASE-1.6.3.41-09181700",
+   "globalBytes": 17185488
+  },
+  {
+   "package": "com.miui.securityadd",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+   "globalPath": "product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+   "globalVersion": "9.12.12-260901.1.1",
+   "globalBytes": 27682019
+  },
+  {
+   "package": "com.miui.securitycenter",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk",
+   "globalPath": "product/priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk",
+   "globalVersion": "13.6.8-261019.1.1",
+   "globalBytes": 109671978
+  },
+  {
+   "package": "com.miui.securitycore",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+   "globalPath": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+   "globalVersion": "4.4.4.4-4-260914",
+   "globalBytes": 24240985
+  },
+  {
+   "package": "com.miui.server.litert",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/MiLiteRTServiceStub/MiLiteRTServiceStub.apk",
+   "globalPath": "system_ext/priv-app/MiLiteRTServiceStub/MiLiteRTServiceStub.apk",
+   "globalVersion": "17",
+   "globalBytes": 53655
+  },
+  {
+   "package": "com.miui.system",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/miuisystem/miuisystem.apk",
+   "globalPath": "system_ext/app/miuisystem/miuisystem.apk",
+   "globalVersion": "1.15.0.0",
+   "globalBytes": 1621052
+  },
+  {
+   "package": "com.miui.touchassistant",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+   "globalPath": "product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+   "globalVersion": "17.0.0.9.0",
+   "globalBytes": 6359883
+  },
+  {
+   "package": "com.miui.vsimcore",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/VsimCore/VsimCore.apk",
+   "globalPath": "system_ext/app/VsimCore/VsimCore.apk",
+   "globalVersion": "1.1.4",
+   "globalBytes": 1496522
+  },
+  {
+   "package": "com.miui.weather2",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MIUIWeatherGlobal/base.apk",
+   "globalPath": "product/data-app/MIUIWeatherGlobal/MIUIWeatherGlobal.apk",
+   "globalVersion": "G-18.0.0.28-R",
+   "globalBytes": 47552386
+  },
+  {
+   "package": "com.miui.yellowpage",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIUIYellowPageGlobal/MIUIYellowPageGlobal.apk",
+   "globalPath": "mi_ext/product/priv-app/MIUIYellowPageGlobal/MIUIYellowPageGlobal.apk",
+   "globalVersion": "24.0.260731",
+   "globalBytes": 6431224
+  },
+  {
+   "package": "com.miuix.editor",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiuixEditor/MiuixEditor.apk",
+   "globalPath": "product/app/MiuixEditor_global/MiuixEditor_global.apk",
+   "globalVersion": "17",
+   "globalBytes": 1133728
+  },
+  {
+   "package": "com.mobiletools.systemhelper",
+   "class": "CN_ONLY",
+   "devicePath": "/system/priv-app/com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.os.callservice",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/VoipServiceKit/VoipServiceKit.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.qti.dcf",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/dcf/dcf.apk",
+   "globalPath": "system_ext/priv-app/dcf/dcf.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 8542
+  },
+  {
+   "package": "com.qti.ltebc",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+   "globalPath": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+   "globalVersion": "MSDC_LA_5.4.06.00.0",
+   "globalBytes": 2391018
+  },
+  {
+   "package": "com.qti.phone",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/QtiTelephony/QtiTelephony.apk",
+   "globalPath": "system_ext/priv-app/QtiTelephony/QtiTelephony.apk",
+   "globalVersion": "17",
+   "globalBytes": 496285
+  },
+  {
+   "package": "com.qti.qcc",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/QCC/QCC.apk",
+   "globalPath": "system_ext/app/QCC/QCC.apk",
+   "globalVersion": "QCC17.0-20260527-b0d04e1",
+   "globalBytes": 1193537
+  },
+  {
+   "package": "com.qti.qualcomm.deviceinfo",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/DeviceInfo/DeviceInfo.apk",
+   "globalPath": "system_ext/app/DeviceInfo/DeviceInfo.apk",
+   "globalVersion": "17",
+   "globalBytes": 250354
+  },
+  {
+   "package": "com.qti.service.colorservice",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/colorservice/colorservice.apk",
+   "globalPath": "system_ext/app/colorservice/colorservice.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 41367
+  },
+  {
+   "package": "com.qualcomm.atfwd",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/atfwd/atfwd.apk",
+   "globalPath": "system_ext/app/atfwd/atfwd.apk",
+   "globalVersion": "17",
+   "globalBytes": 53662
+  },
+  {
+   "package": "com.qualcomm.qcrilmsgtunnel",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+   "globalPath": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+   "globalVersion": "17",
+   "globalBytes": 668062
+  },
+  {
+   "package": "com.qualcomm.qti.confdialer",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/ConferenceDialer/ConferenceDialer.apk",
+   "globalPath": "product/app/ConferenceDialer/ConferenceDialer.apk",
+   "globalVersion": "17",
+   "globalBytes": 3066551
+  },
+  {
+   "package": "com.qualcomm.qti.ims",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/imssettings/imssettings.apk",
+   "globalPath": "system_ext/app/imssettings/imssettings.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 5456371
+  },
+  {
+   "package": "com.qualcomm.qti.poweroffalarm",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+   "globalPath": "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+   "globalVersion": "17",
+   "globalBytes": 41459
+  },
+  {
+   "package": "com.qualcomm.qti.powersavemode",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+   "globalPath": "system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+   "globalVersion": "17",
+   "globalBytes": 29333
+  },
+  {
+   "package": "com.qualcomm.qti.qcolor",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/QColor/QColor.apk",
+   "globalPath": "system_ext/app/QColor/QColor.apk",
+   "globalVersion": "17",
+   "globalBytes": 787089
+  },
+  {
+   "package": "com.qualcomm.qti.remoteSimlockAuth",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+   "globalPath": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+   "globalVersion": "17",
+   "globalBytes": 8607
+  },
+  {
+   "package": "com.qualcomm.qti.ridemodeaudio",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/RideModeAudio/RideModeAudio.apk",
+   "globalPath": "product/app/RideModeAudio/RideModeAudio.apk",
+   "globalVersion": "17",
+   "globalBytes": 8321265
+  },
+  {
+   "package": "com.qualcomm.qti.server.qtiwifi",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/QtiWifiService/QtiWifiService.apk",
+   "globalPath": "system_ext/priv-app/QtiWifiService/QtiWifiService.apk",
+   "globalVersion": "17",
+   "globalBytes": 327116
+  },
+  {
+   "package": "com.qualcomm.qti.server.wigig.tethering.rro",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+   "globalPath": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 8542
+  },
+  {
+   "package": "com.qualcomm.qti.services.systemhelper",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+   "globalPath": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+   "globalVersion": "1.1",
+   "globalBytes": 29086
+  },
+  {
+   "package": "com.qualcomm.qti.uim",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/remotesimlockservice/remotesimlockservice.apk",
+   "globalPath": "product/app/remotesimlockservice/remotesimlockservice.apk",
+   "globalVersion": "17",
+   "globalBytes": 24990
+  },
+  {
+   "package": "com.qualcomm.qti.uimGbaApp",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/uimgbaservice/uimgbaservice.apk",
+   "globalPath": "product/app/uimgbaservice/uimgbaservice.apk",
+   "globalVersion": "17",
+   "globalBytes": 24990
+  },
+  {
+   "package": "com.qualcomm.qti.workloadclassifier",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/workloadclassifier/workloadclassifier.apk",
+   "globalPath": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+   "globalVersion": "17",
+   "globalBytes": 577950
+  },
+  {
+   "package": "com.qualcomm.qti.xrcb",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/xrcbservice/xrcbservice.apk",
+   "globalPath": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+   "globalVersion": "17",
+   "globalBytes": 49907
+  },
+  {
+   "package": "com.qualcomm.qti.xrvd.service",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/xrvdservice/xrvdservice.apk",
+   "globalPath": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+   "globalVersion": "17",
+   "globalBytes": 86771
+  },
+  {
+   "package": "com.qualcomm.qti.xrwifi",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+   "globalPath": "system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+   "globalVersion": "0.1.3",
+   "globalBytes": 58099
+  },
+  {
+   "package": "com.qualcomm.uimremoteclient",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/uimremoteclient/uimremoteclient.apk",
+   "globalPath": "product/app/uimremoteclient/uimremoteclient.apk",
+   "globalVersion": "17",
+   "globalBytes": 123359
+  },
+  {
+   "package": "com.qualcomm.uimremoteserver",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/uimremoteserver/uimremoteserver.apk",
+   "globalPath": "product/app/uimremoteserver/uimremoteserver.apk",
+   "globalVersion": "17",
+   "globalBytes": 115167
+  },
+  {
+   "package": "com.qualcomm.wfd.service",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/WfdService/WfdService.apk",
+   "globalPath": "system_ext/priv-app/WfdService/WfdService.apk",
+   "globalVersion": "2.0",
+   "globalBytes": 139927
+  },
+  {
+   "package": "com.wapi.wapicertmanage",
+   "class": "CN_ONLY",
+   "devicePath": "/system/app/WapiCertManage/WapiCertManage.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.account",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUIXiaomiAccountGlobal/MIUIXiaomiAccountGlobal.apk",
+   "globalPath": "product/app/MIUIXiaomiAccountGlobal/MIUIXiaomiAccountGlobal.apk",
+   "globalVersion": "R-26.09.24.00",
+   "globalBytes": 27817604
+  },
+  {
+   "package": "com.xiaomi.aiasst.vision",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/AiasstVision/AiasstVision.apk",
+   "globalPath": "product/app/AiAsstVision/AiAsstVision.apk",
+   "globalVersion": "5.14.4.60",
+   "globalBytes": 48316621
+  },
+  {
+   "package": "com.xiaomi.aicr",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MIUIAICR/MIUIAICR.apk",
+   "globalPath": "product/priv-app/MIUIAICR/MIUIAICR.apk",
+   "globalVersion": "4.12.27",
+   "globalBytes": 83278127
+  },
+  {
+   "package": "com.xiaomi.aiservice",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/AIService/AIService.apk",
+   "globalPath": "product/priv-app/AIService/AIService.apk",
+   "globalVersion": "4.2.12_8560455_260910_exp",
+   "globalBytes": 11953907
+  },
+  {
+   "package": "com.xiaomi.aon",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/MiAONServiceW/MiAONServiceW.apk",
+   "globalPath": "mi_ext/product/app/MiAONServiceW/MiAONServiceW.apk",
+   "globalVersion": "5.0.131",
+   "globalBytes": 17329991
+  },
+  {
+   "package": "com.xiaomi.apn",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/CarrierStudioApn/CarrierStudioApn.apk",
+   "globalPath": "system_ext/priv-app/CarrierStudioApn/CarrierStudioApn.apk",
+   "globalVersion": "26.0.0",
+   "globalBytes": 103398
+  },
+  {
+   "package": "com.xiaomi.barrage",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MiuiBarrage/MiuiBarrage.apk",
+   "globalPath": "product/priv-app/MIUIBarrage/MIUIBarrage.apk",
+   "globalVersion": "1.1.13",
+   "globalBytes": 1649888
+  },
+  {
+   "package": "com.xiaomi.bestphotos",
+   "class": "CN_ONLY",
+   "devicePath": "/data/app/MIUIBestPhotos/base.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.bluetooth",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/BluetoothExtension/BluetoothExtension.apk",
+   "globalPath": "system_ext/app/BluetoothExtension/BluetoothExtension.apk",
+   "globalVersion": "17",
+   "globalBytes": 30950370
+  },
+  {
+   "package": "com.xiaomi.cameramind",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/CameraMind/CameraMind.apk",
+   "globalPath": "system_ext/app/CameraMind/CameraMind.apk",
+   "globalVersion": "1.0.0",
+   "globalBytes": 4574067
+  },
+  {
+   "package": "com.xiaomi.cameratools",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/CameraTools_beta/CameraTools_beta.apk",
+   "globalPath": "product/app/CameraTools_beta/CameraTools_beta.apk",
+   "globalVersion": "26.06.22.17.0",
+   "globalBytes": 17575213
+  },
+  {
+   "package": "com.xiaomi.carrierconfig",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/CarrierStudioCarrierConfig/CarrierStudioCarrierConfig.apk",
+   "globalPath": "system_ext/priv-app/CarrierStudioCarrierConfig/CarrierStudioCarrierConfig.apk",
+   "globalVersion": "1.0.0",
+   "globalBytes": 526751
+  },
+  {
+   "package": "com.xiaomi.continuity.sdkapp",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/LyraSdkSpp/LyraSdkSpp.apk",
+   "globalPath": "product/app/LyraSdkSpp/LyraSdkSpp.apk",
+   "globalVersion": "6.0.434.10.0905144",
+   "globalBytes": 2293008
+  },
+  {
+   "package": "com.xiaomi.devauth",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MiDevAuthService/MiDevAuthService.apk",
+   "globalPath": "product/app/MiDevAuthService/MiDevAuthService.apk",
+   "globalVersion": "1.0.260831",
+   "globalBytes": 6764173
+  },
+  {
+   "package": "com.xiaomi.digitalkey",
+   "class": "CN_ONLY",
+   "devicePath": "/system_ext/app/digitalkey/digitalkey.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.ecc",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/CarrierStudioEcc/CarrierStudioEcc.apk",
+   "globalPath": "system_ext/priv-app/CarrierStudioEcc/CarrierStudioEcc.apk",
+   "globalVersion": "4.0.0",
+   "globalBytes": 25049
+  },
+  {
+   "package": "com.xiaomi.finddevice",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk",
+   "globalPath": "product/priv-app/MiuiFindDevice/MiuiFindDevice.apk",
+   "globalVersion": "20.0.8",
+   "globalBytes": 6131100
+  },
+  {
+   "package": "com.xiaomi.gnss.polaris",
+   "class": "CN_ONLY",
+   "devicePath": "/system_ext/priv-app/Polaris/Polaris.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.healthkit",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/Healthkit/Healthkit.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.hypercomm",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/HyperComm/HyperComm.apk",
+   "globalPath": "system_ext/priv-app/HyperComm/HyperComm.apk",
+   "globalVersion": "15.0.0",
+   "globalBytes": 2007861
+  },
+  {
+   "package": "com.xiaomi.joyose",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/system/app/Joyose/Joyose.apk",
+   "globalPath": "mi_ext/product/app/Joyose/Joyose.apk",
+   "globalVersion": "2.5.32",
+   "globalBytes": 2341790
+  },
+  {
+   "package": "com.xiaomi.macro",
+   "class": "CN_ONLY",
+   "devicePath": "/product/app/com.xiaomi.macro/com.xiaomi.macro.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.mi_connect_service",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/mi_connect_service/mi_connect_service.apk",
+   "globalPath": "product/app/mi_connect_service/mi_connect_service.apk",
+   "globalVersion": "6.0.434.10",
+   "globalBytes": 25522694
+  },
+  {
+   "package": "com.xiaomi.micloud.sdk",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+   "globalPath": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+   "globalVersion": "2.0.0.0",
+   "globalBytes": 270821
+  },
+  {
+   "package": "com.xiaomi.mirror",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MirrorOS4/MirrorOS4.apk",
+   "globalPath": "product/priv-app/MirrorOS4/MirrorOS4.apk",
+   "globalVersion": "18.01.07-26.08.13.global",
+   "globalBytes": 27370972
+  },
+  {
+   "package": "com.xiaomi.mis",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIS/MIS.apk",
+   "globalPath": "product/app/MIS/MIS.apk",
+   "globalVersion": "3.0.0-2026040919",
+   "globalBytes": 20573499
+  },
+  {
+   "package": "com.xiaomi.misettings",
+   "class": "SAME_PATH",
+   "devicePath": "/product/priv-app/MISettings/MISettings.apk",
+   "globalPath": "product/priv-app/MISettings/MISettings.apk",
+   "globalVersion": "16.4.260921.00",
+   "globalBytes": 28053954
+  },
+  {
+   "package": "com.xiaomi.mtb",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/ModemTestBox/ModemTestBox.apk",
+   "globalPath": "system_ext/app/ModemTestBox/ModemTestBox.apk",
+   "globalVersion": "17",
+   "globalBytes": 2684029
+  },
+  {
+   "package": "com.xiaomi.phone",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/HyperPhone/HyperPhone.apk",
+   "globalPath": "system_ext/priv-app/HyperPhone/HyperPhone.apk",
+   "globalVersion": "15.0.3",
+   "globalBytes": 43220269
+  },
+  {
+   "package": "com.xiaomi.registration",
+   "class": "CN_ONLY",
+   "devicePath": "/product/priv-app/AutoRegistration/AutoRegistration.apk",
+   "globalPath": null,
+   "globalVersion": null,
+   "globalBytes": null
+  },
+  {
+   "package": "com.xiaomi.scanner",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/MiuiScanner/base.apk",
+   "globalPath": "mi_ext/product/data-app/MiuiScanner/MiuiScanner.apk",
+   "globalVersion": "13.2204.30",
+   "globalBytes": 16459132
+  },
+  {
+   "package": "com.xiaomi.simactivate.service",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/XiaomiSimActivateServiceCn/XiaomiSimActivateServiceCn.apk",
+   "globalPath": "product/app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk",
+   "globalVersion": "26.09.08-R",
+   "globalBytes": 9643288
+  },
+  {
+   "package": "com.xiaomi.smarthome",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/data/app/SmartHome/base.apk",
+   "globalPath": "mi_ext/product/data-app/SmartHome/SmartHome.apk",
+   "globalVersion": "11.1.842",
+   "globalBytes": 120348454
+  },
+  {
+   "package": "com.xiaomi.touchservice",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/TouchService/TouchService.apk",
+   "globalPath": "system_ext/priv-app/TouchService/TouchService.apk",
+   "globalVersion": "17",
+   "globalBytes": 49639
+  },
+  {
+   "package": "com.xiaomi.trustservice",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MiTrustService/MiTrustService.apk",
+   "globalPath": "product/app/MiTrustService/MiTrustService.apk",
+   "globalVersion": "1.2.260825",
+   "globalBytes": 6618863
+  },
+  {
+   "package": "com.xiaomi.ugd",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+   "globalPath": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+   "globalVersion": "1.2.3",
+   "globalBytes": 25392
+  },
+  {
+   "package": "com.xiaomi.xmsf",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/XiaomiServiceFrameworkGlobal/XiaomiServiceFrameworkGlobal.apk",
+   "globalPath": "product/app/XiaomiServiceFrameworkGlobal/XiaomiServiceFrameworkGlobal.apk",
+   "globalVersion": "6.2.42-G",
+   "globalBytes": 4056794
+  },
+  {
+   "package": "com.xiaomi.xmsfkeeper",
+   "class": "OTHER_FLAVOUR",
+   "devicePath": "/product/app/XMSFKeeperCN/XMSFKeeperCN.apk",
+   "globalPath": "product/app/XMSFKeeperAll/XMSFKeeperAll.apk",
+   "globalVersion": "1.0.8",
+   "globalBytes": 29354
+  },
+  {
+   "package": "miui.systemui.plugin",
+   "class": "SAME_PATH",
+   "devicePath": "/product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "globalPath": "product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+   "globalVersion": "18.3.2.57.0",
+   "globalBytes": 25293980
+  },
+  {
+   "package": "org.codeaurora.ims",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/ims/ims.apk",
+   "globalPath": "system_ext/priv-app/ims/ims.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 914699
+  },
+  {
+   "package": "vendor.qti.bluetooth.xpan",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/priv-app/Xpan/Xpan.apk",
+   "globalPath": "system_ext/priv-app/Xpan/Xpan.apk",
+   "globalVersion": "1.0.1",
+   "globalBytes": 213406
+  },
+  {
+   "package": "vendor.qti.data.ntnsatapp",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/NtnSatApp/NtnSatApp.apk",
+   "globalPath": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+   "globalVersion": "17.1",
+   "globalBytes": 90526
+  },
+  {
+   "package": "vendor.qti.imsdatachannel",
+   "class": "SAME_PATH",
+   "devicePath": "/system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+   "globalPath": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+   "globalVersion": "17",
+   "globalBytes": 131486
+  },
+  {
+   "package": "android.autoinstalls.config.Xiaomi.model",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/PlayAutoInstallStubApp/PlayAutoInstallStubApp.apk",
+   "globalVersion": "1",
+   "globalBytes": 12897
+  },
+  {
+   "package": "cn.wps.xiaomi.abroad.lite",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/data-app/GlobalWPSLITE/GlobalWPSLITE.apk",
+   "globalVersion": "2.6.9",
+   "globalBytes": 9429281
+  },
+  {
+   "package": "com.android.angle",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/ANGLE/ANGLE.apk",
+   "globalVersion": "100",
+   "globalBytes": 9307020
+  },
+  {
+   "package": "com.android.bookmarkprovider",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/app/BookmarkProvider/BookmarkProvider.apk",
+   "globalVersion": "17",
+   "globalBytes": 25328
+  },
+  {
+   "package": "com.android.deskclocklib.res20190812",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+   "globalVersion": "2.0",
+   "globalBytes": 33823302
+  },
+  {
+   "package": "com.android.dreams.phototable",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/PhotoTable/PhotoTable.apk",
+   "globalVersion": "17",
+   "globalBytes": 518522
+  },
+  {
+   "package": "com.android.hotwordenrollment.okgoogle",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND/HotwordEnrollmentYGoogleHEXAGON_WIDEBAND.apk",
+   "globalVersion": "17",
+   "globalBytes": 353587
+  },
+  {
+   "package": "com.android.hotwordenrollment.xgoogle",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND/HotwordEnrollmentXGoogleHEXAGON_WIDEBAND.apk",
+   "globalVersion": "17",
+   "globalBytes": 312534
+  },
+  {
+   "package": "com.android.privatespace",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/priv-app/PrivateSpace/PrivateSpace.apk",
+   "globalVersion": "17",
+   "globalBytes": 2643699
+  },
+  {
+   "package": "com.android.security.fsverity_metadata.system",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/etc/security/fsverity/BuildManifest.apk",
+   "globalVersion": "17",
+   "globalBytes": 20900
+  },
+  {
+   "package": "com.android.security.fsverity_metadata.system_ext",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/etc/security/fsverity/BuildManifestSystemExt.apk",
+   "globalVersion": "17",
+   "globalBytes": 29092
+  },
+  {
+   "package": "com.dti.aone",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/com.dti.aone/com.dti.aone.apk",
+   "globalVersion": "22.4.31-754",
+   "globalBytes": 12814460
+  },
+  {
+   "package": "com.dti.millicom",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/com.dti.millicom/com.dti.millicom.apk",
+   "globalVersion": "22.0.15-436",
+   "globalBytes": 11555671
+  },
+  {
+   "package": "com.facebook.appmanager",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/pangu/system/app/facebook-appmanager/facebook-appmanager.apk",
+   "globalVersion": "132.0.26",
+   "globalBytes": 6230839
+  },
+  {
+   "package": "com.facebook.services",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/pangu/system/priv-app/facebook-services/facebook-services.apk",
+   "globalVersion": "163.0.36",
+   "globalBytes": 3976495
+  },
+  {
+   "package": "com.facebook.system",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/pangu/system/priv-app/facebook-installer/facebook-installer.apk",
+   "globalVersion": "132.0.26",
+   "globalBytes": 521504
+  },
+  {
+   "package": "com.google.ambient.streaming",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/CrossDeviceServices/CrossDeviceServices.apk",
+   "globalVersion": "1.1.2",
+   "globalBytes": 33307
+  },
+  {
+   "package": "com.google.android.aicore",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/AiCore/AiCore.apk",
+   "globalVersion": "0.stub.oem.stub_aicore_20260302.01_RC00.877448964",
+   "globalBytes": 21019
+  },
+  {
+   "package": "com.google.android.apps.bard",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/Gemini_arm64/Gemini_arm64.apk",
+   "globalVersion": "1.0.946899233",
+   "globalBytes": 5658595
+  },
+  {
+   "package": "com.google.android.apps.docs",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Drive/Drive.apk",
+   "globalVersion": "2.26.307.6.all.alldpi",
+   "globalBytes": 64867013
+  },
+  {
+   "package": "com.google.android.apps.maps",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Maps/Maps.apk",
+   "globalVersion": "26.23.01.924285238",
+   "globalBytes": 164965630
+  },
+  {
+   "package": "com.google.android.apps.messaging",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/Messages_arm64_xxxhdpi/Messages_arm64_xxxhdpi.apk",
+   "globalVersion": "messages.android_20260720_05_RC00.phone_dynamic",
+   "globalBytes": 189416457
+  },
+  {
+   "package": "com.google.android.apps.photos",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Photos/Photos.apk",
+   "globalVersion": "7.86.0.956040398",
+   "globalBytes": 160953251
+  },
+  {
+   "package": "com.google.android.apps.safetyhub",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/PersonalSafety/PersonalSafety.apk",
+   "globalVersion": "2026.06.25.937868381.0-release_gms",
+   "globalBytes": 26058991
+  },
+  {
+   "package": "com.google.android.apps.subscriptions.red",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/GoogleOne_arm64/GoogleOne_arm64.apk",
+   "globalVersion": "1.291.842200972",
+   "globalBytes": 28289333
+  },
+  {
+   "package": "com.google.android.apps.tachyon",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Meet/Meet.apk",
+   "globalVersion": "370.0.954867028.duo.android_20260727.00_p2",
+   "globalBytes": 114741318
+  },
+  {
+   "package": "com.google.android.apps.wellbeing",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/Wellbeing/Wellbeing.apk",
+   "globalVersion": "1.45.943090596 (856337)",
+   "globalBytes": 30550057
+  },
+  {
+   "package": "com.google.android.apps.youtube.music",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/YTMusic/YTMusic.apk",
+   "globalVersion": "9.31.51",
+   "globalBytes": 69066976
+  },
+  {
+   "package": "com.google.android.as",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/AndroidSystemIntelligence_Features_arm64/AndroidSystemIntelligence_Features_arm64.apk",
+   "globalVersion": "C.5.playstore.oemfull.948771517",
+   "globalBytes": 67830697
+  },
+  {
+   "package": "com.google.android.as.oss",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/PrivateComputeServices_arm64/PrivateComputeServices_arm64.apk",
+   "globalVersion": "1.0.release.960885322",
+   "globalBytes": 39069261
+  },
+  {
+   "package": "com.google.android.captiveportallogin",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle.apk",
+   "globalVersion": "17",
+   "globalBytes": 1559712
+  },
+  {
+   "package": "com.google.android.contacts",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/GoogleContacts/GoogleContacts.apk",
+   "globalVersion": "4.84.30.948689135",
+   "globalBytes": 23196964
+  },
+  {
+   "package": "com.google.android.dialer",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/GoogleDialer_arm64/GoogleDialer_arm64.apk",
+   "globalVersion": "231.0.952151464",
+   "globalBytes": 87074357
+  },
+  {
+   "package": "com.google.android.euicc",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/EuiccGoogle_arm64/EuiccGoogle_arm64.apk",
+   "globalVersion": "D.2.1.944346941-gms",
+   "globalBytes": 16726193
+  },
+  {
+   "package": "com.google.android.feedback",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk",
+   "globalVersion": "17-16114068",
+   "globalBytes": 548748
+  },
+  {
+   "package": "com.google.android.gm",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Gmail2/Gmail2.apk",
+   "globalVersion": "2026.07.27.955297563.Release",
+   "globalBytes": 166075746
+  },
+  {
+   "package": "com.google.android.gms.supervision",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/FamilyLinkParentalControls/FamilyLinkParentalControls.apk",
+   "globalVersion": "1.0.881395152.phone",
+   "globalBytes": 31345884
+  },
+  {
+   "package": "com.google.android.modulemetadata",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/com.google.android.modulemetadata/com.google.android.modulemetadata.apk",
+   "globalVersion": "2026-06-01S+",
+   "globalBytes": 49703
+  },
+  {
+   "package": "com.google.android.networkstack",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk",
+   "globalVersion": "17",
+   "globalBytes": 1206797
+  },
+  {
+   "package": "com.google.android.packageinstaller",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+   "globalVersion": "17-15544436",
+   "globalBytes": 3976288
+  },
+  {
+   "package": "com.google.android.projection.gearhead",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/AndroidAutoStub/AndroidAutoStub.apk",
+   "globalVersion": "1.2.566220-stub",
+   "globalBytes": 4097016
+  },
+  {
+   "package": "com.google.android.syncadapters.calendar",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+   "globalVersion": "2025.10.0-735189449-release",
+   "globalBytes": 3117863
+  },
+  {
+   "package": "com.google.android.trichromelibrary",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
+   "globalVersion": "150.0.7871.186",
+   "globalBytes": 206116066
+  },
+  {
+   "package": "com.google.android.tts",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/SpeechServicesByGoogle/SpeechServicesByGoogle.apk",
+   "globalVersion": "googletts.google-speech-apk_20260618.00_p0.934173343",
+   "globalBytes": 74917114
+  },
+  {
+   "package": "com.google.android.verifier",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/AndroidDeveloperVerifier/AndroidDeveloperVerifier.apk",
+   "globalVersion": "1.0.866414232",
+   "globalBytes": 3105111
+  },
+  {
+   "package": "com.google.android.videos",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/Videos/Videos.apk",
+   "globalVersion": "4.39.4799.947482243.0-release",
+   "globalBytes": 29323539
+  },
+  {
+   "package": "com.google.android.youtube",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/YouTube/YouTube.apk",
+   "globalVersion": "21.31.525",
+   "globalBytes": 129551535
+  },
+  {
+   "package": "com.google.mainline.adservices",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/com.google.mainline.adservices/com.google.mainline.adservices.apk",
+   "globalVersion": "2026-06-01T+",
+   "globalBytes": 21026
+  },
+  {
+   "package": "com.google.mainline.telemetry",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/com.google.mainline.telemetry/com.google.mainline.telemetry.apk",
+   "globalVersion": "2026-06-01S+",
+   "globalBytes": 20958
+  },
+  {
+   "package": "com.mi.android.globalFileexplorer",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/MIUIFileExplorerGlobal/MIUIFileExplorerGlobal.apk",
+   "globalVersion": "V1-260304",
+   "globalBytes": 26535006
+  },
+  {
+   "package": "com.mi.appfinder",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/AppFinder/AppFinder.apk",
+   "globalVersion": "1.22.5",
+   "globalBytes": 33165439
+  },
+  {
+   "package": "com.mi.global.bbs",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/data-app/MICOMMUNITY_OVERSEA/MICOMMUNITY_OVERSEA.apk",
+   "globalVersion": "5.4.39",
+   "globalBytes": 28316747
+  },
+  {
+   "package": "com.mi.global.shop",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/data-app/MISTORE_OVERSEA/MISTORE_OVERSEA.apk",
+   "globalVersion": "4.35.1",
+   "globalBytes": 51665399
+  },
+  {
+   "package": "com.mi.globalbrowser",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/MIBrowserGlobal_builtin_before_2021/MIBrowserGlobal_builtin_before_2021.apk",
+   "globalVersion": "14.54.0.8-gn",
+   "globalBytes": 218745385
+  },
+  {
+   "package": "com.mi.globallayout",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/MIUIGlobalLayout/MIUIGlobalLayout.apk",
+   "globalVersion": "3.2.0.18",
+   "globalBytes": 3502002
+  },
+  {
+   "package": "com.mi.globalminusscreen",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/MIUIGlobalMinusScreenWidget/MIUIGlobalMinusScreenWidget.apk",
+   "globalVersion": "13.33.52",
+   "globalBytes": 22406905
+  },
+  {
+   "package": "com.microsoft.appmanager",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/LinkToWindows/LinkToWindows.apk",
+   "globalVersion": "1.26052.191.0",
+   "globalBytes": 86340918
+  },
+  {
+   "package": "com.microsoft.deviceintegrationservice",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/DeviceIntegrationService/DeviceIntegrationService.apk",
+   "globalVersion": "2.26061.7.6.0",
+   "globalBytes": 3269248
+  },
+  {
+   "package": "com.microsoftsdk.crossdeviceservicebroker",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/app/CrossDeviceServiceBroker/CrossDeviceServiceBroker.apk",
+   "globalVersion": "17",
+   "globalBytes": 20965
+  },
+  {
+   "package": "com.miui.android.fashiongallery",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk",
+   "globalVersion": "4.990.5",
+   "globalBytes": 32935603
+  },
+  {
+   "package": "com.miui.cotaservice",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/LatinCotaService/LatinCotaService.apk",
+   "globalVersion": "3.0.0.ms",
+   "globalBytes": 152757
+  },
+  {
+   "package": "com.miui.euicc",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/MIUIEsimLPA/MIUIEsimLPA.apk",
+   "globalVersion": "5.1.2.1",
+   "globalBytes": 9104609
+  },
+  {
+   "package": "com.miui.global.packageinstaller",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/GlobalPackageInstaller/GlobalPackageInstaller.apk",
+   "globalVersion": "3.8.2",
+   "globalBytes": 19455072
+  },
+  {
+   "package": "com.miui.msa.global",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/MSA-Global/MSA-Global.apk",
+   "globalVersion": "2026.03.25.00-release",
+   "globalBytes": 5464834
+  },
+  {
+   "package": "com.miui.player",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/priv-app/MIUIMusicGlobal/MIUIMusicGlobal.apk",
+   "globalVersion": "9.41.02.090411i",
+   "globalBytes": 107131877
+  },
+  {
+   "package": "com.miui.thirdappassistant",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/ThirdAppAssistantGlobal/ThirdAppAssistantGlobal.apk",
+   "globalVersion": "5.8-global",
+   "globalBytes": 6310416
+  },
+  {
+   "package": "com.miui.tsmclient",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/MITSMClientGlobal/MITSMClientGlobal.apk",
+   "globalVersion": "26.08.28.4.g",
+   "globalBytes": 4091832
+  },
+  {
+   "package": "com.miui.videoplayer",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/priv-app/MIUIVideoPlayer/MIUIVideoPlayer.apk",
+   "globalVersion": "2025060109(MiVideo-GROM)",
+   "globalBytes": 99463643
+  },
+  {
+   "package": "com.qti.dpmserviceapp",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
+   "globalVersion": "17",
+   "globalBytes": 78238
+  },
+  {
+   "package": "com.qti.xdivert",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/xdivert/xdivert.apk",
+   "globalVersion": "17",
+   "globalBytes": 5477158
+  },
+  {
+   "package": "com.qualcomm.location",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+   "globalVersion": "17.2026.04.07",
+   "globalBytes": 745886
+  },
+  {
+   "package": "com.wdstechnology.android.kryten",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/priv-app/ConfigurationClient/ConfigurationClient.apk",
+   "globalVersion": "1.0.0",
+   "globalBytes": 437569
+  },
+  {
+   "package": "com.xiaomi.calendar",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/data-app/MiuiCalendarGlobal/MiuiCalendarGlobal.apk",
+   "globalVersion": "G-18.0.7",
+   "globalBytes": 22055515
+  },
+  {
+   "package": "com.xiaomi.discover",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "product/app/MIUISystemAppUpdater/MIUISystemAppUpdater.apk",
+   "globalVersion": "26.06.29.880",
+   "globalBytes": 19796878
+  },
+  {
+   "package": "com.xiaomi.entitlement.o2",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/priv-app/Entitlement/Entitlement.apk",
+   "globalVersion": "17",
+   "globalBytes": 316589
+  },
+  {
+   "package": "com.xiaomi.glgm",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/GameCenterGlobal/GameCenterGlobal.apk",
+   "globalVersion": "3.6.7.27",
+   "globalBytes": 19763626
+  },
+  {
+   "package": "com.xiaomi.incallui",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/XiaomiInCallUI/XiaomiInCallUI.apk",
+   "globalVersion": "1.0.0.8",
+   "globalBytes": 5154027
+  },
+  {
+   "package": "com.xiaomi.mipicks",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "mi_ext/product/app/MIUIMiPicks/MIUIMiPicks.apk",
+   "globalVersion": "602-15.2.4.0",
+   "globalBytes": 51695327
+  },
+  {
+   "package": "miuix.stub",
+   "class": "GLOBAL_ONLY",
+   "devicePath": null,
+   "globalPath": "system_ext/app/miuix/miuix.apk",
+   "globalVersion": "1.0",
+   "globalBytes": 2972408
+  }
+ ]
+}

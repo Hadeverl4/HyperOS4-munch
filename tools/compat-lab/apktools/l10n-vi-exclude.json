@@ -1,0 +1,26 @@
+[
+ [
+  "com.android.settings",
+  "vi",
+  "string",
+  "accessibility_screen_magnification_navbar_summary"
+ ],
+ [
+  "com.android.settings",
+  "vi",
+  "string",
+  "identity_check_general_error_description_1"
+ ],
+ [
+  "com.android.settings",
+  "vi",
+  "string",
+  "identity_check_promo_card_summary"
+ ],
+ [
+  "com.android.settings",
+  "vi",
+  "string",
+  "identity_check_promo_card_watch_summary"
+ ]
+]

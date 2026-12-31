@@ -1,0 +1,652 @@
+{
+  "status": "ARCHIVE_METADATA_ONLY_NO_PARTITION_DIFF",
+  "device": "pudding",
+  "build": "OS3.0.319.0.WPCCNXM",
+  "android": 16,
+  "fullZipSourceDigestsPass": true,
+  "entryCounts": {
+    "china": 7,
+    "eu": 80
+  },
+  "categories": {
+    "china": {
+      "ota_payload": 1,
+      "other": 4,
+      "rom_metadata": 2
+    },
+    "eu": {
+      "executable_script_DO_NOT_RUN": 10,
+      "other": 19,
+      "partition_image": 51
+    }
+  },
+  "metadataSnippets": {
+    "china": {
+      "META-INF/com/android/metadata": "ota-property-files=payload_metadata.bin:5086:301955,payload.bin:5086:8076204397,payload_properties.txt:8076209541:156,apex_info.pb:2573:1299,care_map.pb:3919:1100,metadata:69:725,metadata.pb:862:1663                        \nota-required-cache=0\nota-streaming-property-files=payload.bin:5086:8076204397,payload_properties.txt:8076209541:156,apex_info.pb:2573:1299,care_map.pb:3919:1100,metadata:69:725,metadata.pb:862:1663                          \nota-type=AB\npost-build=Xiaomi/pudding/pudding:16/BP2A.250605.031.A3/16OS3.1.260824.101042385.QCPECN.S:user/release-keys\npost-build-incremental=16OS3.1.260824.101042385.QCPECN.S\npost-sdk-level=36\npost-security-patch-level=2026-08-01\npost-timestamp=1787543769\npre-device=pudding\n",
+      "payload_properties.txt": "FILE_HASH=c1qAuqg8pYUUPJqmWeuIDi3DW2QQQwHRKWGZwbMKjRs=\nFILE_SIZE=8076204397\nMETADATA_HASH=RP2FZpA3D1qAAXOLQmuQxVNc7POPd1ODnfxyRhVPTFY=\nMETADATA_SIZE=301688\n"
+    },
+    "eu": {}
+  },
+  "onlyChina": [
+    "META-INF/com/android/metadata",
+    "META-INF/com/android/metadata.pb",
+    "META-INF/com/android/otacert",
+    "apex_info.pb",
+    "care_map.pb",
+    "payload.bin",
+    "payload_properties.txt"
+  ],
+  "onlyXiaomiEu": [
+    "META-INF/com/google/android/update-binary",
+    "META-INF/com/google/android/updater-script",
+    "bin/linux/fastboot",
+    "bin/macos/fastboot",
+    "bin/windows/AdbWinApi.dll",
+    "bin/windows/AdbWinUsbApi.dll",
+    "bin/windows/fastboot.exe",
+    "images/abl.img",
+    "images/aop.img",
+    "images/aop_config.img",
+    "images/bluetooth.img",
+    "images/boot.img",
+    "images/countrycode.img",
+    "images/cpucp.img",
+    "images/cpucp_dtb.img",
+    "images/dcp.img",
+    "images/devcfg.img",
+    "images/dsp.img",
+    "images/dtbo.img",
+    "images/featenabler.img",
+    "images/hyp.img",
+    "images/hyp_ac_config.img",
+    "images/idmanager.img",
+    "images/imagefv.img",
+    "images/init_boot.img",
+    "images/keymaster.img",
+    "images/modem.img",
+    "images/modemfirmware.img",
+    "images/modemfirmware_ww.img",
+    "images/multiimgqti.img",
+    "images/pdp.img",
+    "images/pdp_cdb.img",
+    "images/pvmfw.img",
+    "images/qtvm_dtbo.img",
+    "images/qupfw.img",
+    "images/recovery.img",
+    "images/secretkeeper.img",
+    "images/shrm.img",
+    "images/soccp.img",
+    "images/soccp_dcd.img",
+    "images/soccp_debug.img",
+    "images/spuservice.img",
+    "images/super.img.0",
+    "images/super.img.1",
+    "images/super.img.10",
+    "images/super.img.11",
+    "images/super.img.12",
+    "images/super.img.2",
+    "images/super.img.3",
+    "images/super.img.4",
+    "images/super.img.5",
+    "images/super.img.6",
+    "images/super.img.7",
+    "images/super.img.8",
+    "images/super.img.9",
+    "images/tme_config.img",
+    "images/tme_fw.img",
+    "images/tme_seq_patch.img",
+    "images/tz.img",
+    "images/tz_ac_config.img",
+    "images/tz_qti_config.img",
+    "images/uefi.img",
+    "images/uefisecapp.img",
+    "images/vbmeta.img",
+    "images/vbmeta_system.img",
+    "images/vendor_boot.img",
+    "images/vm-bootsys.img",
+    "images/xbl.img",
+    "images/xbl_ac_config.img",
+    "images/xbl_config.img",
+    "images/xbl_ramdump.img",
+    "linux_format_data_only.sh",
+    "linux_install_and_format_data.sh",
+    "linux_install_upgrade.sh",
+    "macos_format_data_only.sh",
+    "macos_install_and_format_data.sh",
+    "macos_install_upgrade.sh",
+    "windows_format_data_only.bat",
+    "windows_install_and_format_data.bat",
+    "windows_install_upgrade.bat"
+  ],
+  "changedCommonEntries": [],
+  "unchangedCommonEntryCount": 0,
+  "entries": {
+    "china": {
+      "META-INF/com/android/metadata": {
+        "category": "rom_metadata",
+        "uncompressed": 725,
+        "compressed": 725,
+        "crc32": "cfbd84c7"
+      },
+      "META-INF/com/android/metadata.pb": {
+        "category": "other",
+        "uncompressed": 1663,
+        "compressed": 1663,
+        "crc32": "47a50826"
+      },
+      "apex_info.pb": {
+        "category": "other",
+        "uncompressed": 1299,
+        "compressed": 1299,
+        "crc32": "6d47d4f1"
+      },
+      "care_map.pb": {
+        "category": "other",
+        "uncompressed": 1100,
+        "compressed": 1100,
+        "crc32": "b323f600"
+      },
+      "payload.bin": {
+        "category": "ota_payload",
+        "uncompressed": 8076204397,
+        "compressed": 8076204397,
+        "crc32": "084b96d1"
+      },
+      "payload_properties.txt": {
+        "category": "rom_metadata",
+        "uncompressed": 156,
+        "compressed": 156,
+        "crc32": "aab8bb61"
+      },
+      "META-INF/com/android/otacert": {
+        "category": "other",
+        "uncompressed": 1594,
+        "compressed": 1077,
+        "crc32": "0d7cd31d"
+      }
+    },
+    "eu": {
+      "META-INF/com/google/android/update-binary": {
+        "category": "other",
+        "uncompressed": 1296408,
+        "compressed": 621205,
+        "crc32": "cf7d4f04"
+      },
+      "META-INF/com/google/android/updater-script": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 11070,
+        "compressed": 1133,
+        "crc32": "2dab1488"
+      },
+      "bin/linux/fastboot": {
+        "category": "other",
+        "uncompressed": 3333552,
+        "compressed": 1242925,
+        "crc32": "b4b4400a"
+      },
+      "bin/macos/fastboot": {
+        "category": "other",
+        "uncompressed": 5736048,
+        "compressed": 2272139,
+        "crc32": "02a44f4c"
+      },
+      "bin/windows/AdbWinApi.dll": {
+        "category": "other",
+        "uncompressed": 108184,
+        "compressed": 59293,
+        "crc32": "8db50625"
+      },
+      "bin/windows/AdbWinUsbApi.dll": {
+        "category": "other",
+        "uncompressed": 73368,
+        "compressed": 41632,
+        "crc32": "1d46ef1d"
+      },
+      "bin/windows/fastboot.exe": {
+        "category": "other",
+        "uncompressed": 2429080,
+        "compressed": 1096611,
+        "crc32": "ef857b7a"
+      },
+      "images/abl.img": {
+        "category": "partition_image",
+        "uncompressed": 335872,
+        "compressed": 266109,
+        "crc32": "af5d332a"
+      },
+      "images/aop.img": {
+        "category": "partition_image",
+        "uncompressed": 389120,
+        "compressed": 129837,
+        "crc32": "9ffef9bf"
+      },
+      "images/aop_config.img": {
+        "category": "partition_image",
+        "uncompressed": 28672,
+        "compressed": 4433,
+        "crc32": "d16d41a3"
+      },
+      "images/bluetooth.img": {
+        "category": "partition_image",
+        "uncompressed": 8388608,
+        "compressed": 1071104,
+        "crc32": "e38ebcb6"
+      },
+      "images/boot.img": {
+        "category": "partition_image",
+        "uncompressed": 100663296,
+        "compressed": 16889173,
+        "crc32": "3b8bca3b"
+      },
+      "images/countrycode.img": {
+        "category": "partition_image",
+        "uncompressed": 1048576,
+        "compressed": 1249,
+        "crc32": "0650e760"
+      },
+      "images/cpucp.img": {
+        "category": "partition_image",
+        "uncompressed": 425984,
+        "compressed": 146557,
+        "crc32": "a0858144"
+      },
+      "images/cpucp_dtb.img": {
+        "category": "partition_image",
+        "uncompressed": 16384,
+        "compressed": 1820,
+        "crc32": "07c076ba"
+      },
+      "images/dcp.img": {
+        "category": "partition_image",
+        "uncompressed": 8388608,
+        "compressed": 318637,
+        "crc32": "04461209"
+      },
+      "images/devcfg.img": {
+        "category": "partition_image",
+        "uncompressed": 61440,
+        "compressed": 21183,
+        "crc32": "89c87a64"
+      },
+      "images/dsp.img": {
+        "category": "partition_image",
+        "uncompressed": 77594624,
+        "compressed": 33407244,
+        "crc32": "1642c06b"
+      },
+      "images/dtbo.img": {
+        "category": "partition_image",
+        "uncompressed": 23068672,
+        "compressed": 114950,
+        "crc32": "5e95c14b"
+      },
+      "images/featenabler.img": {
+        "category": "partition_image",
+        "uncompressed": 106496,
+        "compressed": 38243,
+        "crc32": "3661e1f0"
+      },
+      "images/hyp.img": {
+        "category": "partition_image",
+        "uncompressed": 1523712,
+        "compressed": 699144,
+        "crc32": "1701754b"
+      },
+      "images/hyp_ac_config.img": {
+        "category": "partition_image",
+        "uncompressed": 77824,
+        "compressed": 10895,
+        "crc32": "926bf9ff"
+      },
+      "images/idmanager.img": {
+        "category": "partition_image",
+        "uncompressed": 69632,
+        "compressed": 25020,
+        "crc32": "9515f8ba"
+      },
+      "images/imagefv.img": {
+        "category": "partition_image",
+        "uncompressed": 6299648,
+        "compressed": 449929,
+        "crc32": "bd4c4901"
+      },
+      "images/init_boot.img": {
+        "category": "partition_image",
+        "uncompressed": 8388608,
+        "compressed": 2608164,
+        "crc32": "0805c860"
+      },
+      "images/keymaster.img": {
+        "category": "partition_image",
+        "uncompressed": 3145728,
+        "compressed": 1398435,
+        "crc32": "6a1b5c39"
+      },
+      "images/modem.img": {
+        "category": "partition_image",
+        "uncompressed": 167772160,
+        "compressed": 54768202,
+        "crc32": "90c8f90d"
+      },
+      "images/modemfirmware.img": {
+        "category": "partition_image",
+        "uncompressed": 173142016,
+        "compressed": 115755619,
+        "crc32": "0d847da0"
+      },
+      "images/modemfirmware_ww.img": {
+        "category": "partition_image",
+        "uncompressed": 173912064,
+        "compressed": 116117499,
+        "crc32": "5970dbc5"
+      },
+      "images/multiimgqti.img": {
+        "category": "partition_image",
+        "uncompressed": 12288,
+        "compressed": 1813,
+        "crc32": "4048062b"
+      },
+      "images/pdp.img": {
+        "category": "partition_image",
+        "uncompressed": 323584,
+        "compressed": 112831,
+        "crc32": "8764186d"
+      },
+      "images/pdp_cdb.img": {
+        "category": "partition_image",
+        "uncompressed": 12288,
+        "compressed": 1844,
+        "crc32": "fedcbe6f"
+      },
+      "images/pvmfw.img": {
+        "category": "partition_image",
+        "uncompressed": 1048576,
+        "compressed": 373113,
+        "crc32": "9524a671"
+      },
+      "images/qtvm_dtbo.img": {
+        "category": "partition_image",
+        "uncompressed": 5242880,
+        "compressed": 65098,
+        "crc32": "ca0d0d52"
+      },
+      "images/qupfw.img": {
+        "category": "partition_image",
+        "uncompressed": 69632,
+        "compressed": 23808,
+        "crc32": "c26cafba"
+      },
+      "images/recovery.img": {
+        "category": "partition_image",
+        "uncompressed": 104857600,
+        "compressed": 28223859,
+        "crc32": "077a7e34"
+      },
+      "images/secretkeeper.img": {
+        "category": "partition_image",
+        "uncompressed": 1056768,
+        "compressed": 512423,
+        "crc32": "8b0843ba"
+      },
+      "images/shrm.img": {
+        "category": "partition_image",
+        "uncompressed": 184320,
+        "compressed": 107106,
+        "crc32": "bd1e30ed"
+      },
+      "images/soccp.img": {
+        "category": "partition_image",
+        "uncompressed": 8388608,
+        "compressed": 889723,
+        "crc32": "0c72ba5d"
+      },
+      "images/soccp_dcd.img": {
+        "category": "partition_image",
+        "uncompressed": 16384,
+        "compressed": 4231,
+        "crc32": "0de399c6"
+      },
+      "images/soccp_debug.img": {
+        "category": "partition_image",
+        "uncompressed": 73728,
+        "compressed": 16714,
+        "crc32": "26d78951"
+      },
+      "images/spuservice.img": {
+        "category": "partition_image",
+        "uncompressed": 94208,
+        "compressed": 31396,
+        "crc32": "36e89d05"
+      },
+      "images/super.img.0": {
+        "category": "other",
+        "uncompressed": 738599124,
+        "compressed": 650272104,
+        "crc32": "e9dc003c"
+      },
+      "images/super.img.1": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 649694568,
+        "crc32": "62e6a52a"
+      },
+      "images/super.img.10": {
+        "category": "other",
+        "uncompressed": 803926276,
+        "compressed": 677492245,
+        "crc32": "1ff34745"
+      },
+      "images/super.img.11": {
+        "category": "other",
+        "uncompressed": 747430096,
+        "compressed": 598441875,
+        "crc32": "3c81bdc6"
+      },
+      "images/super.img.12": {
+        "category": "other",
+        "uncompressed": 306905236,
+        "compressed": 258335491,
+        "crc32": "4e8fad73"
+      },
+      "images/super.img.2": {
+        "category": "other",
+        "uncompressed": 783139056,
+        "compressed": 642789300,
+        "crc32": "a13343ed"
+      },
+      "images/super.img.3": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 605932870,
+        "crc32": "322fafb9"
+      },
+      "images/super.img.4": {
+        "category": "other",
+        "uncompressed": 804606160,
+        "compressed": 701980943,
+        "crc32": "5c55235b"
+      },
+      "images/super.img.5": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 636262770,
+        "crc32": "f9d3ce2a"
+      },
+      "images/super.img.6": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 672021060,
+        "crc32": "2db70cae"
+      },
+      "images/super.img.7": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 660375469,
+        "crc32": "648e3d90"
+      },
+      "images/super.img.8": {
+        "category": "other",
+        "uncompressed": 777433284,
+        "compressed": 672967810,
+        "crc32": "841e9812"
+      },
+      "images/super.img.9": {
+        "category": "other",
+        "uncompressed": 738197688,
+        "compressed": 596096670,
+        "crc32": "ae679758"
+      },
+      "images/tme_config.img": {
+        "category": "partition_image",
+        "uncompressed": 45056,
+        "compressed": 9991,
+        "crc32": "438e1166"
+      },
+      "images/tme_fw.img": {
+        "category": "partition_image",
+        "uncompressed": 204800,
+        "compressed": 106489,
+        "crc32": "9fa8ac3f"
+      },
+      "images/tme_seq_patch.img": {
+        "category": "partition_image",
+        "uncompressed": 8192,
+        "compressed": 759,
+        "crc32": "ead5e2c8"
+      },
+      "images/tz.img": {
+        "category": "partition_image",
+        "uncompressed": 4214784,
+        "compressed": 1610723,
+        "crc32": "f26a6c45"
+      },
+      "images/tz_ac_config.img": {
+        "category": "partition_image",
+        "uncompressed": 65536,
+        "compressed": 15070,
+        "crc32": "90c6fd93"
+      },
+      "images/tz_qti_config.img": {
+        "category": "partition_image",
+        "uncompressed": 139264,
+        "compressed": 21999,
+        "crc32": "5c222118"
+      },
+      "images/uefi.img": {
+        "category": "partition_image",
+        "uncompressed": 2797568,
+        "compressed": 1429214,
+        "crc32": "00eb1733"
+      },
+      "images/uefisecapp.img": {
+        "category": "partition_image",
+        "uncompressed": 204800,
+        "compressed": 69446,
+        "crc32": "fcb29cff"
+      },
+      "images/vbmeta.img": {
+        "category": "partition_image",
+        "uncompressed": 12288,
+        "compressed": 2956,
+        "crc32": "fec6cbe9"
+      },
+      "images/vbmeta_system.img": {
+        "category": "partition_image",
+        "uncompressed": 4096,
+        "compressed": 2329,
+        "crc32": "ac20e737"
+      },
+      "images/vendor_boot.img": {
+        "category": "partition_image",
+        "uncompressed": 100663296,
+        "compressed": 16392070,
+        "crc32": "8776dc3a"
+      },
+      "images/vm-bootsys.img": {
+        "category": "partition_image",
+        "uncompressed": 34603008,
+        "compressed": 11533091,
+        "crc32": "0484cebc"
+      },
+      "images/xbl.img": {
+        "category": "partition_image",
+        "uncompressed": 1171456,
+        "compressed": 514989,
+        "crc32": "a94d7fba"
+      },
+      "images/xbl_ac_config.img": {
+        "category": "partition_image",
+        "uncompressed": 45056,
+        "compressed": 9371,
+        "crc32": "0d2f7e1a"
+      },
+      "images/xbl_config.img": {
+        "category": "partition_image",
+        "uncompressed": 389120,
+        "compressed": 85280,
+        "crc32": "754e2a84"
+      },
+      "images/xbl_ramdump.img": {
+        "category": "partition_image",
+        "uncompressed": 933888,
+        "compressed": 411035,
+        "crc32": "e555c582"
+      },
+      "linux_format_data_only.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 1002,
+        "compressed": 475,
+        "crc32": "c6727952"
+      },
+      "linux_install_and_format_data.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4280,
+        "compressed": 1067,
+        "crc32": "1a45c279"
+      },
+      "linux_install_upgrade.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4208,
+        "compressed": 1048,
+        "crc32": "a462eb1b"
+      },
+      "macos_format_data_only.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 1002,
+        "compressed": 474,
+        "crc32": "a3f163bd"
+      },
+      "macos_install_and_format_data.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4280,
+        "compressed": 1067,
+        "crc32": "2c3c26e5"
+      },
+      "macos_install_upgrade.sh": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4208,
+        "compressed": 1047,
+        "crc32": "dc91ef03"
+      },
+      "windows_format_data_only.bat": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 948,
+        "compressed": 459,
+        "crc32": "a9a60daa"
+      },
+      "windows_install_and_format_data.bat": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4352,
+        "compressed": 1058,
+        "crc32": "a0ed54d5"
+      },
+      "windows_install_upgrade.bat": {
+        "category": "executable_script_DO_NOT_RUN",
+        "uncompressed": 4276,
+        "compressed": 1038,
+        "crc32": "72adc766"
+      }
+    }
+  },
+  "scope": "ZIP directory metadata only; payload/image binary differences and Android app/debloat/resource differences NOT established."
+}

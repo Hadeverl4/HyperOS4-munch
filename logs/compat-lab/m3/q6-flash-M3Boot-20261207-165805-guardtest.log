@@ -1,0 +1,8 @@
+﻿[16:58:05] === flash-munch-base.ps1 Target=M3Boot Execute=True Wipe=None ===
+[16:58:06] OK sha256+size work\compat-lab\m3-bootlab-v3\out\boot.img -> boot_a (74,338,304 B)
+[16:58:06] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vendor_boot.img -> vendor_boot_a (1,433,600 B)
+[16:58:06] OK sha256+size work\compat-lab\m3-bootlab-v3\out\dtbo.img -> dtbo_a (33,554,432 B)
+[16:58:06] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta.img -> vbmeta_a (4,096 B)
+[16:58:06] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img -> vbmeta_system_a (4,096 B)
+[16:58:06] device mode: none
+[16:58:06] STOPPED: no device connected

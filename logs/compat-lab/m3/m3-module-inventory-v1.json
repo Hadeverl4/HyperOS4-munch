@@ -1,0 +1,847 @@
+{
+ "status": "READ_ONLY_INVENTORY",
+ "modules": [
+  {
+   "file": "audio_adsp_loader.ko",
+   "modname": "adsp_loader_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "ADSP Loader module",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_ADSP_LOADER",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    }
+   ]
+  },
+  {
+   "file": "audio_apr.ko",
+   "modname": "apr_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "APR DRIVER",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_QDSP6_APRV2_RPMSG",
+     "dir": "techpack/audio/ipc"
+    },
+    {
+     "config": "CONFIG_MSM_QDSP6_APRV3_RPMSG",
+     "dir": "techpack/audio/ipc"
+    },
+    {
+     "config": "CONFIG_MSM_QDSP6_APRV2_VM",
+     "dir": "techpack/audio/ipc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/ipc"
+    }
+   ]
+  },
+  {
+   "file": "audio_bolero_cdc.ko",
+   "modname": "bolero_cdc_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Bolero driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_BOLERO",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    }
+   ]
+  },
+  {
+   "file": "audio_cs35l41.ko",
+   "modname": "cs35l41_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "ASoC CS35L41 driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_CS35L41",
+     "dir": "techpack/audio/asoc/codecs/cs35l41"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/cs35l41"
+    },
+    {
+     "config": "CONFIG_SND_SOC_CS35L41",
+     "dir": "techpack/audio/asoc/codecs/cs35l41_k81"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/cs35l41_k81"
+    }
+   ]
+  },
+  {
+   "file": "audio_hdmi.ko",
+   "modname": "hdmi_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "MSM External Display Audio CODEC Driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_MSM_HDMI_CODEC_RX",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_machine_kona.ko",
+   "modname": "machine_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "ALSA SoC msm",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_SDM450",
+     "dir": "techpack/audio/asoc"
+    },
+    {
+     "config": "CONFIG_SND_SOC_SM8150",
+     "dir": "techpack/audio/asoc"
+    },
+    {
+     "config": "CONFIG_SND_SOC_SM6150",
+     "dir": "techpack/audio/asoc"
+    },
+    {
+     "config": "CONFIG_SND_SOC_SA6155",
+     "dir": "techpack/audio/asoc"
+    }
+   ]
+  },
+  {
+   "file": "audio_mbhc.ko",
+   "modname": "mbhc_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "wcd_core_dlkm",
+   "description": "wcd MBHC v2 module",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_WCD_MBHC",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_native.ko",
+   "modname": "native_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Native Encoder/Decoder module",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_QDSP6V2_CODECS",
+     "dir": "techpack/audio/dsp/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_pinctrl_lpi.ko",
+   "modname": "pinctrl_lpi_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "snd_event_dlkm",
+   "description": "QTI LPI GPIO pin control driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_PINCTRL_LPI",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "CONFIG_PINCTRL_LPI_LEGACY",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    }
+   ]
+  },
+  {
+   "file": "audio_pinctrl_wcd.ko",
+   "modname": "pinctrl_wcd_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Qualcomm Technologies, Inc WCD GPIO pin control driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_PINCTRL_WCD",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    }
+   ]
+  },
+  {
+   "file": "audio_platform.ko",
+   "modname": "platform_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Compress Offload platform driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_QDSP6V2",
+     "dir": "techpack/audio/asoc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc"
+    }
+   ]
+  },
+  {
+   "file": "audio_q6.ko",
+   "modname": "q6_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "q6_notifier_dlkm",
+   "description": "SoC QDSP6v2 Audio Calibration driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_MSM_QDSP6V2_INTF",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "CONFIG_SND_SOC_MSM_QDSP6V2_VM",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    }
+   ]
+  },
+  {
+   "file": "audio_q6_notifier.ko",
+   "modname": "q6_notifier_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "q6_pdr_dlkm",
+   "description": "Audio notifier driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_QDSP6_NOTIFIER",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    }
+   ]
+  },
+  {
+   "file": "audio_q6_pdr.ko",
+   "modname": "q6_pdr_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "PDR framework driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_QDSP6_PDR",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    }
+   ]
+  },
+  {
+   "file": "audio_rx_macro.ko",
+   "modname": "rx_macro_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "bolero_cdc_dlkm",
+   "description": "RX macro driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_RX_MACRO",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    }
+   ]
+  },
+  {
+   "file": "audio_snd_event.ko",
+   "modname": "snd_event_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "SND event module",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_EVENT",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    }
+   ]
+  },
+  {
+   "file": "audio_stub.ko",
+   "modname": "stub_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Generic MSM CODEC driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_MSM_STUB",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_swr.ko",
+   "modname": "swr_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Soundwire module",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SOUNDWIRE",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    }
+   ]
+  },
+  {
+   "file": "audio_swr_ctrl.ko",
+   "modname": "swr_ctrl_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "swr_dlkm",
+   "description": "SoundWire Master Controller",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SOUNDWIRE_WCD_CTRL",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "CONFIG_SOUNDWIRE_MSTR_CTRL",
+     "dir": "techpack/audio/soc"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/soc"
+    }
+   ]
+  },
+  {
+   "file": "audio_tfa98xx.ko",
+   "modname": "tfa98xx_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "ASoC TFA98XX driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_TFA9874",
+     "dir": "techpack/audio/asoc/codecs/tfa9874"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/tfa9874"
+    },
+    {
+     "config": "CONFIG_SND_SOC_TFA9874",
+     "dir": "techpack/audio/asoc/codecs/tfa98xx"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/tfa98xx"
+    }
+   ]
+  },
+  {
+   "file": "audio_tx_macro.ko",
+   "modname": "tx_macro_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "bolero_cdc_dlkm",
+   "description": "TX macro driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_TX_MACRO",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    }
+   ]
+  },
+  {
+   "file": "audio_usf.ko",
+   "modname": "usf_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "q6_dlkm",
+   "description": "Ultrasound framework driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_ULTRASOUND",
+     "dir": "techpack/audio/dsp"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/dsp"
+    }
+   ]
+  },
+  {
+   "file": "audio_va_macro.ko",
+   "modname": "va_macro_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "bolero_cdc_dlkm",
+   "description": "VA macro driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_VA_MACRO",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    }
+   ]
+  },
+  {
+   "file": "audio_wcd938x.ko",
+   "modname": "wcd938x_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WCD938X Codec driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_WCD938X",
+     "dir": "techpack/audio/asoc/codecs/wcd938x"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/wcd938x"
+    }
+   ]
+  },
+  {
+   "file": "audio_wcd938x_slave.ko",
+   "modname": "wcd938x_slave_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WCD938X Swr Slave driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_WCD938X_SLAVE",
+     "dir": "techpack/audio/asoc/codecs/wcd938x"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/wcd938x"
+    }
+   ]
+  },
+  {
+   "file": "audio_wcd9xxx.ko",
+   "modname": "wcd9xxx_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WCD Class-H Driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_WCD9XXX_V2",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_wcd_core.ko",
+   "modname": "wcd_core_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WCD9XXX CODEC core init driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_WCD9XXX_CODEC_CORE",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "CONFIG_WCD9XXX_CODEC_CORE_V2",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_wsa881x.ko",
+   "modname": "wsa881x_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "wcd_core_dlkm",
+   "description": "WSA881x Codec driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_SND_SOC_WSA881X",
+     "dir": "techpack/audio/asoc/codecs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs"
+    }
+   ]
+  },
+  {
+   "file": "audio_wsa_macro.ko",
+   "modname": "wsa_macro_dlkm",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "bolero_cdc_dlkm",
+   "description": "WSA macro driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_WSA_MACRO",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/audio/asoc/codecs/bolero"
+    }
+   ]
+  },
+  {
+   "file": "exfat.ko",
+   "modname": "exfat",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "exFAT Filesystem Driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_EXFAT_FS",
+     "dir": "fs/exfat"
+    },
+    {
+     "config": "composite",
+     "dir": "fs/exfat"
+    }
+   ]
+  },
+  {
+   "file": "fpc1540.ko",
+   "modname": "fpc1540",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "FPC1020 Fingerprint sensor device driver.",
+   "kbuildInLineageTree": []
+  },
+  {
+   "file": "fragmentize.ko",
+   "modname": "fragmentize",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "fragmention",
+   "kbuildInLineageTree": []
+  },
+  {
+   "file": "gf_spi.ko",
+   "modname": "gf_spi",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "goodix fingerprint sensor device driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_FINGERPRINT_GOODIX",
+     "dir": "drivers/input/fingerprint/goodix"
+    },
+    {
+     "config": "CONFIG_FINGERPRINT_GOODIX_FOD",
+     "dir": "drivers/input/fingerprint/goodix_fod"
+    }
+   ]
+  },
+  {
+   "file": "gspca_main.ko",
+   "modname": "gspca_main",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "GSPCA USB Camera Driver",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_USB_GSPCA",
+     "dir": "drivers/media/usb/gspca"
+    },
+    {
+     "config": "composite",
+     "dir": "drivers/media/usb/gspca"
+    }
+   ]
+  },
+  {
+   "file": "lcd.ko",
+   "modname": "lcd",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "LCD Lowlevel Control Abstraction",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_XTFPGA_LCD",
+     "dir": "arch/xtensa/platforms/xtfpga"
+    },
+    {
+     "config": "CONFIG_LCD_CLASS_DEVICE",
+     "dir": "drivers/video/backlight"
+    }
+   ]
+  },
+  {
+   "file": "llcc_perfmon.ko",
+   "modname": "llcc_perfmon",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": null,
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_QCOM_LLCC_PERFMON",
+     "dir": "drivers/soc/qcom"
+    }
+   ]
+  },
+  {
+   "file": "mpq-adapter.ko",
+   "modname": "mpq_adapter",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "Qualcomm Technologies Inc. MPQ adapter",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_DVB_MPQ",
+     "dir": "drivers/media/platform/msm/dvb/adapter"
+    },
+    {
+     "config": "composite",
+     "dir": "drivers/media/platform/msm/dvb/adapter"
+    }
+   ]
+  },
+  {
+   "file": "mpq-dmx-hw-plugin.ko",
+   "modname": "mpq_dmx_hw_plugin",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "mpq-adapter",
+   "description": "Qualcomm Technologies Inc. demux software plugin",
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_DVB_MPQ_DEMUX",
+     "dir": "drivers/media/platform/msm/dvb/demux"
+    },
+    {
+     "config": "composite",
+     "dir": "drivers/media/platform/msm/dvb/demux"
+    }
+   ]
+  },
+  {
+   "file": "qca_cld3_qca6390.ko",
+   "modname": "wlan",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WLAN HOST DEVICE DRIVER",
+   "kbuildInLineageTree": []
+  },
+  {
+   "file": "qca_cld3_qca6490.ko",
+   "modname": "wlan",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": "WLAN HOST DEVICE DRIVER",
+   "kbuildInLineageTree": []
+  },
+  {
+   "file": "rdbg.ko",
+   "modname": "rdbg",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": null,
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_MSM_RDBG",
+     "dir": "drivers/char"
+    }
+   ]
+  },
+  {
+   "file": "rmnet_perf.ko",
+   "modname": "rmnet_perf",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": null,
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_RMNET_PERF",
+     "dir": "techpack/data/drivers/rmnet/perf"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/data/drivers/rmnet/perf"
+    }
+   ]
+  },
+  {
+   "file": "rmnet_shs.ko",
+   "modname": "rmnet_shs",
+   "inKi": true,
+   "inStock": true,
+   "kiVermagic": "4.19.157-perf-g045c5942d886 SMP preempt mod_unload modversions aarch64",
+   "depends": "",
+   "description": null,
+   "kbuildInLineageTree": [
+    {
+     "config": "CONFIG_RMNET_SHS",
+     "dir": "techpack/data/drivers/rmnet/shs"
+    },
+    {
+     "config": "composite",
+     "dir": "techpack/data/drivers/rmnet/shs"
+    }
+   ]
+  },
+  {
+   "file": "sla.ko",
+   "modname": "sla",
+   "inKi": false,
+   "inStock": true,
+   "kiVermagic": null,
+   "depends": "",
+   "description": null,
+   "kbuildInLineageTree": []
+  }
+ ],
+ "kernelTarball": [
+  "/src/lineage-24.0-6b34d24765327d746074c8e53b5ad0d24a51acc7.tar.gz"
+ ]
+}

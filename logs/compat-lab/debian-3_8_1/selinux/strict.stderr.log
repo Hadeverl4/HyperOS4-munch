@@ -1,0 +1,5 @@
+Invalid policycap (functionfs_seclabel) at /src/donor_system/system/etc/selinux/plat_sepolicy.cil:13
+Failed to verify cil database
+Failed to verify cil database
+Post process failed
+Failed to compile cildb: -1

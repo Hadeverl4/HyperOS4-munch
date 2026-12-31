@@ -1,0 +1,17 @@
+﻿[22:33:34] RUN: fastboot set_active a
+[22:33:34] Setting current slot to 'a'                        OKAY [  0.002s]
+Finished. Total time: 0.006s
+[22:33:34] current-slot: a
+[22:33:34] slot-retry-count:a: 7
+[22:33:34] slot-unbootable:a: no
+[22:33:34] slot-successful:a: no
+[22:33:34] slot-retry-count:b: 7
+[22:33:35] slot-unbootable:b: no
+[22:33:38] RUN: fastboot reboot recovery
+[22:33:39] Rebooting into recovery                            OKAY [  0.003s]
+Finished. Total time: 0.003s
+RUN: adb reboot (TWRP -> system)
+[22:35:43] boot_completed=1 uname=4.19.325-Ki-kernel-v1.6 build=OS4.0.4.0.XPCMIXM selinux=Enforcing restarting=0
+[22:37:22] RUN: adb reboot recovery (read logfs, read-only)
+[22:39:13] logfs read-only: UefiLog4 = v6 attempt: 'Active Slot _a is bootable, retry count 0', boot_a/dtbo_a/vendor_boot_a loaded, 'Authenticate complete! boot state is: orange', 'Start EBS' (handoff to kernel), PON 'cold_boot:1'. UefiLog3 = fastboot session (KiBoot flash, set_active, reboot-recovery). RUN: adb reboot
+[22:39:52] boot_completed=1 uname=4.19.325-Ki-kernel-v1.6 selinux=Enforcing

@@ -1,0 +1,15 @@
+﻿[01:13:29] === flash-munch-base.ps1 Target=M4Hal Execute=False Wipe=None ===
+[01:13:33] OK sha256+size work\compat-lab\bootctl\vendor-ki-bootctl-v1\out\vendor-ki-bootctl-v1.img -> vendor_a (1,113,579,520 B)
+[01:13:34] device mode: android
+[01:13:35] mi_ext filesystem size (Android df): 1,139,179,520 B
+[01:13:35] kernel: 4.19.325-Ki-kernel-v1.6  (KiProject boot chain)
+[01:13:35] battery 100%
+[01:13:35] DRY-RUN would reboot to fastbootd and wait (from 'android')
+[01:13:35] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[01:13:35] DRY-RUN layout check uses the assumed start layout:
+[01:13:35] layout (assumed): system_a=912,646,144 system_ext_a=769,851,392 product_a=3,816,583,168 mi_ext_a=1,139,179,520 vendor_a=1,113,554,944 odm_a=57,344  sum_a=7,751,872,512 sum_b=0
+[01:13:36] budget: group limit 9,124,708,352; peak during this target 7,751,897,088 (free 1,372,811,264); with _b 7,751,897,088 of 9,125,756,928
+[01:13:36] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[01:13:36] DRY-RUN would run: fastboot.exe flash vendor_a D:\HyperOS4-munch\work\compat-lab\bootctl\vendor-ki-bootctl-v1\out\vendor-ki-bootctl-v1.img
+[01:13:36] DRY-RUN would run: fastboot.exe reboot
+[01:13:36] === done (M4Hal, Execute=False, Wipe=None). Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-M4Hal-20261208-011329-dryrun.log ===

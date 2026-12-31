@@ -1,0 +1,162 @@
+{
+  "title": "Offline stock munch FCM5 kernel config constraints, NOT checkvintf",
+  "kernelRelease": "4.19.157-perf-ge7d64d2c1baa",
+  "matrixLevel": "5",
+  "sourceConfigSha256": "04e6c428b685dc148f8ee9aed717bb653628c3e18d65be366bd3bef19e71ed60",
+  "sourceMatrixSha256": "cd77d0b6e1168e5ac0c9c24aa957e94c0bb7e9bba71c20de14b8b09e2aca8ded",
+  "readKernelConfigEntries": 5274,
+  "kernelVersionsConsidered": [
+    "4.19.110"
+  ],
+  "kernelVersionMeetsMin": true,
+  "fragments": [
+    {
+      "index": 8,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": false,
+      "conditionMatches": true,
+      "conditions": [],
+      "requiredConfigs": 251,
+      "mismatches": []
+    },
+    {
+      "index": 9,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": false,
+      "conditions": [
+        {
+          "key": "CONFIG_ARM",
+          "type": "tristate",
+          "expected": "y",
+          "actual": "n",
+          "match": false
+        }
+      ],
+      "requiredConfigs": 0,
+      "mismatches": []
+    },
+    {
+      "index": 10,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": true,
+      "conditions": [
+        {
+          "key": "CONFIG_ARM64",
+          "type": "tristate",
+          "expected": "y",
+          "actual": "y",
+          "match": true
+        }
+      ],
+      "requiredConfigs": 8,
+      "mismatches": []
+    },
+    {
+      "index": 11,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": false,
+      "conditions": [
+        {
+          "key": "CONFIG_X86",
+          "type": "tristate",
+          "expected": "y",
+          "actual": "n",
+          "match": false
+        }
+      ],
+      "requiredConfigs": 0,
+      "mismatches": []
+    },
+    {
+      "index": 12,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": true,
+      "conditions": [
+        {
+          "key": "CONFIG_ACPI",
+          "type": "tristate",
+          "expected": "n",
+          "actual": "n",
+          "match": true
+        }
+      ],
+      "requiredConfigs": 1,
+      "mismatches": []
+    },
+    {
+      "index": 13,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": false,
+      "conditions": [
+        {
+          "key": "CONFIG_OF",
+          "type": "tristate",
+          "expected": "n",
+          "actual": "y",
+          "match": false
+        }
+      ],
+      "requiredConfigs": 0,
+      "mismatches": []
+    },
+    {
+      "index": 14,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": true,
+      "conditions": [
+        {
+          "key": "CONFIG_EXT4_FS",
+          "type": "tristate",
+          "expected": "y",
+          "actual": "y",
+          "match": true
+        }
+      ],
+      "requiredConfigs": 1,
+      "mismatches": []
+    },
+    {
+      "index": 15,
+      "minVersion": "4.19.110",
+      "kernelPatchMeetsMinimum": true,
+      "conditionPresent": true,
+      "conditionMatches": true,
+      "conditions": [
+        {
+          "key": "CONFIG_F2FS_FS",
+          "type": "tristate",
+          "expected": "y",
+          "actual": "y",
+          "match": true
+        }
+      ],
+      "requiredConfigs": 1,
+      "mismatches": []
+    }
+  ],
+  "applicableFragmentCount": 5,
+  "totalApplicableRequirements": 262,
+  "matchedRequirements": 262,
+  "mismatchedRequirements": 0,
+  "failures": [],
+  "result": "STATIC_CONFIG_PASS",
+  "limits": [
+    "This is a plain XML/Kconfig comparator, not an AOSP libvintf checkvintf implementation.",
+    "Additional framework matrix fragments, runtime kernel FCM level, APEX and device manifest requirements are not evaluated here.",
+    "Matching an embedded boot config is not proof that the device boots, uses that exact kernel, or meets all HAL requirements.",
+    "Kernel version and configs can be modified by downstream vendor patches; verify on actual target before any flash."
+  ]
+}

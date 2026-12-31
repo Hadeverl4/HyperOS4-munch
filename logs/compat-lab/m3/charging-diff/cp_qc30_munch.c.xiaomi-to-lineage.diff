@@ -1,0 +1,1435 @@
+--- /k/xiaomi-munch-s-oss/drivers/power/supply/ti/cp_qc30_munch.c	2026-12-07 02:57:41.487697427 +0000
++++ /k/src/drivers/power/supply/ti/cp_qc30_munch.c	2026-09-24 15:49:14.000000000 +0000
+@@ -177,9 +175,11 @@
+ {
+ 	if (!pm_state.fc_psy) {
+ 		if (sys_config.cp_sec_enable)
+-			pm_state.fc_psy = power_supply_get_by_name("bq2597x-master");
++			pm_state.fc_psy =
++				power_supply_get_by_name("bq2597x-master");
+ 		else
+-			pm_state.fc_psy = power_supply_get_by_name("bq2597x-standalone");
++			pm_state.fc_psy =
++				power_supply_get_by_name("bq2597x-standalone");
+ 	}
+ 
+ 	return pm_state.fc_psy;
+@@ -189,19 +189,21 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_bms_psy();
+ 	if (!psy)
+ 		return;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_CURRENT_NOW, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_CURRENT_NOW,
++					&val);
+ 	if (!ret)
+ 		pm_state.ibat_now = -(val.intval / 1000);
+     
+-    ret = power_supply_get_property(psy,
+-		    POWER_SUPPLY_PROP_I2C_ERROR_COUNT, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_I2C_ERROR_COUNT,
++					&val);
+ 	if (!ret) {
+ 		pm_state.bms_i2c_error_count = val.intval;	
+ 	}
+@@ -205,13 +207,14 @@
+ 	if (!ret) {
+ 		pm_state.bms_i2c_error_count = val.intval;	
+ 	}
+-
+ }
+ 
+ /* set bq27z561 fastcharge mode to enable or disabled */
+ static int qc3_set_bms_fastcharge_mode(bool enable)
+ {
+-	union power_supply_propval pval = {0,};
++	union power_supply_propval pval = {
++		0,
++	};
+ 	int rc;
+ 
+ 	cp_get_usb_psy();
+@@ -221,8 +224,8 @@
+ 
+ 	pval.intval = enable;
+ 
+-	rc = power_supply_set_property(pm_state.usb_psy,
+-				POWER_SUPPLY_PROP_FASTCHARGE_MODE, &pval);
++	rc = power_supply_set_property(
++		pm_state.usb_psy, POWER_SUPPLY_PROP_FASTCHARGE_MODE, &pval);
+ 	if (rc < 0) {
+ 		pr_info("Couldn't write fastcharge mode:%d\n", rc);
+ 		return rc;
+@@ -238,14 +241,16 @@
+ {
+ 	int ret, rc;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return 0;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_CHARGE_CONTROL_LIMIT, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_CHARGE_CONTROL_LIMIT, &val);
+ 
+ 	if (rc < 0) {
+ 		pr_info("Couldn't get fastcharge mode:%d\n", rc);
+@@ -264,14 +269,16 @@
+ 	int batt_temp = 0, bq_input_suspend = 0;
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return false;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_INPUT_SUSPEND, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_INPUT_SUSPEND,
++					&val);
+ 	if (!ret)
+ 		bq_input_suspend = !!val.intval;
+ 
+@@ -279,8 +286,7 @@
+ 	if (!psy)
+ 		return false;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_TEMP, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TEMP, &val);
+ 
+ 	if (ret < 0) {
+ 		pr_info("Couldn't get batt temp prop:%d\n", ret);
+@@ -294,16 +300,19 @@
+ 	if (bq_input_suspend) {
+ 		return true;
+ 	} else {
+-		if (batt_temp >= pm_state.warm_threshold_temp && !pm_state.jeita_triggered) {
++		if (batt_temp >= pm_state.warm_threshold_temp &&
++		    !pm_state.jeita_triggered) {
+ 			pm_state.jeita_triggered = true;
+ 			return true;
+-		} else if (batt_temp <= JEITA_COOL_NOT_ALLOW_CP_THR
+-				&& !pm_state.jeita_triggered) {
++		} else if (batt_temp <= JEITA_COOL_NOT_ALLOW_CP_THR &&
++			   !pm_state.jeita_triggered) {
+ 			pm_state.jeita_triggered = true;
+ 			return true;
+-		} else if ((batt_temp <= (pm_state.warm_threshold_temp - JEITA_HYSTERESIS))
+-					&& (batt_temp >= (JEITA_COOL_NOT_ALLOW_CP_THR + JEITA_HYSTERESIS))
+-				&& pm_state.jeita_triggered) {
++		} else if ((batt_temp <= (pm_state.warm_threshold_temp -
++					  JEITA_HYSTERESIS)) &&
++			   (batt_temp >=
++			    (JEITA_COOL_NOT_ALLOW_CP_THR + JEITA_HYSTERESIS)) &&
++			   pm_state.jeita_triggered) {
+ 			pm_state.jeita_triggered = false;
+ 			return false;
+ 		} else {
+@@ -316,14 +325,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
+ 	if (!ret)
+ 		pm_state.sw_chager.charge_enabled = val.intval;
+ }
+@@ -332,14 +343,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return false;
+ 
+-	ret = power_supply_get_property(psy,
+-		POWER_SUPPLY_PROP_BATTERY_INPUT_SUSPEND, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_BATTERY_INPUT_SUSPEND, &val);
+ 	if (!ret)
+ 		pm_state.night_charging = !!val.intval;
+ 
+@@ -350,14 +363,15 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_CAPACITY, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_CAPACITY, &val);
+ 	if (!ret)
+ 		pm_state.capacity = val.intval;
+ 	pr_info("capacity %d\n", pm_state.capacity);
+@@ -367,13 +381,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_fc_psy();
+ 	if (!psy)
+ 		return;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BATTERY_VOLTAGE, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_BATTERY_VOLTAGE, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.vbat_volt = val.intval;
+ 
+@@ -381,35 +398,43 @@
+ 	if (!ret)
+ 		pm_state.bq2597x.ibat_curr = val.intval; */
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_VOLTAGE, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_VOLTAGE,
++					&val);
+ 	if (!ret)
+ 		pm_state.bq2597x.vbus_volt = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_CURRENT, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_CURRENT,
++					&val);
+ 	if (!ret)
+ 		pm_state.bq2597x.ibus_curr = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_TEMPERATURE, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_BUS_TEMPERATURE, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.bus_temp = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BATTERY_TEMPERATURE, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_BATTERY_TEMPERATURE, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.bat_temp = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_DIE_TEMPERATURE, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_DIE_TEMPERATURE, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.die_temp = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BATTERY_PRESENT, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_BATTERY_PRESENT, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.batt_pres = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_VBUS_PRESENT, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_VBUS_PRESENT,
++					&val);
+ 	if (!ret)
+ 		pm_state.bq2597x.vbus_pres = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_BUS_ERROR_STATUS, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_TI_BUS_ERROR_STATUS, &val);
+ 	if (!ret)
+ 		pm_state.bq2597x.bus_error_status = val.intval;
+ 
+@@ -418,37 +443,58 @@
+ 		pm_state.bq2597x.ibat_curr = pm_state.ibat_now;
+ 	}
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_CHARGING_ENABLED, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_CHARGING_ENABLED,
++					&val);
+ 	if (!ret)
+ 		pm_state.bq2597x.charge_enabled = val.intval;
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_ALARM_STATUS, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_ALARM_STATUS,
++					&val);
+ 	if (!ret) {
+-		pm_state.bq2597x.bat_ovp_alarm = !!(val.intval & BAT_OVP_ALARM_MASK);
+-		pm_state.bq2597x.bat_ocp_alarm = !!(val.intval & BAT_OCP_ALARM_MASK);
+-		pm_state.bq2597x.bus_ovp_alarm = !!(val.intval & BUS_OVP_ALARM_MASK);
+-		pm_state.bq2597x.bus_ocp_alarm = !!(val.intval & BUS_OCP_ALARM_MASK);
+-		pm_state.bq2597x.bat_ucp_alarm = !!(val.intval & BAT_UCP_ALARM_MASK);
+-		pm_state.bq2597x.bat_therm_alarm = !!(val.intval & BAT_THERM_ALARM_MASK);
+-		pm_state.bq2597x.bus_therm_alarm = !!(val.intval & BUS_THERM_ALARM_MASK);
+-		pm_state.bq2597x.die_therm_alarm = !!(val.intval & DIE_THERM_ALARM_MASK);
++		pm_state.bq2597x.bat_ovp_alarm =
++			!!(val.intval & BAT_OVP_ALARM_MASK);
++		pm_state.bq2597x.bat_ocp_alarm =
++			!!(val.intval & BAT_OCP_ALARM_MASK);
++		pm_state.bq2597x.bus_ovp_alarm =
++			!!(val.intval & BUS_OVP_ALARM_MASK);
++		pm_state.bq2597x.bus_ocp_alarm =
++			!!(val.intval & BUS_OCP_ALARM_MASK);
++		pm_state.bq2597x.bat_ucp_alarm =
++			!!(val.intval & BAT_UCP_ALARM_MASK);
++		pm_state.bq2597x.bat_therm_alarm =
++			!!(val.intval & BAT_THERM_ALARM_MASK);
++		pm_state.bq2597x.bus_therm_alarm =
++			!!(val.intval & BUS_THERM_ALARM_MASK);
++		pm_state.bq2597x.die_therm_alarm =
++			!!(val.intval & DIE_THERM_ALARM_MASK);
+ 	}
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_FAULT_STATUS, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_FAULT_STATUS,
++					&val);
+ 	if (!ret) {
+-		pm_state.bq2597x.bat_ovp_fault = !!(val.intval & BAT_OVP_FAULT_MASK);
+-		pm_state.bq2597x.bat_ocp_fault = !!(val.intval & BAT_OCP_FAULT_MASK);
+-		pm_state.bq2597x.bus_ovp_fault = !!(val.intval & BUS_OVP_FAULT_MASK);
+-		pm_state.bq2597x.bus_ocp_fault = !!(val.intval & BUS_OCP_FAULT_MASK);
+-		pm_state.bq2597x.bat_therm_fault = !!(val.intval & BAT_THERM_FAULT_MASK);
+-		pm_state.bq2597x.bus_therm_fault = !!(val.intval & BUS_THERM_FAULT_MASK);
+-		pm_state.bq2597x.die_therm_fault = !!(val.intval & DIE_THERM_FAULT_MASK);
++		pm_state.bq2597x.bat_ovp_fault =
++			!!(val.intval & BAT_OVP_FAULT_MASK);
++		pm_state.bq2597x.bat_ocp_fault =
++			!!(val.intval & BAT_OCP_FAULT_MASK);
++		pm_state.bq2597x.bus_ovp_fault =
++			!!(val.intval & BUS_OVP_FAULT_MASK);
++		pm_state.bq2597x.bus_ocp_fault =
++			!!(val.intval & BUS_OCP_FAULT_MASK);
++		pm_state.bq2597x.bat_therm_fault =
++			!!(val.intval & BAT_THERM_FAULT_MASK);
++		pm_state.bq2597x.bus_therm_fault =
++			!!(val.intval & BUS_THERM_FAULT_MASK);
++		pm_state.bq2597x.die_therm_fault =
++			!!(val.intval & DIE_THERM_FAULT_MASK);
+ 	}
+ 
+-	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_REG_STATUS, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_TI_REG_STATUS,
++					&val);
+ 	if (!ret) {
+-		pm_state.bq2597x.vbat_reg = !!(val.intval & VBAT_REG_STATUS_MASK);
+-		pm_state.bq2597x.ibat_reg = !!(val.intval & IBAT_REG_STATUS_MASK);
++		pm_state.bq2597x.vbat_reg =
++			!!(val.intval & VBAT_REG_STATUS_MASK);
++		pm_state.bq2597x.ibat_reg =
++			!!(val.intval & IBAT_REG_STATUS_MASK);
+ 	}
+ }
+ 
+@@ -452,20 +498,21 @@
+ 	}
+ }
+ 
+-
+ static int cp_enable_fc(bool enable)
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_fc_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+ 	val.intval = enable;
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_CHARGING_ENABLED, &val);
++	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_CHARGING_ENABLED,
++					&val);
+ 
+ 	return ret;
+ }
+@@ -474,15 +521,17 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_fc_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+ 	val.intval = hvdcp3_type;
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_QC3, &val);
++	ret = power_supply_set_property(
++		psy, POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_QC3, &val);
+ 
+ 	return ret;
+ }
+@@ -491,15 +540,17 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+ 	val.intval = enable;
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
++	ret = power_supply_set_property(
++		psy, POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
+ 
+ 	return ret;
+ }
+@@ -508,14 +559,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_fc_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_CHARGING_ENABLED, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_CHARGING_ENABLED,
++					&val);
+ 	if (!ret)
+ 		pm_state.bq2597x.charge_enabled = !!val.intval;
+ 
+@@ -528,14 +581,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
++	ret = power_supply_get_property(
++		psy, POWER_SUPPLY_PROP_BATTERY_CHARGING_ENABLED, &val);
+ 	if (!ret)
+ 		pm_state.sw_chager.charge_enabled = !!val.intval;
+ 
+@@ -548,7 +603,9 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+@@ -559,8 +616,7 @@
+ 	else
+ 		val.intval = POWER_SUPPLY_DP_DM_DM_PULSE;
+ 
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_DP_DM_BQ, &val);
++	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_DP_DM_BQ, &val);
+ 
+ 	pr_info("tune adapter voltage %s %s\n", up ? "up" : "down",
+ 			ret ? "fail" : "successfully");
+@@ -566,14 +622,15 @@
+ 			ret ? "fail" : "successfully");
+ 
+ 	return ret;
+-
+ }
+ 
+ static int cp_set_fake_hvdcp3(bool enable)
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_usb_psy();
+ 	if (!psy)
+@@ -584,7 +641,8 @@
+ 	if (enable)
+ 		pr_err("cp_set_fake_hvdcp3:set fake_hvdcp3.\n");
+ 
+-	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_FAKE_HVDCP3, &val);
++	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_FAKE_HVDCP3,
++					&val);
+ 
+ 	return ret;
+ }
+@@ -593,14 +651,15 @@
+ {
+ 	int ret = 0, cnt = 0;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_DP_DM_BQ, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_DP_DM_BQ, &val);
+ 	if (!ret)
+ 		cnt = val.intval;
+ 
+@@ -613,17 +672,22 @@
+ 	int ret;
+ 	int qc3p5_reset_vbus_retry = 0;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
+ 		cp_update_fc_status();
+-		pr_err("vbat=%d,vbus=%d\n", pm_state.bq2597x.vbat_volt, pm_state.bq2597x.vbus_volt);
++		pr_err("vbat=%d,vbus=%d\n", pm_state.bq2597x.vbat_volt,
++		       pm_state.bq2597x.vbus_volt);
+ 		while (pm_state.bq2597x.vbus_volt > 6550) {
+ 			cp_tune_vbus_volt(VOLT_DOWN);
+ 			cp_update_fc_status();
+ 			qc3p5_reset_vbus_retry++;
+ 			usleep_range(10000, 10010);
+-			pr_err("qc3p5_reset_vbus_retry=%d,vbus=%d\n", qc3p5_reset_vbus_retry, pm_state.bq2597x.vbus_volt);
++			pr_err("qc3p5_reset_vbus_retry=%d,vbus=%d\n",
++			       qc3p5_reset_vbus_retry,
++			       pm_state.bq2597x.vbus_volt);
+ 			if (qc3p5_reset_vbus_retry > 300) {
+ 				pr_err("Failed to reset qc3.5 adapter volt to 6.55v or less\n");
+ 				break;
+@@ -636,8 +700,8 @@
+ 
+ 		val.intval = POWER_SUPPLY_DP_DM_FORCE_5V;
+ 
+-		ret = power_supply_set_property(psy,
+-				POWER_SUPPLY_PROP_DP_DM_BQ, &val);
++		ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_DP_DM_BQ,
++						&val);
+ 
+ 		pr_err("reset vbus volt %s\n", ret ? "fail" : "successfully");
+ 	}
+@@ -643,14 +707,15 @@
+ 	}
+ 
+ 	return ret;
+-
+ }
+ 
+ static int cp_notifier_vbus_raise_done(void)
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+@@ -658,8 +723,7 @@
+ 
+ 	val.intval = POWER_SUPPLY_DP_DM_RAISE_VOLT_DONE;
+ 
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_DP_DM_BQ, &val);
++	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_DP_DM_BQ, &val);
+ 
+ 	pr_err("raise vbus done\n");
+ 
+@@ -670,7 +734,9 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_sw_psy();
+ 	if (!psy)
+@@ -678,8 +744,7 @@
+ 
+ 	val.intval = POWER_SUPPLY_DP_DM_RAISE_VOLT_START;
+ 
+-	ret = power_supply_set_property(psy,
+-			POWER_SUPPLY_PROP_DP_DM_BQ, &val);
++	ret = power_supply_set_property(psy, POWER_SUPPLY_PROP_DP_DM_BQ, &val);
+ 
+ 	pr_err("raise vbus start\n");
+ 
+@@ -684,21 +749,22 @@
+ 	pr_err("raise vbus start\n");
+ 
+ 	return ret;
+-
+ }
+ 
+ static int cp_get_wireless_reverse_mode(void)
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_wireless_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_REVERSE_CHG_MODE, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_REVERSE_CHG_MODE,
++					&val);
+ 	if (!ret)
+ 		pm_state.reverse_mode = val.intval;
+ 
+@@ -708,14 +774,15 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_usb_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_REAL_TYPE, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_REAL_TYPE, &val);
+ 	if (!ret)
+ 		pm_state.usb_type = val.intval;
+ 
+@@ -726,14 +793,15 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_usb_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_PRESENT, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_PRESENT, &val);
+ 	if (!ret)
+ 		pm_state.usb_present = val.intval;
+ 
+@@ -744,14 +812,16 @@
+ {
+ 	int ret;
+ 	struct power_supply *psy;
+-	union power_supply_propval val = {0,};
++	union power_supply_propval val = {
++		0,
++	};
+ 
+ 	psy = cp_get_usb_psy();
+ 	if (!psy)
+ 		return -ENODEV;
+ 
+-	ret = power_supply_get_property(psy,
+-			POWER_SUPPLY_PROP_HVDCP3_TYPE, &val);
++	ret = power_supply_get_property(psy, POWER_SUPPLY_PROP_HVDCP3_TYPE,
++					&val);
+ 	if (!ret)
+ 		pm_state.hvdcp3_type = val.intval;
+ 	pr_info("hvdcp3 type %d\n", pm_state.hvdcp3_type);
+@@ -758,25 +828,14 @@
+ 	return ret;
+ }
+ 
+-
+ #define TAPER_TIMEOUT	10
+ #define IBUS_CHANGE_TIMEOUT  5
+ static int cp_flash2_charge(unsigned int port)
+ {
+ 	static int ibus_limit, ibat_limit;
+ 	int thermal_level = 0;
+-	int rc = -1;
+ 	uint16_t effective_fcc_val = cp_get_effective_fcc_val(pm_state);
+ 	uint16_t effective_ibus_val = cp_get_effective_fcc_val(pm_state)/2;
+-	union power_supply_propval pval = {0, };
+-
+-	if(pm_state.sw_psy) {
+-		rc = power_supply_get_property(pm_state.sw_psy,
+-					POWER_SUPPLY_PROP_SMART_BATT, &pval);
+-		if (rc < 0) {
+-			pr_err("Get samrt batt failed, rc = %d\n", rc);
+-		}
+-	}
+ 
+ 	qc3_get_batt_current_thermal_level(&thermal_level);
+ 	qc3_check_night_charging_enabled();
+@@ -787,13 +846,11 @@
+ 	ibus_limit = min(effective_ibus_val, pm_state.ibus_lmt_curr);
+ 	pm_state.ibus_limits = ibus_limit;
+ 	pm_state.effective_ibus = effective_ibus_val;
+-	pr_info("ibus_limit: %d,smart_batt:%d\n", ibus_limit,pval.intval);
++	pr_info("ibus_limit: %d\n", ibus_limit);
+ 
+ 	pr_info("vbus=%d, ibus=%d, vbat=%d, ibat=%d, ibus_target_val=%d\n",
+-				pm_state.bq2597x.vbus_volt,
+-				pm_state.bq2597x.ibus_curr,
+-				pm_state.bq2597x.vbat_volt,
+-				pm_state.bq2597x.ibat_curr,
++		pm_state.bq2597x.vbus_volt, pm_state.bq2597x.ibus_curr,
++		pm_state.bq2597x.vbat_volt, pm_state.bq2597x.ibat_curr,
+ 				effective_ibus_val);
+ 
+ 	pm_state.is_temp_out_fc2_range = qc3_disable_cp_by_jeita_status();
+@@ -806,20 +863,30 @@
+ 	if (!pm_state.batt_cell_volt_triggered) {
+ 		cp_get_batt_capacity();
+ 		if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
+-			if (pm_state.bq2597x.vbat_volt >= 4250 || pm_state.capacity > 40) {
+-				sys_config.ibus_minus_deviation_val = HVDCP3P5_IBUS_MINUS_DEV_VAL;
+-				sys_config.ibus_plus_deviation_val = HVDCP3P5_IBUS_PLUS_DEV_VAL;
+-				sys_config.ibat_minus_deviation_val = HVDCP3P5_IBAT_MINUS_DEV_VAL + 100;
+-				sys_config.ibat_plus_deviation_val = HVDCP3P5_IBAT_PLUS_DEV_VAL - 50;
++			if (pm_state.bq2597x.vbat_volt >= 4250 ||
++			    pm_state.capacity > 40) {
++				sys_config.ibus_minus_deviation_val =
++					HVDCP3P5_IBUS_MINUS_DEV_VAL;
++				sys_config.ibus_plus_deviation_val =
++					HVDCP3P5_IBUS_PLUS_DEV_VAL;
++				sys_config.ibat_minus_deviation_val =
++					HVDCP3P5_IBAT_MINUS_DEV_VAL + 100;
++				sys_config.ibat_plus_deviation_val =
++					HVDCP3P5_IBAT_PLUS_DEV_VAL - 50;
+ 				pm_state.batt_cell_volt_triggered = true;
+ 				pr_info("for qc3.5, cell_vbat > 4250mv or soc > 40%, modify bq adjust params\n");
+ 			}
+ 		} else if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3) {
+-			if (pm_state.bq2597x.vbat_volt >= 4200 || pm_state.capacity > 29) {
+-				sys_config.ibus_minus_deviation_val = HVDCP3_IBUS_MINUS_DEV_VAL;
+-				sys_config.ibus_plus_deviation_val = HVDCP3_IBUS_PLUS_DEV_VAL;
+-				sys_config.ibat_minus_deviation_val = HVDCP3_IBAT_MINUS_DEV_VAL + 450;
+-				sys_config.ibat_plus_deviation_val = HVDCP3_IBAT_PLUS_DEV_VAL - 450;
++			if (pm_state.bq2597x.vbat_volt >= 4200 ||
++			    pm_state.capacity > 29) {
++				sys_config.ibus_minus_deviation_val =
++					HVDCP3_IBUS_MINUS_DEV_VAL;
++				sys_config.ibus_plus_deviation_val =
++					HVDCP3_IBUS_PLUS_DEV_VAL;
++				sys_config.ibat_minus_deviation_val =
++					HVDCP3_IBAT_MINUS_DEV_VAL + 450;
++				sys_config.ibat_plus_deviation_val =
++					HVDCP3_IBAT_PLUS_DEV_VAL - 450;
+ 				pm_state.batt_cell_volt_triggered = true;
+ 				pr_info("for qc3.0, cell_vbat > 4200mv or soc > 29%, modify bq adjust params\n");
+ 			}
+@@ -827,37 +894,35 @@
+ 	}
+ 
+ 	pr_info("target: t_vbus=%d, t_ibus=%d(m:%d, p:%d), t_vbat=%d, t_ibat=%d(m:%d, p:%d)\n",
+-			9500,
+-			ibus_limit, sys_config.ibus_minus_deviation_val, sys_config.ibus_plus_deviation_val,
+-			sys_config.bat_volt_lp_lmt,
+-			ibat_limit, sys_config.ibat_minus_deviation_val, sys_config.ibat_plus_deviation_val);
+-
+-	if (pm_state.bq2597x.vbus_volt < 10000
+-		&& pm_state.bq2597x.ibus_curr < ibus_limit
+-		&& !pm_state.bq2597x.bus_ocp_alarm
+-		&& !pm_state.bq2597x.bus_ovp_alarm
+-		&& pm_state.bq2597x.vbat_volt < sys_config.bat_volt_lp_lmt - 50 - pval.intval
+-		&& pm_state.bq2597x.ibat_curr < sys_config.bat_curr_lp_lmt
+-		&& pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5)
++		9500, ibus_limit, sys_config.ibus_minus_deviation_val,
++		sys_config.ibus_plus_deviation_val, sys_config.bat_volt_lp_lmt,
++		ibat_limit, sys_config.ibat_minus_deviation_val,
++		sys_config.ibat_plus_deviation_val);
++
++	if (pm_state.bq2597x.vbus_volt < 10000 &&
++	    pm_state.bq2597x.ibus_curr < ibus_limit &&
++	    !pm_state.bq2597x.bus_ocp_alarm &&
++	    !pm_state.bq2597x.bus_ovp_alarm &&
++	    pm_state.bq2597x.vbat_volt < sys_config.bat_volt_lp_lmt - 50 &&
++	    pm_state.bq2597x.ibat_curr < sys_config.bat_curr_lp_lmt &&
++	    pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5)
+ 
+ 		cp_tune_vbus_volt(VOLT_UP);
+ 
+-	if (pm_state.bq2597x.vbus_volt < 10000
+-		&& pm_state.bq2597x.ibus_curr < ibus_limit - 300
+-		&& !pm_state.bq2597x.bus_ocp_alarm
+-		&& !pm_state.bq2597x.bus_ovp_alarm
+-		&& pm_state.bq2597x.vbat_volt < sys_config.bat_volt_lp_lmt - 50 - pval.intval
+-		&& pm_state.bq2597x.ibat_curr < sys_config.bat_curr_lp_lmt - 600)
++	if (pm_state.bq2597x.vbus_volt < 10000 &&
++	    pm_state.bq2597x.ibus_curr < ibus_limit - 300 &&
++	    !pm_state.bq2597x.bus_ocp_alarm &&
++	    !pm_state.bq2597x.bus_ovp_alarm &&
++	    pm_state.bq2597x.vbat_volt < sys_config.bat_volt_lp_lmt - 50 &&
++	    pm_state.bq2597x.ibat_curr < sys_config.bat_curr_lp_lmt - 600)
+ 
+ 		cp_tune_vbus_volt(VOLT_UP);
+ 
+-	if (pm_state.bq2597x.bus_ocp_alarm
+-		|| pm_state.bq2597x.bus_ovp_alarm
+-		|| pm_state.bq2597x.vbat_reg
+-		|| pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt - pval.intval
+-		|| pm_state.bq2597x.ibat_curr > sys_config.bat_curr_lp_lmt + 500
+-		|| pm_state.bq2597x.ibus_curr > ibus_limit + 310) {
+-
++	if (pm_state.bq2597x.bus_ocp_alarm || pm_state.bq2597x.bus_ovp_alarm ||
++	    pm_state.bq2597x.vbat_reg ||
++	    pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt ||
++	    pm_state.bq2597x.ibat_curr > sys_config.bat_curr_lp_lmt + 500 ||
++	    pm_state.bq2597x.ibus_curr > ibus_limit + 310) {
+ 		cp_tune_vbus_volt(VOLT_DOWN);
+ 	}
+ 
+@@ -868,20 +933,21 @@
+ 		return -ADC_ERR;
+ 	else if (!pm_state.bq2597x.charge_enabled)
+ 		return -CP_ENABLE_FAIL;
+-	else if (pm_state.bq2597x.bus_ocp_fault
+-			|| pm_state.bq2597x.bat_ovp_fault
+-			|| pm_state.bq2597x.bus_ovp_fault)
++	else if (pm_state.bq2597x.bus_ocp_fault ||
++		 pm_state.bq2597x.bat_ovp_fault ||
++		 pm_state.bq2597x.bus_ovp_fault)
+ 		return -ADC_ERR;
+ 	else if (pm_state.night_charging) {
+ 		pr_info("night charging feature is enabled!\n");
+ 		return CP_ENABLE_FAIL; 
+-	} else if (thermal_level >= MAX_THERMAL_LEVEL
+-			|| pm_state.is_temp_out_fc2_range ||pm_state.bms_i2c_error_count) {
++	} else if (thermal_level >= MAX_THERMAL_LEVEL ||
++		   pm_state.is_temp_out_fc2_range ||
++		   pm_state.bms_i2c_error_count) {
+ 		pr_info("thermal level too high or batt temp is out of fc2 range or bms i2c error!\n");
+ 		return CP_ENABLE_FAIL;
+ 	}
+ 
+-	if (pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt - 100 - pval.intval &&
++	if (pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt - 100 &&
+ 			pm_state.bq2597x.ibat_curr < sys_config.fc2_taper_current) {
+ 		if (fc2_taper_timer++ > TAPER_TIMEOUT) {
+ 			fc2_taper_timer = 0;
+@@ -914,8 +980,8 @@
+ static void cp_move_state(pm_sm_state_t state)
+ {
+ #if 1
+-	pr_info("pm_state change:%s -> %s\n",
+-		pm_state_str[pm_state.state], pm_state_str[state]);
++	pr_info("pm_state change:%s -> %s\n", pm_state_str[pm_state.state],
++		pm_state_str[state]);
+ 	pm_state.state_log[pm_state.log_idx] = pm_state.state;
+ 	pm_state.log_idx++;
+ 	pm_state.log_idx %= PM_STATE_LOG_MAX;
+@@ -930,15 +996,14 @@
+ 	int thermal_level = 0;
+ 	static bool recovery;
+ 	static int cp_enable_fail_count;
+-	union power_supply_propval pval = {0, };
+-	int rc = -1;
+ 
+ 	if (!pm_state.bq2597x.vbus_pres) {
+ 		pm_state.state = CP_STATE_DISCONNECT;
+ 		recovery = true;
+ 		cp_set_fake_hvdcp3(false);
+ 		pr_info("vbus disconnected\n");
+-	} else if (pm_state.state == CP_STATE_DISCONNECT && pm_state.usb_type != 0) {
++	} else if (pm_state.state == CP_STATE_DISCONNECT &&
++		   pm_state.usb_type != 0) {
+ 		pr_err("vbus connected\n");
+ 		recovery = true;
+ 		pm_state.jeita_triggered = false;
+@@ -947,14 +1012,6 @@
+ 		cp_move_state(CP_STATE_ENTRY);
+ 	}
+ 
+-	if(pm_state.sw_psy) {
+-		rc = power_supply_get_property(pm_state.sw_psy,
+-					POWER_SUPPLY_PROP_SMART_BATT, &pval);
+-		if (rc < 0) {
+-			pr_err("Get samrt batt failed, rc = %d\n", rc);
+-		}
+-		pr_info("smart_batt:%d\n",pval.intval);
+-	}
+ 	switch (pm_state.state) {
+ 	case CP_STATE_DISCONNECT:
+ 		if (pm_state.bq2597x.charge_enabled) {
+@@ -992,22 +1049,27 @@
+ 		cp_get_usb_type();
+ 		qc3_get_batt_current_thermal_level(&thermal_level);
+ 		qc3_check_night_charging_enabled();
+-		pm_state.is_temp_out_fc2_range = qc3_disable_cp_by_jeita_status();
+-		pr_info("is_temp_out_fc2_range:%d\n", pm_state.is_temp_out_fc2_range);
++		pm_state.is_temp_out_fc2_range =
++			qc3_disable_cp_by_jeita_status();
++		pr_info("is_temp_out_fc2_range:%d\n",
++			pm_state.is_temp_out_fc2_range);
+ 		cp_get_batt_capacity();
+-		if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3
+-				|| pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
++		if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 ||
++		    pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
+ 			pr_err("vbus_volt:%d\n", pm_state.bq2597x.vbus_volt);
+ 			cp_reset_vbus_volt();
+ 			msleep(100);
+-			if (thermal_level >= MAX_THERMAL_LEVEL
+-					||pm_state.night_charging|| pm_state.is_temp_out_fc2_range) {
++			if (thermal_level >= MAX_THERMAL_LEVEL ||
++			    pm_state.night_charging ||
++			    pm_state.is_temp_out_fc2_range) {
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+ 				pr_info("thermal too high or batt temp out of range or slowly charging, waiting...\n");
+-			} else if (pm_state.bq2597x.vbat_volt < sys_config.min_vbat_start_flash2)
++			} else if (pm_state.bq2597x.vbat_volt <
++				   sys_config.min_vbat_start_flash2)
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+-			else if (pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt - 100 - pval.intval
+-					|| pm_state.capacity >= HIGH_CAPACITY_TRH) {
++			else if (pm_state.bq2597x.vbat_volt >
++					 sys_config.bat_volt_lp_lmt - 100 ||
++				 pm_state.capacity >= HIGH_CAPACITY_TRH) {
+ 				pm_state.sw_near_cv = true;
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+ 			} else {
+@@ -1046,24 +1108,30 @@
+ 			pr_info("cp closed 3 times\n");
+ 			break;
+ 		}
+-		pm_state.is_temp_out_fc2_range = qc3_disable_cp_by_jeita_status();
++		pm_state.is_temp_out_fc2_range =
++			qc3_disable_cp_by_jeita_status();
+ 		qc3_check_night_charging_enabled();
+-		if (thermal_level < MAX_THERMAL_LEVEL && !pm_state.night_charging && !pm_state.is_temp_out_fc2_range && recovery) {
++		if (thermal_level < MAX_THERMAL_LEVEL &&
++		    !pm_state.night_charging &&
++		    !pm_state.is_temp_out_fc2_range && recovery) {
+ 			pr_info("thermal or batt temp recovery...\n");
+ 			recovery = false;
+ 		} else {
+-			pr_info("thermal(%d) too high or batt temp out of range\n", thermal_level);
++			pr_info("thermal(%d) too high or batt temp out of range\n",
++				thermal_level);
+ 		}
+ 		cp_get_batt_capacity();
+-		if (pm_state.bq2597x.vbat_volt > sys_config.bat_volt_lp_lmt - 100 - pval.intval
+-					|| pm_state.capacity >= HIGH_CAPACITY_TRH) {
++		if (pm_state.bq2597x.vbat_volt >
++			    sys_config.bat_volt_lp_lmt - 100 ||
++		    pm_state.capacity >= HIGH_CAPACITY_TRH) {
+ 				pm_state.sw_near_cv = true;
+ 		} else {
+ 			pr_info("capacity(%d) too high or vbat_volt(%d) too low.\n",
+ 					pm_state.capacity, pm_state.bq2597x.vbat_volt);
+ 		}
+ 		if (!pm_state.sw_near_cv && !recovery) {
+-			if (pm_state.bq2597x.vbat_volt > sys_config.min_vbat_start_flash2) {
++			if (pm_state.bq2597x.vbat_volt >
++			    sys_config.min_vbat_start_flash2) {
+ 				pr_err("battery volt: %d is ok, proceeding to flash charging...\n",
+ 					pm_state.bq2597x.vbat_volt);
+ 				cp_move_state(CP_STATE_FLASH2_ENTRY);
+@@ -1085,31 +1153,50 @@
+ 
+ 		cp_get_qc_hvdcp3_type();
+ 		if (pm_state.hvdcp3_type == HVDCP3_CLASSB_27W) {				// QC3.0 27W
+-			sys_config.bat_curr_lp_lmt = HVDCP3_CLASS_B_BAT_CURRENT_MA;
+-			sys_config.bus_curr_lp_lmt = HVDCP3_CLASS_B_BUS_CURRENT_MA;
++			sys_config.bat_curr_lp_lmt =
++				HVDCP3_CLASS_B_BAT_CURRENT_MA;
++			sys_config.bus_curr_lp_lmt =
++				HVDCP3_CLASS_B_BUS_CURRENT_MA;
+ 			pm_state.ibus_lmt_curr = sys_config.bus_curr_lp_lmt;
+ 			cp_set_qc_bus_protections(HVDCP3_CLASSB_27W);
+-		} else if (pm_state.hvdcp3_type == HVDCP3_CLASSA_18W) {			// QC3.0 18W
+-			sys_config.bat_curr_lp_lmt = HVDCP3_CLASS_A_BAT_CURRENT_MA;
+-			sys_config.bus_curr_lp_lmt = HVDCP3_CLASS_A_BUS_CURRENT_MA;
++		} else if (pm_state.hvdcp3_type ==
++			   HVDCP3_CLASSA_18W) { // QC3.0 18W
++			sys_config.bat_curr_lp_lmt =
++				HVDCP3_CLASS_A_BAT_CURRENT_MA;
++			sys_config.bus_curr_lp_lmt =
++				HVDCP3_CLASS_A_BUS_CURRENT_MA;
+ 			pm_state.ibus_lmt_curr = sys_config.bus_curr_lp_lmt;
+ 			cp_set_qc_bus_protections(HVDCP3_CLASSA_18W);
+-		} else if (pm_state.hvdcp3_type == HVDCP3P5_CLASSB_27W) {		// QC3.5 27W
+-			sys_config.ibus_minus_deviation_val = HVDCP3P5_IBUS_MINUS_DEV_VAL;
+-			sys_config.ibus_plus_deviation_val = HVDCP3P5_IBUS_PLUS_DEV_VAL;
+-			sys_config.ibat_minus_deviation_val = HVDCP3P5_IBAT_MINUS_DEV_VAL;
+-			sys_config.ibat_plus_deviation_val = HVDCP3P5_IBAT_PLUS_DEV_VAL;
+-			sys_config.bat_curr_lp_lmt = HVDCP3P5_CLASS_B_BAT_CURRENT_MA;
+-			sys_config.bus_curr_lp_lmt = HVDCP3P5_CLASS_B_BUS_CURRENT_MA;
++		} else if (pm_state.hvdcp3_type ==
++			   HVDCP3P5_CLASSB_27W) { // QC3.5 27W
++			sys_config.ibus_minus_deviation_val =
++				HVDCP3P5_IBUS_MINUS_DEV_VAL;
++			sys_config.ibus_plus_deviation_val =
++				HVDCP3P5_IBUS_PLUS_DEV_VAL;
++			sys_config.ibat_minus_deviation_val =
++				HVDCP3P5_IBAT_MINUS_DEV_VAL;
++			sys_config.ibat_plus_deviation_val =
++				HVDCP3P5_IBAT_PLUS_DEV_VAL;
++			sys_config.bat_curr_lp_lmt =
++				HVDCP3P5_CLASS_B_BAT_CURRENT_MA;
++			sys_config.bus_curr_lp_lmt =
++				HVDCP3P5_CLASS_B_BUS_CURRENT_MA;
+ 			pm_state.ibus_lmt_curr = sys_config.bus_curr_lp_lmt;
+ 			cp_set_qc_bus_protections(HVDCP3P5_CLASSB_27W);
+-		} else if (pm_state.hvdcp3_type == HVDCP3P5_CLASSA_18W) {		// QC3.5 18W
+-			sys_config.ibus_minus_deviation_val = HVDCP3P5_IBUS_MINUS_DEV_VAL;
+-			sys_config.ibus_plus_deviation_val = HVDCP3P5_IBUS_PLUS_DEV_VAL;
+-			sys_config.ibat_minus_deviation_val = HVDCP3P5_IBAT_MINUS_DEV_VAL;
+-			sys_config.ibat_plus_deviation_val = HVDCP3P5_IBAT_PLUS_DEV_VAL;
+-			sys_config.bat_curr_lp_lmt = HVDCP3P5_CLASS_A_BAT_CURRENT_MA;
+-			sys_config.bus_curr_lp_lmt = HVDCP3P5_CLASS_A_BUS_CURRENT_MA;
++		} else if (pm_state.hvdcp3_type ==
++			   HVDCP3P5_CLASSA_18W) { // QC3.5 18W
++			sys_config.ibus_minus_deviation_val =
++				HVDCP3P5_IBUS_MINUS_DEV_VAL;
++			sys_config.ibus_plus_deviation_val =
++				HVDCP3P5_IBUS_PLUS_DEV_VAL;
++			sys_config.ibat_minus_deviation_val =
++				HVDCP3P5_IBAT_MINUS_DEV_VAL;
++			sys_config.ibat_plus_deviation_val =
++				HVDCP3P5_IBAT_PLUS_DEV_VAL;
++			sys_config.bat_curr_lp_lmt =
++				HVDCP3P5_CLASS_A_BAT_CURRENT_MA;
++			sys_config.bus_curr_lp_lmt =
++				HVDCP3P5_CLASS_A_BUS_CURRENT_MA;
+ 			pm_state.ibus_lmt_curr = sys_config.bus_curr_lp_lmt;
+ 			cp_set_qc_bus_protections(HVDCP3P5_CLASSA_18W);
+ 		} else {
+@@ -1121,39 +1208,48 @@
+ 		cp_update_fc_status();
+ 
+ 		if (sys_config.qc3p5_supported) {
+-			if (pm_state.bq2597x.bus_error_status == VBUS_ERROR_LOW) {
++			if (pm_state.bq2597x.bus_error_status ==
++			    VBUS_ERROR_LOW) {
+ 				tune_vbus_retry = cp_get_qc_pulse_cnt();
+ 				tune_vbus_retry++;
+ 				cp_tune_vbus_volt(VOLT_UP);
+ 				pr_info("vbus:%d, retry_times:%d, tuning...\n",
+-						pm_state.bq2597x.vbus_volt, tune_vbus_retry);
+-//#ifdef CONFIG_CHARGER_LN8000
+-#if 1
+-			} else if (pm_state.bq2597x.vbus_volt < (pm_state.bq2597x.vbat_volt * 2 + BUS_VOLT_INIT_UP - 50)) {
++					pm_state.bq2597x.vbus_volt,
++					tune_vbus_retry);
++#ifdef CONFIG_CHARGER_LN8000
++			} else if (pm_state.bq2597x.vbus_volt <
++				   (pm_state.bq2597x.vbat_volt * 2 +
++				    BUS_VOLT_INIT_UP - 50)) {
+ 				tune_vbus_retry = cp_get_qc_pulse_cnt();
+ 				tune_vbus_retry++;
+ 				cp_tune_vbus_volt(VOLT_UP);
+ 				pr_info("ln vbus:%d, retry_times:%d, tuning...\n",
+-						pm_state.bq2597x.vbus_volt, tune_vbus_retry);
++					pm_state.bq2597x.vbus_volt,
++					tune_vbus_retry);
+ #endif
+ 			} else {
+ 				pr_err("vbus:%d, tuned above expected voltage, retry_times:%d\n",
+-						pm_state.bq2597x.vbus_volt, tune_vbus_retry);
++				       pm_state.bq2597x.vbus_volt,
++				       tune_vbus_retry);
+ 				cp_move_state(CP_STATE_FLASH2_ENTRY_3);
+ 				break;
+ 			}
+ 
+-			if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3
+-					&& tune_vbus_retry == FAKE_HVDCP3_DP_COUNT
+-					&& pm_state.bq2597x.vbus_volt <= FAKE_HVDCP3_VBUS) {
++			if (pm_state.usb_type ==
++				    POWER_SUPPLY_TYPE_USB_HVDCP_3 &&
++			    tune_vbus_retry == FAKE_HVDCP3_DP_COUNT &&
++			    pm_state.bq2597x.vbus_volt <= FAKE_HVDCP3_VBUS) {
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+ 				cp_set_fake_hvdcp3(true);
+ 			}
+ 
+-			if((pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3
+-						&& tune_vbus_retry > MAX_PLUSE_COUNT_ALLOWED)
+-					|| (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5
+-						&& tune_vbus_retry > MAX_HVDCP3P5_PLUSE_COUNT_ALLOWED)) {
++			if ((pm_state.usb_type ==
++				     POWER_SUPPLY_TYPE_USB_HVDCP_3 &&
++			     tune_vbus_retry > MAX_PLUSE_COUNT_ALLOWED) ||
++			    (pm_state.usb_type ==
++				     POWER_SUPPLY_TYPE_USB_HVDCP_3P5 &&
++			     tune_vbus_retry >
++				     MAX_HVDCP3P5_PLUSE_COUNT_ALLOWED)) {
+ 				pr_err("Failed to tune adapter volt into valid range, charge with switching charger\n");
+ 				pm_state.sw_fc2_init_fail = true;
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+@@ -1161,11 +1257,14 @@
+ 			break;
+ 
+ 		} else {
+-			if (pm_state.bq2597x.vbus_volt < (pm_state.bq2597x.vbat_volt * 2 + BUS_VOLT_INIT_UP - 50)) {
++			if (pm_state.bq2597x.vbus_volt <
++			    (pm_state.bq2597x.vbat_volt * 2 + BUS_VOLT_INIT_UP -
++			     50)) {
+ 				tune_vbus_retry++;
+ 				cp_tune_vbus_volt(VOLT_UP);
+ 			} else {
+-				pr_err("voltage tuned above expected voltage, retry %d times\n", tune_vbus_retry);
++				pr_err("voltage tuned above expected voltage, retry %d times\n",
++				       tune_vbus_retry);
+ 				cp_move_state(CP_STATE_FLASH2_ENTRY_3);
+ 				break;
+ 			}
+@@ -1176,16 +1275,17 @@
+ 				cp_move_state(CP_STATE_SW_ENTRY);
+ 			}
+ 			break;
+-
+ 		}
+ 
+ 	case CP_STATE_FLASH2_ENTRY_3:
+ 		if (sys_config.qc3p5_supported) {
+-			if (pm_state.bq2597x.bus_error_status == VBUS_ERROR_HIGH) {
++			if (pm_state.bq2597x.bus_error_status ==
++			    VBUS_ERROR_HIGH) {
+ 				pr_err("vbus=%d, too high to open cp switcher, decrease it.\n",
+ 						pm_state.bq2597x.vbus_volt);
+ 				cp_tune_vbus_volt(VOLT_DOWN);
+-			} else if (pm_state.bq2597x.bus_error_status == VBUS_ERROR_LOW) {
++			} else if (pm_state.bq2597x.bus_error_status ==
++				   VBUS_ERROR_LOW) {
+ 				pr_err("vbus=%d, too low to open cp switcher, increase it.\n",
+ 						pm_state.bq2597x.vbus_volt);
+ 				cp_tune_vbus_volt(VOLT_UP);
+@@ -1196,16 +1296,20 @@
+ 					cp_check_fc_enabled();
+ 					if (pm_state.bq2597x.charge_enabled) {
+ 						if (retry_enable_bq_count > 0)
+-							retry_enable_bq_count = 0;
+-						cp_move_state(CP_STATE_FLASH2_TUNE);
++							retry_enable_bq_count =
++								0;
++						cp_move_state(
++							CP_STATE_FLASH2_TUNE);
+ 						cp_enable_sw(false);
+ 						cp_update_sw_status();
+ 					} else {
+ 						retry_enable_bq_count++;
+ 						if (retry_enable_bq_count < 5)
+-							cp_move_state(CP_STATE_FLASH2_ENTRY_3);
++							cp_move_state(
++								CP_STATE_FLASH2_ENTRY_3);
+ 						else
+-							cp_move_state(CP_STATE_SW_ENTRY);
++							cp_move_state(
++								CP_STATE_SW_ENTRY);
+ 					}
+ 				} else {
+ 					if (retry_enable_bq_count > 0)
+@@ -1220,7 +1324,8 @@
+ 			break;
+ 		} else {
+ 			if (pm_state.bq2597x.vbus_volt >
+-					(pm_state.bq2597x.vbat_volt * 2 + BUS_VOLT_INIT_UP + 200)) {
++			    (pm_state.bq2597x.vbat_volt * 2 + BUS_VOLT_INIT_UP +
++			     200)) {
+ 				pr_err("vbat volt is too high, wait it down\n");
+ 				/* voltage is too high, wait for voltage down, keep charge disabled to discharge */
+ 			} else {
+@@ -1233,12 +1338,15 @@
+ 						cp_notifier_vbus_raise_done();
+ 						cp_enable_sw(false);
+ 						cp_check_sw_enabled();
+-						cp_move_state(CP_STATE_FLASH2_TUNE);
++						cp_move_state(
++							CP_STATE_FLASH2_TUNE);
+ 					} else {
+ 						if (retry_enable_bq_count < 5)
+-							cp_move_state(CP_STATE_FLASH2_ENTRY_3);
++							cp_move_state(
++								CP_STATE_FLASH2_ENTRY_3);
+ 						else
+-							cp_move_state(CP_STATE_SW_ENTRY);
++							cp_move_state(
++								CP_STATE_SW_ENTRY);
+ 					}
+ 				}
+ 				ibus_lmt_change_timer = 0;
+@@ -1262,7 +1370,8 @@
+ 		} else if (ret == -CP_ENABLE_FAIL || ret == TAPER_DONE) {
+ 			pr_err("Move to switch charging:%d\n", ret);
+ 			cp_enable_fail_count++;
+-			pr_err("cp_enable_fail_count now:%d\n", cp_enable_fail_count);
++			pr_err("cp_enable_fail_count now:%d\n",
++			       cp_enable_fail_count);
+ 			cp_move_state(CP_STATE_SW_ENTRY);
+ 			break;
+ 		} else if (ret == CP_ENABLE_FAIL) {
+@@ -1306,14 +1415,27 @@
+ static void pm_state_print_log(void)
+ {
+ 	pr_err("michglog:batt[%d-%d-%d-%d-%d-%d],bus[%d-%d-%d-%d-%d]usb[%d-%d-%d-%d-%d]ilimit[%d-%d-%d]therm[%d-%d-%d-%d-%d-%d]sys_config[%d-%d-%d-%d][%d-%d-%d-%d][%d-%d-%d-%d]\n",
+-	pm_state.bq2597x.batt_pres, pm_state.bms_temp, pm_state.capacity, pm_state.bq2597x.vbat_volt, pm_state.bq2597x.ibat_curr, pm_state.ibat_now, \
+-	pm_state.bq2597x.vbus_pres, pm_state.bq2597x.vbus_volt, pm_state.bq2597x.ibus_curr, pm_state.bq2597x.charge_enabled, pm_state.sw_chager.charge_enabled, \
+-	pm_state.usb_present, pm_state.usb_type, pm_state.hvdcp3_type, pm_state.bms_fastcharge_mode, pm_state.night_charging, \
+-	pm_state.ibus_limits, pm_state.effective_ibus, pm_state.ibus_lmt_curr, \
+-	pm_state.thermal_l, pm_state.warm_threshold_temp, pm_state.jeita_triggered, pm_state.batt_cell_volt_triggered, pm_state.is_temp_out_fc2_range, pm_state.reverse_mode, \
+-	sys_config.qc3p5_supported, sys_config.cp_sec_enable, sys_config.min_vbat_start_flash2, sys_config.fc2_taper_current, \
+-	sys_config.bat_volt_lp_lmt, sys_config.bat_curr_lp_lmt, sys_config.bus_volt_lp_lmt, sys_config.bus_curr_lp_lmt, \
+-	sys_config.ibus_plus_deviation_val, sys_config.ibus_minus_deviation_val, sys_config.ibat_plus_deviation_val, sys_config.ibat_minus_deviation_val);
++	       pm_state.bq2597x.batt_pres, pm_state.bms_temp, pm_state.capacity,
++	       pm_state.bq2597x.vbat_volt, pm_state.bq2597x.ibat_curr,
++	       pm_state.ibat_now, pm_state.bq2597x.vbus_pres,
++	       pm_state.bq2597x.vbus_volt, pm_state.bq2597x.ibus_curr,
++	       pm_state.bq2597x.charge_enabled,
++	       pm_state.sw_chager.charge_enabled, pm_state.usb_present,
++	       pm_state.usb_type, pm_state.hvdcp3_type,
++	       pm_state.bms_fastcharge_mode, pm_state.night_charging,
++	       pm_state.ibus_limits, pm_state.effective_ibus,
++	       pm_state.ibus_lmt_curr, pm_state.thermal_l,
++	       pm_state.warm_threshold_temp, pm_state.jeita_triggered,
++	       pm_state.batt_cell_volt_triggered,
++	       pm_state.is_temp_out_fc2_range, pm_state.reverse_mode,
++	       sys_config.qc3p5_supported, sys_config.cp_sec_enable,
++	       sys_config.min_vbat_start_flash2, sys_config.fc2_taper_current,
++	       sys_config.bat_volt_lp_lmt, sys_config.bat_curr_lp_lmt,
++	       sys_config.bus_volt_lp_lmt, sys_config.bus_curr_lp_lmt,
++	       sys_config.ibus_plus_deviation_val,
++	       sys_config.ibus_minus_deviation_val,
++	       sys_config.ibat_plus_deviation_val,
++	       sys_config.ibat_minus_deviation_val);
+ }
+ static void cp_workfunc(struct work_struct *work)
+ {
+@@ -1325,7 +1447,8 @@
+ 	cp_update_fc_status();
+ 
+ 	cp_get_usb_present();
+-	pr_info("pm_state.usb_present: %d, pm_state.usb_type:%d\n", pm_state.usb_present, pm_state.usb_type);
++	pr_info("pm_state.usb_present: %d, pm_state.usb_type:%d\n",
++		pm_state.usb_present, pm_state.usb_type);
+ 
+ 	/* fix QC3 will stay in CP_STATE_STOP_CHARGE and caused not charge issue */
+ 	if (pm_state.usb_present == 1 && usb_present == 0) {
+@@ -1350,11 +1473,14 @@
+ 		log_count = 0;
+ 		pm_state_print_log();
+ 	}
+-	if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 || (last_usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 
+-	&& pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP)) {
+-		schedule_delayed_work(&pm_state.qc3_pm_work, msecs_to_jiffies(PM_WORK_TIME_500MS));
++	if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 ||
++	    (last_usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 &&
++	     pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP)) {
++		schedule_delayed_work(&pm_state.qc3_pm_work,
++				      msecs_to_jiffies(PM_WORK_TIME_500MS));
+ 	} else if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5){
+-		schedule_delayed_work(&pm_state.qc3_pm_work, msecs_to_jiffies(PM_WORK_TIME_100MS));
++		schedule_delayed_work(&pm_state.qc3_pm_work,
++				      msecs_to_jiffies(PM_WORK_TIME_100MS));
+ 	}
+ 	last_usb_type = pm_state.usb_type;
+ }
+@@ -1373,8 +1499,8 @@
+ 	}
+ }
+ 
+-static int cp_qc30_notifier_call(struct notifier_block *nb,
+-		unsigned long ev, void *v)
++static int cp_qc30_notifier_call(struct notifier_block *nb, unsigned long ev,
++				 void *v)
+ {
+ 	struct power_supply *psy = v;
+ 	static bool usb_hvdcp3_on;
+@@ -1384,22 +1510,29 @@
+ 
+ 	if (strcmp(psy->desc->name, "usb") == 0) {
+ 		cp_get_usb_type();
+-		if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 && !pm_state.reverse_mode) {
++		if (pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3 &&
++		    !pm_state.reverse_mode) {
+ 			if (!usb_hvdcp3_on) {
+-				schedule_delayed_work(&pm_state.qc3_pm_work, 3*HZ);
++				schedule_delayed_work(&pm_state.qc3_pm_work,
++						      3 * HZ);
+ 				usb_hvdcp3_on = true;
+ 			} else {
+-				schedule_delayed_work(&pm_state.qc3_pm_work, msecs_to_jiffies(300));
++				schedule_delayed_work(&pm_state.qc3_pm_work,
++						      msecs_to_jiffies(300));
+ 			}
+-		} else if (sys_config.qc3p5_supported
+-				&& pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
++		} else if (sys_config.qc3p5_supported &&
++			   pm_state.usb_type ==
++				   POWER_SUPPLY_TYPE_USB_HVDCP_3P5) {
+ 			if (!usb_hvdcp3_on) {
+-				schedule_delayed_work(&pm_state.qc3_pm_work, HZ);
++				schedule_delayed_work(&pm_state.qc3_pm_work,
++						      HZ);
+ 				usb_hvdcp3_on = true;
+ 			} else {
+-				schedule_delayed_work(&pm_state.qc3_pm_work, msecs_to_jiffies(100));
++				schedule_delayed_work(&pm_state.qc3_pm_work,
++						      msecs_to_jiffies(100));
+ 			}
+-		} else if (pm_state.usb_type == POWER_SUPPLY_TYPE_UNKNOWN && usb_hvdcp3_on == true) {
++		} else if (pm_state.usb_type == POWER_SUPPLY_TYPE_UNKNOWN &&
++			   usb_hvdcp3_on == true) {
+ 			cancel_delayed_work(&pm_state.qc3_pm_work);
+ 			schedule_delayed_work(&pm_state.qc3_pm_work, 0);
+ 			cp_set_fake_hvdcp3(false);
+@@ -1410,7 +1543,8 @@
+ 	if (strcmp(psy->desc->name, "wireless") == 0) {
+ 		cp_get_wireless_reverse_mode();
+ 		cp_get_usb_type();
+-		if (!pm_state.reverse_mode && pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3) {
++		if (!pm_state.reverse_mode &&
++		    pm_state.usb_type == POWER_SUPPLY_TYPE_USB_HVDCP_3) {
+ 			schedule_delayed_work(&pm_state.qc3_pm_work, 3*HZ);
+ 			usb_hvdcp3_on = true;
+ 		} else if (pm_state.reverse_mode && !chg_enable_k81) {
+@@ -1444,54 +1578,51 @@
+ 		return -EINVAL;
+ 	}
+ 
+-	rc = of_property_read_u32(node,
+-			"mi,qc3-bat-volt-max", &chip->bat_volt_max);
++	rc = of_property_read_u32(node, "mi,qc3-bat-volt-max",
++				  &chip->bat_volt_max);
+ 	if (rc < 0)
+ 		pr_err("qc3-bat-volt-max property missing, use default val\n");
+ 	else
+ 		sys_config.bat_volt_lp_lmt = chip->bat_volt_max;
+ 
+-	rc = of_property_read_u32(node,
+-			"mi,qc3-bat-curr-max", &chip->bat_curr_max);
++	rc = of_property_read_u32(node, "mi,qc3-bat-curr-max",
++				  &chip->bat_curr_max);
+ 	if (rc < 0)
+ 		pr_err("qc3-bat-curr-max property missing, use default val\n");
+ 	else
+ 		sys_config.bat_curr_lp_lmt = chip->bat_curr_max;
+ 
+-	rc = of_property_read_u32(node,
+-			"mi,qc3-bus-volt-max", &chip->bus_volt_max);
++	rc = of_property_read_u32(node, "mi,qc3-bus-volt-max",
++				  &chip->bus_volt_max);
+ 	if (rc < 0)
+ 		pr_err("qc3-bus-volt-max property missing, use default val\n");
+ 	else
+ 		sys_config.bus_volt_lp_lmt = chip->bus_volt_max;
+ 
+-	rc = of_property_read_u32(node,
+-			"mi,qc3-bus-curr-max", &chip->bus_curr_max);
++	rc = of_property_read_u32(node, "mi,qc3-bus-curr-max",
++				  &chip->bus_curr_max);
+ 	if (rc < 0)
+ 		pr_err("qc3-bus-curr-max property missing, use default val\n");
+ 	else
+ 		sys_config.bus_curr_lp_lmt = chip->bus_curr_max;
+ 
+ 	chip->battery_warm_th = JEITA_WARM_THR;
+-	rc = of_property_read_u32(node,
+-			"mi,qc3-battery-warm-th", &chip->battery_warm_th);
++	rc = of_property_read_u32(node, "mi,qc3-battery-warm-th",
++				  &chip->battery_warm_th);
+ 	if (rc < 0)
+ 		pr_err("qc3-battery-warm-th missing, use default val\n");
+ 
+-	chip->cp_sec_enable = of_property_read_bool(node,
+-				"mi,cp-sec-enable");
++	chip->cp_sec_enable = of_property_read_bool(node, "mi,cp-sec-enable");
+ 
+ 	sys_config.cp_sec_enable = chip->cp_sec_enable;
+ 
+-	chip->qc3p5_supported = of_property_read_bool(node,
+-			"mi,support-qc3p5-without-smb");
++	chip->qc3p5_supported =
++		of_property_read_bool(node, "mi,support-qc3p5-without-smb");
+ 	sys_config.qc3p5_supported = chip->qc3p5_supported;
+ 
+-	chg_enable_k81 = of_property_read_bool(node,
+-			"mi,chg-enable-k81");
++	chg_enable_k81 = of_property_read_bool(node, "mi,chg-enable-k81");
+ 
+-	chip->use_qcom_gauge = of_property_read_bool(node,
+-				"mi,use-qcom-gauge");
++	chip->use_qcom_gauge = of_property_read_bool(node, "mi,use-qcom-gauge");
+ 	return rc;
+ }
+ 
+@@ -1539,7 +1670,9 @@
+ }
+ 
+ static const struct of_device_id cp_qc30_of_match[] = {
+-	{ .compatible = "xiaomi,cp-qc30", },
++	{
++		.compatible = "xiaomi,cp-qc30",
++	},
+ 	{},
+ };
+ 

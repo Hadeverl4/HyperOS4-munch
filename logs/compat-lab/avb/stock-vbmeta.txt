@@ -1,0 +1,98 @@
+Minimum libavb version:   1.0
+Header Block:             256 bytes
+Authentication Block:     320 bytes
+Auxiliary Block:          4224 bytes
+Public key (sha1):        b2a02f1e56e366d727a1a8e089762fe0b91bbc84
+Algorithm:                SHA256_RSA2048
+Rollback Index:           0
+Flags:                    0
+Rollback Index Location:  0
+Release String:           'avbtool 1.2.0'
+Descriptors:
+    Chain Partition descriptor:
+      Partition Name:          vbmeta_system
+      Rollback Index Location: 2
+      Public key (sha1):       b2a02f1e56e366d727a1a8e089762fe0b91bbc84
+      Flags:                   0
+    Prop: com.android.build.boot.fingerprint -> 'Redmi/munch/munch:13/RKQ1.211001.001/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.boot.os_version -> '13'
+    Prop: com.android.build.boot.security_patch -> '2025-03-01'
+    Prop: com.android.build.boot.security_patch -> '2025-03-01'
+    Prop: com.android.build.vendor_boot.fingerprint -> 'Redmi/munch/munch:13/RKQ1.211001.001/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.vendor.fingerprint -> 'Redmi/munch/munch:13/RKQ1.211001.001/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.vendor.os_version -> '13'
+    Prop: com.android.build.vendor.security_patch -> '2025-03-01'
+    Prop: com.android.build.vendor.security_patch -> '2025-03-01'
+    Prop: com.android.build.odm.fingerprint -> 'Redmi/munch/munch:13/RKQ1.211001.001/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.odm.os_version -> '13'
+    Prop: com.android.build.mi_ext.os_version -> '14'
+    Prop: com.android.build.mi_ext.fingerprint -> 'Xiaomi/munch_cn/missi:14/UKQ1.231207.002/V816.0.15.0.ULMCNXM:user/release-keys'
+    Prop: com.android.build.mi_ext.security_patch -> '2025-03-01'
+    Prop: com.android.build.mi_ext.security_patch -> '2025-03-01'
+    Prop: com.android.build.dtbo.fingerprint -> 'Redmi/munch/munch:13/RKQ1.211001.001/V816.0.15.0.ULMCNXM:user/release-keys'
+    Hash descriptor:
+      Image Size:            69308416 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        boot
+      Salt:                  0271b44ac4a872f006c1f15c67378ff7e14a104c773549a4077e41fd1573acf5
+      Digest:                360f95d9f4c02b14b95600cbfd34891c60babf1cef964eeafd6dab1d467eacf3
+      Flags:                 0
+    Hash descriptor:
+      Image Size:            12118522 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        dtbo
+      Salt:                  0271b44ac4a872f006c1f15c67378ff7e14a104c773549a4077e41fd1573acf5
+      Digest:                547c1126863747ee8463f4d47ea8e0517569c41ce160a67d632d27e65047cd11
+      Flags:                 0
+    Hash descriptor:
+      Image Size:            1622016 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        vendor_boot
+      Salt:                  0271b44ac4a872f006c1f15c67378ff7e14a104c773549a4077e41fd1573acf5
+      Digest:                ac57ee6b6737ab5c589f851de89306ec69ab52395c7afb5f6885bf036d841695
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            143360 bytes
+      Tree Offset:           143360
+      Tree Size:             4096 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            147456
+      FEC size:              8192 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        mi_ext
+      Salt:                  0271b44ac4a872f006c1f15c67378ff7e14a104c773549a4077e41fd1573acf5
+      Root Digest:           9cf165726f17fefdec25a3d57f2128122b61c611eba789a40493f5b369569df7
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            462848 bytes
+      Tree Offset:           462848
+      Tree Size:             4096 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            466944
+      FEC size:              8192 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        odm
+      Salt:                  26ed12a8ec2e0bef07bad7fdf0ef5320aa64d0de33090b004870c7cd4305ad43
+      Root Digest:           5c0649e61307dc7ca3a71922e0067c42015cecfb07862408857dbe6a26166c25
+      Flags:                 0
+    Hashtree descriptor:
+      Version of dm-verity:  1
+      Image Size:            1093025792 bytes
+      Tree Offset:           1093025792
+      Tree Size:             8613888 bytes
+      Data Block Size:       4096 bytes
+      Hash Block Size:       4096 bytes
+      FEC num roots:         2
+      FEC offset:            1101639680
+      FEC size:              8716288 bytes
+      Hash Algorithm:        sha256
+      Partition Name:        vendor
+      Salt:                  cb3e1b4c97c1ec15594b2fb827be9656dc127274198f9aa9a487c9096d683fe6
+      Root Digest:           982a5e45af086853f157d80ae5df69f5a4a7322c4c39492c336caf79b9589503
+      Flags:                 0

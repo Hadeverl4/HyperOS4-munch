@@ -1,0 +1,70 @@
+{
+ "tool": "q5-super-budget.py",
+ "source": "logs/compat-lab/m3/q5-lpdump-backup-20261126.json",
+ "groupLimit": 9124708352,
+ "superBytes": 9126805504,
+ "superLogicalBytes": 9125756928,
+ "slotBUsed": 0,
+ "states": {
+  "P0 (thiet bi 26/11)": {
+   "sizes": {
+    "system": 975257600,
+    "system_ext": 856018944,
+    "product": 3242008576,
+    "mi_ext": 168828928,
+    "vendor": 1113554944,
+    "odm": 57344
+   },
+   "total": 6355726336,
+   "free": 2768982016,
+   "fits": true,
+   "all4096": true
+  },
+  "M4 (Ki vendor/odm + v1-gl)": {
+   "sizes": {
+    "system": 912646144,
+    "system_ext": 769851392,
+    "product": 3816583168,
+    "mi_ext": 1139179520,
+    "vendor": 1113554944,
+    "odm": 57344
+   },
+   "total": 7751872512,
+   "free": 1372835840,
+   "fits": true,
+   "all4096": true
+  },
+  "M3 base": {
+   "sizes": {
+    "system": 912646144,
+    "system_ext": 769851392,
+    "product": 3816583168,
+    "mi_ext": 1139179520,
+    "vendor": 1093128192,
+    "odm": 134217728
+   },
+   "total": 7865606144,
+   "free": 1259102208,
+   "fits": true,
+   "all4096": true
+  }
+ },
+ "transitions": {
+  "P0 (thiet bi 26/11) -> M4 (Ki vendor/odm + v1-gl)": {
+   "peak": 7900651520,
+   "freeAtPeak": 1224056832,
+   "fits": true
+  },
+  "M4 (Ki vendor/odm + v1-gl) -> M3 base": {
+   "peak": 7886032896,
+   "freeAtPeak": 1238675456,
+   "fits": true
+  },
+  "M3 base -> M4 (Ki vendor/odm + v1-gl)": {
+   "peak": 7886032896,
+   "freeAtPeak": 1238675456,
+   "fits": true
+  }
+ },
+ "note": "P0 restore = fastboot flash super (whole image, metadata included): no transition peak"
+}

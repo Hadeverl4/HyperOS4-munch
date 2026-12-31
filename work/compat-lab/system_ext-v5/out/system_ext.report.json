@@ -1,0 +1,40 @@
+{
+ "name": "system_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "93ac1289e4710ec08e4b286a0a2ac835a8f7ea6487b58ab41eb3294d73728a23",
+ "sourceBytes": 856018944,
+ "outputBytes": 856018944,
+ "outputSha256": "aa52cf1fc4ad3d0cc74d262a014fb430302c4521a9b79a43f11ef061aa8a3302",
+ "inodesBefore": 4143,
+ "inodesAfter": 4143,
+ "overlay": [
+  {
+   "path": "etc/hyper_fonts.xml",
+   "replaced": true,
+   "labelFrom": "etc/hyper_fonts.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "44a06bfc8b6f32c019b1126e766427b977c348e312c581dcee09eaa828cb16c2"
+  },
+  {
+   "path": "etc/miui_fonts.xml",
+   "replaced": true,
+   "labelFrom": "etc/miui_fonts.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "90786cbeb30424560574aa1a76454133511141038e0f29305cbf7bd9f1b1ae72"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              56461a5b-8557-5abe-b684-429992ba57b4"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 56461a5b-8557-5abe-b684-429992ba57b4 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

@@ -1,0 +1,2181 @@
+{
+ "label": "stock-os1015-vs-lineage",
+ "stockBlobs": {
+  "kernelImageBytes": 50628624,
+  "vendorModules": 44,
+  "vendorBootModules": 0
+ },
+ "missingInLineage": 560,
+ "realGap": 101,
+ "genericNotOnMunch": 459,
+ "realGapInKernelImage": [
+  "0-",
+  "1-1",
+  "12-",
+  "add_bclus_affinity_uidlist",
+  "add_lclus_affinity_uidlist",
+  "add_mclus_affinity_uidlist",
+  "assd",
+  "balance_mode",
+  "boost_ms",
+  "boost_policy",
+  "bootdevice",
+  "busy_down_thres",
+  "busy_up_thres",
+  "c440000.qcom",
+  "cc_toggle",
+  "default_smp_affinity",
+  "del_bclus_affinity_uidlist",
+  "del_lclus_affinity_uidlist",
+  "del_mclus_affinity_uidlist",
+  "disp_count",
+  "disp_param",
+  "disp_pcc",
+  "dload_mode",
+  "dump_health_desc",
+  "dump_string_desc_serial",
+  "emmc_dload",
+  "enhanced_rpmb_supported",
+  "ese",
+  "f0_cali",
+  "fas_power_mod",
+  "fb0",
+  "ffu",
+  "flash_state",
+  "fps_variance_ratio",
+  "gro_flush_timeout",
+  "hab",
+  "input_boost",
+  "input_boost_freq",
+  "input_boost_ms",
+  "io_is_busy",
+  "ir_spi",
+  "last_wake_time",
+  "lib_name",
+  "limits-cdsp",
+  "lra_calibration",
+  "manfid",
+  "market_download_limit",
+  "max_cpus",
+  "mhi_",
+  "mi_viptask",
+  "migt",
+  "migt_ceiling_freq",
+  "migt_freq",
+  "migt_ms",
+  "migt_thresh",
+  "min_cpus",
+  "minidump",
+  "mipi_reg",
+  "mmi",
+  "msm_vidc_dec",
+  "nfc-nci",
+  "not_preferred",
+  "nr_prev_assist_thresh",
+  "nv_flag",
+  "offline_delay_ms",
+  "oled_pmic_id",
+  "pd_verifed",
+  "poll_delay",
+  "powerkey_input_boost_freq",
+  "powerkey_input_boost_ms",
+  "powersave_mode",
+  "powerup_reason",
+  "property_info",
+  "ptable",
+  "rate_limit_us",
+  "raw_rpmb_size_mult",
+  "rel_sectors",
+  "rescue",
+  "reset_clus_affinity_uidlist",
+  "sampling_down_factor",
+  "sampling_rate",
+  "sched_boost_on_input",
+  "sched_boost_on_powerkey_input",
+  "screen_off_flag",
+  "sla",
+  "stask_candidate_num",
+  "subsys_",
+  "sum_wakeup_time",
+  "task_thres",
+  "thermal_hbm_disabled",
+  "tty_device",
+  "usb_state",
+  "vndbinder",
+  "wake_lock",
+  "wake_times",
+  "wake_unlock",
+  "wp_info",
+  "xbl",
+  "xtra"
+ ],
+ "realGapInModulesOnly": [
+  "cid_status",
+  "sla_voip_state"
+ ],
+ "realGapWithXiaomiSource": [
+  "disp_param",
+  "disp_pcc",
+  "dump_health_desc",
+  "dump_string_desc_serial",
+  "ir_spi",
+  "mipi_reg",
+  "oled_pmic_id",
+  "sla",
+  "thermal_hbm_disabled",
+  "wp_info"
+ ],
+ "realGapWithoutXiaomiSource": [
+  "0-",
+  "1-1",
+  "12-",
+  "add_bclus_affinity_uidlist",
+  "add_lclus_affinity_uidlist",
+  "add_mclus_affinity_uidlist",
+  "assd",
+  "balance_mode",
+  "boost_ms",
+  "boost_policy",
+  "bootdevice",
+  "busy_down_thres",
+  "busy_up_thres",
+  "c440000.qcom",
+  "cc_toggle",
+  "cid_status",
+  "default_smp_affinity",
+  "del_bclus_affinity_uidlist",
+  "del_lclus_affinity_uidlist",
+  "del_mclus_affinity_uidlist",
+  "disp_count",
+  "dload_mode",
+  "emmc_dload",
+  "enhanced_rpmb_supported",
+  "ese",
+  "f0_cali",
+  "fas_power_mod",
+  "fb0",
+  "ffu",
+  "flash_state",
+  "fps_variance_ratio",
+  "gro_flush_timeout",
+  "hab",
+  "input_boost",
+  "input_boost_freq",
+  "input_boost_ms",
+  "io_is_busy",
+  "last_wake_time",
+  "lib_name",
+  "limits-cdsp",
+  "lra_calibration",
+  "manfid",
+  "market_download_limit",
+  "max_cpus",
+  "mhi_",
+  "mi_viptask",
+  "migt",
+  "migt_ceiling_freq",
+  "migt_freq",
+  "migt_ms",
+  "migt_thresh",
+  "min_cpus",
+  "minidump",
+  "mmi",
+  "msm_vidc_dec",
+  "nfc-nci",
+  "not_preferred",
+  "nr_prev_assist_thresh",
+  "nv_flag",
+  "offline_delay_ms",
+  "pd_verifed",
+  "poll_delay",
+  "powerkey_input_boost_freq",
+  "powerkey_input_boost_ms",
+  "powersave_mode",
+  "powerup_reason",
+  "property_info",
+  "ptable",
+  "rate_limit_us",
+  "raw_rpmb_size_mult",
+  "rel_sectors",
+  "rescue",
+  "reset_clus_affinity_uidlist",
+  "sampling_down_factor",
+  "sampling_rate",
+  "sched_boost_on_input",
+  "sched_boost_on_powerkey_input",
+  "screen_off_flag",
+  "sla_voip_state",
+  "stask_candidate_num",
+  "subsys_",
+  "sum_wakeup_time",
+  "task_thres",
+  "tty_device",
+  "usb_state",
+  "vndbinder",
+  "wake_lock",
+  "wake_times",
+  "wake_unlock",
+  "xbl",
+  "xtra"
+ ],
+ "real": [
+  {
+   "leaf": "0-",
+   "paths": [
+    "/sys/devices/f9925000.i2c/i2c-0/0-",
+    "/sys/devices/soc.0/78b6000.i2c/i2c-0/0-"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_cs35l41.ko",
+    "vendor:audio_machine_kona.ko",
+    "vendor:audio_mbhc.ko",
+    "vendor:audio_platform.ko",
+    "vendor:audio_q6.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "1-1",
+   "paths": [
+    "/sys/bus/usb/devices/1-1"
+   ],
+   "usedBy": [
+    "bin/qca6234-service.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:qca_cld3_qca6390.ko",
+    "vendor:qca_cld3_qca6490.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "12-",
+   "paths": [
+    "/sys/devices/i2c-12/12-"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "add_bclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/add_bclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "add_lclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/add_lclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "add_mclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/add_mclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "assd",
+   "paths": [
+    "/dev/assd"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "balance_mode",
+   "paths": [
+    "/sys/class/thermal/thermal_message/balance_mode"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "boost_ms",
+   "paths": [
+    "/sys/module/cpu_boost/parameters/boost_ms"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "boost_policy",
+   "paths": [
+    "/sys/module/migt/parameters/boost_policy"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "bootdevice",
+   "paths": [
+    "/dev/block/bootdevice"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc",
+    "lib/librpmb.so",
+    "lib64/librpmb.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "busy_down_thres",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/busy_down_thres",
+    "/sys/devices/system/cpu/cpu4/core_ctl/busy_down_thres",
+    "/sys/devices/system/cpu/cpu7/core_ctl/busy_down_thres"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "busy_up_thres",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/busy_up_thres",
+    "/sys/devices/system/cpu/cpu4/core_ctl/busy_up_thres",
+    "/sys/devices/system/cpu/cpu7/core_ctl/busy_up_thres"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "c440000.qcom",
+   "paths": [
+    "/sys/bus/platform/devices/c440000.qcom"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "cc_toggle",
+   "paths": [
+    "/sys/class/power_supply/battery/cc_toggle",
+    "/sys/class/qcom-battery/cc_toggle"
+   ],
+   "usedBy": [
+    "etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "cid_status",
+   "paths": [
+    "/sys/class/power_supply/battery/cid_status",
+    "/sys/class/qcom-battery/cid_status"
+   ],
+   "usedBy": [
+    "etc/init/vendor.xiaomi.hardware.micharge@1.0-service.rc"
+   ],
+   "stockProviders": [
+    "vendor:llcc_perfmon.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "default_smp_affinity",
+   "paths": [
+    "/proc/irq/default_smp_affinity"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "del_bclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/del_bclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "del_lclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/del_lclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "del_mclus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/del_mclus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "disp_count",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/disp_count"
+   ],
+   "usedBy": [
+    "bin/displaycount",
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "disp_param",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/disp_param"
+   ],
+   "usedBy": [
+    "bin/hw/vendor.qti.hardware.display.composer-service",
+    "etc/init/android.hardware.biometrics.fingerprint@2.1-service.rc",
+    "etc/init/hw/init.target.rc",
+    "lib/hw/displayfeature.default.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "disp_pcc",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/disp_pcc"
+   ],
+   "usedBy": [
+    "bin/hw/vendor.qti.hardware.display.composer-service",
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    },
+    {
+     "file": "drivers/gpu/drm/drm_ioctl.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "dload_mode",
+   "paths": [
+    "/sys/kernel/dload/dload_mode"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "dump_health_desc",
+   "paths": [
+    "/sys/class/mi_memory/mi_memory_device/ufshcd0/dump_health_desc"
+   ],
+   "usedBy": [
+    "bin/ffu"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/scsi/ufs/ufs-debugfs.c",
+     "inLineage": "differs",
+     "kconfig": "CONFIG_DEBUG_FS"
+    }
+   ]
+  },
+  {
+   "leaf": "dump_string_desc_serial",
+   "paths": [
+    "/sys/class/mi_memory/mi_memory_device/ufshcd0/dump_string_desc_serial"
+   ],
+   "usedBy": [
+    "bin/MI_IC"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/scsi/ufs/ufs-debugfs.c",
+     "inLineage": "differs",
+     "kconfig": "CONFIG_DEBUG_FS"
+    }
+   ]
+  },
+  {
+   "leaf": "emmc_dload",
+   "paths": [
+    "/sys/kernel/dload/emmc_dload"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "enhanced_rpmb_supported",
+   "paths": [
+    "/sys/block/mmcblk0/device/enhanced_rpmb_supported"
+   ],
+   "usedBy": [
+    "lib/librpmb.so",
+    "lib64/librpmb.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "ese",
+   "paths": [
+    "/dev/ese"
+   ],
+   "usedBy": [
+    "bin/ftmdaemon"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_apr.ko",
+    "vendor:audio_bolero_cdc.ko",
+    "vendor:audio_cs35l41.ko",
+    "vendor:audio_machine_kona.ko",
+    "vendor:audio_mbhc.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "f0_cali",
+   "paths": [
+    "/sys/bus/i2c/drivers/aw8697_haptic/7-005a/f0_cali",
+    "/sys/bus/i2c/drivers/aw8697_haptic/9-005a/f0_cali",
+    "/sys/bus/i2c/drivers/awinic_haptic/9-005a/f0_cali"
+   ],
+   "usedBy": [
+    "etc/init/vendor.xiaomi.hardware.vibratorfeature@1.0-service.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "fas_power_mod",
+   "paths": [
+    "/sys/module/migt/parameters/fas_power_mod"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "fb0",
+   "paths": [
+    "/dev/graphics/fb0",
+    "/sys/class/graphics/fb0"
+   ],
+   "usedBy": [
+    "bin/init.qcom.early_boot.sh",
+    "bin/mm-vidc-omx-test",
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "ffu",
+   "paths": [
+    "/dev/block/by-name/ffu"
+   ],
+   "usedBy": [
+    "bin/ffu"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "flash_state",
+   "paths": [
+    "/sys/class/thermal/thermal_message/flash_state"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc",
+    "lib/hw/camera.qcom.so",
+    "lib64/hw/camera.qcom.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "fps_variance_ratio",
+   "paths": [
+    "/sys/module/migt/parameters/fps_variance_ratio"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "gro_flush_timeout",
+   "paths": [
+    "/sys/class/net/wigig0/gro_flush_timeout"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.wigig.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "hab",
+   "paths": [
+    "/dev/hab"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "input_boost",
+   "paths": [
+    "/sys/devices/system/cpu/cpufreq/ondemand/input_boost"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "input_boost_freq",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/input_boost_freq",
+    "/sys/module/cpu_boost/parameters/input_boost_freq"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/perf/commonresourceconfigs.xml",
+    "etc/perf/targetresourceconfigs.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "input_boost_ms",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/input_boost_ms",
+    "/sys/module/cpu_boost/parameters/input_boost_ms"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "io_is_busy",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/cpufreq/interactive/io_is_busy",
+    "/sys/devices/system/cpu/cpu2/cpufreq/interactive/io_is_busy",
+    "/sys/devices/system/cpu/cpu4/cpufreq/interactive/io_is_busy",
+    "/sys/devices/system/cpu/cpufreq/interactive/io_is_busy"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/perf/commonresourceconfigs.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "ir_spi",
+   "paths": [
+    "/dev/ir_spi"
+   ],
+   "usedBy": [
+    "bin/xiaomi_ir_test",
+    "etc/init/hw/init.target.rc",
+    "lib/hw/consumerir.default.so",
+    "lib64/hw/consumerir.default.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/media/rc/ir-spi.c",
+     "inLineage": "differs",
+     "kconfig": "CONFIG_IR_SPI"
+    }
+   ]
+  },
+  {
+   "leaf": "last_wake_time",
+   "paths": [
+    "/sys/power/last_wake_time"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "lib_name",
+   "paths": [
+    "/sys/module/app_setting/parameters/lib_name"
+   ],
+   "usedBy": [
+    "lib/libqti-perfd.so",
+    "lib64/libqti-perfd.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "limits-cdsp",
+   "paths": [
+    "/dev/block/by-name/limits-cdsp"
+   ],
+   "usedBy": [
+    "bin/thermal-engine"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "lra_calibration",
+   "paths": [
+    "/sys/class/qcom-haptics/lra_calibration"
+   ],
+   "usedBy": [
+    "etc/init/vendor.xiaomi.hardware.vibratorfeature.service.rc",
+    "etc/init/vendor.xiaomi.hardware.vibratorfeature@1.0-service.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "manfid",
+   "paths": [
+    "/sys/class/block/mmcblk0/device/manfid"
+   ],
+   "usedBy": [
+    "bin/MI_IC",
+    "lib/hw/vendor.xiaomi.hardware.citvendorservice@1.0-impl.so",
+    "lib64/hw/vendor.xiaomi.hardware.citvendorservice@1.0-impl.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "market_download_limit",
+   "paths": [
+    "/sys/class/thermal/thermal_message/market_download_limit"
+   ],
+   "usedBy": [
+    "etc/thermald-devices.conf"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "max_cpus",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/max_cpus",
+    "/sys/devices/system/cpu/cpu4/core_ctl/max_cpus",
+    "/sys/devices/system/cpu/cpu7/core_ctl/max_cpus",
+    "/sys/module/msm_performance/parameters/max_cpus"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/miperf_contable.xml",
+    "etc/perf/commonsysnodesconfigs.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "mhi_",
+   "paths": [
+    "/dev/mhi_"
+   ],
+   "usedBy": [
+    "bin/port-bridge",
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_q6.ko",
+    "vendor:qca_cld3_qca6390.ko",
+    "vendor:qca_cld3_qca6490.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "mi_viptask",
+   "paths": [
+    "/sys/module/migt/parameters/mi_viptask"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "migt",
+   "paths": [
+    "/dev/migt"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "migt_ceiling_freq",
+   "paths": [
+    "/sys/module/migt/parameters/migt_ceiling_freq"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "migt_freq",
+   "paths": [
+    "/sys/module/migt/parameters/migt_freq"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "migt_ms",
+   "paths": [
+    "/sys/module/migt/parameters/migt_ms"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "migt_thresh",
+   "paths": [
+    "/sys/module/migt/parameters/migt_thresh"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "min_cpus",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/min_cpus",
+    "/sys/devices/system/cpu/cpu4/core_ctl/min_cpus",
+    "/sys/devices/system/cpu/cpu7/core_ctl/min_cpus"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/miperf_contable.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "minidump",
+   "paths": [
+    "/dev/block/by-name/minidump"
+   ],
+   "usedBy": [
+    "bin/minidump64"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "mipi_reg",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/mipi_reg"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc",
+    "etc/init/vendor.xiaomi.hardware.displayfeature@1.0-service.rc",
+    "lib/hw/displayfeature.default.so",
+    "lib64/hw/displayfeature.default.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "mmi",
+   "paths": [
+    "/dev/socket/mmi"
+   ],
+   "usedBy": [
+    "bin/hw/vendor.qti.hardware.factory@1.0-service",
+    "bin/mmid"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_q6.ko",
+    "vendor:qca_cld3_qca6390.ko",
+    "vendor:qca_cld3_qca6490.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "msm_vidc_dec",
+   "paths": [
+    "/dev/msm_vidc_dec"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "nfc-nci",
+   "paths": [
+    "/dev/nfc-nci"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "not_preferred",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/not_preferred"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "nr_prev_assist_thresh",
+   "paths": [
+    "/sys/devices/system/cpu/cpu7/core_ctl/nr_prev_assist_thresh"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "nv_flag",
+   "paths": [
+    "/sys/bus/i2c/drivers/awinic_haptic/3-005a/nv_flag"
+   ],
+   "usedBy": [
+    "etc/init/vendor.xiaomi.hardware.vibratorfeature.service.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "offline_delay_ms",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/offline_delay_ms",
+    "/sys/devices/system/cpu/cpu4/core_ctl/offline_delay_ms",
+    "/sys/devices/system/cpu/cpu7/core_ctl/offline_delay_ms"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "oled_pmic_id",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/oled_pmic_id"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "pd_verifed",
+   "paths": [
+    "/sys/class/qcom-battery/pd_verifed"
+   ],
+   "usedBy": [
+    "bin/hw/vendor.xiaomi.hardware.micharge@1.0-service",
+    "lib/hw/vendor.xiaomi.hardware.micharge@1.0-impl.so",
+    "lib64/hw/vendor.xiaomi.hardware.micharge@1.0-impl.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "poll_delay",
+   "paths": [
+    "/sys/class/sensors/MPU6050-accel/poll_delay",
+    "/sys/class/sensors/MPU6050-gyro/poll_delay",
+    "/sys/class/sensors/apds9930-light/poll_delay",
+    "/sys/class/sensors/apds9930-proximity/poll_delay"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "powerkey_input_boost_freq",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/powerkey_input_boost_freq"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "powerkey_input_boost_ms",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/powerkey_input_boost_ms"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "powersave_mode",
+   "paths": [
+    "/sys/class/thermal/power_save/powersave_mode"
+   ],
+   "usedBy": [
+    "bin/mi_thermald"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "powerup_reason",
+   "paths": [
+    "/sys/bootinfo/powerup_reason"
+   ],
+   "usedBy": [
+    "bin/MI_RIC",
+    "bin/minidump64",
+    "bin/poweroffm64"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "property_info",
+   "paths": [
+    "/dev/__properties__/property_info"
+   ],
+   "usedBy": [
+    "bin/toolbox"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "ptable",
+   "paths": [
+    "/sys/kernel/debug/msm_core/ptable"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "rate_limit_us",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/cpufreq/schedutil/rate_limit_us",
+    "/sys/devices/system/cpu/cpu4/cpufreq/schedutil/rate_limit_us",
+    "/sys/devices/system/cpu/cpu6/cpufreq/schedutil/rate_limit_us"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "raw_rpmb_size_mult",
+   "paths": [
+    "/sys/block/mmcblk0/device/raw_rpmb_size_mult"
+   ],
+   "usedBy": [
+    "lib/librpmb.so",
+    "lib64/librpmb.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "rel_sectors",
+   "paths": [
+    "/sys/block/mmcblk0/device/rel_sectors"
+   ],
+   "usedBy": [
+    "lib/librpmb.so",
+    "lib64/librpmb.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "rescue",
+   "paths": [
+    "/dev/block/bootdevice/by-name/rescue"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "reset_clus_affinity_uidlist",
+   "paths": [
+    "/sys/module/migt/parameters/reset_clus_affinity_uidlist"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sampling_down_factor",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/cpufreq/interactive/sampling_down_factor",
+    "/sys/devices/system/cpu/cpu4/cpufreq/interactive/sampling_down_factor",
+    "/sys/devices/system/cpu/cpufreq/interactive/sampling_down_factor",
+    "/sys/devices/system/cpu/cpufreq/ondemand/sampling_down_factor"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/perf/commonresourceconfigs.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sampling_rate",
+   "paths": [
+    "/sys/devices/system/cpu/cpufreq/ondemand/sampling_rate"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh",
+    "etc/perf/commonresourceconfigs.xml"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_platform.ko",
+    "vendor:audio_q6.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sched_boost_on_input",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/sched_boost_on_input"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sched_boost_on_powerkey_input",
+   "paths": [
+    "/sys/devices/system/cpu/cpu_boost/sched_boost_on_powerkey_input"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "screen_off_flag",
+   "paths": [
+    "/sys/power/screen_off_flag"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sla",
+   "paths": [
+    "/proc/sla"
+   ],
+   "usedBy": [
+    "bin/slad"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_bolero_cdc.ko",
+    "vendor:audio_cs35l41.ko",
+    "vendor:audio_machine_kona.ko",
+    "vendor:audio_pinctrl_lpi.ko",
+    "vendor:audio_platform.ko"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "net/sla/stats.c",
+     "inLineage": "absent",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "sla_voip_state",
+   "paths": [
+    "/proc/sla/sla_voip_state"
+   ],
+   "usedBy": [
+    "bin/slad"
+   ],
+   "stockProviders": [
+    "vendor:sla.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "stask_candidate_num",
+   "paths": [
+    "/sys/module/migt/parameters/stask_candidate_num"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "subsys_",
+   "paths": [
+    "/dev/subsys_"
+   ],
+   "usedBy": [
+    "ueventd.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_apr.ko",
+    "vendor:audio_platform.ko",
+    "vendor:audio_q6_notifier.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "sum_wakeup_time",
+   "paths": [
+    "/sys/power/sum_wakeup_time"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "task_thres",
+   "paths": [
+    "/sys/devices/system/cpu/cpu0/core_ctl/task_thres",
+    "/sys/devices/system/cpu/cpu4/core_ctl/task_thres",
+    "/sys/devices/system/cpu/cpu7/core_ctl/task_thres"
+   ],
+   "usedBy": [
+    "bin/init.qcom.post_boot.sh"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "thermal_hbm_disabled",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/thermal_hbm_disabled"
+   ],
+   "usedBy": [
+    "etc/thermald-devices.conf"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "tty_device",
+   "paths": [
+    "/dev/tty_device"
+   ],
+   "usedBy": [
+    "lib/libreference-ril.so",
+    "lib64/libreference-ril.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "usb_state",
+   "paths": [
+    "/sys/devices/platform/msm_hsusb/gadget/usb_state"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "vndbinder",
+   "paths": [
+    "/dev/vndbinder"
+   ],
+   "usedBy": [
+    "bin/feature_enabler_client",
+    "bin/hw/android.hardware.audio.service",
+    "bin/hw/android.hardware.camera.provider@2.4-service_64",
+    "bin/hw/android.hardware.media.omx@1.0-service"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "wake_lock",
+   "paths": [
+    "/sys/power/wake_lock"
+   ],
+   "usedBy": [
+    "bin/batteryd",
+    "bin/charge_logger",
+    "bin/hvdcp_opti",
+    "bin/hw/vendor.xiaomi.hardware.mimd@1.0-service"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:qca_cld3_qca6390.ko",
+    "vendor:qca_cld3_qca6490.ko"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "wake_times",
+   "paths": [
+    "/sys/power/wake_times"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "wake_unlock",
+   "paths": [
+    "/sys/power/wake_unlock"
+   ],
+   "usedBy": [
+    "bin/batteryd",
+    "bin/charge_logger",
+    "bin/hvdcp_opti",
+    "bin/hw/vendor.xiaomi.hardware.mimd@1.0-service"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "wp_info",
+   "paths": [
+    "/sys/class/drm/card0-DSI-1/wp_info"
+   ],
+   "usedBy": [
+    "bin/hw/vendor.qti.hardware.display.composer-service",
+    "etc/init/hw/init.target.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": [
+    {
+     "file": "drivers/gpu/drm/drm_sysfs.c",
+     "inLineage": "differs",
+     "kconfig": null
+    }
+   ]
+  },
+  {
+   "leaf": "xbl",
+   "paths": [
+    "/dev/block/bootdevice/by-name/xbl"
+   ],
+   "usedBy": [
+    "lib/librecovery_updater.so",
+    "lib/librecovery_updater_msm.so",
+    "lib64/librecovery_updater.so",
+    "lib64/librecovery_updater_msm.so"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image"
+   ],
+   "xiaomiSource": []
+  },
+  {
+   "leaf": "xtra",
+   "paths": [
+    "/dev/socket/location/xtra"
+   ],
+   "usedBy": [
+    "etc/init/hw/init.qcom.rc"
+   ],
+   "stockProviders": [
+    "stock-kernel-Image",
+    "vendor:audio_native.ko",
+    "vendor:exfat.ko",
+    "vendor:mpq-dmx-hw-plugin.ko",
+    "vendor:qca_cld3_qca6390.ko",
+    "vendor:qca_cld3_qca6490.ko"
+   ],
+   "xiaomiSource": []
+  }
+ ],
+ "generic": [
+  "0:0:0:49476",
+  "17a10040.qcom",
+  "18321000.qcom",
+  "18321110.qcom",
+  "18590000.qcom",
+  "19091000.qcom",
+  "190b6400.qcom",
+  "1c00000.qcom",
+  "1d00000.qcom",
+  "1d84000.ufshc",
+  "3-00",
+  "3-0038",
+  "3-0049",
+  "5a00000.qcom",
+  "600000.qcom",
+  "a000000.qcom",
+  "aa00000.qcom",
+  "above_hispeed_delay",
+  "adj_max_shift",
+  "adpl_cmd_uds_file",
+  "ae00000.qcom",
+  "allocstall_threshold",
+  "at_usb0",
+  "atc_enable",
+  "ath_btwrite",
+  "ath_lpm",
+  "athversion",
+  "audio_hw_socket",
+  "average_current",
+  "average_temp",
+  "b0000000.qcom",
+  "backported_kernel_version",
+  "batt_sn",
+  "bias_hyst",
+  "bk07",
+  "blkio.weight",
+  "board_sensor_charge_temp",
+  "board_sensor_other_temp",
+  "board_sensor_second_temp",
+  "board_sensor_temp_comp",
+  "bond0",
+  "boostpulse",
+  "boostpulse_duration",
+  "bt_transfer_start",
+  "bulk_msg_timeout",
+  "by-name",
+  "camera-daemon",
+  "ccid_bridge",
+  "charger_monitor",
+  "charger_only_index",
+  "cld80211_cli_ctrl_sock",
+  "cld80211_cli_mon_sock",
+  "cluster_info",
+  "compat_version",
+  "constant_power",
+  "cool_mode",
+  "cpu.notify_on_migrate",
+  "cpu.uclamp.latency_sensitive",
+  "cpu.uclamp.min",
+  "cpu_nolimit_temp",
+  "cpus_offlined",
+  "critical0",
+  "critical1",
+  "critical2",
+  "cryptoapp",
+  "curr_cpr_band",
+  "curr_sink",
+  "current_deviation",
+  "deferred_timer",
+  "dgnss",
+  "disable_pc_threshold",
+  "display_therm_temp",
+  "down_differential",
+  "down_differential_multi_core",
+  "dpl_ctrl0",
+  "dump_in_progress",
+  "dynamic_clock_gating",
+  "elliptic0",
+  "elliptic1",
+  "em_max_util_pct",
+  "em_win_size_max_us",
+  "em_win_size_min_us",
+  "enable_adaptive_lmk",
+  "enable_lmk",
+  "enable_stepup",
+  "event2",
+  "evnt_gplaf_pid",
+  "exception_ptr.hpp",
+  "fast_ramp_down",
+  "fastchg_mode",
+  "ffs-diag",
+  "ffs-diag-1",
+  "ffs-diag-2",
+  "fg1_design_capacity",
+  "fg2_average_current",
+  "fg2_average_temp",
+  "fg2_constant_power",
+  "fg2_current_deviation",
+  "fg2_design_capacity",
+  "fg2_get_learn_power",
+  "fg2_get_learn_power_b",
+  "fg2_get_learn_power_dev",
+  "fg2_get_learn_power_dev_b",
+  "fg2_get_learn_time_dev",
+  "fg2_nvt_referance_current",
+  "fg2_nvt_referance_power",
+  "fg2_over_peak_flag",
+  "fg2_power_deviation",
+  "fg2_referance_power",
+  "fg2_remaining_time",
+  "fg2_set_learn_power",
+  "fg2_set_learn_power_b",
+  "fg2_start_learn",
+  "fg2_start_learn_b",
+  "fg2_stop_learn",
+  "fg2_stop_learn_b",
+  "firmware_path",
+  "fm_factory_socket_server",
+  "force_sync",
+  "fortsense_fp",
+  "frp",
+  "fwdump",
+  "gemini0",
+  "genl_cli_ctrl_sock",
+  "genl_cli_mon_sock",
+  "genlock",
+  "get_learn_power",
+  "get_learn_power_b",
+  "get_learn_power_dev",
+  "get_learn_power_dev_b",
+  "get_learn_time_dev",
+  "gfx_evt",
+  "gnss_sirf",
+  "go_hispeed_load",
+  "gsort",
+  "hbtp_vm",
+  "hcismd_set",
+  "hgsl",
+  "hidraw0",
+  "hidraw1",
+  "hidraw2",
+  "hidraw3",
+  "hidraw4",
+  "hidraw5",
+  "hidraw6",
+  "hidraw7",
+  "hidraw8",
+  "hidraw9",
+  "hifi_connect",
+  "hotspot_l2tif",
+  "hotspot_wan",
+  "hsicctl0",
+  "hsicctl1",
+  "hsicctl10",
+  "hsicctl11",
+  "hsicctl12",
+  "hsicctl13",
+  "hsicctl14",
+  "hsicctl15",
+  "hsicctl16",
+  "hsicctl2",
+  "hsicctl3",
+  "hsicctl4",
+  "hsicctl5",
+  "hsicctl6",
+  "hsicctl7",
+  "hsicctl8",
+  "hsicctl9",
+  "i2c-1",
+  "i2c-2",
+  "i2c-4",
+  "i2c-5",
+  "i2c-7",
+  "idle_sleep_mode",
+  "ignore_hispeed_on_notif",
+  "ims_datad",
+  "ims_qmid",
+  "in_index_usb_moisture_detected_input",
+  "iowait_threshold_pct",
+  "ipacm_log_file",
+  "irq_blacklist_on",
+  "is_big_cluster",
+  "iuicc",
+  "jpeg0",
+  "jpeg1",
+  "jpeg3",
+  "json_parser.hpp",
+  "kgsl-2d0",
+  "kgsl-2d1",
+  "life_time_est_typ_a",
+  "life_time_est_typ_b",
+  "location-mq-s",
+  "logdw",
+  "logfs",
+  "lowi_ctrl_sock",
+  "lpd_update_en",
+  "lra_impedance",
+  "managed_cpus",
+  "mat.inl.hpp",
+  "max_freq_hysteresis",
+  "max_intermediate_steps",
+  "max_life_temp",
+  "max_life_vol",
+  "mdm1",
+  "mdm1m9kefs1",
+  "mdm1m9kefs2",
+  "mdm1m9kefs3",
+  "mdmddr",
+  "membuf",
+  "memory.move_charge_at_immigrate",
+  "memory.process_fg",
+  "memory.soft_limit_in_bytes",
+  "memory.swappiness",
+  "mercury0",
+  "mfreq",
+  "mhi_0303_02.01.00_pipe_16",
+  "mhi_0306_01.01.00_pipe_16",
+  "mhi_0306_02.01.00_pipe_16",
+  "mhi_pipe_10",
+  "mhi_pipe_2",
+  "miev",
+  "mimd",
+  "mimdlog",
+  "mimdtrigger",
+  "min_freq_adjust",
+  "min_freq_cluster",
+  "min_freq_floor",
+  "min_sample_time",
+  "min_score_adj",
+  "minfree",
+  "mmcblk0rpmb",
+  "mod_percent",
+  "moisture_detection_status",
+  "mp_em_rounding_point_max",
+  "mp_em_rounding_point_min",
+  "msm_a2dp_in",
+  "msm_ac3",
+  "msm_cad",
+  "msm_fm",
+  "msm_irqbalance",
+  "msm_mvs",
+  "msm_pcm_lp_dec",
+  "msm_preproc_ctl",
+  "msm_rotator",
+  "msm_vidc_dec_sec",
+  "msm_vidc_enc",
+  "msm_vidc_reg",
+  "msm_voicememo",
+  "netmgr",
+  "netmgr_connect_socket",
+  "netmgr_priority_notify_socket",
+  "netmgr_priority_socket",
+  "nims",
+  "nvt_referance_current",
+  "nvt_referance_power",
+  "odd_pon",
+  "online_util_pct_max",
+  "online_util_pct_min",
+  "optimal_freq",
+  "otg_ui_support",
+  "over_peak_flag",
+  "over_vol_duration",
+  "parser.hpp",
+  "pft",
+  "plate_shock",
+  "pn54x",
+  "port-bridge",
+  "port_bridge_connect_socket",
+  "power_aware_timer_migration",
+  "power_deviation",
+  "poweroff_reason",
+  "pps0",
+  "ptree_implementation.hpp",
+  "q6_dec",
+  "qemu_pipe",
+  "qmux_radio",
+  "qpnp-bms-",
+  "qti_dpm_uds_file",
+  "qwes_ipc",
+  "radio0",
+  "ramdump_microdump_modem",
+  "rawdump",
+  "recovery_dsi_dbgbus",
+  "ref_stddev",
+  "referance_power",
+  "remaining_time",
+  "rfcomm0",
+  "ril_ipc",
+  "rmnet_ctrl0",
+  "rmnet_mux_ctrl",
+  "rmnet_shs_fflows",
+  "rpm_cpu",
+  "rpm_log",
+  "rq_avg_poll_ms",
+  "sched_coloc_busy_hyst_cpu_busy_pct",
+  "sched_coloc_busy_hyst_cpu_ns",
+  "sched_enable_thread_grouping",
+  "sched_freq_aggregate",
+  "sched_freq_aggregate_threshold",
+  "sched_freq_dec_notify",
+  "sched_freq_inc_notify",
+  "sched_grp_downmigrate",
+  "sched_grp_upmigrate",
+  "sched_initial_task_util",
+  "sched_lib_mask_check",
+  "sched_little_cluster_coloc_fmin_khz",
+  "sched_migration_fixup",
+  "sched_mostly_idle_freq",
+  "sched_mostly_idle_load",
+  "sched_mostly_idle_nr_run",
+  "sched_prefer_idle",
+  "sched_prefer_sync_wakee_to_waker",
+  "sched_ravg_hist_size",
+  "sched_restrict_cluster_spill",
+  "sched_restrict_tasks_spread",
+  "sched_select_prev_cpu_us",
+  "sched_short_burst_ns",
+  "sched_small_task",
+  "sched_small_wakee_task_load",
+  "sched_spill_nr_run",
+  "sched_static_cpu_pwr_cost",
+  "sched_task_unfilter_nr_windows",
+  "sched_upmigrate_min_nice",
+  "schedtune.boost",
+  "schedtune.colocate",
+  "schedtune.prefer_idle",
+  "schedtune.sched_boost_no_override",
+  "screen_unlock",
+  "sdf7",
+  "sdf8",
+  "sdf9",
+  "sdio_tty_ciq_00",
+  "sdioctl0",
+  "sdioctl1",
+  "sdioctl2",
+  "sdioctl3",
+  "sdioctl4",
+  "sdioctl5",
+  "sdioctl6",
+  "sdioctl7",
+  "sdioctl8",
+  "sec_nvm_",
+  "seemplog",
+  "sensor_info",
+  "server_result",
+  "set_ddr_capped_freq",
+  "set_learn_power",
+  "set_learn_power_b",
+  "sg10",
+  "shipmode_count_reset",
+  "slack_mode_dynamic",
+  "slack_time_max_us",
+  "slack_time_min_us",
+  "slad",
+  "sleep_millisecs",
+  "smart_chg",
+  "smcmod",
+  "smd0",
+  "smd1",
+  "smd_cxm_qmi",
+  "smdcnt_rev0",
+  "smdcnt_rev1",
+  "smdcnt_rev2",
+  "smdcnt_rev3",
+  "smdcnt_rev4",
+  "smdcnt_rev5",
+  "smdcnt_rev6",
+  "smdcnt_rev7",
+  "smdcnt_rev8",
+  "smdcntl",
+  "smdcntl1",
+  "smdcntl2",
+  "smdcntl3",
+  "smdcntl4",
+  "smdcntl5",
+  "smdcntl6",
+  "smdcntl7",
+  "smem_log",
+  "smuxctl32",
+  "soc:qcom",
+  "socket_hal",
+  "socket_xtra",
+  "sp_keymaster",
+  "sp_keymaster_ssr",
+  "sp_nvm",
+  "spdaemon_ssr",
+  "spidev0.0",
+  "spidev10.0",
+  "spidev2.0",
+  "spidev22.0",
+  "splh_notif",
+  "sport_mode",
+  "spu_hal_ssr",
+  "srm_updated",
+  "ss_mfc_reg",
+  "ss_vdec",
+  "ss_venc",
+  "ssgtzd",
+  "start_learn",
+  "start_learn_b",
+  "stat:2",
+  "stop_learn",
+  "stop_learn_b",
+  "subsys_adsp",
+  "subsys_cdsp",
+  "subsys_cdsp1",
+  "subsys_slpi",
+  "super_task_max_num",
+  "sync_sts",
+  "system_health_monitor",
+  "target_loads",
+  "thermal-recv-client",
+  "thermal-recv-passive-client",
+  "thermal-send-client",
+  "thermal-send-rule",
+  "timer_rate",
+  "timer_slack",
+  "tmr_add",
+  "topological_sort.hpp",
+  "traced_producer",
+  "tsc_ci0",
+  "tsc_mux0",
+  "ttj",
+  "ttyGS0",
+  "ttyHS0",
+  "ttyHS1",
+  "ttyHS2",
+  "ttyHSL",
+  "ttyHSL0",
+  "ttyHSL1",
+  "ttyUSB0",
+  "tty_sdio_00",
+  "typec_on",
+  "uefilog",
+  "ufs-bsg",
+  "uio0",
+  "uio1",
+  "uio2",
+  "up_threshold_any_cpu_load",
+  "up_threshold_multi_core",
+  "usb-ffs",
+  "use_migration_notif",
+  "use_sched_load",
+  "video32",
+  "video33",
+  "video34",
+  "video37",
+  "vmpressure_file_min",
+  "wcd_dsp0_control",
+  "wifihal",
+  "wifihal_ctrlsock",
+  "wireless_chip_fw",
+  "wls_fw_state",
+  "wls_tx_speed",
+  "write.hpp",
+  "xbl_a",
+  "xbl_b",
+  "xblbak",
+  "zram0"
+ ]
+}

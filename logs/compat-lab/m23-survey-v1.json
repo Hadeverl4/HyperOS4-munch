@@ -1,0 +1,2077 @@
+{
+ "com.android.calendar": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUICalendar/MIUICalendar.apk",
+    "version": "18.0.1.34",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 15805934,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/Calendar/Calendar.apk",
+    "version": "17",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 2280823,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/Calendar.odex",
+     "oat/arm64/Calendar.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ]
+ },
+ "com.xiaomi.calendar": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/data-app/MiuiCalendarGlobal/MiuiCalendarGlobal.apk",
+    "version": "G-18.0.7",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 22055515,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.android.deskclock": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUIDeskClock/MIUIDeskClock.apk",
+    "version": "18.28.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 17854700,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "gson.jar"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk",
+    "version": "18.28.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 19350431,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "gson.jar"
+    ]
+   }
+  ]
+ },
+ "com.miui.calculator": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUICalculator/MIUICalculator.apk",
+    "version": "17.3.0",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 9885952,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk",
+    "version": "17.3.0",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 9885952,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ]
+ },
+ "com.miui.compass": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUICompass/MIUICompass.apk",
+    "version": "17.1.4.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 5298313,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/data-app/MIUICompassGlobal/MIUICompassGlobal.apk",
+    "version": "17.1.4.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 5202489,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.android.soundrecorder": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUISoundRecorderTargetSdk30/MIUISoundRecorderTargetSdk30.apk",
+    "version": "8.1.10-f70e15704",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 26342350,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "libcdsprpc.so",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk",
+    "version": "8.1.6-056aff0d5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 26638930,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "libcdsprpc.so",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.miui.notes": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUINotes/MIUINotes.apk",
+    "version": "3.3.1.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 86172433,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/data-app/MIUINotes/MIUINotes.apk",
+    "version": "3.2.7.9",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 85743426,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.scanner": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MiuiScanner/MiuiScanner.apk",
+    "version": "15.9.80",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 85401550,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "libOpenCL.so"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/data-app/MiuiScanner/MiuiScanner.apk",
+    "version": "13.2204.30",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 16459132,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ]
+ },
+ "com.miui.mediaviewer": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MediaViewer/MediaViewer.apk",
+    "version": "v2104260901(MediaViewer-ROM)",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 47864422,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MediaViewer.odex",
+     "oat/arm64/MediaViewer.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MediaViewerGlobal/MediaViewerGlobal.apk",
+    "version": "v2104260902(MediaViewer-Global-ROM)",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 48373338,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MediaViewerGlobal.odex",
+     "oat/arm64/MediaViewerGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ]
+ },
+ "com.miuix.editor": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiuixEditor/MiuixEditor.apk",
+    "version": "17",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 1266607,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiuixEditor.odex",
+     "oat/arm64/MiuixEditor.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MiuixEditor_global/MiuixEditor_global.apk",
+    "version": "17",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 1133728,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiuixEditor_global.odex",
+     "oat/arm64/MiuixEditor_global.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ]
+ },
+ "com.android.fileexplorer": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIUIFileExplorer/MIUIFileExplorer.apk",
+    "version": "9.3.0.4",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 22542635,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.mi.android.globalFileexplorer": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUIFileExplorerGlobal/MIUIFileExplorerGlobal.apk",
+    "version": "V1-260304",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 26535006,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.mfashiongallery.emag": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIGalleryLockscreen/MIGalleryLockscreen.apk",
+    "version": "25200035-CAROUSEL",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 19615939,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.miui.android.fashiongallery": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "product",
+    "path": "data-app/MiGalleryLockScreenGlobalOs4/MiGalleryLockScreenGlobalOs4.apk",
+    "version": "4.990.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 32935603,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system"
+    ]
+   }
+  ]
+ },
+ "com.miui.miservice": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIService/MIService.apk",
+    "version": "18.0.1.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 4960921,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIServiceGlobal/MIServiceGlobal.apk",
+    "version": "18.0.1.0.gb",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 4960921,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.miui.miservice: platform signature|privileged permissions known=393 requested=0 allowlisted=0 missing=0"
+    ],
+    "allowlistFiles": []
+   }
+  ]
+ },
+ "com.android.providers.downloads.ui": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "version": "126.07.02.800006",
+    "signer": "5e1299153a37cd82",
+    "sharedUserId": null,
+    "bytes": 16496180,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "version": "26.07.01.106",
+    "signer": "5e1299153a37cd82",
+    "sharedUserId": "android.media",
+    "bytes": 12986588,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/DownloadProviderUi.odex",
+     "oat/arm64/DownloadProviderUi.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.core",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.android.providers.downloads.ui: platform signature|privileged permissions known=393 requested=1 allowlisted=1 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml",
+     "/g/system/system/etc/permissions/privapp-permissions-miui-system.xml"
+    ]
+   }
+  ]
+ },
+ "com.android.email": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUIEmail/MIUIEmail.apk",
+    "version": "V13_20260821_d3",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 30442947,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "com.android.extensions.appfunctions"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.xiaomi.bestphotos": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "data-app/MIUIBestPhotos/MIUIBestPhotos.apk",
+    "version": "1.0.21",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 46747981,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.xiaomi.registration": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/AutoRegistration/AutoRegistration.apk",
+    "version": "16.0.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.phone",
+    "bytes": 2278544,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/AutoRegistration.odex",
+     "oat/arm64/AutoRegistration.vdex"
+    ],
+    "usesLibrary": [
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.miui.cloudservice": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIUICloudService/MIUICloudService.apk",
+    "version": "1.12.0.10.25",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "com.miui.cloudservice",
+    "bytes": 15272570,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUICloudService.odex",
+     "oat/arm64/MIUICloudService.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk",
+    "version": "1.12.0.10.22",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "com.miui.cloudservice",
+    "bytes": 23274571,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUICloudServiceGlobal.odex",
+     "oat/arm64/MIUICloudServiceGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.miui.cloudbackup": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUICloudBackup/MIUICloudBackup.apk",
+    "version": "1.12.1.6.62.3",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 6258936,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUICloudBackup.odex",
+     "oat/arm64/MIUICloudBackup.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk",
+    "version": "1.12.1.6.52.2",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 9036114,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUICloudBackupGlobal.odex",
+     "oat/arm64/MIUICloudBackupGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.miui.cloudbackup: platform signature|privileged permissions known=393 requested=14 allowlisted=14 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.micloudsync": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIUIMiCloudSync/MIUIMiCloudSync.apk",
+    "version": "1.12.0.2.00",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "com.miui.cloudservice",
+    "bytes": 1015622,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIMiCloudSync.odex",
+     "oat/arm64/MIUIMiCloudSync.vdex"
+    ],
+    "usesLibrary": [
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk",
+    "version": "1.12.0.2.00",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "com.miui.cloudservice",
+    "bytes": 1032006,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIMiCloudSyncGlobal.odex",
+     "oat/arm64/MIUIMiCloudSyncGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.finddevice": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk",
+    "version": "20.15.75",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.finddevice",
+    "bytes": 50820589,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIFindDeviceCN.odex",
+     "oat/arm64/MIUIFindDeviceCN.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MiuiFindDevice/MiuiFindDevice.apk",
+    "version": "20.0.8",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.finddevice",
+    "bytes": 6131100,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiuiFindDevice.odex",
+     "oat/arm64/MiuiFindDevice.vdex"
+    ],
+    "usesLibrary": [
+     "micloud-sdk",
+     "org.apache.http.legacy",
+     "security-device-credential-sdk.jar"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.xiaomi.finddevice: platform signature|privileged permissions known=393 requested=14 allowlisted=14 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml",
+     "/g/system_ext/etc/permissions/privapp-permissions-miui-system-ext.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.mishare.connectivity": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIShare/MIShare.apk",
+    "version": "5.4.1_20260914_1646",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 16416137,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIShareGlobal/MIShareGlobal.apk",
+    "version": "5.4.1.global_20260914_1648",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 20945545,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.miui.mishare.connectivity: platform signature|privileged permissions known=393 requested=13 allowlisted=13 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml"
+    ]
+   }
+  ]
+ },
+ "com.milink.service": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiLinkOS4Cn/MiLinkOS4Cn.apk",
+    "version": "18.2.0.12.2608172246",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 71394814,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "camerax-vendor-extensions.jar",
+     "com.android.extensions.appfunctions",
+     "com.miui.core",
+     "com.xiaomi.hardware.camera.companion-V1",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MiLinkOS4Global/MiLinkOS4Global.apk",
+    "version": "18.2.0.11.2608151637-global",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 72708268,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "camerax-vendor-extensions.jar",
+     "com.android.extensions.appfunctions",
+     "com.miui.core",
+     "com.xiaomi.hardware.camera.companion-V1",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.simactivate.service": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/XiaomiSimActivateServiceCn/XiaomiSimActivateServiceCn.apk",
+    "version": "26.09.08-R",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 8901912,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/XiaomiSimActivateServiceCn.odex",
+     "oat/arm64/XiaomiSimActivateServiceCn.vdex"
+    ],
+    "usesLibrary": [
+     "gson.jar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk",
+    "version": "26.09.08-R",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 9643288,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/XiaomiSimActivateServiceGlobal.odex",
+     "oat/arm64/XiaomiSimActivateServiceGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "gson.jar",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.miui.guardprovider": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIUIGuardProvider/MIUIGuardProvider.apk",
+    "version": "3.1.4-20260902.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 14483252,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk",
+    "version": "3.0.1-20260708.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 4553598,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices"
+    ]
+   }
+  ]
+ },
+ "com.miui.bugreport": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiBugReportOS4/MiBugReportOS4.apk",
+    "version": "18.0.3.12",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 26175854,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiBugReportOS4.odex",
+     "oat/arm64/MiBugReportOS4.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MiBugReportOS4Global/MiBugReportOS4Global.apk",
+    "version": "18.0.3.12",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 26430659,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiBugReportOS4Global.odex",
+     "oat/arm64/MiBugReportOS4Global.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.xmsfkeeper": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/XMSFKeeperCN/XMSFKeeperCN.apk",
+    "version": "1.0.6",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 37446,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/XMSFKeeperCN.odex",
+     "oat/arm64/XMSFKeeperCN.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/XMSFKeeperAll/XMSFKeeperAll.apk",
+    "version": "1.0.8",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 29354,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/XMSFKeeperAll.odex",
+     "oat/arm64/XMSFKeeperAll.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ]
+ },
+ "com.xiaomi.barrage": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MiuiBarrage/MiuiBarrage.apk",
+    "version": "3.0.0.260609",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 1658387,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiuiBarrage.odex",
+     "oat/arm64/MiuiBarrage.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIBarrage/MIUIBarrage.apk",
+    "version": "1.1.13",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 1649888,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIBarrage.odex",
+     "oat/arm64/MIUIBarrage.vdex"
+    ],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.xiaomi.barrage: platform signature|privileged permissions known=393 requested=0 allowlisted=0 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.aiasst.vision": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/AiasstVision/AiasstVision.apk",
+    "version": "5.14.3.40",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 49060409,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "libcdsprpc.so"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/AiAsstVision/AiAsstVision.apk",
+    "version": "5.14.4.60",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 48316621,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "libcdsprpc.so"
+    ]
+   }
+  ]
+ },
+ "com.miui.misightservice": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiSightServiceCn/MiSightServiceCn.apk",
+    "version": "1.0.0.8.20260826001",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 8288692,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiSightServiceCn.odex",
+     "oat/arm64/MiSightServiceCn.vdex"
+    ],
+    "usesLibrary": []
+   },
+   {
+    "partition": "system_ext",
+    "path": "app/MiSightService/MiSightService.apk",
+    "version": "0.9.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 9623384,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiSightService.odex",
+     "oat/arm64/MiSightService.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MiSightServiceGlobal/MiSightServiceGlobal.apk",
+    "version": "1.0.0.8.20260826001",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 8287630,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiSightServiceGlobal.odex",
+     "oat/arm64/MiSightServiceGlobal.vdex"
+    ],
+    "usesLibrary": []
+   },
+   {
+    "partition": "system_ext",
+    "path": "app/MiSightService/MiSightService.apk",
+    "version": "0.9.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 10237784,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiSightService.odex",
+     "oat/arm64/MiSightService.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ]
+ },
+ "com.xiaomi.joyose": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "pangu/system/app/Joyose/Joyose.apk",
+    "version": "2.5.32",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 2342889,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "com.android.location.provider"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/app/Joyose/Joyose.apk",
+    "version": "2.5.32",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 2341790,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "com.android.location.provider"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.aon": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiAONServiceW/MiAONServiceW.apk",
+    "version": "5.0.131",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 17000875,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiAONServiceW.odex",
+     "oat/arm64/MiAONServiceW.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/app/MiAONServiceW/MiAONServiceW.apk",
+    "version": "5.0.131",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 17329991,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ]
+ },
+ "com.miui.securitycenter": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUISecurityCenter/MIUISecurityCenter.apk",
+    "version": "13.6.6-261013.0.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 66997873,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUISecurityCenter.odex",
+     "oat/arm64/MIUISecurityCenter.vdex"
+    ],
+    "usesLibrary": [
+     "android-support-v7-recyclerview.jar",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy",
+     "protobuf.jar",
+     "vendor.xiaomi.hardware.misecurity-V1.0-java"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk",
+    "version": "13.6.8-261019.1.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 109671978,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUISecurityCenterGlobal.odex",
+     "oat/arm64/MIUISecurityCenterGlobal.vdex"
+    ],
+    "usesLibrary": [
+     "android-support-v7-recyclerview.jar",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy",
+     "protobuf.jar"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.miui.securitycenter: platform signature|privileged permissions known=393 requested=25 allowlisted=25 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.securityadd": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIUISecurityAdd/MIUISecurityAdd.apk",
+    "version": "9.12.12-260901.0.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 57913882,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUISecurityAdd.odex",
+     "oat/arm64/MIUISecurityAdd.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUISecurityAdd/MIUISecurityAdd.apk",
+    "version": "9.12.12-260901.1.1",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 27682019,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUISecurityAdd.odex",
+     "oat/arm64/MIUISecurityAdd.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system"
+    ]
+   }
+  ]
+ },
+ "com.miui.securitycore": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "version": "4.4.4.4-4-260914",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 24240985,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/SecurityCoreAdd.odex",
+     "oat/arm64/SecurityCoreAdd.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "version": "4.4.4.4-4-260914",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 24240985,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/SecurityCoreAdd.odex",
+     "oat/arm64/SecurityCoreAdd.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system"
+    ]
+   }
+  ]
+ },
+ "com.miui.global.packageinstaller": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/GlobalPackageInstaller/GlobalPackageInstaller.apk",
+    "version": "3.8.2",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 19455072,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices"
+    ]
+   }
+  ]
+ },
+ "com.miui.packageinstaller": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIPackageInstaller/MIUIPackageInstaller.apk",
+    "version": "5.5.5.0.0-20260821",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 11549012,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.google.android.packageinstaller": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "system",
+    "path": "priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+    "version": "17-15544436",
+    "signer": "197f667ae126af53",
+    "sharedUserId": null,
+    "bytes": 3976288,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/GooglePackageInstaller.odex",
+     "oat/arm64/GooglePackageInstaller.vdex"
+    ],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.google.android.packageinstaller: platform signature|privileged permissions known=393 requested=9 allowlisted=9 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/system/system/etc/permissions/privapp-permissions-gms-international-system.xml"
+    ]
+   }
+  ]
+ },
+ "com.android.packageinstaller": {
+  "cn": [
+   {
+    "partition": "system",
+    "path": "priv-app/PackageInstaller/PackageInstaller.apk",
+    "version": "17",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 2366474,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/PackageInstaller.odex",
+     "oat/arm64/PackageInstaller.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": []
+ },
+ "com.miui.thirdappassistant": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/ThirdAppAssistant/ThirdAppAssistant.apk",
+    "version": "6.4",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 5104837,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/ThirdAppAssistantGlobal/ThirdAppAssistantGlobal.apk",
+    "version": "5.8-global",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 6310416,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ]
+ },
+ "com.miui.player": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIMusicGlobal/MIUIMusicGlobal.apk",
+    "version": "9.41.02.090411i",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 107131877,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "org.apache.http.legacy"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.miui.player: platform signature|privileged permissions known=393 requested=4 allowlisted=4 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/product/etc/permissions/privapp-permissions-product.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.videoplayer": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/priv-app/MIUIVideoPlayer/MIUIVideoPlayer.apk",
+    "version": "2025060109(MiVideo-GROM)",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 99463643,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "org.apache.http.legacy"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.miui.videoplayer: platform signature|privileged permissions known=393 requested=3 allowlisted=3 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-miext.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.personalassistant": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIPersonalAssistantPhoneOS4/MIUIPersonalAssistantPhoneOS4.apk",
+    "version": "25.40.37.10-10082009",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 25078617,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIPersonalAssistantPhoneOS4.odex",
+     "oat/arm64/MIUIPersonalAssistantPhoneOS4.vdex"
+    ],
+    "usesLibrary": [
+     "android.test.base",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "libffavc.hyperos.so",
+     "libpag.hyperos.so",
+     "org.apache.http.legacy",
+     "pag-hyperos-release.jar"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.mi.globalminusscreen": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/priv-app/MIUIGlobalMinusScreenWidget/MIUIGlobalMinusScreenWidget.apk",
+    "version": "13.33.52",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 22406905,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "android.ext.adservices",
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.mi.globalminusscreen: platform signature|privileged permissions known=393 requested=10 allowlisted=10 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-miext.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.contentcatcher": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/ContentCatcherOS4/ContentCatcherOS4.apk",
+    "version": "5.1.7",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 317035,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/ContentCatcherOS4.odex",
+     "oat/arm64/ContentCatcherOS4.vdex"
+    ],
+    "usesLibrary": [
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.miui.passwords": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MiuiPasswords/MiuiPasswords.apk",
+    "version": "1.1.25",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 18473851,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MiuiPasswords.odex",
+     "oat/arm64/MiuiPasswords.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system",
+     "micloud-sdk",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.xiaomi.healthkit": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/Healthkit/Healthkit.apk",
+    "version": "1.0.1",
+    "signer": "d45f076fe23a1a5b",
+    "sharedUserId": null,
+    "bytes": 9647340,
+    "dirFiles": 8,
+    "dirOther": [
+     "lib/arm64/libc++_shared.so",
+     "lib/arm64/libjni_xiaomi_sleep_algorithm.so",
+     "lib/arm64/libmmkv.so",
+     "lib/arm64/libsleep_quality.so",
+     "lib/arm64/libsqlcipher.so",
+     "lib/arm64/libstage-lib.so",
+     "lib/arm64/libtensorflowlite_jni.so"
+    ],
+    "usesLibrary": [
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.xiaomi.macro": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/com.xiaomi.macro/com.xiaomi.macro.apk",
+    "version": "2.2.17.S",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 10590097,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/com.xiaomi.macro.odex",
+     "oat/arm64/com.xiaomi.macro.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": []
+ },
+ "com.os.callservice": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/VoipServiceKit/VoipServiceKit.apk",
+    "version": "1.0.5",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 5318053,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/VoipServiceKit.odex",
+     "oat/arm64/VoipServiceKit.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": []
+ },
+ "com.fido.asm": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/FidoAuthen2/FidoAuthen2.apk",
+    "version": "220260918",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 9605555,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/FidoAuthen2.odex",
+     "oat/arm64/FidoAuthen2.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.xiaomi.digitalkey": {
+  "cn": [
+   {
+    "partition": "system_ext",
+    "path": "app/digitalkey/digitalkey.apk",
+    "version": "13.0.53",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 2906572,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/digitalkey.odex",
+     "oat/arm64/digitalkey.vdex"
+    ],
+    "usesLibrary": [
+     "com.xiaomi.nfc"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.android.contacts": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/MIUIContactsT/MIUIContactsT.apk",
+    "version": "18.30.00.60",
+    "signer": "e4431422e25ae61f",
+    "sharedUserId": null,
+    "bytes": 19880967,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIContactsT.odex",
+     "oat/arm64/MIUIContactsT.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/priv-app/MIUIContactsTGlobal/MIUIContactsTGlobal.apk",
+    "version": "18.30.00.60",
+    "signer": "e4431422e25ae61f",
+    "sharedUserId": null,
+    "bytes": 19437998,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.android.extensions.appfunctions",
+     "com.miui.system",
+     "micloud-sdk"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.android.contacts: platform signature|privileged permissions known=393 requested=10 allowlisted=10 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-miext.xml"
+    ]
+   }
+  ]
+ },
+ "com.android.incallui": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "priv-app/InCallUI/InCallUI.apk",
+    "version": "40.01.58",
+    "signer": "e4431422e25ae61f",
+    "sharedUserId": null,
+    "bytes": 9449565,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/InCallUI.odex",
+     "oat/arm64/InCallUI.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/priv-app/InCallUI/InCallUI.apk",
+    "version": "40.01.58",
+    "signer": "e4431422e25ae61f",
+    "sharedUserId": null,
+    "bytes": 9831282,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "com.miui.system"
+    ],
+    "allowlistVsGlobalLists": [
+     "com.android.incallui: platform signature|privileged permissions known=393 requested=13 allowlisted=13 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-miext.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.analytics": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/AnalyticsCore/AnalyticsCore.apk",
+    "version": "6.31.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 1074479,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/AnalyticsCore.odex",
+     "oat/arm64/AnalyticsCore.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/AnalyticsCore/AnalyticsCore.apk",
+    "version": "6.31.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 1074479,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/AnalyticsCore.odex",
+     "oat/arm64/AnalyticsCore.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ]
+ },
+ "com.xiaomi.mis": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/MIS/MIS.apk",
+    "version": "3.0.7-2026062511",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 24224913,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIS.odex",
+     "oat/arm64/MIS.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "org.apache.http.legacy"
+    ]
+   }
+  ],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIS/MIS.apk",
+    "version": "3.0.0-2026040919",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 20573499,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIS.odex",
+     "oat/arm64/MIS.vdex"
+    ],
+    "usesLibrary": [
+     "androidx.window.extensions",
+     "androidx.window.sidecar",
+     "org.apache.http.legacy"
+    ]
+   }
+  ]
+ },
+ "com.xiaomi.payment": {
+  "cn": [
+   {
+    "partition": "product",
+    "path": "app/PaymentService/PaymentService.apk",
+    "version": "2.10.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 26282548,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [
+     "com.miui.core",
+     "com.miui.system",
+     "org.apache.http.legacy",
+     "org.simalliance.openmobileapi"
+    ]
+   }
+  ],
+  "global": []
+ },
+ "com.lbe.security.miui": {
+  "cn": [
+   {
+    "partition": "system_ext",
+    "path": "priv-app/AuthManager/AuthManager.apk",
+    "version": "4.0.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 9407906,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/AuthManager.odex",
+     "oat/arm64/AuthManager.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "system_ext",
+    "path": "priv-app/AuthManager/AuthManager.apk",
+    "version": "4.0.0",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 7740352,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/AuthManager.odex",
+     "oat/arm64/AuthManager.vdex"
+    ],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.lbe.security.miui: platform signature|privileged permissions known=393 requested=10 allowlisted=10 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/system_ext/etc/permissions/privapp-permissions-miui-system-ext.xml"
+    ]
+   }
+  ]
+ },
+ "com.android.provision": {
+  "cn": [
+   {
+    "partition": "system_ext",
+    "path": "priv-app/Provision/Provision.apk",
+    "version": "17",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 13961540,
+    "dirFiles": 4,
+    "dirOther": [
+     "lib/arm64/libnative-jni.so",
+     "oat/arm64/Provision.odex",
+     "oat/arm64/Provision.vdex"
+    ],
+    "usesLibrary": []
+   }
+  ],
+  "global": [
+   {
+    "partition": "system_ext",
+    "path": "priv-app/Provision/Provision.apk",
+    "version": "17",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 18934084,
+    "dirFiles": 4,
+    "dirOther": [
+     "lib/arm64/libnative-jni.so",
+     "oat/arm64/Provision.odex",
+     "oat/arm64/Provision.vdex"
+    ],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.android.provision: platform signature|privileged permissions known=393 requested=2 allowlisted=2 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/system_ext/etc/permissions/com.android.provision.xml",
+     "/g/system_ext/etc/permissions/privapp-permissions-miui-system-ext.xml",
+     "/g/system/system/etc/permissions/privapp-permissions-miui-system.xml"
+    ]
+   }
+  ]
+ },
+ "com.miui.cotaservice": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "mi_ext",
+    "path": "product/priv-app/LatinCotaService/LatinCotaService.apk",
+    "version": "3.0.0.ms",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": "android.uid.system",
+    "bytes": 152757,
+    "dirFiles": 1,
+    "dirOther": [],
+    "usesLibrary": [],
+    "allowlistVsGlobalLists": [
+     "com.miui.cotaservice: platform signature|privileged permissions known=393 requested=4 allowlisted=4 missing=0"
+    ],
+    "allowlistFiles": [
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-latincotaservice.xml",
+     "/g/mi_ext/product/etc/permissions/privapp-permissions-product-miext.xml"
+    ]
+   }
+  ]
+ },
+ "com.mi.globallayout": {
+  "cn": [],
+  "global": [
+   {
+    "partition": "product",
+    "path": "app/MIUIGlobalLayout/MIUIGlobalLayout.apk",
+    "version": "3.2.0.18",
+    "signer": "c9009d01ebf9f5d0",
+    "sharedUserId": null,
+    "bytes": 3502002,
+    "dirFiles": 3,
+    "dirOther": [
+     "oat/arm64/MIUIGlobalLayout.odex",
+     "oat/arm64/MIUIGlobalLayout.vdex"
+    ],
+    "usesLibrary": [
+     "com.miui.system"
+    ]
+   }
+  ]
+ }
+}

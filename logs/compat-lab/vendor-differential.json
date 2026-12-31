@@ -1,0 +1,11 @@
+{
+  "test": "Donor platform + KiProject mapping unchanged; switch China vendor CIL to KiProject reference vendor CIL",
+  "chinaTotal": 316,
+  "referenceTotal": 316,
+  "exactExpressionCommon": 316,
+  "chinaOnly": 0,
+  "referenceOnly": 0,
+  "sampleChinaOnly": [],
+  "sampleReferenceOnly": [],
+  "caveat": "Counts identify diagnostic messages; not a runtime test or complete SELinux compatibility check."
+}

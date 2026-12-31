@@ -1,0 +1,1979 @@
+{
+ "onlyDonor": [
+  "AospWifiResOverlay_mainline.apk",
+  "CompanionDeviceManager__nosdcard__auto_generated_characteristics_rro.apk",
+  "FrameworksResNonModem_Sys.apk",
+  "MiTelephonyExtResOverlay.apk",
+  "MiuiNewCallSdkResOverlay.apk",
+  "MiuiPowerInsightOverlay.apk",
+  "NcmTetheringResCommonGMS_Sys.apk",
+  "NcmTetheringResCommon_Sys.apk",
+  "SettingsRroCommonOverlay.apk",
+  "SettingsRroDeviceSystemUiOverlay.apk",
+  "TeleService__nosdcard__auto_generated_characteristics_rro.apk",
+  "TelephonyProvider__nosdcard__auto_generated_characteristics_rro.apk",
+  "UwbResCommonMainline_Sys.apk",
+  "UwbResCommon_Sys.apk",
+  "framework-res__nosdcard__auto_generated_characteristics_rro.apk",
+  "partition_order.xml"
+ ],
+ "onlyStock": [
+  "AospGoogleWifiResOverlay.apk",
+  "GoogleExtServicesConfigOverlayCn.apk",
+  "MiuiCarrierConfigOverlay.apk",
+  "NavigationBarModeGesturalExtraWideBack",
+  "NavigationBarModeGesturalNarrowBack",
+  "NavigationBarModeGesturalWideBack"
+ ],
+ "common": {
+  "AospBluetoothResOverlay.apk": {
+   "target": [
+    "com.android.bluetooth",
+    "com.android.bluetooth"
+   ],
+   "package": [
+    "com.android.bluetooth.overlay",
+    "com.android.bluetooth.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "AospFrameworkResOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.aosp.overlay",
+    "android.aosp.overlay"
+   ],
+   "donorNames": 52,
+   "stockNames": 37,
+   "sharedNames": 28,
+   "onlyStockNames": [
+    "array/correct_brightness_video",
+    "bool/config_allowAllRotations",
+    "dimen/CameraCircleBlackView_height",
+    "dimen/CameraCircleBlackView_radius",
+    "dimen/CameraCircleBlackView_width",
+    "integer/config_screenBrightnessDim",
+    "integer/config_screenBrightnessSettingDefault",
+    "integer/config_screenBrightnessSettingMaximum",
+    "integer/config_screenBrightnessSettingMinimum"
+   ],
+   "onlyDonorNames": [
+    "array/config_angleAllowList",
+    "array/config_defaultPinnerServiceFiles",
+    "array/config_enabledCredentialProviderService",
+    "array/config_primaryCredentialProviderService",
+    "array/disallowed_apps_managed_profile",
+    "bool/config_batterySaverTurnedOffNotificationEnabled",
+    "bool/config_dozeAlwaysOnEnabled",
+    "bool/config_enableGeofenceOverlay",
+    "bool/config_refactor_brightness_policy",
+    "bool/config_supportsHardwareMicToggle",
+    "bool/config_supportsMicToggle",
+    "bool/config_wifiMultiStaMultiInternetConcurrencyEnabled",
+    "dimen/config_brightnessRampRateFast",
+    "integer/config_audio_notif_vol_default",
+    "integer/config_audio_ring_vol_default",
+    "integer/config_autoBrightnessBrighteningLightDebounce",
+    "integer/config_autoBrightnessDarkeningLightDebounce",
+    "integer/config_batterySaver_full_soundTriggerMode",
+    "integer/config_screenBrightnessDim_hyper",
+    "integer/config_screenBrightnessSettingDefault_hyper",
+    "integer/config_screenBrightnessSettingMaximum_hyper",
+    "integer/config_screenBrightnessSettingMinimum_hyper",
+    "string/config_defaultCredentialManagerHybridService",
+    "string/config_geofenceProviderPackageName"
+   ]
+  },
+  "AospFrameworkTelephonyResOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.aosp.overlay.telephony",
+    "android.aosp.overlay.telephony"
+   ],
+   "donorNames": 13,
+   "stockNames": 11,
+   "sharedNames": 11,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "array/config_telephonyEuiccDeviceCapabilities",
+    "array/non_removable_euicc_slots"
+   ]
+  },
+  "AospWifiResOverlay.apk": {
+   "target": [
+    "com.android.wifi.resources",
+    "com.android.wifi.resources"
+   ],
+   "package": [
+    "com.android.wifi.resources.xiaomi",
+    "com.android.wifi.resources.xiaomi"
+   ],
+   "donorNames": 30,
+   "stockNames": 19,
+   "sharedNames": 19,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "bool/config_wifiMultiStaLocalOnlyConcurrencyEnabled",
+    "bool/config_wifiMultiStaNetworkSwitchingMakeBeforeBreakEnabled",
+    "bool/config_wifiMultiStaRestrictedConcurrencyEnabled",
+    "bool/config_wifiSaeH2eSupported",
+    "bool/config_wifiSaeUpgradeOffloadEnabled",
+    "bool/config_wifiSoftapIeee80211beSupported",
+    "bool/config_wifiTwtSupported",
+    "bool/config_wifi_only_link_same_credential_configurations",
+    "bool/config_wifi_softap_sae_supported",
+    "integer/config_wifiMaxNumWifiConfigurations",
+    "integer/config_wifiPreviouslyConnectedNetworkWrongPasswordThreshold"
+   ]
+  },
+  "CarrierConfigResCommon_Sys.apk": {
+   "target": [
+    "com.android.carrierconfig",
+    "com.android.carrierconfig"
+   ],
+   "package": [
+    "com.android.carrierconfig.overlay.common",
+    "com.android.carrierconfig.overlay.common"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "CellBroadcastReceiverResCommon_Sys.apk": {
+   "target": [
+    "com.android.cellbroadcastreceiver",
+    "com.android.cellbroadcastreceiver"
+   ],
+   "package": [
+    "com.android.cellbroadcastreceiver.overlay.common",
+    "com.android.cellbroadcastreceiver.overlay.common"
+   ],
+   "donorNames": 3,
+   "stockNames": 3,
+   "sharedNames": 3,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "DevicesAndroidOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.systemui.overlay.devices.android",
+    "com.miui.systemui.overlay.devices.android"
+   ],
+   "donorNames": 25,
+   "stockNames": 20,
+   "sharedNames": 20,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "bool/config_dozeSupportsAodWallpaper",
+    "bool/config_showBuiltinWirelessChargingAnim",
+    "string/config_mainDisplayShape",
+    "style/TextAppearance.DeviceDefault.Notification",
+    "style/TextAppearance.DeviceDefault.Notification.Title"
+   ]
+  },
+  "DevicesOverlay.apk": {
+   "target": [
+    "com.android.systemui",
+    "com.android.systemui"
+   ],
+   "package": [
+    "com.miui.systemui.devices.overlay",
+    "com.miui.systemui.devices.overlay"
+   ],
+   "donorNames": 1778,
+   "stockNames": 24,
+   "sharedNames": 8,
+   "onlyStockNames": [
+    "bool/new_round_corner_size",
+    "dimen/new_round_height_bottom",
+    "dimen/new_round_height_top",
+    "dimen/notch_height",
+    "dimen/notch_width",
+    "drawable/screen_round_corner_bottom",
+    "drawable/screen_round_corner_bottom_rot180",
+    "drawable/screen_round_corner_bottom_rot270",
+    "drawable/screen_round_corner_bottom_rot90",
+    "drawable/screen_round_corner_top",
+    "drawable/screen_round_corner_top_rot180",
+    "drawable/screen_round_corner_top_rot270",
+    "drawable/screen_round_corner_top_rot90",
+    "drawable/wireless_strong_super_charge_video_bg_img",
+    "integer/flash_force_off_light_state",
+    "raw/wireless_strong"
+   ],
+   "onlyDonorNames": [
+    "bool/support_round_corner",
+    "color/dark_mode_icon_color_single_tone",
+    "color/light_mode_icon_color_single_tone",
+    "color/tint_mode_icon_color_single_tone",
+    "dimen/action_bar_subtitle_bottom_margin",
+    "dimen/action_bar_subtitle_top_margin",
+    "dimen/action_button_drawable_padding",
+    "dimen/album_art_bg_radius",
+    "dimen/album_art_border_width",
+    "dimen/album_art_margin_bottom",
+    "dimen/album_art_margin_right",
+    "dimen/album_art_margin_top",
+    "dimen/album_art_padding_border",
+    "dimen/album_art_width",
+    "dimen/appear_y_translation_start",
+    "dimen/battery_charging_old_progress_view_text_size",
+    "dimen/battery_charging_progress_view_bottom_margin",
+    "dimen/battery_charging_progress_view_large_text_size",
+    "dimen/battery_charging_progress_view_msg_size",
+    "dimen/battery_charging_progress_view_text_size",
+    "dimen/battery_charging_wireless_progress_view_text_size",
+    "dimen/bottom_text_spacing_digital",
+    "dimen/choose_unlock_password_footer_divider_width",
+    "dimen/choose_unlock_password_footer_margin",
+    "dimen/classic_notification_trans_x",
+    "dimen/clickable_toast_margin_horizontal",
+    "dimen/clickable_toast_margin_vertical",
+    "dimen/clickable_toast_text_size",
+    "dimen/combined_header_compat_height",
+    "dimen/combined_header_height",
+    "dimen/contact_photo_width",
+    "dimen/custom_lockscreen_bg_radius",
+    "dimen/custom_lockscreen_blur_radius",
+    "dimen/custom_lockscreen_btn_height",
+    "dimen/custom_lockscreen_btn_padding",
+    "dimen/custom_lockscreen_margin_bottom_low",
+    "dimen/custom_lockscreen_margin_horizontal",
+    "dimen/custom_lockscreen_max_text_size",
+    "dimen/custom_notification_content_ic_margin_end",
+    "dimen/custom_notification_content_ic_margin_start_fold",
+    "dimen/custom_notification_content_ic_size",
+    "dimen/custom_notification_content_margin_end",
+    "dimen/custom_notification_content_text_margin_top",
+    "dimen/custom_notification_divider_height",
+    "dimen/custom_notification_layout_margin_bottom",
+    "dimen/custom_notification_layout_margin_top",
+    "dimen/custom_notification_layout_padding_bottom",
+    "dimen/custom_notification_layout_padding_bottom_fold",
+    "dimen/custom_notification_layout_padding_end",
+    "dimen/custom_notification_layout_padding_start",
+    "dimen/custom_notification_layout_padding_top",
+    "dimen/custom_notification_layout_padding_top_fold",
+    "dimen/custom_notification_layout_padding_top_fold_title",
+    "dimen/custom_notification_middle_margin",
+    "dimen/custom_notification_title_icon_margin",
+    "dimen/custom_notification_title_icon_margin_fold",
+    "dimen/custom_notification_title_icon_more_height",
+    "dimen/custom_notification_title_icon_more_height_fold",
+    "dimen/custom_notification_title_icon_more_margin_start",
+    "dimen/custom_notification_title_icon_more_margin_start_fold",
+    "dimen/custom_notification_title_icon_more_width",
+    "dimen/custom_notification_title_icon_more_width_fold",
+    "dimen/custom_notification_title_icon_size",
+    "dimen/custom_notification_title_more_icon_margin_fold",
+    "dimen/custom_notification_title_text_size",
+    "dimen/cut_out_center_y",
+    "dimen/date_owner_info_margin",
+    "dimen/date_picker_checkbox_padding_end",
+    "dimen/date_picker_checkbox_padding_start",
+    "dimen/decor_loop_view_height",
+    "dimen/decor_loop_view_width",
+    "dimen/decor_window_height",
+    "dimen/decor_window_radius",
+    "dimen/decor_window_width",
+    "dimen/disappear_y_translation",
+    "dimen/dismiss_all_elevation",
+    "dimen/dividing_line_padding",
+    "dimen/double_tap_sleep_valid_minimum_bottom",
+    "dimen/double_tap_sleep_valid_minimum_top",
+    "dimen/double_tap_sleep_valid_minimum_width",
+    "dimen/dual_clock_city_text_size",
+    "dimen/dual_clock_date_margin_top",
+    "dimen/dual_clock_margin_left_and_right",
+    "dimen/dual_clock_margin_top",
+    "dimen/dual_clock_max_width",
+    "dimen/dual_clock_time_margin_top",
+    "dimen/dual_clock_time_text_size",
+    "dimen/dynamic_island_expanded_shadow_offset_y",
+    "dimen/dynamic_island_expanded_shadow_radius",
+    "dimen/dynamic_island_radius",
+    "dimen/eca_overlap",
+    "dimen/edit_text_clear_icon_padding",
+    "dimen/fake_focused_notif_view_margin_horizontal",
+    "dimen/fake_focused_notif_view_margin_vertical",
+    "dimen/fake_landscape_screen_minor_size",
+    "dimen/flip_album_art_bg_radius",
+    "dimen/flip_album_art_border_width",
+    "dimen/flip_album_art_width",
+    "dimen/flip_fold_header_height",
+    "dimen/flip_fold_header_margin_top",
+    "dimen/flip_googlestyle_notification_badge_size",
+    "dimen/flip_googlestyle_notification_content_margin_end",
+    "dimen/flip_googlestyle_notification_content_margin_start",
+    "dimen/flip_googlestyle_notification_feedback_size",
+    "dimen/flip_googlestyle_notification_header_separating_margin",
+    "dimen/flip_googlestyle_notification_headerless_line_height",
+    "dimen/flip_googlestyle_notification_headerless_margin_twoline",
+    "dimen/flip_googlestyle_notification_headerless_min_height",
+    "dimen/flip_googlestyle_notification_icon_circle_padding",
+    "dimen/flip_googlestyle_notification_icon_circle_size",
+    "dimen/flip_googlestyle_notification_icon_circle_start",
+    "dimen/flip_googlestyle_notification_progress_bar_height",
+    "dimen/flip_googlestyle_notification_right_icon_content_margin",
+    "dimen/flip_googlestyle_notification_right_icon_headerless_margin",
+    "dimen/flip_googlestyle_notification_right_icon_size",
+    "dimen/flip_googlestyle_notification_text_height",
+    "dimen/flip_googlestyle_notification_text_margin_top",
+    "dimen/flip_media_action_height",
+    "dimen/flip_media_action_margin_end",
+    "dimen/flip_media_action_margin_gap",
+    "dimen/flip_media_action_margin_start",
+    "dimen/flip_media_action_margin_top",
+    "dimen/flip_media_action_width",
+    "dimen/flip_media_app_icon_margin",
+    "dimen/flip_media_app_icon_width",
+    "dimen/flip_media_control_artist_size",
+    "dimen/flip_media_control_seamless",
+    "dimen/flip_media_control_song_name_size",
+    "dimen/flip_media_margin_left",
+    "dimen/flip_media_margin_top",
+    "dimen/flip_notification_action_corner",
+    "dimen/flip_notification_action_height",
+    "dimen/flip_notification_action_text_size",
+    "dimen/flip_notification_app_icon_start_margin",
+    "dimen/flip_notification_app_icon_top_margin",
+    "dimen/flip_notification_app_im_icon_margin_start",
+    "dimen/flip_notification_app_im_icon_margin_top",
+    "dimen/flip_notification_app_im_icon_size",
+    "dimen/flip_notification_content_bottom_margin",
+    "dimen/flip_notification_content_column_top_margin",
+    "dimen/flip_notification_content_end_margin",
+    "dimen/flip_notification_content_start_margin",
+    "dimen/flip_notification_content_text_size",
+    "dimen/flip_notification_content_top_margin",
+    "dimen/flip_notification_icon_height",
+    "dimen/flip_notification_icon_width",
+    "dimen/flip_notification_item_bg_radius",
+    "dimen/flip_notification_progress_bar_height",
+    "dimen/flip_notification_progress_margin_bottom",
+    "dimen/flip_notification_progress_margin_top",
+    "dimen/flip_notification_right_icon_corner_radius",
+    "dimen/flip_notification_subtext_size",
+    "dimen/flip_notification_title_start_margin",
+    "dimen/flip_notification_title_text_size",
+    "dimen/flip_notification_title_top_margin",
+    "dimen/flip_qs_media_session_height_collapsed",
+    "dimen/flip_zen_mode_quit_start_margin",
+    "dimen/fold_header_height",
+    "dimen/fold_header_icon_back_flip_padding_horizontal",
+    "dimen/fold_header_icon_back_height",
+    "dimen/fold_header_icon_back_padding_bottom",
+    "dimen/fold_header_icon_back_padding_horizontal",
+    "dimen/fold_header_icon_back_padding_top",
+    "dimen/fold_header_icon_back_width",
+    "dimen/fold_header_icon_settings_width",
+    "dimen/fold_header_margin_bottom",
+    "dimen/fold_header_margin_flip_top",
+    "dimen/fold_header_margin_top",
+    "dimen/fold_header_title",
+    "dimen/fold_miui_header_flip_height",
+    "dimen/fold_miui_header_flip_margin",
+    "dimen/fold_miui_header_height",
+    "dimen/fold_miui_header_margin",
+    "dimen/fold_miui_ns_header_margin_end",
+    "dimen/fold_miui_ns_header_margin_start",
+    "dimen/fold_miui_qs_dif",
+    "dimen/fold_miui_qs_header_margin_horizontal",
+    "dimen/freeform_round_radius",
+    "dimen/full_smart_cover_battery_text_size",
+    "dimen/full_smart_cover_date_size",
+    "dimen/full_smart_cover_num_size",
+    "dimen/full_smart_cover_time_colon_size",
+    "dimen/full_smart_cover_time_size",
+    "dimen/group_overflow_number_size",
+    "dimen/gxzw_bouncer_use_password_margin",
+    "dimen/gxzw_bouncer_use_password_size",
+    "dimen/header_artist_margin_top",
+    "dimen/header_blur_max_radius",
+    "dimen/header_icon_size",
+    "dimen/header_row_font_size",
+    "dimen/header_subtitle_padding",
+    "dimen/heads_up_actions_margin_bottom",
+    "dimen/heads_up_status_bar_padding",
+    "dimen/horizontal_time_magin_top_in_small_window",
+    "dimen/keyboard_height_adjust",
+    "dimen/keyboard_height_adjust_tiny",
+    "dimen/keyboard_horizontal_margin_extra_tiny",
+    "dimen/keyboard_key_preview_radius",
+    "dimen/keyboard_key_radius",
+    "dimen/keyboard_key_stroke_width",
+    "dimen/keyboard_key_text_size",
+    "dimen/keyboard_normal_key_text_size",
+    "dimen/keyboard_normal_key_tiny_text_size",
+    "dimen/keyboard_padding_left",
+    "dimen/keyboard_padding_left_tiny",
+    "dimen/keyboard_padding_top",
+    "dimen/keyboard_padding_top_fold",
+    "dimen/keyboard_password_dot_stroke_width",
+    "dimen/keyboard_shift_key_text_size",
+    "dimen/keyboard_shift_key_tiny_special",
+    "dimen/keyboard_shift_key_tiny_text_size",
+    "dimen/keyboard_special_key_text_size",
+    "dimen/keyboard_vertical_margin_extra",
+    "dimen/keyboard_vertical_margin_extra_tiny",
+    "dimen/keyboard_view_height",
+    "dimen/keyguard_affordance_fixed_height",
+    "dimen/keyguard_affordance_fixed_width",
+    "dimen/keyguard_ble_unlock_text_size",
+    "dimen/keyguard_ble_unlock_textview_margin_top",
+    "dimen/keyguard_bottom_button_guide_arrow_drawable_padding",
+    "dimen/keyguard_bottom_button_tips_text_size",
+    "dimen/keyguard_bottom_button_tips_text_size_low",
+    "dimen/keyguard_bottom_charging_info_height",
+    "dimen/keyguard_bottom_indication_text_margin_bottom",
+    "dimen/keyguard_bottom_left_button_tips_margin_start",
+    "dimen/keyguard_bottom_left_button_tips_margin_start_low",
+    "dimen/keyguard_bottom_right_button_tips_margin_bottom_low",
+    "dimen/keyguard_bottom_right_button_tips_margin_end",
+    "dimen/keyguard_bottom_right_button_tips_margin_end_low",
+    "dimen/keyguard_charging_info_back_arrow_bottom_margin",
+    "dimen/keyguard_charging_info_back_arrow_top_margin",
+    "dimen/keyguard_charging_info_charging_current_layout_height",
+    "dimen/keyguard_charging_info_charging_middle_list_item_layout_height",
+    "dimen/keyguard_charging_info_charging_num_margin_top",
+    "dimen/keyguard_charging_info_content_text_size",
+    "dimen/keyguard_charging_info_data_text_size",
+    "dimen/keyguard_charging_info_des_size",
+    "dimen/keyguard_charging_info_first_list_height",
+    "dimen/keyguard_charging_info_horizontal_separator_top_margin",
+    "dimen/keyguard_charging_info_last_list_layout_height",
+    "dimen/keyguard_charging_info_layout_margin_end",
+    "dimen/keyguard_charging_info_layout_margin_start",
+    "dimen/keyguard_charging_info_list_top_margin",
+    "dimen/keyguard_charging_info_middle_list_icon_margin_end",
+    "dimen/keyguard_charging_info_title_text_size",
+    "dimen/keyguard_charging_info_vertical_separator_layout_height",
+    "dimen/keyguard_charging_info_vertical_separator_layout_width",
+    "dimen/keyguard_charging_view_after_enlarge_top_margin",
+    "dimen/keyguard_charging_view_bottom_margin",
+    "dimen/keyguard_charging_view_height",
+    "dimen/keyguard_charging_view_height_after_enlarge",
+    "dimen/keyguard_charging_view_line_width",
+    "dimen/keyguard_charging_view_width",
+    "dimen/keyguard_clock_top_margin",
+    "dimen/keyguard_clock_tranlation_y",
+    "dimen/keyguard_date_info_top_margin",
+    "dimen/keyguard_digital_clock_text_left_margin",
+    "dimen/keyguard_digital_clock_text_padding_top",
+    "dimen/keyguard_digital_time_width",
+    "dimen/keyguard_edit_radius",
+    "dimen/keyguard_horizontal_gesture_slop",
+    "dimen/keyguard_horizontal_gesture_slop_in_suspected_mode",
+    "dimen/keyguard_horizontal_move_mis_operation_translation",
+    "dimen/keyguard_horizontal_time_margin_top",
+    "dimen/keyguard_horizontal_time_notch_margin_top",
+    "dimen/keyguard_horizontal_time_text_size",
+    "dimen/keyguard_left_view_icon_size",
+    "dimen/keyguard_left_view_item_margin_bottom",
+    "dimen/keyguard_lockscreen_status_line_font_size",
+    "dimen/keyguard_lunar_calendar_top_margin",
+    "dimen/keyguard_move_left_item_layout_height",
+    "dimen/keyguard_move_left_item_margin",
+    "dimen/keyguard_move_left_layout_left_margint_twoorone",
+    "dimen/keyguard_move_left_layout_margin_left_right",
+    "dimen/keyguard_move_left_layout_right_margint_twoorone",
+    "dimen/keyguard_move_left_layout_top_margint_fourorthree",
+    "dimen/keyguard_move_left_layout_top_margint_twoorone",
+    "dimen/keyguard_move_left_layout_torchligth_bottom",
+    "dimen/keyguard_move_left_litem_image_margin_end",
+    "dimen/keyguard_move_left_litem_image_margin_start",
+    "dimen/keyguard_move_left_litem_textview_margin_end",
+    "dimen/keyguard_move_left_litem_textview_name_size",
+    "dimen/keyguard_music_controller_height_in_lite_mode",
+    "dimen/keyguard_notification_list_view_bottom_margin",
+    "dimen/keyguard_notification_list_view_bottom_margin_in_small_window",
+    "dimen/keyguard_notification_list_view_top_margin",
+    "dimen/keyguard_notification_magin_top",
+    "dimen/keyguard_notification_magin_top_without_owner_info",
+    "dimen/keyguard_notification_number_view_height",
+    "dimen/keyguard_notification_number_view_width",
+    "dimen/keyguard_owner_info_left_margin",
+    "dimen/keyguard_password_bottom_area_transY",
+    "dimen/keyguard_pin_and_pattern_bottom_area_transY",
+    "dimen/keyguard_security_container_padding_top",
+    "dimen/keyguard_security_height",
+    "dimen/keyguard_security_max_height",
+    "dimen/keyguard_security_pin_entry_width",
+    "dimen/keyguard_security_pin_row0_padding_bottom",
+    "dimen/keyguard_security_pin_row0_padding_bottom_manual_verify_entry",
+    "dimen/keyguard_security_view_lateral_margin",
+    "dimen/keyguard_security_view_margin",
+    "dimen/keyguard_security_view_top_margin",
+    "dimen/keyguard_slide_hint_text_bounce_animation_offset",
+    "dimen/keyguard_slide_icon_view_padding",
+    "dimen/keyguard_slide_icon_view_size",
+    "dimen/keyguard_time_digital_text_size",
+    "dimen/keyguard_time_digital_unlock_text_size",
+    "dimen/keyguard_time_margin_top_without_navigationBar",
+    "dimen/keyguard_torch_cover_bottom_padding",
+    "dimen/keyguard_vertical_gesture_slop",
+    "dimen/keyguard_vertical_gesture_slop_in_suspected_mode",
+    "dimen/keyguard_vertical_time_margin_top",
+    "dimen/keyguard_vertical_time_min_top_margin_hour",
+    "dimen/keyguard_vertical_time_text_size",
+    "dimen/left_top_clock_date_info_top_margin",
+    "dimen/left_top_clock_margin_left",
+    "dimen/left_top_clock_margin_top",
+    "dimen/left_top_clock_margin_top_for_notch",
+    "dimen/left_top_clock_time_text_size",
+    "dimen/loading_item_padding",
+    "dimen/lock_pattern_dot_line_width",
+    "dimen/lock_pattern_dot_size",
+    "dimen/lock_pattern_dot_size_activated",
+    "dimen/lock_pattern_fade_away_gradient_width",
+    "dimen/lock_screen_date_and_battery_left_margin",
+    "dimen/lock_screen_date_and_battery_top_margin",
+    "dimen/lock_screen_digital_clock_left_margin",
+    "dimen/lock_screen_magazine_clock_center_title_margin_end",
+    "dimen/lock_screen_magazine_clock_title_margin_end",
+    "dimen/lock_screen_notification_icon_margin_right",
+    "dimen/lock_screen_notification_icon_size",
+    "dimen/lock_screen_notification_list_horizontal_margin",
+    "dimen/lock_screen_notification_number_view_text_size",
+    "dimen/lock_screen_notification_padding_left",
+    "dimen/lock_screen_notification_padding_right",
+    "dimen/lock_screen_notification_time_margin_left",
+    "dimen/lock_screen_numeric_keyboard_alphabet_text_size",
+    "dimen/lock_screen_numeric_keyboard_item_height",
+    "dimen/lock_screen_numeric_keyboard_number_text_size",
+    "dimen/lock_screen_wallpaper_preview_right_margin",
+    "dimen/magazineA_left_notification_trans_x",
+    "dimen/magazineA_right_notification_trans_x",
+    "dimen/magazineB_notification_trans_x",
+    "dimen/magazineCDate_notification_trans_x",
+    "dimen/magazineCDate_notification_trans_y",
+    "dimen/magazineC_notification_trans_x",
+    "dimen/media_action_height",
+    "dimen/media_action_margin_top",
+    "dimen/media_action_padding_horizontal",
+    "dimen/media_action_padding_vertical",
+    "dimen/media_action_width",
+    "dimen/media_app_icon_bg_radius",
+    "dimen/media_app_icon_width",
+    "dimen/media_control_action",
+    "dimen/media_control_action_collapsed_bottom_margin",
+    "dimen/media_control_action_collapsed_end_margin",
+    "dimen/media_control_action_collapsed_top_margin",
+    "dimen/media_control_action_expanded_end_margin",
+    "dimen/media_control_action_expanded_top_margin",
+    "dimen/media_control_action_gap",
+    "dimen/media_control_action_left_margin",
+    "dimen/media_control_action_padding",
+    "dimen/media_control_action_start_margin",
+    "dimen/media_control_app_name_size",
+    "dimen/media_control_artist_island_size",
+    "dimen/media_control_artist_size",
+    "dimen/media_control_bg_radius",
+    "dimen/media_control_seamless",
+    "dimen/media_control_seamless_end_margin",
+    "dimen/media_control_seekbar_bottom_margin",
+    "dimen/media_control_seekbar_padding",
+    "dimen/media_control_seekbar_time_top_margin",
+    "dimen/media_control_seekbar_top_margin",
+    "dimen/media_control_song_name_island_size",
+    "dimen/media_control_song_name_size",
+    "dimen/media_control_start_margin",
+    "dimen/media_control_time_island_size",
+    "dimen/media_control_time_size",
+    "dimen/media_control_title_top_margin",
+    "dimen/media_control_top_margin",
+    "dimen/media_disabled_seekbar_height",
+    "dimen/media_enabled_seekbar_height",
+    "dimen/media_header_title_margin_end",
+    "dimen/media_margin_left",
+    "dimen/media_notification_seekbar_thumb_offset",
+    "dimen/media_notification_seekbar_thumb_pressed_size",
+    "dimen/media_progressbar_margin_top",
+    "dimen/media_time_width",
+    "dimen/min_notification_layout_height",
+    "dimen/mini_window_bar_height",
+    "dimen/mini_window_bar_marginBottom",
+    "dimen/mini_window_bar_width",
+    "dimen/mini_window_icon_size",
+    "dimen/mini_window_max_trigger_threshold",
+    "dimen/mini_window_trigger_threshold",
+    "dimen/miui_account_unlock_screen_horizontal_margin",
+    "dimen/miui_account_unlock_screen_name_size",
+    "dimen/miui_avatar_size_in_unlock_screen",
+    "dimen/miui_charge_lock_screen_unlock_hint_text_size",
+    "dimen/miui_common_unlock_screen_common_msg_text_size"
+   ]
+  },
+  "DisplayCutoutEmulationCorner": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.display.cutout.emulation.corner",
+    "com.android.internal.display.cutout.emulation.corner"
+   ],
+   "donorNames": 0,
+   "stockNames": 6,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_fillMainBuiltInDisplayCutout",
+    "dimen/status_bar_height_landscape",
+    "dimen/status_bar_height_portrait",
+    "string/config_mainBuiltInDisplayCutout",
+    "string/config_mainBuiltInDisplayCutoutRectApproximation",
+    "string/display_cutout_emulation_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "DisplayCutoutEmulationDouble": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.display.cutout.emulation.double",
+    "com.android.internal.display.cutout.emulation.double"
+   ],
+   "donorNames": 0,
+   "stockNames": 6,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_fillMainBuiltInDisplayCutout",
+    "dimen/status_bar_height_landscape",
+    "dimen/status_bar_height_portrait",
+    "string/config_mainBuiltInDisplayCutout",
+    "string/config_mainBuiltInDisplayCutoutRectApproximation",
+    "string/display_cutout_emulation_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "DisplayCutoutEmulationHole": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.display.cutout.emulation.hole",
+    "com.android.internal.display.cutout.emulation.hole"
+   ],
+   "donorNames": 0,
+   "stockNames": 6,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_fillMainBuiltInDisplayCutout",
+    "dimen/status_bar_height_landscape",
+    "dimen/status_bar_height_portrait",
+    "string/config_mainBuiltInDisplayCutout",
+    "string/config_mainBuiltInDisplayCutoutRectApproximation",
+    "string/display_cutout_emulation_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "DisplayCutoutEmulationTall": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.display.cutout.emulation.tall",
+    "com.android.internal.display.cutout.emulation.tall"
+   ],
+   "donorNames": 0,
+   "stockNames": 6,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_fillMainBuiltInDisplayCutout",
+    "dimen/status_bar_height_landscape",
+    "dimen/status_bar_height_portrait",
+    "string/config_mainBuiltInDisplayCutout",
+    "string/config_mainBuiltInDisplayCutoutRectApproximation",
+    "string/display_cutout_emulation_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "DisplayCutoutEmulationWaterfall": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.display.cutout.emulation.waterfall",
+    "com.android.internal.display.cutout.emulation.waterfall"
+   ],
+   "donorNames": 0,
+   "stockNames": 9,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "dimen/status_bar_height_landscape",
+    "dimen/status_bar_height_portrait",
+    "dimen/waterfall_display_bottom_edge_size",
+    "dimen/waterfall_display_left_edge_size",
+    "dimen/waterfall_display_right_edge_size",
+    "dimen/waterfall_display_top_edge_size",
+    "string/config_mainBuiltInDisplayCutout",
+    "string/config_mainBuiltInDisplayCutoutRectApproximation",
+    "string/display_cutout_emulation_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "ElderlyNavigationBarOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.systemui.navigation.bar.overlay",
+    "com.android.systemui.navigation.bar.overlay"
+   ],
+   "donorNames": 3,
+   "stockNames": 3,
+   "sharedNames": 3,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "FontNotoSerifSource": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.theme.font.notoserifsource",
+    "com.android.theme.font.notoserifsource"
+   ],
+   "donorNames": 0,
+   "stockNames": 5,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "string/config_bodyFontFamily",
+    "string/config_bodyFontFamilyMedium",
+    "string/config_headlineFontFamily",
+    "string/config_headlineFontFamilyMedium",
+    "string/font_notoserif_source_overlay"
+   ],
+   "onlyDonorNames": []
+  },
+  "FrameworksResCommonQva_Sys.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.qvaoverlay.common",
+    "android.qvaoverlay.common"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "FrameworksResCommon_Sys.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.overlay.common",
+    "android.overlay.common"
+   ],
+   "donorNames": 82,
+   "stockNames": 68,
+   "sharedNames": 67,
+   "onlyStockNames": [
+    "integer/config_safe_media_volume_index"
+   ],
+   "onlyDonorNames": [
+    "array/config_oem_enabled_satellite_country_codes",
+    "bool/config_dozeAlwaysOnDisplayAvailable",
+    "bool/config_dozeAlwaysOnEnabled",
+    "bool/config_honor_data_retry_timer_for_emergency_network",
+    "integer/max_allowed_data_mode",
+    "string/config_oem_enabled_satellite_s2cell_file",
+    "string/config_oem_enabled_satellite_sos_handover_app",
+    "string/config_pointing_ui_class",
+    "string/config_pointing_ui_package",
+    "string/config_satellite_carrier_roaming_non_emergency_session_class",
+    "string/config_satellite_demo_mode_sos_intent_action",
+    "string/config_satellite_emergency_handover_intent_action",
+    "string/config_satellite_gateway_service_package",
+    "string/config_satellite_test_with_esp_replies_intent_action",
+    "string/satellite_access_config_file"
+   ]
+  },
+  "GestureLineOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.systemui.gesture.line.overlay",
+    "com.android.systemui.gesture.line.overlay"
+   ],
+   "donorNames": 14,
+   "stockNames": 7,
+   "sharedNames": 7,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "bool/config_allowSeamlessRotationDespiteNavBarMoving",
+    "bool/config_attachNavBarToAppDuringTransition",
+    "bool/config_imeDrawsImeNavBar",
+    "bool/config_navBarAlwaysShowOnSideEdgeGesture",
+    "bool/config_navBarNeedsScrim",
+    "dimen/config_backGestureInset",
+    "integer/config_navBarOpacityMode"
+   ]
+  },
+  "GmsCnConfigOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.google.android.overlay.gmsconfig",
+    "com.google.android.overlay.gmsconfig"
+   ],
+   "donorNames": 16,
+   "stockNames": 11,
+   "sharedNames": 10,
+   "onlyStockNames": [
+    "array/config_ephemeralResolverPackage"
+   ],
+   "onlyDonorNames": [
+    "array/config_enabledCredentialProviderService",
+    "array/vendor_required_attestation_certificates",
+    "string/config_allowlistProviderServicePackage",
+    "string/config_help_url_action_disabled_by_advanced_protection",
+    "string/config_intrusionDetectionEventTransport",
+    "string/vendor_required_attestation_revocation_list_url"
+   ]
+  },
+  "GmsCnSettingsOverlay.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.android.overlay.gmssettings",
+    "com.android.overlay.gmssettings"
+   ],
+   "donorNames": 2,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "GmsCnSystemUIOverlay.apk": {
+   "target": [
+    "com.android.systemui",
+    "com.android.systemui"
+   ],
+   "package": [
+    "com.android.overlay.systemui",
+    "com.android.overlay.systemui"
+   ],
+   "donorNames": 2,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "GmsCnTelecommOverlay.apk": {
+   "target": [
+    "com.android.server.telecom",
+    "com.android.server.telecom"
+   ],
+   "package": [
+    "com.android.overlay.cngmstelecomm",
+    "com.android.overlay.cngmstelecomm"
+   ],
+   "donorNames": 2,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "GmsContactProviderOverlay.apk": {
+   "target": [
+    "com.android.providers.contacts",
+    "com.android.providers.contacts"
+   ],
+   "package": [
+    "com.android.overlay.gmscontactprovider",
+    "com.android.overlay.gmscontactprovider"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "GmsSettingProviderOverlay.apk": {
+   "target": [
+    "com.android.providers.settings",
+    "com.android.providers.settings"
+   ],
+   "package": [
+    "com.android.overlay.gmssettingprovider",
+    "com.android.overlay.gmssettingprovider"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MIWallpaperOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.config.overlay",
+    "com.miui.miwallpaper.config.overlay"
+   ],
+   "donorNames": 4,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "integer/default_wallpaper_effect_id",
+    "string/default_wallpaper_type"
+   ]
+  },
+  "ManagedProvisioningResOverlay.apk": {
+   "target": [
+    "com.android.managedprovisioning",
+    "com.android.managedprovisioning"
+   ],
+   "package": [
+    "com.android.managedprovisioning.overlay",
+    "com.android.managedprovisioning.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MccMncOverlay.apk": {
+   "target": [
+    "com.android.systemui",
+    "com.android.systemui"
+   ],
+   "package": [
+    "com.miui.systemui.carriers.overlay",
+    "com.miui.systemui.carriers.overlay"
+   ],
+   "donorNames": 25,
+   "stockNames": 21,
+   "sharedNames": 21,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "bool/notification_default_carrier",
+    "bool/show_volte_when_wifi_and_drip_end",
+    "bool/status_bar_show_volte_when_satellite_enabled",
+    "bool/status_bar_support_5GA_display"
+   ]
+  },
+  "MiuiBtRRODeviceConfigOverlay.apk": {
+   "target": [
+    "com.xiaomi.bluetooth",
+    "com.xiaomi.bluetooth"
+   ],
+   "package": [
+    "com.xiaomi.bluetooth.rro.device.config.overlay",
+    "com.xiaomi.bluetooth.rro.device.config.overlay"
+   ],
+   "donorNames": 2,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "bool/restrit_root_print_logd"
+   ]
+  },
+  "MiuiCellBroadcastReceiverOverlay.apk": {
+   "target": [
+    "com.google.android.cellbroadcastreceiver",
+    "com.google.android.cellbroadcastreceiver"
+   ],
+   "package": [
+    "com.google.android.cellbroadcastreceiver.overlay.miui",
+    "com.google.android.cellbroadcastreceiver.overlay.miui"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiCellBroadcastServiceOverlay.apk": {
+   "target": [
+    "com.google.android.cellbroadcastservice",
+    "com.google.android.cellbroadcastservice"
+   ],
+   "package": [
+    "com.google.android.cellbroadcastservice.overlay.miui",
+    "com.google.android.cellbroadcastservice.overlay.miui"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiCustomizeLockscreenOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.overlay.customize",
+    "com.miui.miwallpaper.overlay.customize"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiCustomizeWallpaperOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.wallpaper.overlay.customize",
+    "com.miui.wallpaper.overlay.customize"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiDefaultLockscreenOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.overlay",
+    "com.miui.miwallpaper.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiDefaultWallpaperOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.wallpaper.overlay",
+    "com.miui.wallpaper.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiFrameworkResOverlay.apk": {
+   "target": [
+    "com.miui.rom",
+    "com.miui.rom"
+   ],
+   "package": [
+    "android.miui.overlay",
+    "android.miui.overlay"
+   ],
+   "donorNames": 78,
+   "stockNames": 46,
+   "sharedNames": 41,
+   "onlyStockNames": [
+    "array/config_hbm_backlight_levels",
+    "array/config_hbm_lux_levels",
+    "array/config_hbm_nit_levels",
+    "bool/config_nightLightSupported",
+    "bool/is_dirac_supported"
+   ],
+   "onlyDonorNames": [
+    "array/config_autoBrightnessLevelsWhenDoze",
+    "array/config_autoDisplayValuesNitsWhenDoze",
+    "array/config_lux_threshold_for_hdr",
+    "array/config_nit_threshold_for_hdr",
+    "array/config_opr_grayscale_threshold",
+    "array/config_opr_grayscale_threshold_for_hdr",
+    "array/config_opr_nit_threshold",
+    "array/config_opr_nit_threshold_for_hdr",
+    "bool/config_aon_anti_burn_available",
+    "bool/config_aon_gesture_available",
+    "bool/config_aon_scanner_available",
+    "bool/config_brightness_reset_policy",
+    "bool/config_brightness_step_mode_supported",
+    "bool/config_brightness_useacc",
+    "bool/config_brightness_useaonflare",
+    "bool/config_brightness_usenonui",
+    "bool/config_celluar_shared_support",
+    "bool/config_enableWifiPowerOptimize",
+    "bool/config_gamebrightness_useprox",
+    "bool/config_global_slave_wifi_support",
+    "bool/config_mlo_backoff_algorithm_support",
+    "bool/config_net_slm_supported",
+    "bool/config_opr_brt_control_available",
+    "bool/config_opr_hdr_brt_control_available",
+    "bool/config_slave_p2p_support",
+    "bool/config_smd_effect",
+    "bool/config_thermal_brt_control_available",
+    "bool/config_thermal_brt_control_ntc_available",
+    "dimen/config_clamped_hdr_brightness_for_opr_optimize",
+    "dimen/config_max_manual_brt_boost",
+    "integer/config_allow_fast_rate_time",
+    "integer/config_animation_duration_manual_brightness",
+    "integer/config_opr_ambient_lux_threshold",
+    "integer/config_opr_max_nit_threshold",
+    "integer/def_screen_mode_type",
+    "string/config_aon_flare_component",
+    "xml/edge_suppression_config"
+   ]
+  },
+  "MiuiFrameworkTelephonyResOverlay.apk": {
+   "target": [
+    "com.miui.rom",
+    "com.miui.rom"
+   ],
+   "package": [
+    "android.miui.overlay.telephony",
+    "android.miui.overlay.telephony"
+   ],
+   "donorNames": 73,
+   "stockNames": 17,
+   "sharedNames": 13,
+   "onlyStockNames": [
+    "bool/config_displayBlanksAfterDoze",
+    "bool/config_is_cdma_data_optimize_support",
+    "bool/config_is_voice_mutable",
+    "bool/config_net_slm_supported"
+   ],
+   "onlyDonorNames": [
+    "array/throttle_special_app_list",
+    "array/throttle_special_level",
+    "bool/config_5g_new_call_supported",
+    "bool/config_disable_crbt_supported",
+    "bool/config_dual_sa_supported",
+    "bool/config_hangup_optimization_v3_supported",
+    "bool/config_intl_xms_supported",
+    "bool/config_is_1024qam_supported",
+    "bool/config_is_3gpp_version_supported",
+    "bool/config_is_5ga_4cc_supported",
+    "bool/config_is_5ga_supported",
+    "bool/config_is_MODEM_DFS_supported",
+    "bool/config_is_airport_optimization_supported",
+    "bool/config_is_cdma_unavailable_alert_supported",
+    "bool/config_is_conditional_handover_supported",
+    "bool/config_is_dns_prefetch_supported",
+    "bool/config_is_drive_optimization_supported",
+    "bool/config_is_dsda_supported",
+    "bool/config_is_dual_data_support",
+    "bool/config_is_global_crbt_supported",
+    "bool/config_is_hide_fiveg_and_network",
+    "bool/config_is_hiking_optimization_supported",
+    "bool/config_is_hst_cell_smart_switcher_supported",
+    "bool/config_is_license_dual_data_support",
+    "bool/config_is_locked_ss_optimization_supported",
+    "bool/config_is_mievent_supported",
+    "bool/config_is_modemai_weak_signal_supported",
+    "bool/config_is_multisim_config_self_recovery_supported",
+    "bool/config_is_n5_supported",
+    "bool/config_is_n8_supported",
+    "bool/config_is_neighboring_ss_optimization_supported",
+    "bool/config_is_net_slicing_supported",
+    "bool/config_is_obtain_card_slot_status_support",
+    "bool/config_is_oos_reset_supported",
+    "bool/config_is_r16_power_supported",
+    "bool/config_is_signalmap_noml_supported",
+    "bool/config_is_signalmap_supported",
+    "bool/config_is_sim_absent_self_recovery_supported",
+    "bool/config_is_subway_optimization_supported",
+    "bool/config_is_sul_supported",
+    "bool/config_is_support_foreign_roaming",
+    "bool/config_is_support_r16_5g",
+    "bool/config_is_txsdsda_nondds_vt_optimize_supported",
+    "bool/config_is_ulca_supported",
+    "bool/config_is_update_signal_primary_nsa_optimization_supported",
+    "bool/config_is_video_policy_optimization_support",
+    "bool/config_mimo_supported",
+    "bool/config_need_limit_high_charge_battry",
+    "bool/config_nitz_timezone_preferred_supported",
+    "bool/config_offline_call_supported",
+    "bool/config_qms_supported",
+    "bool/config_radio_stall_detect_enabled",
+    "bool/config_relay_network_supported",
+    "bool/config_roaming_optimization_supported",
+    "bool/config_smart_call_forward_supported",
+    "bool/config_special_network_optimization_supported",
+    "bool/config_supported_enable_2g",
+    "bool/config_timezone_supported",
+    "bool/config_vt_quality_optimization_supported",
+    "string/config_is_support_carrier_aggregation"
+   ]
+  },
+  "MiuiHomeLauncherResOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.miui.home.launcher.res",
+    "android.miui.home.launcher.res"
+   ],
+   "donorNames": 3,
+   "stockNames": 3,
+   "sharedNames": 3,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiLundunLockscreenOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.overlay.lundun",
+    "com.miui.miwallpaper.overlay.lundun"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiLundunWallpaperOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.wallpaper.overlay",
+    "com.miui.wallpaper.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiPOCOLockscreenOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.overlay",
+    "com.miui.miwallpaper.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiPOCOWallpaperOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.wallpaper.overlay",
+    "com.miui.wallpaper.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 1,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "drawable/default_wallpaper"
+   ],
+   "onlyDonorNames": []
+  },
+  "MiuiPocoLauncherResOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "android.miui.poco.launcher.res",
+    "android.miui.poco.launcher.res"
+   ],
+   "donorNames": 3,
+   "stockNames": 3,
+   "sharedNames": 3,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiQRLockscreenOverlay.apk": {
+   "target": [
+    "com.miui.miwallpaper",
+    "com.miui.miwallpaper"
+   ],
+   "package": [
+    "com.miui.miwallpaper.overlay.qr",
+    "com.miui.miwallpaper.overlay.qr"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiQRWallpaperOverlay.apk": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.wallpaper.overlay",
+    "com.miui.wallpaper.overlay"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiSecurityCoreOverlay.apk": {
+   "target": [
+    "com.miui.securitycore",
+    "com.miui.securitycore"
+   ],
+   "package": [
+    "com.android.inputsettings.overlay.miui",
+    "com.android.inputsettings.overlay.miui"
+   ],
+   "donorNames": 7,
+   "stockNames": 7,
+   "sharedNames": 7,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiServiceOverlay": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.core.internal.services",
+    "com.miui.core.internal.services"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiSettingsResOverlay.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.android.settings.overlay.miui",
+    "com.android.settings.overlay.miui"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiSystemSdkResOverlay.apk": {
+   "target": [
+    "com.miui.system",
+    "com.miui.system"
+   ],
+   "package": [
+    "com.miui.system.overlay",
+    "com.miui.system.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiSystemUIResOverlay.apk": {
+   "target": [
+    "com.android.systemui",
+    "com.android.systemui"
+   ],
+   "package": [
+    "com.android.systemui.overlay.miui",
+    "com.android.systemui.overlay.miui"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiTelecomResOverlay.apk": {
+   "target": [
+    "com.android.server.telecom",
+    "com.android.server.telecom"
+   ],
+   "package": [
+    "com.android.server.telecom.overlay.miui",
+    "com.android.server.telecom.overlay.miui"
+   ],
+   "donorNames": 39,
+   "stockNames": 39,
+   "sharedNames": 39,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiTelephonyProviderResOverlay.apk": {
+   "target": [
+    "com.android.providers.telephony",
+    "com.android.providers.telephony"
+   ],
+   "package": [
+    "com.android.providers.telephony.overlay.miui",
+    "com.android.providers.telephony.overlay.miui"
+   ],
+   "donorNames": 6,
+   "stockNames": 6,
+   "sharedNames": 6,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "MiuiTelephonyResOverlay.apk": {
+   "target": [
+    "com.android.phone",
+    "com.android.phone"
+   ],
+   "package": [
+    "com.android.phone.overlay.miui",
+    "com.android.phone.overlay.miui"
+   ],
+   "donorNames": 39,
+   "stockNames": 2,
+   "sharedNames": 1,
+   "onlyStockNames": [
+    "bool/config_smart_multinetwork_acceleratation_supported"
+   ],
+   "onlyDonorNames": [
+    "array/config_should_hide_vodata_sims",
+    "array/config_support_voice_link_all_scene_sims",
+    "array/country_support_esim",
+    "array/disable_sa_sa_combination_dppd",
+    "array/enable_sa_sa_combination_dppd",
+    "bool/config_ard_optimization",
+    "bool/config_enable_deprioritize_sa_in_night_mode",
+    "bool/config_high_speed_train_sensors_supported",
+    "bool/config_ims_high_prop_supported",
+    "bool/config_ims_reg_optimization",
+    "bool/config_ims_reg_optimization_recovery",
+    "bool/config_ims_signal_optimization_supported",
+    "bool/config_is_nsa_thermal_control_supported",
+    "bool/config_is_sa_thermal_control_supported",
+    "bool/config_limit_lteca_for_night_optimization",
+    "bool/config_modem_limit_ril_msg_optimization",
+    "bool/config_modem_tcp_keepalive_supported",
+    "bool/config_modem_utils_supported",
+    "bool/config_oos_power_optimization",
+    "bool/config_power_save_mode_supported",
+    "bool/config_qc_game_resident_cell_opt_supported",
+    "bool/config_remove_cdma",
+    "bool/config_resident_cells_optimization_supported",
+    "bool/config_rf_execption_state_supported",
+    "bool/config_self_study_supported",
+    "bool/config_should_setvoice_for_get_cboption",
+    "bool/config_should_setvoice_for_set_cboption",
+    "bool/config_sna_network_recovery_supported",
+    "bool/config_support_basement_optimization",
+    "bool/config_support_cdma",
+    "bool/config_support_telephony_xiaoai",
+    "bool/config_supported_network_recovery_optimization",
+    "bool/config_switch_dsda_mode_using_reset_hw_mbn",
+    "bool/config_therma_throttle_optimization",
+    "bool/config_thermal_throttle_qmi_api_supported",
+    "bool/config_voice_link_feature_support",
+    "integer/config_real_time_optimization_bit_mask",
+    "integer/config_voice_link_supported_scenes"
+   ]
+  },
+  "MiuiThemeManagerCnOverlay.apk": {
+   "target": [
+    "com.android.thememanager",
+    "com.android.thememanager"
+   ],
+   "package": [
+    "com.android.thememanager.customthemeconfig.config.overlay",
+    "com.android.thememanager.customthemeconfig.config.overlay"
+   ],
+   "donorNames": 0,
+   "stockNames": 0,
+   "sharedNames": 0,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "NavigationBarMode3Button": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.systemui.navbar.threebutton",
+    "com.android.internal.systemui.navbar.threebutton"
+   ],
+   "donorNames": 0,
+   "stockNames": 4,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_allowSeamlessRotationDespiteNavBarMoving",
+    "dimen/navigation_bar_gesture_height",
+    "integer/config_navBarInteractionMode",
+    "string/navigation_bar_mode_title"
+   ],
+   "onlyDonorNames": []
+  },
+  "NavigationBarModeGestural": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.systemui.navbar.gestural",
+    "com.android.internal.systemui.navbar.gestural"
+   ],
+   "donorNames": 1,
+   "stockNames": 16,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_allowSeamlessRotationDespiteNavBarMoving",
+    "bool/config_attachNavBarToAppDuringTransition",
+    "bool/config_imeDrawsImeNavBar",
+    "bool/config_navBarAlwaysShowOnSideEdgeGesture",
+    "bool/config_navBarCanMove",
+    "bool/config_navBarNeedsScrim",
+    "bool/config_navBarTapThrough",
+    "dimen/config_backGestureInset",
+    "dimen/navigation_bar_frame_height",
+    "dimen/navigation_bar_gesture_height",
+    "dimen/navigation_bar_height",
+    "dimen/navigation_bar_height_landscape",
+    "dimen/navigation_bar_width",
+    "integer/config_navBarInteractionMode",
+    "integer/config_navBarOpacityMode",
+    "string/navigation_bar_mode_title"
+   ],
+   "onlyDonorNames": [
+    "string/config_allowSeamlessRotationDespiteNavBarMoving"
+   ]
+  },
+  "NetworkStackOverlay.apk": {
+   "target": [
+    "com.android.networkstack",
+    "com.android.networkstack"
+   ],
+   "package": [
+    "com.android.networkstack.overlay.miui",
+    "com.android.networkstack.overlay.miui"
+   ],
+   "donorNames": 5,
+   "stockNames": 5,
+   "sharedNames": 5,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "NotesRoleEnabled": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.role.notes.enabled",
+    "com.android.role.notes.enabled"
+   ],
+   "donorNames": 0,
+   "stockNames": 3,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_enableDefaultNotes",
+    "bool/config_enableDefaultNotesForWorkProfile",
+    "string/notes_role_enabled_overlay_title"
+   ],
+   "onlyDonorNames": []
+  },
+  "SettingsProviderCustResOverlay.apk": {
+   "target": [
+    "com.android.providers.settings",
+    "com.android.providers.settings"
+   ],
+   "package": [
+    "com.android.providers.settings.overlay",
+    "com.android.providers.settings.overlay"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/def_show_ime_with_hard_keyboard"
+   ],
+   "onlyDonorNames": [
+    "bool/def_adaptive_sleep"
+   ]
+  },
+  "SettingsResCommon_Sys.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.android.settings.overlay.common",
+    "com.android.settings.overlay.common"
+   ],
+   "donorNames": 6,
+   "stockNames": 6,
+   "sharedNames": 6,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "SettingsRroDeviceConfigOverlay.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.miui.settings.rro.device.config.overlay",
+    "com.miui.settings.rro.device.config.overlay"
+   ],
+   "donorNames": 2,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "array/ANDROID_U_BLE_MMA_FEATURE_VERSION"
+   ]
+  },
+  "SettingsRroDeviceHideStatusBarOverlay.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.miui.settings.rro.device.hide.statusbar.overlay",
+    "com.miui.settings.rro.device.hide.statusbar.overlay"
+   ],
+   "donorNames": 11,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "drawable/$notch_style_show__0",
+    "drawable/$notch_style_show__1",
+    "drawable/$notch_style_show__2",
+    "drawable/$notch_style_show__3",
+    "drawable/$notch_style_show__4",
+    "drawable/$notch_style_show__5",
+    "drawable/$notch_style_show__6",
+    "drawable/$notch_style_show__7",
+    "drawable/$notch_style_show__8"
+   ]
+  },
+  "SettingsRroDeviceTypeOverlay.apk": {
+   "target": [
+    "com.android.settings",
+    "com.android.settings"
+   ],
+   "package": [
+    "com.miui.settings.rro.device.type.overlay",
+    "com.miui.settings.rro.device.type.overlay"
+   ],
+   "donorNames": 8,
+   "stockNames": 4,
+   "sharedNames": 1,
+   "onlyStockNames": [
+    "drawable/credentials_image_22021211rc",
+    "drawable/credentials_image_22021211rg",
+    "drawable/credentials_image_22021211ri_india_15"
+   ],
+   "onlyDonorNames": [
+    "bool/config_global_support_slm",
+    "bool/credentials_image_25113pn0ec",
+    "bool/credentials_image_25113pn0eg",
+    "bool/credentials_image_25113pn0ei_india_34",
+    "drawable/credentials_image_25113pn0ec",
+    "drawable/credentials_image_25113pn0eg",
+    "drawable/credentials_image_25113pn0ei_india_34"
+   ]
+  },
+  "SystemUIResCommon_Sys.apk": {
+   "target": [
+    "com.android.systemui",
+    "com.android.systemui"
+   ],
+   "package": [
+    "com.android.systemui.overlay.common",
+    "com.android.systemui.overlay.common"
+   ],
+   "donorNames": 3,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "dimen/pixel_pitch"
+   ]
+  },
+  "TelecommResCommon_Sys.apk": {
+   "target": [
+    "com.android.server.telecom.resources",
+    "com.android.server.telecom"
+   ],
+   "package": [
+    "com.android.server.telecom.overlay.common",
+    "com.android.server.telecom.overlay.common"
+   ],
+   "donorNames": 4,
+   "stockNames": 2,
+   "sharedNames": 2,
+   "onlyStockNames": [],
+   "onlyDonorNames": [
+    "string/config_audio_parameter_key_crs_volume",
+    "string/dialer_default_class"
+   ]
+  },
+  "TelephonyResCommon_Sys.apk": {
+   "target": [
+    "com.android.phone",
+    "com.android.phone"
+   ],
+   "package": [
+    "com.android.phone.overlay.common",
+    "com.android.phone.overlay.common"
+   ],
+   "donorNames": 13,
+   "stockNames": 13,
+   "sharedNames": 12,
+   "onlyStockNames": [
+    "string/config_ims_rcs_package"
+   ],
+   "onlyDonorNames": [
+    "bool/show_call_connected_indicator_preference"
+   ]
+  },
+  "TransparentNavigationBar": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.android.internal.systemui.navbar.transparent",
+    "com.android.internal.systemui.navbar.transparent"
+   ],
+   "donorNames": 0,
+   "stockNames": 2,
+   "sharedNames": 0,
+   "onlyStockNames": [
+    "bool/config_navBarDefaultTransparent",
+    "string/transparent_navigation_bar_title"
+   ],
+   "onlyDonorNames": []
+  },
+  "VoiceAssistAndroidOverlay": {
+   "target": [
+    "android",
+    "android"
+   ],
+   "package": [
+    "com.miui.voiceassistoverlay",
+    "com.miui.voiceassistoverlay"
+   ],
+   "donorNames": 1,
+   "stockNames": 1,
+   "sharedNames": 1,
+   "onlyStockNames": [],
+   "onlyDonorNames": []
+  },
+  "WifiResCommonMainline_Sys.apk": {
+   "target": [
+    "com.google.android.wifi.resources",
+    "com.google.android.wifi.resources"
+   ],
+   "package": [
+    "com.google.android.wifi.resources.overlay.common",
+    "com.google.android.wifi.resources.overlay.common"
+   ],
+   "donorNames": 41,
+   "stockNames": 26,
+   "sharedNames": 25,
+   "onlyStockNames": [
+    "bool/config_wifiSoftap6ghzSupported"
+   ],
+   "onlyDonorNames": [
+    "bool/config_disconnectOnlyOnInitialIpReachability",
+    "bool/config_wifi6ghzSupport",
+    "bool/config_wifiApplicationCentricQosPolicyFeatureEnabled",
+    "bool/config_wifiDriverSupportedNl80211RegChangedEvent",
+    "bool/config_wifiEnablePartialInitialScan",
+    "bool/config_wifiForcedSoftApRestartWhenCountryCodeChanged",
+    "bool/config_wifiNetworkCentricQosPolicyFeatureEnabled",
+    "bool/config_wifiSaeUpgradeOffloadEnabled",
+    "bool/config_wifiSoftApDynamicCountryCodeUpdateSupported",
+    "bool/config_wifiSoftapHeSuBeamformeeSupported",
+    "bool/config_wifiSoftapHeSuBeamformerSupported",
+    "bool/config_wifiSoftapIeee80211axSupported",
+    "bool/config_wifiStaDynamicCountryCodeUpdateSupported",
+    "integer/config_wifiBssidBlocklistMonitorApUnableToHandleNewStaThreshold",
+    "integer/config_wifiDisableReasonByWrongPasswordThreshold",
+    "string/config_wifi_tcp_buffers"
+   ]
+  },
+  "WifiResCommon_Sys.apk": {
+   "target": [
+    "com.android.wifi.resources",
+    "com.android.wifi.resources"
+   ],
+   "package": [
+    "com.android.wifi.resources.overlay.common",
+    "com.android.wifi.resources.overlay.common"
+   ],
+   "donorNames": 41,
+   "stockNames": 26,
+   "sharedNames": 25,
+   "onlyStockNames": [
+    "bool/config_wifiSoftap6ghzSupported"
+   ],
+   "onlyDonorNames": [
+    "bool/config_disconnectOnlyOnInitialIpReachability",
+    "bool/config_wifi6ghzSupport",
+    "bool/config_wifiApplicationCentricQosPolicyFeatureEnabled",
+    "bool/config_wifiDriverSupportedNl80211RegChangedEvent",
+    "bool/config_wifiEnablePartialInitialScan",
+    "bool/config_wifiForcedSoftApRestartWhenCountryCodeChanged",
+    "bool/config_wifiNetworkCentricQosPolicyFeatureEnabled",
+    "bool/config_wifiSaeUpgradeOffloadEnabled",
+    "bool/config_wifiSoftApDynamicCountryCodeUpdateSupported",
+    "bool/config_wifiSoftapHeSuBeamformeeSupported",
+    "bool/config_wifiSoftapHeSuBeamformerSupported",
+    "bool/config_wifiSoftapIeee80211axSupported",
+    "bool/config_wifiStaDynamicCountryCodeUpdateSupported",
+    "integer/config_wifiBssidBlocklistMonitorApUnableToHandleNewStaThreshold",
+    "integer/config_wifiDisableReasonByWrongPasswordThreshold",
+    "string/config_wifi_tcp_buffers"
+   ]
+  }
+ },
+ "deviceFeatures": {
+  "donorKeys": 321,
+  "stockKeys": 271,
+  "shared": 259,
+  "sharedDifferentValue": [
+   "battery_capacity_typ",
+   "cpu_max_freq",
+   "device_body_sar",
+   "device_head_sar",
+   "paper_eyecare_default_texture",
+   "paper_mode_min_level",
+   "support_game_mi_time"
+  ],
+  "onlyDonor": [
+   "bcl_level0_region_list",
+   "camera_exposable_role_id",
+   "config_camera_refresh_rate_policy",
+   "default_display_color_mode",
+   "default_eyecare_mode",
+   "display_version_18_knock_area",
+   "display_width",
+   "finger_alipay_ifaa_model",
+   "gallery_cpu_series",
+   "gallery_screenshots_version",
+   "gallery_support_analytic_face_and_scene",
+   "gallery_support_dolby",
+   "gallery_support_media_feature",
+   "gallery_support_print",
+   "gallery_support_time_burst_video",
+   "gallery_support_video_compress",
+   "gallery_use_mace",
+   "hide_flicker_backlight",
+   "is_aod_need_grayscale",
+   "is_default_temporary_style",
+   "is_rhythmic_mode_v2_supported",
+   "knock_support_display_version",
+   "not_support_opp_high_speed",
+   "support_24bit_record",
+   "support_adv_audio_bca",
+   "support_adv_audio_bcs",
+   "support_adv_audio_unicast",
+   "support_aod_aon",
+   "support_aod_fullscreen",
+   "support_audio_share",
+   "support_audio_share_ui",
+   "support_autobrightness_by_application_category",
+   "support_back_ir_transmit",
+   "support_bluetooth_cloud_data",
+   "support_bt_dbam",
+   "support_conversation_toolbox_voiprecord",
+   "support_dark_mode_notify",
+   "support_decrease_brightness_spec_app",
+   "support_dolby_version_brighten",
+   "support_dual_dpu",
+   "support_edgesuppression_with_sensor",
+   "support_forbidden_IDM_cancel_discovery",
+   "support_gallery_hdr",
+   "support_hdr_enhance",
+   "support_hdr_hbm_brighten",
+   "support_heartbeat_rate",
+   "support_high_resolution",
+   "support_limit_gatt_scan_in_doze",
+   "support_local_ocr",
+   "support_low_flicker_backlight",
+   "support_manual_brightness_boost",
+   "support_manual_dimming",
+   "support_nature_mode",
+   "support_night_driving_mode",
+   "support_owner_faces_aon",
+   "support_qcom_sound",
+   "support_simplified_colormode",
+   "support_special_localized_aod_brightness",
+   "support_tee_face_unlock",
+   "support_ui_orientation_v2",
+   "support_virtual_call",
+   "support_watchHfp_switch_device"
+  ],
+  "onlyStock": [
+   "camera_adjust_picture_size_cmd_list_pro",
+   "config_with_gesture_shortcut_settings",
+   "is_support_fingerprint_tap",
+   "need_remove_expert_primary",
+   "remove_vgpaper",
+   "support_backlight_bit_switch",
+   "support_cloud_dim",
+   "support_game_dim",
+   "support_parental_control",
+   "support_screen_enhance_engine",
+   "support_secret_dc_backlight",
+   "support_simple_launcher"
+  ]
+ }
+}

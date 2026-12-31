@@ -1,0 +1,58 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "d95b781fe9196b2451d9c6dd622dd9989b0199158484365fccd4ae3a3c61d7f2",
+ "sourceBytes": 3741765632,
+ "outputBytes": 3769061376,
+ "outputSha256": "b08e4dd58b060c3962dce6e4b785fdc416892dbf15cce80de4d3c4248c79d1b7",
+ "inodesBefore": 2247,
+ "inodesAfter": 2254,
+ "overlay": [
+  {
+   "path": "etc/permissions/privapp-permissions-munch-setupwizard.xml",
+   "replaced": false,
+   "labelFrom": "etc/permissions/privapp-permissions-product.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7afb94cf160c5e6cc2760522e580ff276a1c0cda1bb2a9a94587bd2035b44aa2"
+  },
+  {
+   "path": "priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6152a08cba39e7a554c0840548c6761ba41ce7bb81b1caf0b2d74ea602d491cb"
+  },
+  {
+   "path": "priv-app/GoogleRestore/GoogleRestore.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a15530f589996bef19a7fac3e41248f5c7a66baa99588cdc2e4e66911162151a"
+  },
+  {
+   "path": "priv-app/SetupWizard/SetupWizard.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "93b16d472bb4d86c0ce697db89b5d6ac8283a869e4c9794d37d0a96d6da45cd5"
+  }
+ ],
+ "newDirectories": [
+  "priv-app/GooglePartnerSetup",
+  "priv-app/GoogleRestore",
+  "priv-app/SetupWizard"
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

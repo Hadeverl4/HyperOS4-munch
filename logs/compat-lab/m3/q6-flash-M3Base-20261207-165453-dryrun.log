@@ -1,0 +1,39 @@
+﻿[16:54:53] === flash-munch-base.ps1 Target=M3Base Execute=False Wipe=Erase ===
+[16:54:53] OK sha256+size work\compat-lab\m3-bootlab-v3\out\boot.img -> boot_a (74,338,304 B)
+[16:54:53] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vendor_boot.img -> vendor_boot_a (1,433,600 B)
+[16:54:53] OK sha256+size work\compat-lab\m3-bootlab-v3\out\dtbo.img -> dtbo_a (33,554,432 B)
+[16:54:53] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta.img -> vbmeta_a (4,096 B)
+[16:54:53] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img -> vbmeta_system_a (4,096 B)
+[16:54:58] OK sha256+size work\compat-lab\m3-q3\vendor-q3\out\vendor-q3-v1.img -> vendor_a (1,093,128,192 B)
+[16:55:02] OK sha256+size work\compat-lab\m3-q4\system-v2-gl\out\system-v2-gl.img -> system_a (912,646,144 B)
+[16:55:05] OK sha256+size work\compat-lab\m3-q4\system_ext-v2-gl\out\system_ext-v2-gl.img -> system_ext_a (769,851,392 B)
+[16:55:20] OK sha256+size work\compat-lab\m3-q4\product-v2-gl\out\product-v2-gl.img -> product_a (3,816,583,168 B)
+[16:55:21] OK sha256+size work\munch\partitions\odm_a.img -> odm_a (134,217,728 B)
+[16:55:21] WARNING: -Wipe Erase deletes ALL user data on the phone, including photos and files (/data/media). Back them up first.
+[16:55:21] device mode: none
+[16:55:21] DRY-RUN: no device connected (ok for a dry run)
+[16:55:21] DRY-RUN would reboot to fastbootd and wait (from 'none')
+[16:55:21] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[16:55:21] DRY-RUN layout check uses the assumed start layout:
+[16:55:21] layout (assumed): system_a=912,646,144 system_ext_a=769,851,392 product_a=3,816,583,168 mi_ext_a=1,139,179,520 vendor_a=1,113,554,944 odm_a=57,344  sum_a=7,751,872,512 sum_b=0
+[16:55:21] budget: group limit 9,124,708,352; peak during this target 7,886,032,896 (free 1,238,675,456); with _b 7,886,032,896 of 9,125,756,928
+[16:55:21] DRY-RUN would reboot to bootloader and wait (from 'fastbootd')
+[16:55:21] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:55:21] DRY-RUN would run: fastboot.exe flash boot_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\boot.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash vendor_boot_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vendor_boot.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash dtbo_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\dtbo.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash vbmeta_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vbmeta.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash vbmeta_system_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img
+[16:55:21] DRY-RUN would reboot to fastbootd and wait (from 'bootloader')
+[16:55:21] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[16:55:21] DRY-RUN would run: fastboot.exe flash vendor_a D:\HyperOS4-munch\work\compat-lab\m3-q3\vendor-q3\out\vendor-q3-v1.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash product_a D:\HyperOS4-munch\work\compat-lab\m3-q4\product-v2-gl\out\product-v2-gl.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash system_ext_a D:\HyperOS4-munch\work\compat-lab\m3-q4\system_ext-v2-gl\out\system_ext-v2-gl.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash system_a D:\HyperOS4-munch\work\compat-lab\m3-q4\system-v2-gl\out\system-v2-gl.img
+[16:55:21] DRY-RUN would run: fastboot.exe flash odm_a D:\HyperOS4-munch\work\munch\partitions\odm_a.img
+[16:55:21] DRY-RUN would reboot to bootloader and wait (from 'fastbootd')
+[16:55:21] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:55:21] DRY-RUN would run: fastboot.exe erase metadata
+[16:55:21] DRY-RUN would run: fastboot.exe erase userdata
+[16:55:21] DRY-RUN would run: fastboot.exe reboot
+[16:55:21] === done (M3Base, Execute=False). First boot after a wipe can take several minutes. Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-M3Base-20261207-165453-dryrun.log ===

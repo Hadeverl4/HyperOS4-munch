@@ -1,0 +1,1151 @@
+{
+  "status": "SOURCE_ONLY_DRY_RUN_NO_REMOVALS",
+  "basis": {
+    "globalization-apk-inventory-v1.json": "fb33394f827868116a5d9bb4bb28acd4eb7a14f6e2796bf157c56c154079845a",
+    "globalization-triage-v1.json": "2190bf635fc5a15d7f5ac75b4b10e4a15b709992c400ddf1300956cd02442557"
+  },
+  "donorApks": 393,
+  "candidates": 21,
+  "tierCounts": {
+    "P0_HOLD_PRIVILEGE_OR_SHARED_UID": 4,
+    "P1_HOLD_DEPENDENCY_OR_REPLACEMENT": 8,
+    "P2_REVIEW_STATIC_GAP": 9
+  },
+  "approvedRemoveCount": 0,
+  "approvedReplaceCount": 0,
+  "appVersionsUntouched": true,
+  "deviceTouched": false,
+  "imageModified": false,
+  "knownInternationalImePackageMatches": [],
+  "imeCoverageUnknown": "Manifest package-ID scan only; dynamic/default/secure IME provisioning unverified",
+  "scopeLimits": [
+    "Only original APK inventories and textual package references, not new raw APK scanning",
+    "No DEX call graph, runtime IPC, linker/native library dependency or AVC denials",
+    "Compiled binary XML may not be represented; exported components not proven",
+    "No textual references never means deletion is safe",
+    "Vendor/odm hardware services and all shared UID app groups retained"
+  ],
+  "rows": [
+    {
+      "folder": "MIUIBrowser",
+      "package": "com.android.browser",
+      "partition": "donor-product",
+      "path": "priv-app/MIUIBrowser/MIUIBrowser.apk",
+      "sourceApkSha256": "8228d0e54e0e339b70ba632df8844e694de0c2e3285c4aa3ef943907d67a8dda",
+      "apkBytes": 233815566,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": true,
+      "components": {
+        "activity": 207,
+        "provider": 33,
+        "activity-alias": 1,
+        "receiver": 20,
+        "service": 32
+      },
+      "componentCountServiceProviderReceiver": 85,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.android.qualcomm.modemwarmup",
+        "micloud-sdk",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 86,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/touch_unresponsiveness_detection_list.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/permissions/privapp-permissions-product.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/framepredict_config.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/permissions/privapp-permissions-product.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/outdoor_thermal_app_category_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 1,
+      "reviewTier": "P0_HOLD_PRIVILEGE_OR_SHARED_UID",
+      "reasonNotes": [
+        "Privileged package: verify all permissions and framework service callers",
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIFindDeviceCN",
+      "package": "com.xiaomi.finddevice",
+      "partition": "donor-product",
+      "path": "priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk",
+      "sourceApkSha256": "e03022cfb933a2006b8c6efc51be8210d7ab037c2fd5969021e760f3ed5aacd5",
+      "apkBytes": 50820589,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": "android.uid.finddevice",
+      "privApp": true,
+      "components": {
+        "provider": 12,
+        "receiver": 31,
+        "activity": 29,
+        "service": 49
+      },
+      "componentCountServiceProviderReceiver": 92,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.android.extensions.appfunctions",
+        "micloud-sdk",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 89,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/permissions/privapp-permissions-miui-system-ext.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/permissions/privapp-permissions-product.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/permissions/privapp-permissions-miui-system-ext.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/resolution_switch_process_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 2,
+      "reviewTier": "P0_HOLD_PRIVILEGE_OR_SHARED_UID",
+      "reasonNotes": [
+        "Shared UID requires signer/other packages and account/runtime checks",
+        "Privileged package: verify all permissions and framework service callers",
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIHuanji",
+      "package": "com.miui.huanji",
+      "partition": "donor-product",
+      "path": "data-app/MIUIHuanji/MIUIHuanji.apk",
+      "sourceApkSha256": "794f514449f40d2d479f5edcd323a51435e2b4ada75bb976ba915b0d241d00dc",
+      "apkBytes": 40607351,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": "android.uid.backup",
+      "privApp": false,
+      "components": {
+        "provider": 5,
+        "activity": 49,
+        "service": 17,
+        "receiver": 3
+      },
+      "componentCountServiceProviderReceiver": 25,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 75,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/permissions/package-shareduid-allowlist-miui-system-ext.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 1,
+      "reviewTier": "P0_HOLD_PRIVILEGE_OR_SHARED_UID",
+      "reasonNotes": [
+        "Shared UID requires signer/other packages and account/runtime checks",
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIYellowPage",
+      "package": "com.miui.yellowpage",
+      "partition": "donor-product",
+      "path": "priv-app/MIUIYellowPage/MIUIYellowPage.apk",
+      "sourceApkSha256": "e07e59b9d9a99b0cce4bf06b9734002016b1c3bebe701c6ee368cdc8161cb733",
+      "apkBytes": 7018438,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": true,
+      "components": {
+        "provider": 2,
+        "activity": 6,
+        "service": 5,
+        "receiver": 1
+      },
+      "componentCountServiceProviderReceiver": 8,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.android.extensions.appfunctions",
+        "com.miui.system",
+        "micloud-sdk"
+      ],
+      "requestedPermissionsCount": 40,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/permissions/privapp-permissions-product.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/device_features/pudding.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-product",
+          "path": "etc/permissions/privapp-permissions-product.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/device_features/munch.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 1,
+      "reviewTier": "P0_HOLD_PRIVILEGE_OR_SHARED_UID",
+      "reasonNotes": [
+        "Privileged package: verify all permissions and framework service callers",
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "BaiduIME",
+      "package": "com.baidu.input_mi",
+      "partition": "donor-product",
+      "path": "data-app/BaiduIME/BaiduIME.apk",
+      "sourceApkSha256": "b79b5b65550c4a63d2fa7b714ba216cfea0d0727f06f3b3d30ec02cd4fee5c0e",
+      "apkBytes": 87970555,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "service": 24,
+        "activity": 436,
+        "provider": 24,
+        "receiver": 8
+      },
+      "componentCountServiceProviderReceiver": 56,
+      "usesLibraries": [
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 54,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/camerabooster.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Input method: no known standard international IME package in scanned donor; replacement/default IME must be tested first"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIEmail",
+      "package": "com.android.email",
+      "partition": "donor-product",
+      "path": "data-app/MIUIEmail/MIUIEmail.apk",
+      "sourceApkSha256": "d1712ec021b97a5bc8f2f49458866fc3dab52c556e5942c8c05f6c68fa0f82e4",
+      "apkBytes": 30442947,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 8,
+        "provider": 7,
+        "receiver": 17,
+        "service": 31,
+        "activity-alias": 1
+      },
+      "componentCountServiceProviderReceiver": 55,
+      "usesLibraries": [
+        "com.android.extensions.appfunctions"
+      ],
+      "requestedPermissionsCount": 45,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system",
+          "path": "etc/sysconfig/qti_whitelist.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/device_features/pudding.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system",
+          "path": "etc/sysconfig/qti_whitelist.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/device_features/munch.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 1,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUISuperMarket",
+      "package": "com.xiaomi.market",
+      "partition": "donor-product",
+      "path": "app/MIUISuperMarket/MIUISuperMarket.apk",
+      "sourceApkSha256": "aeeeb4e02218b642ae1a2bba36de7e6629f71ba8aba738fd1d216fe28bb03e94",
+      "apkBytes": 61832201,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "provider": 15,
+        "activity": 154,
+        "activity-alias": 6,
+        "receiver": 31,
+        "service": 77
+      },
+      "componentCountServiceProviderReceiver": 123,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.miui.system",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 103,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/forcedarkconfig/com.xiaomi.market.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/sysconfig/xiaomi_app_link_whitelist.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/touch_unresponsiveness_detection_list.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/forcedarkconfig/com.xiaomi.market.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/framepredict_config.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/sysconfig/xiaomi_app_link_whitelist.xml",
+          "kind": "POLICY_CONFIG_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/resolution_switch_process_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/outdoor_thermal_app_category_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 1,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Donor policy/overlay/config references must be resolved first",
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIThemeStore",
+      "package": "com.miui.themestore",
+      "partition": "donor-product",
+      "path": "data-app/MIUIThemeStore/MIUIThemeStore.apk",
+      "sourceApkSha256": "12699d33591022cc7bcc661db8cd718c4113ee6bc74ffe302f8dd548db5f7c02",
+      "apkBytes": 1732554,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 1,
+        "provider": 2
+      },
+      "componentCountServiceProviderReceiver": 2,
+      "usesLibraries": [
+        "miui-uninstall-empty.jar"
+      ],
+      "requestedPermissionsCount": 3,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIVirtualSim",
+      "package": "com.miui.virtualsim",
+      "partition": "donor-product",
+      "path": "data-app/MIUIVirtualSim/MIUIVirtualSim.apk",
+      "sourceApkSha256": "66598f7a797563d2f4559e58fcd1cb4dcf62adfd61878bca79f2e21d6cbe57f3",
+      "apkBytes": 27029915,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 44,
+        "activity-alias": 1,
+        "provider": 6,
+        "service": 20,
+        "receiver": 15
+      },
+      "componentCountServiceProviderReceiver": 41,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "gson.jar",
+        "micloud-sdk",
+        "org.apache.http.legacy",
+        "org.simalliance.openmobileapi",
+        "security-device-credential-sdk.jar",
+        "vendor.xiaomi.hardware.vsimapp-V1.0-java"
+      ],
+      "requestedPermissionsCount": 61,
+      "donorTextReferences": [
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/resolution_switch_process_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "SmartHome",
+      "package": "com.xiaomi.smarthome",
+      "partition": "donor-product",
+      "path": "data-app/SmartHome/SmartHome.apk",
+      "sourceApkSha256": "2e0c6791bf51c699a522d232b6258520a8192ff7d13f752eeb694be6753e9eba",
+      "apkBytes": 104282628,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 807,
+        "service": 92,
+        "receiver": 50,
+        "provider": 29,
+        "activity-alias": 2
+      },
+      "componentCountServiceProviderReceiver": 171,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "com.huawei.camerakit.impl",
+        "com.miui.easygo",
+        "org.apache.http.legacy",
+        "richtap-api"
+      ],
+      "requestedPermissionsCount": 105,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/cloud_control/cloud_control_preset.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/perf_pkgconfig.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/touch_unresponsiveness_detection_list.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/camerabooster.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/displayconfig/resolution_switch_process_list_backup.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Possible account, payment, restore, browser, theme or other user-facing integration"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "SogouIME",
+      "package": "com.sohu.inputmethod.sogou.xiaomi",
+      "partition": "donor-product",
+      "path": "app/SogouIME/SogouIME.apk",
+      "sourceApkSha256": "2f4b6b09fee8621bd4405054d001823b425826118e02dbbc93cdf61bceb8a613",
+      "apkBytes": 67033774,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "service": 23,
+        "activity": 351,
+        "activity-alias": 1,
+        "receiver": 15,
+        "provider": 6
+      },
+      "componentCountServiceProviderReceiver": 44,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 43,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/camerabooster.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Input method: no known standard international IME package in scanned donor; replacement/default IME must be tested first"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "iFlytekIME",
+      "package": "com.iflytek.inputmethod.miui",
+      "partition": "donor-product",
+      "path": "data-app/iFlytekIME/iFlytekIME.apk",
+      "sourceApkSha256": "b4739841e7292fd113071672ce71e4a47c898f35e9507db61f351f5cb1ef8c96",
+      "apkBytes": 59439512,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 201,
+        "service": 21,
+        "provider": 12
+      },
+      "componentCountServiceProviderReceiver": 33,
+      "usesLibraries": [
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 47,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/cloud_control/cloud_control_preset.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P1_HOLD_DEPENDENCY_OR_REPLACEMENT",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "Input method: no known standard international IME package in scanned donor; replacement/default IME must be tested first"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "AnalyticsCore",
+      "package": "com.miui.analytics",
+      "partition": "donor-product",
+      "path": "app/AnalyticsCore/AnalyticsCore.apk",
+      "sourceApkSha256": "bd695cdb057b697ea79ba6e98c57c124efe347167bc0f8a6f02099c1096631b2",
+      "apkBytes": 1074479,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "provider": 3,
+        "receiver": 2,
+        "service": 7
+      },
+      "componentCountServiceProviderReceiver": 12,
+      "usesLibraries": [],
+      "requestedPermissionsCount": 40,
+      "donorTextReferences": [
+        {
+          "partition": "donor-product",
+          "path": "etc/mspc.default.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/camerabooster.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "HyperGalleryPluginCn",
+      "package": "com.hyper.gallery.plugin",
+      "partition": "donor-product",
+      "path": "data-app/HyperGalleryPluginCn/HyperGalleryPluginCn.apk",
+      "sourceApkSha256": "2d9709b1085f15e0a0d1230c0f79f92acf9d76d59fca36cd74e77695dce6f31f",
+      "apkBytes": 24890897,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 4,
+        "provider": 4,
+        "service": 2,
+        "receiver": 1
+      },
+      "componentCountServiceProviderReceiver": 7,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar"
+      ],
+      "requestedPermissionsCount": 8,
+      "donorTextReferences": [
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MINextpay",
+      "package": "com.miui.nextpay",
+      "partition": "donor-product",
+      "path": "app/MINextpay/MINextpay.apk",
+      "sourceApkSha256": "a32703114cee0fb25cca347539323d030e260fcf22ac4ea8fa972b37c295f124",
+      "apkBytes": 14486541,
+      "targetSdk": "36",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 9,
+        "receiver": 12,
+        "provider": 3,
+        "service": 8
+      },
+      "componentCountServiceProviderReceiver": 23,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "micloud-sdk",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 20,
+      "donorTextReferences": [],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "No *textual donor config* match; absence does not rule out DEX/native/runtime use"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MIUIXiaoAiSpeechEngine",
+      "package": "com.xiaomi.mibrain.speech",
+      "partition": "donor-product",
+      "path": "data-app/MIUIXiaoAiSpeechEngine/MIUIXiaoAiSpeechEngine.apk",
+      "sourceApkSha256": "203b4404c35e1a40fcb22e75608dbe54e4a54d6e0d5ab5efa0c0c6c73521e205",
+      "apkBytes": 32525965,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 7,
+        "service": 2
+      },
+      "componentCountServiceProviderReceiver": 2,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar"
+      ],
+      "requestedPermissionsCount": 16,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "MSA",
+      "package": "com.miui.systemAdSolution",
+      "partition": "donor-product",
+      "path": "app/MSA/MSA.apk",
+      "sourceApkSha256": "60055cc9ced33b6a389058fb20d36e243227dfef272b47cdfb662aad2d0794cb",
+      "apkBytes": 9260997,
+      "targetSdk": "34",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "service": 18,
+        "receiver": 3,
+        "activity": 5,
+        "provider": 7
+      },
+      "componentCountServiceProviderReceiver": 28,
+      "usesLibraries": [],
+      "requestedPermissionsCount": 37,
+      "donorTextReferences": [],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/camerabooster.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "No *textual donor config* match; absence does not rule out DEX/native/runtime use"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "OS4VipAccount",
+      "package": "com.xiaomi.vipaccount",
+      "partition": "donor-product",
+      "path": "data-app/OS4VipAccount/OS4VipAccount.apk",
+      "sourceApkSha256": "90487d5c87f5618a8bbd31c7897361224b4380f12c03fbb00ee02a82689e812a",
+      "apkBytes": 37081037,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "receiver": 9,
+        "activity": 122,
+        "provider": 10,
+        "service": 11
+      },
+      "componentCountServiceProviderReceiver": 30,
+      "usesLibraries": [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+        "org.apache.http.legacy"
+      ],
+      "requestedPermissionsCount": 58,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/audio_app_registry.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/forcedarkconfig/com.xiaomi.vipaccount.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [
+        {
+          "partition": "stock-system_ext",
+          "path": "etc/forcedarkconfig/com.xiaomi.vipaccount.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "stock-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "PaymentService",
+      "package": "com.xiaomi.payment",
+      "partition": "donor-product",
+      "path": "app/PaymentService/PaymentService.apk",
+      "sourceApkSha256": "1469d9034e4905f9c476f2c6217fa09db643c6c0a1b8f6051163007c231ad9b4",
+      "apkBytes": 26282548,
+      "targetSdk": "35",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "receiver": 5,
+        "activity": 70,
+        "activity-alias": 2,
+        "service": 10,
+        "provider": 5
+      },
+      "componentCountServiceProviderReceiver": 20,
+      "usesLibraries": [
+        "com.miui.core",
+        "com.miui.system",
+        "org.apache.http.legacy",
+        "org.simalliance.openmobileapi"
+      ],
+      "requestedPermissionsCount": 38,
+      "donorTextReferences": [],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "No *textual donor config* match; absence does not rule out DEX/native/runtime use"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "VoiceAssistProxy",
+      "package": "com.miui.voiceassistProxy",
+      "partition": "donor-product",
+      "path": "data-app/VoiceAssistProxy/VoiceAssistProxy.apk",
+      "sourceApkSha256": "93da99e841977a7ef5e0caf3c9aff8983cca5cf457024d3bf8a4b97764700151",
+      "apkBytes": 1538276,
+      "targetSdk": "33",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "activity": 1,
+        "provider": 1,
+        "receiver": 1
+      },
+      "componentCountServiceProviderReceiver": 2,
+      "usesLibraries": [],
+      "requestedPermissionsCount": 1,
+      "donorTextReferences": [
+        {
+          "partition": "donor-system_ext",
+          "path": "etc/cloud_control/cloud_control_preset.json",
+          "kind": "OTHER_TEXT_REFERENCE"
+        },
+        {
+          "partition": "donor-product",
+          "path": "etc/removable_apk_info.xml",
+          "kind": "OTHER_TEXT_REFERENCE"
+        }
+      ],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    },
+    {
+      "folder": "XMSFKeeperCN",
+      "package": "com.xiaomi.xmsfkeeper",
+      "partition": "donor-product",
+      "path": "app/XMSFKeeperCN/XMSFKeeperCN.apk",
+      "sourceApkSha256": "735e0a9828e25bbc6fbeeeef1340571eaf552774b2a5fb03f907427da5b8886f",
+      "apkBytes": 37446,
+      "targetSdk": "33",
+      "signerVerifiedFromPriorInventory": true,
+      "sharedUserId": null,
+      "privApp": false,
+      "components": {
+        "service": 1
+      },
+      "componentCountServiceProviderReceiver": 1,
+      "usesLibraries": [],
+      "requestedPermissionsCount": 0,
+      "donorTextReferences": [],
+      "stockTextReferences": [],
+      "donorPolicyOrOverlayRefs": 0,
+      "reviewTier": "P2_REVIEW_STATIC_GAP",
+      "reasonNotes": [
+        "Manifest has service/provider/receiver components; inbound IPC not yet traced",
+        "No *textual donor config* match; absence does not rule out DEX/native/runtime use"
+      ],
+      "reversibleRemovalApproval": false,
+      "runtimeDependencyCleared": false
+    }
+  ]
+}

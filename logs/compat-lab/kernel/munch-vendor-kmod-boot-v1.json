@@ -1,0 +1,883 @@
+{
+  "status": "READ_ONLY_VENDOR_KERNEL_MODULE_BOOT_PREFLIGHT_BLOCKED",
+  "sourceSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "stockVendorBytes": 1127686144,
+  "trialKernelImageSha256": "e2000f338360093cbad68533c1787c5fe78b22709fb977851387314ba23b9553",
+  "stockKernelReleasePrefix": "4.19.157-perf",
+  "trialKernelReleasePrefix": "4.19.325",
+  "trialConfigModversionsEnabled": true,
+  "moduleCount": 44,
+  "vermagicCounts": {
+    "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64": 44
+  },
+  "allModulesVermagicTrialCompatible": false,
+  "initCommands": [
+    {
+      "file": "etc/init/exfat.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/exfat.ko"
+    },
+    {
+      "file": "etc/init/hw/init.qcom.rc",
+      "line": 727,
+      "command": "insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5"
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 38,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules audio_q6_pdr audio_q6_notifier audio_snd_event audio_apr audio_adsp_loader audio_q6 audio_native audio_usf audio_pinctrl_wcd audio_pinctrl_lpi audio_swr audio_platform audio_hdmi audio_stub audio_wcd_core audio_wsa881x audio_bolero_cdc audio_wsa_macro audio_va_macro audio_rx_macro audio_tx_macro audio_wcd938x audio_wcd938x_slave audio_cs35l41 audio_tfa98xx audio_machine_kona"
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 159,
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_wlan"
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 188,
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_qca6390 qca_cld3_qca6490"
+    },
+    {
+      "file": "etc/init/init.fpc1540_ko.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/fpc1540.ko"
+    },
+    {
+      "file": "etc/init/init.gf_spi_ko.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/gf_spi.ko"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 16,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_ctl"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 17,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_core"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 18,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_ctl"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 19,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_core"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 48,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_shs"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 49,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_shs"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 52,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_shs"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 53,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_shs"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 56,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_ingress_deag=N"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 57,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_ingress_deag=N"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 60,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_opt_mode=\"udp\""
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 61,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_opt_mode=\"udp\""
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 64,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_perf"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 65,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_perf"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 68,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_perf"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 69,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_perf"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 72,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_offload"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 73,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_offload"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 76,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_offload"
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 77,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_offload"
+    },
+    {
+      "file": "etc/init/slad.rc",
+      "line": 17,
+      "command": "insmod /vendor/lib/modules/sla.ko"
+    }
+  ],
+  "moduleLists": [
+    {
+      "name": "modules.dep",
+      "lineCount": 44,
+      "preview": [
+        "/vendor/lib/modules/audio_adsp_loader.ko: /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/llcc_perfmon.ko:",
+        "/vendor/lib/modules/lcd.ko:",
+        "/vendor/lib/modules/audio_stub.ko:",
+        "/vendor/lib/modules/audio_tx_macro.ko: /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/mpq-adapter.ko:",
+        "/vendor/lib/modules/audio_wcd9xxx.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_q6_notifier.ko: /vendor/lib/modules/audio_q6_pdr.ko",
+        "/vendor/lib/modules/audio_tfa98xx.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_wcd_core.ko:",
+        "/vendor/lib/modules/audio_snd_event.ko:",
+        "/vendor/lib/modules/audio_cs35l41.ko:",
+        "/vendor/lib/modules/fragmentize.ko:",
+        "/vendor/lib/modules/audio_machine_kona.ko: /vendor/lib/modules/audio_wsa_macro.ko /vendor/lib/modules/audio_wsa881x.ko /vendor/lib/modules/audio_wcd938x.ko /vendor/lib/modules/audio_wcd9xxx.ko /vendor/lib/modules/audio_mbhc.ko /vendor/lib/modules/audio_tx_macro.ko /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_rx_macro.ko: /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_wcd938x.ko: /vendor/lib/modules/audio_wcd9xxx.ko /vendor/lib/modules/audio_mbhc.ko /vendor/lib/modules/audio_tx_macro.ko /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_swr_ctrl.ko: /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/gf_spi.ko:",
+        "/vendor/lib/modules/rdbg.ko:",
+        "/vendor/lib/modules/audio_va_macro.ko: /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_usf.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_bolero_cdc.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/rmnet_perf.ko:",
+        "/vendor/lib/modules/audio_wsa_macro.ko: /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_wcd938x_slave.ko: /vendor/lib/modules/audio_swr.ko",
+        "/vendor/lib/modules/audio_apr.ko: /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_native.ko: /vendor/lib/modules/audio_platform.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_platform.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_q6_pdr.ko:",
+        "/vendor/lib/modules/qca_cld3_qca6490.ko:",
+        "/vendor/lib/modules/audio_hdmi.ko:",
+        "/vendor/lib/modules/audio_q6.ko: /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/audio_swr.ko:",
+        "/vendor/lib/modules/qca_cld3_qca6390.ko:",
+        "/vendor/lib/modules/audio_pinctrl_lpi.ko: /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/gspca_main.ko:",
+        "/vendor/lib/modules/fpc1540.ko:",
+        "/vendor/lib/modules/sla.ko:",
+        "/vendor/lib/modules/mpq-dmx-hw-plugin.ko: /vendor/lib/modules/mpq-adapter.ko",
+        "/vendor/lib/modules/audio_wsa881x.ko: /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko",
+        "/vendor/lib/modules/rmnet_shs.ko:",
+        "/vendor/lib/modules/audio_mbhc.ko: /vendor/lib/modules/audio_tx_macro.ko /vendor/lib/modules/audio_swr_ctrl.ko /vendor/lib/modules/audio_swr.ko /vendor/lib/modules/audio_wcd_core.ko /vendor/lib/modules/audio_bolero_cdc.ko /vendor/lib/modules/audio_q6.ko /vendor/lib/modules/audio_apr.ko /vendor/lib/modules/audio_q6_notifier.ko /vendor/lib/modules/audio_q6_pdr.ko /vendor/lib/modules/audio_snd_event.ko",
+        "/vendor/lib/modules/exfat.ko:",
+        "/vendor/lib/modules/audio_pinctrl_wcd.ko:"
+      ]
+    },
+    {
+      "name": "modules.load",
+      "lineCount": 44,
+      "preview": [
+        "audio_apr.ko",
+        "audio_q6_pdr.ko",
+        "audio_q6_notifier.ko",
+        "audio_adsp_loader.ko",
+        "audio_q6.ko",
+        "audio_usf.ko",
+        "audio_pinctrl_wcd.ko",
+        "audio_pinctrl_lpi.ko",
+        "audio_swr.ko",
+        "audio_wcd_core.ko",
+        "audio_swr_ctrl.ko",
+        "audio_wsa881x.ko",
+        "audio_platform.ko",
+        "audio_hdmi.ko",
+        "audio_stub.ko",
+        "audio_wcd9xxx.ko",
+        "audio_mbhc.ko",
+        "audio_wcd938x.ko",
+        "audio_wcd938x_slave.ko",
+        "audio_bolero_cdc.ko",
+        "audio_wsa_macro.ko",
+        "audio_va_macro.ko",
+        "audio_rx_macro.ko",
+        "audio_tx_macro.ko",
+        "audio_native.ko",
+        "audio_machine_kona.ko",
+        "audio_snd_event.ko",
+        "audio_cs35l41.ko",
+        "gspca_main.ko",
+        "lcd.ko",
+        "llcc_perfmon.ko",
+        "mpq-adapter.ko",
+        "mpq-dmx-hw-plugin.ko",
+        "fragmentize.ko",
+        "exfat.ko",
+        "audio_tfa98xx.ko",
+        "qca_cld3_qca6490.ko",
+        "qca_cld3_qca6390.ko",
+        "rmnet_shs.ko",
+        "rmnet_perf.ko",
+        "rdbg.ko",
+        "sla.ko",
+        "fpc1540.ko",
+        "gf_spi.ko"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "name": "audio_adsp_loader.ko",
+      "bytes": 26264,
+      "sha256": "6ca7536ea40a03d0580af778af0b0a7eb3cf24734f186f1e32c9e5f5375930a5",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "adsp_loader_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_apr.ko",
+      "bytes": 64648,
+      "sha256": "af307a539ebc625d1b609ea5fe459ee3892b7a8a23c260f92048e0d47a92808a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "apr_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_bolero_cdc.ko",
+      "bytes": 100824,
+      "sha256": "9254c10d3b14d7a3de46c72d92ce2aa1c995082ec69d0fbaecf8527281bffbc6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "bolero_cdc_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_cs35l41.ko",
+      "bytes": 339760,
+      "sha256": "4c75e42335a380ab5fbc99c5f44a400611b41b281de544116ac8d226c1275d46",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "cs35l41_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_hdmi.ko",
+      "bytes": 35520,
+      "sha256": "e72d51914979e52c435d9c711690486ea4eb9884cf10bba8fa689cb70c061f15",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "hdmi_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_machine_kona.ko",
+      "bytes": 308752,
+      "sha256": "33d25822ab2f2a664a8e488d308c3ff7be129998b499acc1b68f0f681a441a88",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "machine_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_mbhc.ko",
+      "bytes": 159848,
+      "sha256": "4d6a92995a76c2ce9520977c55f4da0f858815857a78131aa1e2af28e8c066b4",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "wcd_core_dlkm",
+      "modname": "mbhc_dlkm",
+      "initRefs": []
+    },
+    {
+      "name": "audio_native.ko",
+      "bytes": 377624,
+      "sha256": "9e371a12ce6f1039f1bae87524e38395a4651eb10a89ed89955957f2d649ff53",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "native_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_pinctrl_lpi.ko",
+      "bytes": 37904,
+      "sha256": "d718fd9e737832af988812e0758f140c6c15e1fda88218e87f7223a70679515a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "snd_event_dlkm",
+      "modname": "pinctrl_lpi_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_pinctrl_wcd.ko",
+      "bytes": 15608,
+      "sha256": "fe9af5f06d6966e47b26ae6d444483e95fb404f76b0b1a9b41d05d8d353dee78",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "pinctrl_wcd_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_platform.ko",
+      "bytes": 3785720,
+      "sha256": "f6548cb3fa316ac974d0932bba9ca5fe4aa68e185543c3f34be084e7dec75682",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "platform_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_q6.ko",
+      "bytes": 1813808,
+      "sha256": "ac854fcad00b5d352592f7e5bdffcf7c33a6ddca97fd3a6dc2ee8770ca6f6bb6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "q6_notifier_dlkm",
+      "modname": "q6_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_q6_notifier.ko",
+      "bytes": 26528,
+      "sha256": "3f5153464905dbd493c8379907e54e7f14a7d21b8d1753f9e276ba0400353f33",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "q6_pdr_dlkm",
+      "modname": "q6_notifier_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_q6_pdr.ko",
+      "bytes": 11544,
+      "sha256": "d9173442dd779371a5879401473ba195105e5dc5e45e36ac8c68505b71342e23",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "q6_pdr_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_rx_macro.ko",
+      "bytes": 186536,
+      "sha256": "9d8682e9c291e1b52713983d4a9868e441af72b0d4074f1dec0aa90978bc0cd1",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "bolero_cdc_dlkm",
+      "modname": "rx_macro_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_snd_event.ko",
+      "bytes": 19320,
+      "sha256": "9b5a7f00921c42b419f257b8b9d8bf9602a5baf832c9c19a9cb3223f75b48a6a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "snd_event_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_stub.ko",
+      "bytes": 8296,
+      "sha256": "a38d7e6ca3349f48229767e3d3b1d3e4c58366d562122376ebd590dd0e969d97",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "stub_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_swr.ko",
+      "bytes": 39928,
+      "sha256": "5bece4b940f0d0e86d10a21f99b365ee1b8c0329372c955e1741eb5bfb7c02b6",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "swr_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_swr_ctrl.ko",
+      "bytes": 131944,
+      "sha256": "f18707895c5b96b9b17522619056a778ff0255b727e52b667ce09bb8e3fc2f12",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "swr_dlkm",
+      "modname": "swr_ctrl_dlkm",
+      "initRefs": []
+    },
+    {
+      "name": "audio_tfa98xx.ko",
+      "bytes": 364464,
+      "sha256": "5f48c0940b40508ebf8ec65c443ac1386f4c2bf18bd9851503a5fb2bf834cfee",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "tfa98xx_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_tx_macro.ko",
+      "bytes": 201776,
+      "sha256": "3b3c85bfd3a5bb0a2c49a3e776eb1b83d6ff011a1612eda10842981798a20648",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "bolero_cdc_dlkm",
+      "modname": "tx_macro_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_usf.ko",
+      "bytes": 118664,
+      "sha256": "0fa5acd5807fdd53f5f82465fd6518c82a831f8b994d38ae463ea3142b815c05",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "q6_dlkm",
+      "modname": "usf_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_va_macro.ko",
+      "bytes": 182128,
+      "sha256": "67e98e953dd4fa1fe409530ced0185ab0c9e0112573ac87412441d537ea75f54",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "bolero_cdc_dlkm",
+      "modname": "va_macro_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_wcd938x.ko",
+      "bytes": 275232,
+      "sha256": "74143e8354b31c46262abf4b0bde29f5c1aee2467ae82609acb79e8b4954ed11",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wcd938x_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_wcd938x_slave.ko",
+      "bytes": 8888,
+      "sha256": "ae7cfca9c1b9fc9f4ab51f282502d79e1cc18683b490e607522127e0a049b576",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wcd938x_slave_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_wcd9xxx.ko",
+      "bytes": 112040,
+      "sha256": "96a797aee993346ee4390da9e58940c5f1276c00e4414feebf0bca25cc4f8c23",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wcd9xxx_dlkm",
+      "initRefs": []
+    },
+    {
+      "name": "audio_wcd_core.ko",
+      "bytes": 47272,
+      "sha256": "c52955d6708ec9775fdc66999a4bff407404661b73442dcfc206aa7f821d9cf9",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wcd_core_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_wsa881x.ko",
+      "bytes": 77024,
+      "sha256": "6cf02cd0a77fdc06d89c80765d91fccf7a2853783a461e3dfdf874129f178c8c",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "wcd_core_dlkm",
+      "modname": "wsa881x_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "audio_wsa_macro.ko",
+      "bytes": 126912,
+      "sha256": "95ed4644291f8a8c6ef10a7793afba982499e3738a66b0ecd4d8ddb66583448b",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "bolero_cdc_dlkm",
+      "modname": "wsa_macro_dlkm",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "name": "exfat.ko",
+      "bytes": 156936,
+      "sha256": "e7ec9170986ee668b34984ce3aa6729afa2db33f7ae49ccc3fbae724e87502b3",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "exfat",
+      "initRefs": [
+        {
+          "file": "etc/init/exfat.rc",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "name": "fpc1540.ko",
+      "bytes": 45312,
+      "sha256": "b4c0988f90298f9b9bdee9f146f5ad0d80edf640e328f15947f80cc7ddfabe91",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "fpc1540",
+      "initRefs": [
+        {
+          "file": "etc/init/init.fpc1540_ko.rc",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "name": "fragmentize.ko",
+      "bytes": 12080,
+      "sha256": "92ff061abf9769cec4b2a8d891e9f64d3333ac2c6a8651f7843f8f005b82994d",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "fragmentize",
+      "initRefs": []
+    },
+    {
+      "name": "gf_spi.ko",
+      "bytes": 54736,
+      "sha256": "31d6bccce7b19610356e3671372bbbee09b51325eb85e4818a1babecf9c6cc39",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "gf_spi",
+      "initRefs": [
+        {
+          "file": "etc/init/init.gf_spi_ko.rc",
+          "line": 2
+        }
+      ]
+    },
+    {
+      "name": "gspca_main.ko",
+      "bytes": 44040,
+      "sha256": "bc6c9c41803de7a2782fde53dba88a6b234de1810fe658274cf80bfe8271d37f",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "gspca_main",
+      "initRefs": []
+    },
+    {
+      "name": "lcd.ko",
+      "bytes": 16688,
+      "sha256": "b2a351cb7d0955172c3e784a9d447f064d8623bc677ef8c0a4cdbee57812078f",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "lcd",
+      "initRefs": []
+    },
+    {
+      "name": "llcc_perfmon.ko",
+      "bytes": 34016,
+      "sha256": "39839e9acbb3937d353f965813fd65d2e903e0f34d8bfa09601cf4b1e098ea75",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "llcc_perfmon",
+      "initRefs": []
+    },
+    {
+      "name": "mpq-adapter.ko",
+      "bytes": 27568,
+      "sha256": "e1eec3e925933a5181c4869693096e56b54a716cd509bf04117fc738d60fe7ab",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "mpq_adapter",
+      "initRefs": []
+    },
+    {
+      "name": "mpq-dmx-hw-plugin.ko",
+      "bytes": 139488,
+      "sha256": "eec81918e65cb57c624c8916b412c15315c9642e430b37d4a5e3e19bf3ddd3f1",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": "mpq-adapter",
+      "modname": "mpq_dmx_hw_plugin",
+      "initRefs": []
+    },
+    {
+      "name": "qca_cld3_qca6390.ko",
+      "bytes": 11353664,
+      "sha256": "611820fa8e07ad2941118e25485d633ed97b942d0cd2be6b50da60b865f965d2",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wlan",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 188
+        }
+      ]
+    },
+    {
+      "name": "qca_cld3_qca6490.ko",
+      "bytes": 11548352,
+      "sha256": "b0b4a595ef956fb561267b7175fc3a16a9470e63097f13f412848e90c3484b5a",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "wlan",
+      "initRefs": [
+        {
+          "file": "etc/init/hw/init.target.rc",
+          "line": 188
+        }
+      ]
+    },
+    {
+      "name": "rdbg.ko",
+      "bytes": 26704,
+      "sha256": "c7483874b9fbbb18a95b5ee1547227e6215705303ac9a3a07622253c2a2da517",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "rdbg",
+      "initRefs": []
+    },
+    {
+      "name": "rmnet_perf.ko",
+      "bytes": 59960,
+      "sha256": "0c4b61adb74412e5b4087aec8926640b20523d9f163ee730b1105343f5032759",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "rmnet_perf",
+      "initRefs": [
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 56
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 57
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 60
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 61
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 64
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 65
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 68
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "name": "rmnet_shs.ko",
+      "bytes": 182352,
+      "sha256": "9285facabccb56c763e7394859b6eeb730afcc385d408226dfed77f7b9eff6eb",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "rmnet_shs",
+      "initRefs": [
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 48
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 49
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 52
+        },
+        {
+          "file": "etc/init/netmgrd.rc",
+          "line": 53
+        }
+      ]
+    },
+    {
+      "name": "sla.ko",
+      "bytes": 35544,
+      "sha256": "fc9f6e215166bd4f1b27b524159b1eae17c9a83ab19ebdde4f93db9571e87a04",
+      "vermagic": "4.19.157-perf-ge7d64d2c1baa SMP preempt mod_unload modversions aarch64",
+      "depends": null,
+      "modname": "sla",
+      "initRefs": [
+        {
+          "file": "etc/init/slad.rc",
+          "line": 17
+        }
+      ]
+    }
+  ],
+  "attentionModuleNames": [
+    "audio_cs35l41.ko",
+    "fragmentize.ko",
+    "gspca_main.ko",
+    "lcd.ko",
+    "llcc_perfmon.ko",
+    "mpq-adapter.ko",
+    "rdbg.ko",
+    "sla.ko"
+  ],
+  "limits": [
+    "Module loading failure may be optional; this does not prove bootloop",
+    "Kernel image symbol match does not prove hardware function",
+    "Not a module rebuilding operation and not a device boot test"
+  ],
+  "notFlashable": true,
+  "phoneModified": false
+}

@@ -1,0 +1,413 @@
+{
+  "status": "M4_A17_INIT_SEPOLICY_LINK_REPRODUCED_STRICT_NEVERALLOW_BLOCKED",
+  "toolSha256": "30cfd9950ad048b02b86cc1ae13cff1ca221792c369c5788cd3c061b22be50d9",
+  "originalVendorPlatformSelinuxVersion": "30.0",
+  "cases": [
+    {
+      "case": "stock-original",
+      "platform": "stock",
+      "mapping": "stock",
+      "allInputHashesVerified": true,
+      "inputFiles": [
+        {
+          "role": "platform",
+          "path": "logs/vintf/unpacked/munch-system/system/etc/selinux/plat_sepolicy.cil",
+          "bytes": 2132842,
+          "sha256": "981af0dec17357fcb657f3e0511f12fe6b25a5d70bb842c6040d26baaa974a80"
+        },
+        {
+          "role": "ext",
+          "path": "logs/vintf/unpacked/munch-system_ext/etc/selinux/system_ext_sepolicy.cil",
+          "bytes": 426846,
+          "sha256": "daa3bc198fd4a2238521aa89641c627f611df6ae2b1506730e3af511755e27b3"
+        },
+        {
+          "role": "prod",
+          "path": "logs/vintf/unpacked/munch-product/etc/selinux/product_sepolicy.cil",
+          "bytes": 72700,
+          "sha256": "5c7115f4d608a07d6cd4cdb7d4f7db7076df758166c52abdc5987e4783dee5ee"
+        },
+        {
+          "role": "map_sys",
+          "path": "logs/vintf/unpacked/munch-system/system/etc/selinux/mapping/30.0.cil",
+          "bytes": 125382,
+          "sha256": "71e76e8c68fe9a2a7a0aae85222c4b4bf42de02a4d0ebde3523d623c949199a8"
+        },
+        {
+          "role": "map_sys_compat",
+          "path": "logs/vintf/unpacked/munch-system/system/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 1059,
+          "sha256": "1175e95bee74172cee330fffd8b341a641cfb3dd7229bc618649e87d220b58d9"
+        },
+        {
+          "role": "map_ext",
+          "path": "logs/vintf/unpacked/munch-system_ext/etc/selinux/mapping/30.0.cil",
+          "bytes": 8711,
+          "sha256": "691d60368e79414f66de79f6e76ee3beda6ad4c01239abc16e9709a40aac8f38"
+        },
+        {
+          "role": "map_ext_compat",
+          "path": "logs/vintf/unpacked/munch-system_ext/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 185,
+          "sha256": "3bdbe8ff649d2514e12ef28f56f85a673ddf64497aa55e4f273eadc358869355"
+        },
+        {
+          "role": "map_prod",
+          "path": "logs/vintf/unpacked/munch-product/etc/selinux/mapping/30.0.cil",
+          "bytes": 1176,
+          "sha256": "c8aecba13b2c97b48675a21e72f87f748d4a7556733c320d5d0d57537f40ba2b"
+        },
+        {
+          "role": "pub",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil",
+          "bytes": 892733,
+          "sha256": "c6c327fab4b3e365c9329f9dad1c13185f473d2b31ea84a0e040e5e5fa297361"
+        },
+        {
+          "role": "vendor",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/vendor_sepolicy.cil",
+          "bytes": 999539,
+          "sha256": "50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7"
+        }
+      ],
+      "previouslyPinnedResults": {
+        "INIT_EQUIVALENT_EXIT": "0",
+        "POLICY_BYTES": "1342861",
+        "POLICY_SHA256": "8a00fbe8dba6e3286348b156786b0624fdc26061f4300ebd41d60ee50f4557ad",
+        "STRICT_NEVERALLOW_EXIT": "255",
+        "STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS": "203"
+      },
+      "initEquivalent": {
+        "label": "stock-original",
+        "mode": "init-equivalent",
+        "exitCode": 0,
+        "policySha256": "8a00fbe8dba6e3286348b156786b0624fdc26061f4300ebd41d60ee50f4557ad",
+        "policyBytes": 1342861,
+        "strictNeverallowDiagnosticBlocks": 0,
+        "standardErrorExcerpt": "",
+        "timedOut": false
+      },
+      "strictDiagnostics": {
+        "label": "stock-original",
+        "mode": "strict",
+        "exitCode": 255,
+        "policySha256": null,
+        "policyBytes": null,
+        "strictNeverallowDiagnosticBlocks": 203,
+        "standardErrorExcerpt": "neverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10533\n  (neverallow vold_30_0 base_typeattr_536_30_0 (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/munch-system/system/etc/selinux/plat_sepolicy.cil:29713\n      (allow vold keystore (binder (call)))\n\nneverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10532\n  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager (find)))\n    <root>\n    allow at /src/logs/vintf/unpacked/munch-system/system/etc/selinux/plat_sepolicy.cil:22216\n      (allow gsid vold_service (service_manager (find)))\n\nneverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10260\n  (neverallow vendor_init_30_0 base_typeattr_527_30_0 (unix_stream_socket (connectto)))",
+        "timedOut": false
+      },
+      "runtimeSafetyEstablished": false,
+      "sourceNeverallowComplianceVerified": false
+    },
+    {
+      "case": "a17-stock30",
+      "platform": "donor",
+      "mapping": "stock",
+      "allInputHashesVerified": true,
+      "inputFiles": [
+        {
+          "role": "platform",
+          "path": "logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil",
+          "bytes": 3301671,
+          "sha256": "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+        },
+        {
+          "role": "ext",
+          "path": "logs/vintf/unpacked/pudding-system_ext/etc/selinux/system_ext_sepolicy.cil",
+          "bytes": 1111374,
+          "sha256": "63491bd82a2c64e006f169d923e56b9511a99b04fc80b113830a3ff604bbeb51"
+        },
+        {
+          "role": "prod",
+          "path": "logs/vintf/unpacked/pudding-product/etc/selinux/product_sepolicy.cil",
+          "bytes": 93248,
+          "sha256": "022c8ee986544c73abe29a4bbc2cc2ccc8bf3dfa53b862a272c0b0865de0cb02"
+        },
+        {
+          "role": "map_sys",
+          "path": "logs/vintf/unpacked/munch-system/system/etc/selinux/mapping/30.0.cil",
+          "bytes": 125382,
+          "sha256": "71e76e8c68fe9a2a7a0aae85222c4b4bf42de02a4d0ebde3523d623c949199a8"
+        },
+        {
+          "role": "map_sys_compat",
+          "path": "logs/vintf/unpacked/munch-system/system/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 1059,
+          "sha256": "1175e95bee74172cee330fffd8b341a641cfb3dd7229bc618649e87d220b58d9"
+        },
+        {
+          "role": "map_ext",
+          "path": "logs/vintf/unpacked/munch-system_ext/etc/selinux/mapping/30.0.cil",
+          "bytes": 8711,
+          "sha256": "691d60368e79414f66de79f6e76ee3beda6ad4c01239abc16e9709a40aac8f38"
+        },
+        {
+          "role": "map_ext_compat",
+          "path": "logs/vintf/unpacked/munch-system_ext/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 185,
+          "sha256": "3bdbe8ff649d2514e12ef28f56f85a673ddf64497aa55e4f273eadc358869355"
+        },
+        {
+          "role": "map_prod",
+          "path": "logs/vintf/unpacked/munch-product/etc/selinux/mapping/30.0.cil",
+          "bytes": 1176,
+          "sha256": "c8aecba13b2c97b48675a21e72f87f748d4a7556733c320d5d0d57537f40ba2b"
+        },
+        {
+          "role": "pub",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil",
+          "bytes": 892733,
+          "sha256": "c6c327fab4b3e365c9329f9dad1c13185f473d2b31ea84a0e040e5e5fa297361"
+        },
+        {
+          "role": "vendor",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/vendor_sepolicy.cil",
+          "bytes": 999539,
+          "sha256": "50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7"
+        }
+      ],
+      "previouslyPinnedResults": {
+        "INIT_EQUIVALENT_EXIT": "0",
+        "POLICY_BYTES": "1701548",
+        "POLICY_SHA256": "f96e77ad1ed1b6aa37b20ccf0425530e44d545e013b21c064dc65125cb6b82de",
+        "STRICT_NEVERALLOW_EXIT": "255",
+        "STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS": "314"
+      },
+      "initEquivalent": {
+        "label": "a17-stock30",
+        "mode": "init-equivalent",
+        "exitCode": 0,
+        "policySha256": "f96e77ad1ed1b6aa37b20ccf0425530e44d545e013b21c064dc65125cb6b82de",
+        "policyBytes": 1701548,
+        "strictNeverallowDiagnosticBlocks": 0,
+        "standardErrorExcerpt": "",
+        "timedOut": false
+      },
+      "strictDiagnostics": {
+        "label": "a17-stock30",
+        "mode": "strict",
+        "exitCode": 255,
+        "policySha256": null,
+        "policyBytes": null,
+        "strictNeverallowDiagnosticBlocks": 314,
+        "standardErrorExcerpt": "neverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10533\n  (neverallow vold_30_0 base_typeattr_536_30_0 (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80551 from system/sepolicy/private/vold.te:56\n      (allow vold keystore (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80571 from system/sepolicy/private/vold.te:63\n      (allow vold casefolding_remover (binder (call)))\n\nneverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10532\n  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager (find)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:32885 from system/sepolicy/private/gsid.te:14\n      (allow gsid vold_service (service_manager (find)))",
+        "timedOut": false
+      },
+      "runtimeSafetyEstablished": false,
+      "sourceNeverallowComplianceVerified": false
+    },
+    {
+      "case": "a17-reference30",
+      "platform": "donor",
+      "mapping": "v2",
+      "allInputHashesVerified": true,
+      "inputFiles": [
+        {
+          "role": "platform",
+          "path": "logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil",
+          "bytes": 3301671,
+          "sha256": "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+        },
+        {
+          "role": "ext",
+          "path": "logs/vintf/unpacked/pudding-system_ext/etc/selinux/system_ext_sepolicy.cil",
+          "bytes": 1111374,
+          "sha256": "63491bd82a2c64e006f169d923e56b9511a99b04fc80b113830a3ff604bbeb51"
+        },
+        {
+          "role": "prod",
+          "path": "logs/vintf/unpacked/pudding-product/etc/selinux/product_sepolicy.cil",
+          "bytes": 93248,
+          "sha256": "022c8ee986544c73abe29a4bbc2cc2ccc8bf3dfa53b862a272c0b0865de0cb02"
+        },
+        {
+          "role": "map_sys",
+          "path": "work/compat-lab/patchset-v2/system/etc/selinux/mapping/30.0.cil",
+          "bytes": 126423,
+          "sha256": "a3197210272b2f8636f361355bdc8aeb582ad3d6853f00b2bd574d569967c956"
+        },
+        {
+          "role": "map_sys_compat",
+          "path": "work/compat-lab/patchset-v2/system/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 2849,
+          "sha256": "ba1b503300c418ddff935d31dfe4591aa70f99edad07046278dfadfc90f8d566"
+        },
+        {
+          "role": "map_ext",
+          "path": "work/compat-lab/patchset-v2/system_ext/etc/selinux/mapping/30.0.cil",
+          "bytes": 12834,
+          "sha256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0"
+        },
+        {
+          "role": "map_ext_compat",
+          "path": "work/compat-lab/patchset-v2/system_ext/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 214,
+          "sha256": "ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2"
+        },
+        {
+          "role": "map_prod",
+          "path": "work/compat-lab/patchset-v2/product/etc/selinux/mapping/30.0.cil",
+          "bytes": 1448,
+          "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+        },
+        {
+          "role": "pub",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil",
+          "bytes": 892733,
+          "sha256": "c6c327fab4b3e365c9329f9dad1c13185f473d2b31ea84a0e040e5e5fa297361"
+        },
+        {
+          "role": "vendor",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/vendor_sepolicy.cil",
+          "bytes": 999539,
+          "sha256": "50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7"
+        }
+      ],
+      "previouslyPinnedResults": {
+        "INIT_EQUIVALENT_EXIT": "0",
+        "POLICY_BYTES": "1707937",
+        "POLICY_SHA256": "fa14aa0bfda49baba3ba3da5c200c86bd6b39fdce1d04711e304a25fcd6c6e6e",
+        "STRICT_NEVERALLOW_EXIT": "255",
+        "STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS": "316"
+      },
+      "initEquivalent": {
+        "label": "a17-reference30",
+        "mode": "init-equivalent",
+        "exitCode": 0,
+        "policySha256": "fa14aa0bfda49baba3ba3da5c200c86bd6b39fdce1d04711e304a25fcd6c6e6e",
+        "policyBytes": 1707937,
+        "strictNeverallowDiagnosticBlocks": 0,
+        "standardErrorExcerpt": "",
+        "timedOut": false
+      },
+      "strictDiagnostics": {
+        "label": "a17-reference30",
+        "mode": "strict",
+        "exitCode": 255,
+        "policySha256": null,
+        "policyBytes": null,
+        "strictNeverallowDiagnosticBlocks": 316,
+        "standardErrorExcerpt": "neverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10533\n  (neverallow vold_30_0 base_typeattr_536_30_0 (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80551 from system/sepolicy/private/vold.te:56\n      (allow vold keystore (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80571 from system/sepolicy/private/vold.te:63\n      (allow vold casefolding_remover (binder (call)))\n\nneverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10532\n  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager (find)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:32885 from system/sepolicy/private/gsid.te:14\n      (allow gsid vold_service (service_manager (find)))",
+        "timedOut": false
+      },
+      "runtimeSafetyEstablished": false,
+      "sourceNeverallowComplianceVerified": false
+    },
+    {
+      "case": "a17-patch-v4",
+      "platform": "donor",
+      "mapping": "v4",
+      "allInputHashesVerified": true,
+      "inputFiles": [
+        {
+          "role": "platform",
+          "path": "logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil",
+          "bytes": 3301671,
+          "sha256": "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+        },
+        {
+          "role": "ext",
+          "path": "logs/vintf/unpacked/pudding-system_ext/etc/selinux/system_ext_sepolicy.cil",
+          "bytes": 1111374,
+          "sha256": "63491bd82a2c64e006f169d923e56b9511a99b04fc80b113830a3ff604bbeb51"
+        },
+        {
+          "role": "prod",
+          "path": "logs/vintf/unpacked/pudding-product/etc/selinux/product_sepolicy.cil",
+          "bytes": 93248,
+          "sha256": "022c8ee986544c73abe29a4bbc2cc2ccc8bf3dfa53b862a272c0b0865de0cb02"
+        },
+        {
+          "role": "map_sys",
+          "path": "work/compat-lab/patchset-v4-selinux/system/etc/selinux/mapping/30.0.cil",
+          "bytes": 126744,
+          "sha256": "e1150046d91beecce1ecf87a7f54ccc23291b3bf45aaf96f21d8529ccc5d0e7b"
+        },
+        {
+          "role": "map_sys_compat",
+          "path": "work/compat-lab/patchset-v4-selinux/system/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 2849,
+          "sha256": "ba1b503300c418ddff935d31dfe4591aa70f99edad07046278dfadfc90f8d566"
+        },
+        {
+          "role": "map_ext",
+          "path": "work/compat-lab/patchset-v4-selinux/system_ext/etc/selinux/mapping/30.0.cil",
+          "bytes": 12834,
+          "sha256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0"
+        },
+        {
+          "role": "map_ext_compat",
+          "path": "work/compat-lab/patchset-v4-selinux/system_ext/etc/selinux/mapping/30.0.compat.cil",
+          "bytes": 214,
+          "sha256": "ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2"
+        },
+        {
+          "role": "map_prod",
+          "path": "work/compat-lab/patchset-v4-selinux/product/etc/selinux/mapping/30.0.cil",
+          "bytes": 1448,
+          "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+        },
+        {
+          "role": "pub",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil",
+          "bytes": 892733,
+          "sha256": "c6c327fab4b3e365c9329f9dad1c13185f473d2b31ea84a0e040e5e5fa297361"
+        },
+        {
+          "role": "vendor",
+          "path": "logs/vintf/unpacked/munch-vendor/etc/selinux/vendor_sepolicy.cil",
+          "bytes": 999539,
+          "sha256": "50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7"
+        }
+      ],
+      "previouslyPinnedResults": {
+        "INIT_EQUIVALENT_EXIT": "0",
+        "POLICY_BYTES": "1714381",
+        "POLICY_SHA256": "68fc5a11c6030aa9c94c6366c840fe5ebccfc4ca7cce0daca3ea6055ad1dd805",
+        "STRICT_NEVERALLOW_EXIT": "255",
+        "STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS": "316"
+      },
+      "initEquivalent": {
+        "label": "a17-patch-v4",
+        "mode": "init-equivalent",
+        "exitCode": 0,
+        "policySha256": "68fc5a11c6030aa9c94c6366c840fe5ebccfc4ca7cce0daca3ea6055ad1dd805",
+        "policyBytes": 1714381,
+        "strictNeverallowDiagnosticBlocks": 0,
+        "standardErrorExcerpt": "",
+        "timedOut": false
+      },
+      "strictDiagnostics": {
+        "label": "a17-patch-v4",
+        "mode": "strict",
+        "exitCode": 255,
+        "policySha256": null,
+        "policyBytes": null,
+        "strictNeverallowDiagnosticBlocks": 316,
+        "standardErrorExcerpt": "neverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10533\n  (neverallow vold_30_0 base_typeattr_536_30_0 (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80551 from system/sepolicy/private/vold.te:56\n      (allow vold keystore (binder (call)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:80571 from system/sepolicy/private/vold.te:63\n      (allow vold casefolding_remover (binder (call)))\n\nneverallow check failed at /src/logs/vintf/unpacked/munch-vendor/etc/selinux/plat_pub_versioned.cil:10532\n  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager (find)))\n    <root>\n    allow at /src/logs/vintf/unpacked/pudding-system/system/etc/selinux/plat_sepolicy.cil:32885 from system/sepolicy/private/gsid.te:14\n      (allow gsid vold_service (service_manager (find)))",
+        "timedOut": false
+      },
+      "runtimeSafetyEstablished": false,
+      "sourceNeverallowComplianceVerified": false
+    }
+  ],
+  "stockControlInitLinkPassed": true,
+  "hybridV4InitLinkPassed": true,
+  "hybridV4NeverallowStrictFailed": true,
+  "hybridV4StrictBlocks": 316,
+  "stockControlStrictBlocks": 203,
+  "mappingSourceAlreadyExisted": true,
+  "notFlashable": true,
+  "secilcOutputOnlyEphemeralTmpfs": true,
+  "noSecurityPolicyBypassedOnDevice": true,
+  "noPhoneOperation": true,
+  "noActualInitRuntime": true,
+  "interpretation": [
+    "A17 init-equivalent secilc -N linked the hybrid with existing v4 mapping, independently reproducing old policy digest. This is a policy binary LINK ONLY, not a runtime/CTS neverallow PASS.",
+    "Strict neverallow diagnostics are recorded with the same command except -N removed; native stock 203 diagnostic blocks show the ad-hoc strict test cannot alone classify hybrid security correctness.",
+    "The v4 mapping includes eight additional split/renamed type memberships compared with v2 and has 0 missing measured split pairs; no assertion about all policy type semantics.",
+    "No product/system image had patched 30.0 mappings integrated by this replay; this M4 trial is read-only.",
+    "Any full release needs SELinux source-level neverallow/treble CTS tests, file/property contexts, boot-time AVC logs, signed AVB and compatible kernel."
+  ]
+}

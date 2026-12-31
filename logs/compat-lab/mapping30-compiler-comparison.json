@@ -1,0 +1,44 @@
+{
+  "staticHostLab": "Android17 Xiaomi17 platform + China munch vendor, only mapping30 source changes",
+  "strictCompiler": "secilc 3.11",
+  "stock": {
+    "strict": "FAIL",
+    "neverallowBlocks": 314,
+    "runtimeLikeNoNeverallow": "PASS"
+  },
+  "kiProject": {
+    "strict": "FAIL",
+    "neverallowBlocks": 316,
+    "runtimeLikeNoNeverallow": "PASS"
+  },
+  "matchingSemanticCompilerDiagnostics": 302,
+  "onlyStock": 12,
+  "onlyKi": 14,
+  "examples": {
+    "stock": [
+      "(neverallow base_typeattr_269_30_0 base_typeattr_270_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+      "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+      "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow base_typeattr_198_30_0 apk_private_tmp_file_30_0 (dir (write create setattr relabelfrom relabelto append unlink link rename)))",
+      "(neverallow base_typeattr_198_30_0 apk_private_tmp_file_30_0 (file (write create setattr relabelfrom relabelto append unlink link rename)))",
+      "(neverallow base_typeattr_197_30_0 apk_tmp_file_30_0 (dir (write create setattr relabelfrom relabelto append unlink link rename)))",
+      "(neverallow base_typeattr_197_30_0 apk_tmp_file_30_0 (file (write create setattr relabelfrom relabelto append unlink link rename)))",
+      "(neverallow base_typeattr_526 base_typeattr_527 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))"
+    ],
+    "ki": [
+      "(neverallow fs_type file_type (filesystem (associate)))",
+      "(neverallow base_typeattr_297_30_0 vendor_file_30_0 (file (write create setattr relabelfrom append unlink link rename execute open execute_no_trans)))",
+      "(neverallow base_typeattr_269_30_0 base_typeattr_270_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow domain device_30_0 (chr_file (read write open)))",
+      "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+      "(neverallow base_typeattr_200_30_0 apk_private_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (dir (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads add_name remove_name reparent search rmdir)))",
+      "(neverallow base_typeattr_200_30_0 apk_tmp_file_30_0 (file (ioctl read write create getattr setattr lock relabelfrom relabelto append map unlink link rename execute quotaon mounton audit_access open execmod watch watch_mount watch_sb watch_with_perm watch_reads execute_no_trans entrypoint)))",
+      "(neverallow base_typeattr_526 base_typeattr_527 (file (ioctl read write create setattr lock relabelfrom append unlink link rename open watch watch_mount watch_sb watch_with_perm watch_reads)))",
+      "(neverallow domain base_typeattr_514 (filesystem (mount remount relabelfrom relabelto)))"
+    ]
+  },
+  "limits": "No enforcement/neverallow compliance or boot proof; precompiled init/ODM security context and kernel config missing."
+}

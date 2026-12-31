@@ -1,0 +1,74 @@
+{
+ "status": "PC_TEST_OVERLAYS_TEST_KEY_NOT_FOR_RELEASE",
+ "valueSource": "geometry numbers as used by the KiProject reference on munch",
+ "overlays": [
+  {
+   "file": "MunchDeviceAndroidOverlay3.apk",
+   "package": "com.hyperos4munch.overlay.android3",
+   "target": "android",
+   "targetApk": "/cn/system/framework/framework-res.apk",
+   "priority": 3002,
+   "isStatic": true,
+   "values": [
+    {
+     "name": "dimen/status_bar_height_default",
+     "value": "94px"
+    },
+    {
+     "name": "dimen/status_bar_height_portrait",
+     "value": "94px"
+    },
+    {
+     "name": "dimen/rounded_corner_radius",
+     "value": "96px"
+    },
+    {
+     "name": "dimen/rounded_corner_radius_top",
+     "value": "96px"
+    },
+    {
+     "name": "dimen/rounded_corner_radius_bottom",
+     "value": "96px"
+    },
+    {
+     "name": "string/config_mainBuiltInDisplayCutout",
+     "value": "M 0,0 H -28 V 94 H 28 V 0 H 0 Z"
+    }
+   ],
+   "sha256": "8890e7ea7a8c08c95af81d39ee27f324efb153c801c1003de73c41b8f93d72bb",
+   "bytes": 8530
+  },
+  {
+   "file": "MunchDeviceSystemUIOverlay3.apk",
+   "package": "com.hyperos4munch.overlay.systemui3",
+   "target": "com.android.systemui",
+   "targetApk": "/cn/system_ext/priv-app/MiuiSystemUI/MiuiSystemUI.apk",
+   "priority": 3002,
+   "isStatic": true,
+   "values": [
+    {
+     "name": "bool/support_round_corner",
+     "value": "false"
+    },
+    {
+     "name": "dimen/cut_out_center_y",
+     "value": "56px"
+    },
+    {
+     "name": "dimen/rounded_corner_content_padding",
+     "value": "100px"
+    },
+    {
+     "name": "dimen/status_bar_padding_top",
+     "value": "30px"
+    },
+    {
+     "name": "dimen/status_bar_padding_bottom",
+     "value": "12px"
+    }
+   ],
+   "sha256": "aa3db59bdad004fb5c27d5f5f3fe5a58b3453727fd824d444be43366053c1342",
+   "bytes": 8530
+  }
+ ]
+}

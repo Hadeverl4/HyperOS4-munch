@@ -1,0 +1,782 @@
+{
+ "DevicesAndroidOverlay.apk": {
+  "aaptExit": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "kiNames": 22,
+  "projectNames": 34,
+  "differentValue": {
+   "bool/config_dozeSupportsAodWallpaper": {
+    "ki": [
+     "",
+     "(color) #00000001"
+    ],
+    "project": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "stockMunch": null
+   },
+   "bool/config_volume_down_to_enter_silent": {
+    "ki": [
+     "",
+     "(color) #00000001"
+    ],
+    "project": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #ffffffff"
+    ]
+   },
+   "dimen/rounded_corner_radius": {
+    "ki": [
+     "",
+     "(dimension) 70.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 106.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/rounded_corner_radius_bottom": {
+    "ki": [
+     "",
+     "(dimension) 70.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 106.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/rounded_corner_radius_top": {
+    "ki": [
+     "",
+     "(dimension) 70.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 106.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 106.000000px"
+    ]
+   },
+   "dimen/status_bar_height_default": {
+    "ki": [
+     "",
+     "(dimension) 94.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 80.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 80.000000px"
+    ]
+   },
+   "dimen/status_bar_height_portrait": {
+    "ki": [
+     "",
+     "(dimension) 94.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 80.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 80.000000px"
+    ]
+   },
+   "integer/config_minimumScreenOffTimeout": {
+    "ki": [
+     "",
+     "(color) #00000bb8"
+    ],
+    "project": [
+     "",
+     "(color) #00001770"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00001770"
+    ]
+   },
+   "string/config_mainBuiltInDisplayCutout": {
+    "ki": [
+     "",
+     "(string8) \"M 0,0 H -28 V 94 H 28 V 0 H 0 Z\""
+    ],
+    "project": [
+     "",
+     "(string8) \"M 0,0 H -27 V 80 H 27 V 0 H 0 Z\""
+    ],
+    "stockMunch": [
+     "",
+     "(string8) \"M 0,0 H -27 V 80 H 27 V 0 H 0 Z\""
+    ]
+   }
+  },
+  "kiOnly": {},
+  "projectOnlyCount": 12
+ },
+ "AospFrameworkResOverlay.apk": {
+  "aaptExit": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "kiNames": 42,
+  "projectNames": 57,
+  "differentValue": {
+   "bool/config_supportsMicToggle": {
+    "ki": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "project": [
+     "",
+     "(color) #00000000"
+    ],
+    "stockMunch": null
+   },
+   "string/config_defaultAttentionService": {
+    "ki": [
+     "",
+     "(string8) \"com.google.android.as/com.google.android.apps.miphone.aiai.attention.service.AiAiAttentionService\""
+    ],
+    "project": [
+     "",
+     "(string8) \"com.xiaomi.aon/com.xiaomi.aon.AonAttentionService\""
+    ],
+    "stockMunch": [
+     "",
+     "(string8) \"com.xiaomi.aon/com.xiaomi.aon.AonAttentionService\""
+    ]
+   }
+  },
+  "kiOnly": {
+   "array/correct_brightness_video": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=9",
+     "#0 : (float) 0.02",
+     "#1 : (float) 0.02",
+     "#2 : (float) 0.02",
+     "#3 : (float) 0.0582",
+     "#4 : (float) 0.0679",
+     "#5 : (float) 0.0838",
+     "#6 : (float) 0.0977",
+     "#7 : (float) 0.1075",
+     "#8 : (float) 0.1075"
+    ],
+    "stockMunch": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=9",
+     "#0 : (float) 0.02",
+     "#1 : (float) 0.02",
+     "#2 : (float) 0.02",
+     "#3 : (float) 0.0582",
+     "#4 : (float) 0.0679",
+     "#5 : (float) 0.0838",
+     "#6 : (float) 0.0977",
+     "#7 : (float) 0.1075",
+     "#8 : (float) 0.1075"
+    ]
+   },
+   "array/required_apps_managed_device": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=9",
+     "#0 : (string8) \"com.android.settings\"",
+     "#1 : (string8) \"com.android.contacts\"",
+     "#2 : (string8) \"com.android.dialer\"",
+     "#3 : (string8) \"com.android.stk\"",
+     "#4 : (string8) \"com.android.providers.downloads\"",
+     "#5 : (string8) \"com.android.providers.downloads.ui\"",
+     "#6 : (string8) \"com.android.documentsui\"",
+     "#7 : (string8) \"com.miui.securitycenter\"",
+     "#8 : (string8) \"com.android.thememanager\""
+    ],
+    "stockMunch": null
+   },
+   "array/vendor_required_apps_managed_device": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=21",
+     "#0 : (string8) \"com.android.vending\"",
+     "#1 : (string8) \"com.google.android.gms\"",
+     "#2 : (string8) \"com.google.android.contacts\"",
+     "#3 : (string8) \"com.google.android.apps.wellbeing\"",
+     "#4 : (string8) \"com.google.android.googlequicksearchbox\"",
+     "#5 : (string8) \"com.google.android.dialer\"",
+     "#6 : (string8) \"com.google.android.apps.messaging\"",
+     "#7 : (string8) \"com.google.android.setupwizard\"",
+     "#8 : (string8) \"com.google.android.documentsui\"",
+     "#9 : (string8) \"com.google.android.go.documentsui\"",
+     "#10 : (string8) \"com.google.android.apps.assistant\"",
+     "#11 : (string8) \"com.google.android.projection.gearhead\"",
+     "#12 : (string8) \"com.google.android.apps.accessibility.voiceaccess\"",
+     "#13 : (string8) \"com.google.android.apps.searchlite\"",
+     "#14 : (string8) \"com.google.android.cellbroadcastreceiver\"",
+     "#15 : (string8) \"com.android.camera\"",
+     "#16 : (string8) \"com.google.android.launcher\"",
+     "#17 : (string8) \"com.android.launcher\"",
+     "#18 : (string8) \"com.android.contacts\"",
+     "#19 : (string8) \"com.miui.home\"",
+     "#20 : (string8) \"com.mi.android.globallauncher\""
+    ],
+    "stockMunch": null
+   },
+   "bool/config_allowAllRotations": {
+    "ki": [
+     "",
+     "(color) #00000000"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000000"
+    ]
+   },
+   "bool/config_cellBroadcastAppLinks": {
+    "ki": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "stockMunch": null
+   },
+   "bool/config_enableAutoPowerModes": {
+    "ki": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "stockMunch": null
+   },
+   "dimen/CameraCircleBlackView_height": {
+    "ki": [
+     "",
+     "(dimension) 105.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 105.000000px"
+    ]
+   },
+   "dimen/CameraCircleBlackView_radius": {
+    "ki": [
+     "",
+     "(dimension) 35.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 35.000000px"
+    ]
+   },
+   "dimen/CameraCircleBlackView_width": {
+    "ki": [
+     "",
+     "(dimension) 1080.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 1080.000000px"
+    ]
+   },
+   "integer/config_screenBrightnessDim": {
+    "ki": [
+     "",
+     "(color) #00000005"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000005"
+    ]
+   },
+   "integer/config_screenBrightnessSettingDefault": {
+    "ki": [
+     "",
+     "(color) #00000133"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000133"
+    ]
+   },
+   "integer/config_screenBrightnessSettingMaximum": {
+    "ki": [
+     "",
+     "(color) #00000fff"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000fff"
+    ]
+   },
+   "integer/config_screenBrightnessSettingMinimum": {
+    "ki": [
+     "",
+     "(color) #00000005"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000005"
+    ]
+   },
+   "string/config_defaultAutofillService": {
+    "ki": [
+     "",
+     "(string8) \"com.google.android.gms/.autofill.service.AutofillService\""
+    ],
+    "stockMunch": null
+   },
+   "string/config_defaultListenerAccessPackages": {
+    "ki": [
+     "",
+     "(string8) \"com.android.launcher3:com.google.android.projection.gearhead:com.xiaomi.barrage:com.xiaomi.misubscreenui\""
+    ],
+    "stockMunch": null
+   }
+  },
+  "projectOnlyCount": 30
+ },
+ "MiuiFrameworkResOverlay.apk": {
+  "aaptExit": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "kiNames": 48,
+  "projectNames": 78,
+  "differentValue": {},
+  "kiOnly": {
+   "array/config_hbm_backlight_levels": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00000000",
+     "#1 : (color) #0000003d",
+     "#2 : (color) #00000080",
+     "#3 : (color) #000000bd",
+     "#4 : (color) #00000100",
+     "#5 : (color) #0000013d",
+     "#6 : (color) #00000180",
+     "#7 : (color) #000001bd",
+     "#8 : (color) #00000200",
+     "#9 : (color) #00000233",
+     "#10 : (color) #00000266",
+     "#11 : (color) #00000299",
+     "#12 : (color) #000002cc",
+     "#13 : (color) #00000300",
+     "#14 : (color) #00000333",
+     "#15 : (color) #00000366",
+     "#16 : (color) #00000399",
+     "#17 : (color) #000003cc",
+     "#18 : (color) #00000400",
+     "#19 : (color) #00000419",
+     "#20 : (color) #00000433",
+     "#21 : (color) #0000044c",
+     "#22 : (color) #00000466",
+     "#23 : (color) #00000480",
+     "#24 : (color) #00000499",
+     "#25 : (color) #000004b3",
+     "#26 : (color) #000004cc",
+     "#27 : (color) #000004e6",
+     "#28 : (color) #00000500",
+     "#29 : (color) #00000519",
+     "#30 : (color) #00000533",
+     "#31 : (color) #00000547",
+     "#32 : (color) #00000566",
+     "#33 : (color) #00000580",
+     "#34 : (color) #00000600",
+     "#35 : (color) #00000651",
+     "#36 : (color) #000006a8",
+     "#37 : (color) #00000700",
+     "#38 : (color) #00000751",
+     "#39 : (color) #000007a8",
+     "#40 : (color) #00000800",
+     "#41 : (color) #00000800",
+     "#42 : (color) #00000800",
+     "#43 : (color) #00000800",
+     "#44 : (color) #00000800",
+     "#45 : (color) #00000800",
+     "#46 : (color) #00000800",
+     "#47 : (color) #00000800"
+    ],
+    "stockMunch": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00000000",
+     "#1 : (color) #0000003d",
+     "#2 : (color) #00000080",
+     "#3 : (color) #000000bd",
+     "#4 : (color) #00000100",
+     "#5 : (color) #0000013d",
+     "#6 : (color) #00000180",
+     "#7 : (color) #000001bd",
+     "#8 : (color) #00000200",
+     "#9 : (color) #00000233",
+     "#10 : (color) #00000266",
+     "#11 : (color) #00000299",
+     "#12 : (color) #000002cc",
+     "#13 : (color) #00000300",
+     "#14 : (color) #00000333",
+     "#15 : (color) #00000366",
+     "#16 : (color) #00000399",
+     "#17 : (color) #000003cc",
+     "#18 : (color) #00000400",
+     "#19 : (color) #00000419",
+     "#20 : (color) #00000433",
+     "#21 : (color) #0000044c",
+     "#22 : (color) #00000466",
+     "#23 : (color) #00000480",
+     "#24 : (color) #00000499",
+     "#25 : (color) #000004b3",
+     "#26 : (color) #000004cc",
+     "#27 : (color) #000004e6",
+     "#28 : (color) #00000500",
+     "#29 : (color) #00000519",
+     "#30 : (color) #00000533",
+     "#31 : (color) #00000547",
+     "#32 : (color) #00000566",
+     "#33 : (color) #00000580",
+     "#34 : (color) #00000600",
+     "#35 : (color) #00000651",
+     "#36 : (color) #000006a8",
+     "#37 : (color) #00000700",
+     "#38 : (color) #00000751",
+     "#39 : (color) #000007a8",
+     "#40 : (color) #00000800",
+     "#41 : (color) #00000800",
+     "#42 : (color) #00000800",
+     "#43 : (color) #00000800",
+     "#44 : (color) #00000800",
+     "#45 : (color) #00000800",
+     "#46 : (color) #00000800",
+     "#47 : (color) #00000800"
+    ]
+   },
+   "array/config_hbm_lux_levels": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00001770",
+     "#1 : (color) #00001964",
+     "#2 : (color) #00001b58",
+     "#3 : (color) #00001d4c",
+     "#4 : (color) #00001f40",
+     "#5 : (color) #00002134",
+     "#6 : (color) #00002328",
+     "#7 : (color) #0000251c",
+     "#8 : (color) #00002710",
+     "#9 : (color) #00002904",
+     "#10 : (color) #00002af8",
+     "#11 : (color) #00002cec",
+     "#12 : (color) #00002ee0",
+     "#13 : (color) #000030d4",
+     "#14 : (color) #000032c8",
+     "#15 : (color) #000034bc",
+     "#16 : (color) #000036b0",
+     "#17 : (color) #000038a4",
+     "#18 : (color) #00003a98",
+     "#19 : (color) #00003e80",
+     "#20 : (color) #00004268",
+     "#21 : (color) #00004650",
+     "#22 : (color) #00004a38",
+     "#23 : (color) #00004e20",
+     "#24 : (color) #00005208",
+     "#25 : (color) #000055f0",
+     "#26 : (color) #000059d8",
+     "#27 : (color) #00005dc0",
+     "#28 : (color) #000061a8",
+     "#29 : (color) #00006590",
+     "#30 : (color) #00006978",
+     "#31 : (color) #00006d60",
+     "#32 : (color) #00007148",
+     "#33 : (color) #00007530",
+     "#34 : (color) #000088b8",
+     "#35 : (color) #00009c40",
+     "#36 : (color) #0000afc8",
+     "#37 : (color) #0000c350",
+     "#38 : (color) #0000d6d8",
+     "#39 : (color) #0000ea60",
+     "#40 : (color) #0000fde8",
+     "#41 : (color) #00011170",
+     "#42 : (color) #000124f8",
+     "#43 : (color) #00013880",
+     "#44 : (color) #00014c08",
+     "#45 : (color) #00015f90",
+     "#46 : (color) #00017318",
+     "#47 : (color) #000186a0"
+    ],
+    "stockMunch": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00001770",
+     "#1 : (color) #00001964",
+     "#2 : (color) #00001b58",
+     "#3 : (color) #00001d4c",
+     "#4 : (color) #00001f40",
+     "#5 : (color) #00002134",
+     "#6 : (color) #00002328",
+     "#7 : (color) #0000251c",
+     "#8 : (color) #00002710",
+     "#9 : (color) #00002904",
+     "#10 : (color) #00002af8",
+     "#11 : (color) #00002cec",
+     "#12 : (color) #00002ee0",
+     "#13 : (color) #000030d4",
+     "#14 : (color) #000032c8",
+     "#15 : (color) #000034bc",
+     "#16 : (color) #000036b0",
+     "#17 : (color) #000038a4",
+     "#18 : (color) #00003a98",
+     "#19 : (color) #00003e80",
+     "#20 : (color) #00004268",
+     "#21 : (color) #00004650",
+     "#22 : (color) #00004a38",
+     "#23 : (color) #00004e20",
+     "#24 : (color) #00005208",
+     "#25 : (color) #000055f0",
+     "#26 : (color) #000059d8",
+     "#27 : (color) #00005dc0",
+     "#28 : (color) #000061a8",
+     "#29 : (color) #00006590",
+     "#30 : (color) #00006978",
+     "#31 : (color) #00006d60",
+     "#32 : (color) #00007148",
+     "#33 : (color) #00007530",
+     "#34 : (color) #000088b8",
+     "#35 : (color) #00009c40",
+     "#36 : (color) #0000afc8",
+     "#37 : (color) #0000c350",
+     "#38 : (color) #0000d6d8",
+     "#39 : (color) #0000ea60",
+     "#40 : (color) #0000fde8",
+     "#41 : (color) #00011170",
+     "#42 : (color) #000124f8",
+     "#43 : (color) #00013880",
+     "#44 : (color) #00014c08",
+     "#45 : (color) #00015f90",
+     "#46 : (color) #00017318",
+     "#47 : (color) #000186a0"
+    ]
+   },
+   "array/config_hbm_nit_levels": {
+    "ki": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00000000",
+     "#1 : (color) #0000000c",
+     "#2 : (color) #00000019",
+     "#3 : (color) #00000025",
+     "#4 : (color) #00000032",
+     "#5 : (color) #0000003e",
+     "#6 : (color) #0000004b",
+     "#7 : (color) #00000057",
+     "#8 : (color) #00000064",
+     "#9 : (color) #0000006e",
+     "#10 : (color) #00000078",
+     "#11 : (color) #00000082",
+     "#12 : (color) #0000008c",
+     "#13 : (color) #00000096",
+     "#14 : (color) #000000a0",
+     "#15 : (color) #000000aa",
+     "#16 : (color) #000000b4",
+     "#17 : (color) #000000be",
+     "#18 : (color) #000000c8",
+     "#19 : (color) #000000cd",
+     "#20 : (color) #000000d2",
+     "#21 : (color) #000000d7",
+     "#22 : (color) #000000dc",
+     "#23 : (color) #000000e1",
+     "#24 : (color) #000000e6",
+     "#25 : (color) #000000eb",
+     "#26 : (color) #000000f0",
+     "#27 : (color) #000000f5",
+     "#28 : (color) #000000fa",
+     "#29 : (color) #000000ff",
+     "#30 : (color) #00000104",
+     "#31 : (color) #00000109",
+     "#32 : (color) #0000010e",
+     "#33 : (color) #00000113",
+     "#34 : (color) #0000012c",
+     "#35 : (color) #0000013c",
+     "#36 : (color) #0000014d",
+     "#37 : (color) #0000015e",
+     "#38 : (color) #0000016e",
+     "#39 : (color) #0000017f",
+     "#40 : (color) #00000190",
+     "#41 : (color) #0000019e",
+     "#42 : (color) #000001ac",
+     "#43 : (color) #000001ba",
+     "#44 : (color) #000001c9",
+     "#45 : (color) #000001d7",
+     "#46 : (color) #000001e5",
+     "#47 : (color) #000001f4"
+    ],
+    "stockMunch": [
+     "<bag>",
+     "Parent=0x00000000(Resolved=0x00000000), Count=48",
+     "#0 : (color) #00000000",
+     "#1 : (color) #0000000c",
+     "#2 : (color) #00000019",
+     "#3 : (color) #00000025",
+     "#4 : (color) #00000032",
+     "#5 : (color) #0000003e",
+     "#6 : (color) #0000004b",
+     "#7 : (color) #00000057",
+     "#8 : (color) #00000064",
+     "#9 : (color) #0000006e",
+     "#10 : (color) #00000078",
+     "#11 : (color) #00000082",
+     "#12 : (color) #0000008c",
+     "#13 : (color) #00000096",
+     "#14 : (color) #000000a0",
+     "#15 : (color) #000000aa",
+     "#16 : (color) #000000b4",
+     "#17 : (color) #000000be",
+     "#18 : (color) #000000c8",
+     "#19 : (color) #000000cd",
+     "#20 : (color) #000000d2",
+     "#21 : (color) #000000d7",
+     "#22 : (color) #000000dc",
+     "#23 : (color) #000000e1",
+     "#24 : (color) #000000e6",
+     "#25 : (color) #000000eb",
+     "#26 : (color) #000000f0",
+     "#27 : (color) #000000f5",
+     "#28 : (color) #000000fa",
+     "#29 : (color) #000000ff",
+     "#30 : (color) #00000104",
+     "#31 : (color) #00000109",
+     "#32 : (color) #0000010e",
+     "#33 : (color) #00000113",
+     "#34 : (color) #0000012c",
+     "#35 : (color) #0000013c",
+     "#36 : (color) #0000014d",
+     "#37 : (color) #0000015e",
+     "#38 : (color) #0000016e",
+     "#39 : (color) #0000017f",
+     "#40 : (color) #00000190",
+     "#41 : (color) #0000019e",
+     "#42 : (color) #000001ac",
+     "#43 : (color) #000001ba",
+     "#44 : (color) #000001c9",
+     "#45 : (color) #000001d7",
+     "#46 : (color) #000001e5",
+     "#47 : (color) #000001f4"
+    ]
+   },
+   "bool/config_nightLightSupported": {
+    "ki": [
+     "",
+     "(color) #00000000"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #00000000"
+    ]
+   },
+   "bool/is_dirac_supported": {
+    "ki": [
+     "",
+     "(color) #ffffffff"
+    ],
+    "stockMunch": [
+     "",
+     "(color) #ffffffff"
+    ]
+   },
+   "string/double_click_power_key": {
+    "ki": [
+     "",
+     "(string8) \"none\""
+    ],
+    "stockMunch": null
+   },
+   "string/double_knock": {
+    "ki": [
+     "",
+     "(string8) \"launch_google_search\""
+    ],
+    "stockMunch": null
+   },
+   "string/long_press_home_key": {
+    "ki": [
+     "",
+     "(string8) \"launch_google_search\""
+    ],
+    "stockMunch": null
+   }
+  },
+  "projectOnlyCount": 38
+ },
+ "DevicesOverlay.apk": {
+  "aaptExit": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "kiNames": 11,
+  "projectNames": 1621,
+  "differentValue": {
+   "dimen/cut_out_center_y": {
+    "ki": [
+     "",
+     "(dimension) 76.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 82.970978px"
+    ],
+    "stockMunch": null
+   },
+   "dimen/rounded_corner_content_padding": {
+    "ki": [
+     "",
+     "(dimension) 100.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 52.000000px"
+    ],
+    "stockMunch": [
+     "",
+     "(dimension) 52.000000px"
+    ]
+   },
+   "dimen/status_bar_padding_top": {
+    "ki": [
+     "",
+     "(dimension) 34.000000px"
+    ],
+    "project": [
+     "",
+     "(dimension) 36.000000px"
+    ],
+    "stockMunch": null
+   }
+  },
+  "kiOnly": {},
+  "projectOnlyCount": 1610
+ }
+}

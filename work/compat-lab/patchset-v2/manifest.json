@@ -1,0 +1,100 @@
+{
+  "name": "HyperOS4 munch experimental native-source compatibility patchset V2 — NOT FLASHABLE",
+  "status": "BLOCKED_DO_NOT_INTEGRATE_OR_FLASH",
+  "contentPolicy": "Unmodified source files only. No source ROM/partition modification or executable flashing scripts.",
+  "files": [
+    {
+      "path": "system/etc/selinux/mapping/30.0.cil",
+      "source": "logs/reference-ki/unpacked/ki-system/system/etc/selinux/mapping/30.0.cil",
+      "provenance": "KiProject modified mapping",
+      "bytes": 126423,
+      "sha256": "a3197210272b2f8636f361355bdc8aeb582ad3d6853f00b2bd574d569967c956"
+    },
+    {
+      "path": "system/etc/selinux/mapping/30.0.compat.cil",
+      "source": "logs/reference-ki/unpacked/ki-system/system/etc/selinux/mapping/30.0.compat.cil",
+      "provenance": "KiProject modified mapping",
+      "bytes": 2849,
+      "sha256": "ba1b503300c418ddff935d31dfe4591aa70f99edad07046278dfadfc90f8d566"
+    },
+    {
+      "path": "system_ext/etc/selinux/mapping/30.0.cil",
+      "source": "logs/reference-ki/unpacked/ki-system_ext/etc/selinux/mapping/30.0.cil",
+      "provenance": "KiProject modified mapping",
+      "bytes": 12834,
+      "sha256": "942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0"
+    },
+    {
+      "path": "system_ext/etc/selinux/mapping/30.0.compat.cil",
+      "source": "logs/reference-ki/unpacked/ki-system_ext/etc/selinux/mapping/30.0.compat.cil",
+      "provenance": "KiProject modified mapping",
+      "bytes": 214,
+      "sha256": "ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2"
+    },
+    {
+      "path": "product/etc/selinux/mapping/30.0.cil",
+      "source": "logs/reference-ki/unpacked/ki-product/etc/selinux/mapping/30.0.cil",
+      "provenance": "KiProject modified mapping",
+      "bytes": 1448,
+      "sha256": "87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.5.xml",
+      "source": "logs/vintf/unpacked/munch-system/system/etc/vintf/compatibility_matrix.5.xml",
+      "provenance": "Original munch China FCM5",
+      "bytes": 124662,
+      "sha256": "cd77d0b6e1168e5ac0c9c24aa957e94c0bb7e9bba71c20de14b8b09e2aca8ded"
+    },
+    {
+      "path": "system_ext/apex/com.android.vndk.v30.apex",
+      "source": "work/compat-lab/stock-system_ext-full/apex/com.android.vndk.v30.apex",
+      "provenance": "Original munch China VNDK30 APEX",
+      "bytes": 114446336,
+      "sha256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e"
+    }
+  ],
+  "priorPatchset": "work/compat-lab/patchset-v1",
+  "comparisons": {
+    "kernelConfig": "logs/compat-lab/munch-fcm5-kernel-config.json",
+    "vndkApex": "logs/compat-lab/vndk30-stock-vs-kiproject.json",
+    "policy": "logs/compat-lab/mapping30-compiler-comparison.json",
+    "frameworkDeviceMatrix": "logs/compat-lab/framework-device-matrix-audit.json"
+  },
+  "gates": [
+    {
+      "name": "Copy integrity",
+      "status": "PASS",
+      "details": "Seven SHA256-matched source files"
+    },
+    {
+      "name": "FCM5 boot config",
+      "status": "PASS_DIAGNOSTIC_ONLY",
+      "details": "262/262 applicable kernel constraints; no hardware runtime"
+    },
+    {
+      "name": "Strict SELinux neverallow",
+      "status": "FAIL",
+      "details": "KiProject mappings + munch vendor 316 errors; original mappings 314 errors"
+    },
+    {
+      "name": "Munch VNDK30 APEX",
+      "status": "PASS_STRUCTURE_ONLY",
+      "details": "572 ELF libraries, ZIP CRC PASS; source APEX pubkey bytes same as KiProject, signer trust NOT VERIFIED"
+    },
+    {
+      "name": "Donor system_ext VNDK30 manifest declaration",
+      "status": "MISSING",
+      "details": "Android17 original framework manifest declares VNDK34, not VNDK30. No spoofed declaration created."
+    },
+    {
+      "name": "Official libvintf checkvintf",
+      "status": "NOT_RUN",
+      "details": "APEX manifest fragments and complete runtime environment unavailable"
+    },
+    {
+      "name": "Android17 HAL/device boot",
+      "status": "NOT_TESTED"
+    }
+  ],
+  "doNotDeploy": true
+}

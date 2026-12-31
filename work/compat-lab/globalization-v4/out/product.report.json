@@ -1,0 +1,53 @@
+{
+  "status": "NON_FLASHABLE_V4_PRODUCT_IMAGE_PC_ONLY",
+  "source": "/img/product.img",
+  "sourceBytes": 4297646080,
+  "sourceSha256": "c2ed0cc716f5d77cf02d5aa46fdd56589335479b2e355024fac821332dd2313e",
+  "outputBytes": 4426354688,
+  "outputSha256": "5e3549df531115de6c08ad9ca70be0f8d4d93223fb8a0dee77f99963ef2cf1e1",
+  "inodesBefore": 2281,
+  "inodesAfter": 2284,
+  "createdDirectories": [
+    {
+      "path": "priv-app/PrebuiltGmsCoreVic",
+      "labelFrom": "priv-app/GmsCore",
+      "selinux": "u:object_r:system_file:s0",
+      "mode": "0o755"
+    }
+  ],
+  "overlay": [
+    {
+      "path": "etc/build.prop",
+      "replaced": true,
+      "labelFrom": "etc/build.prop",
+      "selinux": "u:object_r:system_file:s0",
+      "bytes": 14070,
+      "sha256": "775310ff5c639e4648493105fc5d343ed7fd8f2d47c6426a6c1dcbfa823fcd66"
+    },
+    {
+      "path": "etc/permissions/privapp-permissions-gmscore-munch.xml",
+      "replaced": false,
+      "labelFrom": "etc/permissions/privapp-permissions-product.xml",
+      "selinux": "u:object_r:system_file:s0",
+      "bytes": 27633,
+      "sha256": "64fe9ac88ce356bb3cdb147c95d97c1fb2d4540ca83bcdd6ec1a0b96e92e57a8"
+    },
+    {
+      "path": "priv-app/PrebuiltGmsCoreVic/PrebuiltGmsCoreVic.apk",
+      "replaced": false,
+      "labelFrom": "priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+      "selinux": "u:object_r:system_file:s0",
+      "bytes": 191214429,
+      "sha256": "ec44fa4d8f0a304f66f10b281568fa583acf9334bf14557b999740e2290e31d9"
+    }
+  ],
+  "unexpectedDifferences": [],
+  "unexpectedDifferenceCount": 0,
+  "missingApprovedPaths": [],
+  "badOverlayFiles": [],
+  "noBootImage": true,
+  "unsigned": true,
+  "phoneModified": false,
+  "notFlashable": true,
+  "features": "Filesystem magic number:                      0xE0F5E1E2\nFilesystem blocksize:                         4096\nFilesystem blocks:                            1080653\nFilesystem inode metadata start block:        0\nFilesystem shared xattr metadata start block: 0\nFilesystem root nid:                          40\nFilesystem lz4_max_distance:                  65535\nFilesystem sb_size:                           128\nFilesystem inode count:                       2284\nFilesystem created:                           Thu Jan  1 00:00:00 2009\nFilesystem compatible features:               sb_csum mtime \nFilesystem incompatible features:             lz4_0padding \nFilesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252\nRequired upstream Linux kernel version:       5.4\n"
+}

@@ -1,0 +1,143 @@
+{
+ "src": "work/compat-lab/product-v1-gl/overlay/etc/build.prop",
+ "src_sha256": "6e4fc37ac02b046830d18c0a7faf1efcc49e50a6ccc0599d2bcc48b25b883094",
+ "out": "work/compat-lab/m3-q4/product-overlay/etc/build.prop",
+ "out_sha256": "a5e51e018adae5d0c02f038cfe4b3b0da28a5b397860d6cc34e1278997ee05e9",
+ "out_bytes": 16440,
+ "vs_m4": {
+  "removed": {
+   "persist.sys.stability.mi_ric": "false",
+   "dalvik.vm.dex2oat-threads": "4",
+   "dalvik.vm.background-dex2oat-threads": "2",
+   "dalvik.vm.boot-dex2oat-threads": "8",
+   "dalvik.vm.image-dex2oat-threads": "8",
+   "ro.surface_flinger.set_idle_timer_ms": "1000",
+   "ro.surface_flinger.set_touch_timer_ms": "1000",
+   "ro.surface_flinger.set_display_power_timer_ms": "1000"
+  },
+  "changed": {
+   "debug.sf.disable_backpressure": [
+    "0",
+    "1"
+   ],
+   "ro.config.miui_otamonitor_enable": [
+    "false",
+    "true"
+   ]
+  },
+  "added": {
+   "persist.sys.brightmillet.enable": "false",
+   "persist.sys.millet.handshake": "false",
+   "persist.sys.millet.cgroup1": "false",
+   "persist.sys.millet.newversion": "false"
+  }
+ },
+ "vs_donor": [
+  {
+   "key": "persist.miui.density_v2",
+   "donor": "520",
+   "new": "440",
+   "source": "stock-munch",
+   "reason": "stock munch product build.prop 440 (6.67in 1080x2400)"
+  },
+  {
+   "key": "persist.sys.brightmillet.enable",
+   "donor": null,
+   "new": "false",
+   "source": "project",
+   "reason": "kernel v6 has no Millet driver; stock vendor sets true"
+  },
+  {
+   "key": "persist.sys.millet.cgroup1",
+   "donor": null,
+   "new": "false",
+   "source": "project",
+   "reason": "kernel v6 has no Millet driver; stock vendor sets true"
+  },
+  {
+   "key": "persist.sys.millet.handshake",
+   "donor": null,
+   "new": "false",
+   "source": "project",
+   "reason": "kernel v6 has no Millet driver; stock vendor sets true"
+  },
+  {
+   "key": "persist.sys.millet.newversion",
+   "donor": null,
+   "new": "false",
+   "source": "project",
+   "reason": "kernel v6 has no Millet driver; stock vendor sets true"
+  },
+  {
+   "key": "persist.sys.powmillet.enable",
+   "donor": "true",
+   "new": "false",
+   "source": "project",
+   "reason": "kernel v6 has no Millet driver (Q3)"
+  },
+  {
+   "key": "persist.sys.usap_pool_enabled",
+   "donor": "true",
+   "new": "false",
+   "source": "stock-munch",
+   "reason": "stock munch product build.prop false"
+  },
+  {
+   "key": "persist.traced.enable",
+   "donor": null,
+   "new": "0",
+   "source": "project",
+   "reason": "traced vsock restart loop on 4.19 (CP-0587)"
+  },
+  {
+   "key": "ro.product.locale",
+   "donor": "en-GB",
+   "new": "vi-VN",
+   "source": "owner",
+   "reason": "Vietnamese locale"
+  },
+  {
+   "key": "ro.product.product.brand",
+   "donor": "Xiaomi",
+   "new": "Redmi",
+   "source": "owner",
+   "reason": "munch identity"
+  },
+  {
+   "key": "ro.product.product.device",
+   "donor": "miproduct",
+   "new": "munch",
+   "source": "owner",
+   "reason": "munch identity"
+  },
+  {
+   "key": "ro.product.product.manufacturer",
+   "donor": "QUALCOMM",
+   "new": "Xiaomi",
+   "source": "owner",
+   "reason": "munch identity"
+  },
+  {
+   "key": "ro.product.product.model",
+   "donor": "miproduct",
+   "new": "22021211RC",
+   "source": "owner",
+   "reason": "munch identity"
+  },
+  {
+   "key": "ro.product.product.name",
+   "donor": "miproduct_pudding",
+   "new": "munch",
+   "source": "owner",
+   "reason": "munch identity"
+  },
+  {
+   "key": "ro.sf.lcd_density",
+   "donor": "520",
+   "new": "440",
+   "source": "stock-munch",
+   "reason": "stock munch product build.prop 440"
+  }
+ ],
+ "unknown_source": []
+}

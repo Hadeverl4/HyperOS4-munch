@@ -1,0 +1,194 @@
+{
+  "status": "M10_12_ORIGINAL_STOCK_KO_PINNED_BUILD_AND_LINKER_AUDITED_NOT_RUNTIME_EQUIVALENT",
+  "pinnedKernelCommit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "pinnedSourceRepo": "LineageOS/android_kernel_xiaomi_sm8250",
+  "pinnedGitBlobCount": 17,
+  "sourceBundleSha256": "484ae49c0744055f029e713243f23c28cb3e2eaccdcb33f1189829d567526b74",
+  "previousM9ReportSha256": "158d52d6b92a0fefcbeb4133bcb67f40a0a0133e2ec253da010e26b0a0fff042",
+  "trialKernelImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "trialSystemMapSha256": "b2dd522dbc966d093d3f7e59fcde37e6940a127809e7509735b7ef94440d7eb7",
+  "originalTwelveNameSourceTriageCount": 12,
+  "originalTwelveRuntimeValidatedCount": 0,
+  "classificationCounts": {
+    "EXACT_FAMILY_BUILTIN_KBUILD_AND_PROBE_SOURCE_ONLY": 2,
+    "GENERIC_QCA_BUILTIN_VARIANT_NOT_EQUIVALENT": 2,
+    "NO_EXACT_MATCH_IN_PINNED_SOURCE_SET": 3,
+    "PINNED_KBUILD_CONFIG_NOT_DECLARED": 1,
+    "PINNED_KBUILD_DISABLED": 3,
+    "SOURCE_KBUILD_CONFIG_M_NOT_BUILTIN": 1
+  },
+  "rows": [
+    {
+      "name": "fpc1540.ko",
+      "category": "EXACT_FAMILY_BUILTIN_KBUILD_AND_PROBE_SOURCE_ONLY",
+      "evidence": {
+        "config": "CONFIG_FINGERPRINT_FPC",
+        "value": "y",
+        "kbuild": "drivers/input/fingerprint/fpc/Makefile",
+        "object": "fpc1020_tee.o",
+        "source": "drivers/input/fingerprint/fpc/fpc1020_tee.c",
+        "probe": "fpc1020_probe",
+        "linkedSymbol": "ffffff8010d2eb7c t fpc1020_probe",
+        "exactOriginalSensorAndBiometricHALRuntimeVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "gf_spi.ko",
+      "category": "EXACT_FAMILY_BUILTIN_KBUILD_AND_PROBE_SOURCE_ONLY",
+      "evidence": {
+        "config": "CONFIG_FINGERPRINT_GOODIX",
+        "value": "y",
+        "kbuild": "drivers/input/fingerprint/goodix/Makefile",
+        "object": "gf_spi.o",
+        "source": "drivers/input/fingerprint/goodix/gf_spi.c",
+        "probe": "gf_probe",
+        "linkedSymbol": "ffffff8010d30eb4 t gf_probe",
+        "exactOriginalSensorAndBiometricHALRuntimeVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "gspca_main.ko",
+      "category": "SOURCE_KBUILD_CONFIG_M_NOT_BUILTIN",
+      "evidence": {
+        "config": "CONFIG_USB_GSPCA",
+        "value": "m",
+        "kbuild": "drivers/media/usb/gspca/Makefile",
+        "originalKoCompatible": false,
+        "trialKoArtifactValidated": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "llcc_perfmon.ko",
+      "category": "PINNED_KBUILD_DISABLED",
+      "evidence": {
+        "config": "CONFIG_QCOM_LLCC_PERFMON",
+        "value": "n",
+        "kbuild": "drivers/soc/qcom/Makefile",
+        "object": "llcc_perfmon.o",
+        "trialKernelConfiguredToBuildExactDriver": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "mpq-adapter.ko",
+      "category": "PINNED_KBUILD_DISABLED",
+      "evidence": {
+        "config": "CONFIG_DVB_MPQ",
+        "value": "n",
+        "kbuild": "drivers/media/platform/msm/dvb/adapter/Makefile",
+        "object": "mpq-adapter.o",
+        "trialKernelConfiguredToBuildExactDriver": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "mpq-dmx-hw-plugin.ko",
+      "category": "PINNED_KBUILD_CONFIG_NOT_DECLARED",
+      "evidence": {
+        "config": "CONFIG_DVB_MPQ_DEMUX",
+        "value": "NOT_DECLARED",
+        "kbuild": "drivers/media/platform/msm/dvb/demux/Makefile",
+        "object": "mpq-dmx-hw-plugin.o",
+        "trialKernelConfiguredToBuildExactDriver": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "rdbg.ko",
+      "category": "PINNED_KBUILD_DISABLED",
+      "evidence": {
+        "config": "CONFIG_MSM_RDBG",
+        "value": "n",
+        "kbuild": "drivers/char/Makefile",
+        "object": "rdbg.o",
+        "trialKernelConfiguredToBuildExactDriver": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "qca_cld3_qca6390.ko",
+      "category": "GENERIC_QCA_BUILTIN_VARIANT_NOT_EQUIVALENT",
+      "evidence": {
+        "genericConfig": "CONFIG_QCA_CLD_WLAN",
+        "value": "y",
+        "linkedGenericSymbol": "ffffff8010f9a5a0 T hdd_wlan_startup",
+        "exactQCA6390Or6490FirmwareBoardVariantVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "qca_cld3_qca6490.ko",
+      "category": "GENERIC_QCA_BUILTIN_VARIANT_NOT_EQUIVALENT",
+      "evidence": {
+        "genericConfig": "CONFIG_QCA_CLD_WLAN",
+        "value": "y",
+        "linkedGenericSymbol": "ffffff8010f9a5a0 T hdd_wlan_startup",
+        "exactQCA6390Or6490FirmwareBoardVariantVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "fragmentize.ko",
+      "category": "NO_EXACT_MATCH_IN_PINNED_SOURCE_SET",
+      "evidence": {
+        "absenceFrom17SelectedPinnedFilesDoesNotProveSourceAbsent": true,
+        "preciseKbuildOrLinkedProbeVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "lcd.ko",
+      "category": "NO_EXACT_MATCH_IN_PINNED_SOURCE_SET",
+      "evidence": {
+        "absenceFrom17SelectedPinnedFilesDoesNotProveSourceAbsent": true,
+        "preciseKbuildOrLinkedProbeVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    },
+    {
+      "name": "sla.ko",
+      "category": "NO_EXACT_MATCH_IN_PINNED_SOURCE_SET",
+      "evidence": {
+        "absenceFrom17SelectedPinnedFilesDoesNotProveSourceAbsent": true,
+        "preciseKbuildOrLinkedProbeVerified": false
+      },
+      "originalKoAbiCompatible": false,
+      "driverRuntimeEquivalentProven": false,
+      "initActionSafeToRewrite": false
+    }
+  ],
+  "original44KOsDirectlyCompatible": false,
+  "original28InitActionsMigrated": false,
+  "trialGspcaBuiltAndStagedModuleVerified": false,
+  "fullDeviceFingerprintProbeAndHALVerified": false,
+  "wlanBothVariantFirmwareVerified": false,
+  "noKernelOrOriginalInitOrFirmwareChanges": true,
+  "noPhoneActions": true,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_12_KO_SOURCES_NOT_DRIVER_RUNTIME_OR_INIT_MODULE_EQUIVALENCE"
+}

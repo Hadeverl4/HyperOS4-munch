@@ -1,0 +1,16 @@
+# Workspace cleanup M2.8 2026-11-26 21:28:46 +0700 - deleted superseded intermediates (size path)
+3413553152 work/compat-lab/product-v15/out/product.img
+3259604992 work/compat-lab/product-v16/out/product.img
+3243438080 work/compat-lab/product-v17/out/product.img
+3214848000 work/compat-lab/product-v19/out/product.img
+3214950400 work/compat-lab/product-v20/out/product.img
+855916544 work/compat-lab/system_ext-v3/out/system_ext.img
+856018944 work/compat-lab/system_ext-v4/out/system_ext.img
+856018944 work/compat-lab/system_ext-v5/out/system_ext.img
+348097160 work/compat-lab/m28-brightness/settings-smali/ (analysis dump, regenerable)
+306905456 work/compat-lab/m28-brightness/sysui-smali/ (analysis dump, regenerable)
+69374235 work/compat-lab/m28-brightness/product-overlays/ (analysis dump, regenerable)
+264382306 work/compat-lab/m28-camera/smali/ (analysis dump, regenerable)
+0 work/compat-lab/m28-camera/smali67/ (analysis dump, regenerable)
+173162 work/compat-lab/m28-camera/fw/ (analysis dump, regenerable)
+total 19.9 GB

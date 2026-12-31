@@ -1,0 +1,17 @@
+UUID=b5f20179-7d47-5db9-9c1a-362bd3163268
+{
+ "name": "product",
+ "sourceBytes": 3939577856,
+ "outputBytes": 3816583168,
+ "inodesBefore": 2212,
+ "inodesAfter": 2194,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              b5f20179-7d47-5db9-9c1a-362bd3163268"
+ ]
+}
+OK product

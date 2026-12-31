@@ -1,0 +1,10 @@
+{
+  "status": "M7_PINNED_MUNCH_BATTERY_PROFILE_SOURCE_ONLY",
+  "repository": "LineageOS/android_kernel_xiaomi_sm8250",
+  "commit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "path": "arch/arm64/boot/dts/vendor/qcom/jeita-step-cfg-munch.dtsi",
+  "gitBlobSha1": "0e6873d0e5cd8f05271c602a465dee26402f4afe",
+  "content": "/* Copyright (c) 2018-2019, The Linux Foundation. All rights reserved.\n *\n * This program is free software; you can redistribute it and/or modify\n * it under the terms of the GNU General Public License version 2 and\n * only version 2 as published by the Free Software Foundation.\n *\n * This program is distributed in the hope that it will be useful,\n * but WITHOUT ANY WARRANTY; without even the implied warranty of\n * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\n * GNU General Public License for more details.\n */\n\nqcom,psyche {\n\t/* j1 jeita, step charge and other important charging parameters */\n\tqcom,fastchg-current-ma = <12400>;\n\tqcom,jeita-fcc-ranges = <(-100)  0  1000000\n\t\t\t\t1  50    2200000\n\t\t\t\t51  100  3080000\n\t\t\t\t101 150  5280000\n\t\t\t\t151 480  12400000\n\t\t\t\t481 580  2200000>;\n\tqcom,jeita-fv-ranges = <(-100)  0   4450000\n\t\t\t\t1   50   4450000\n\t\t\t\t51  100  4450000\n\t\t\t\t101 150  4450000\n\t\t\t\t151 480  4480000\n\t\t\t\t481 580  4100000>;\n\tqcom,step-chg-ranges = <3000000  3349000  1000000\n\t\t\t\t3350000  4200000  12400000\n\t\t\t\t4201000  4300000  8220000\n\t\t\t\t4301000  4400000  6900000\n\t\t\t\t4401000  4480000  5580000>;\n\tqcom,cold-step-chg-ranges = <3000000  4199000  1000000\n\t\t\t\t4200000  4450000  660000>;\n\tqcom,jeita-too-hot = <580>;\n\tqcom,jeita-too-cold = <(-100)>;\n\tqcom,jeita-warm-th= <480>;\n\tqcom,jeita-cool-th= <150>;\n\tqcom,ocv-based-step-chg;\n\tqcom,taper-fcc;\n\tqcom,use-bq-pump;\n\tqcom,use-ext-gauge;\n\tqcom,max-voltage-uv = <4490000>;//for fv\n\tqcom,batt-id-kohm = <100>;\n\tqcom,battery-type = \"L10A_profile\";\n};\n",
+  "notFlashable": true,
+  "activeBatteryProfileUnknown": true
+}

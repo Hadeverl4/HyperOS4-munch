@@ -1,0 +1,23 @@
+﻿[00:16:21] state before: adb device, uname 4.19.325-Ki-kernel-v1.6
+[00:16:21] RUN: adb reboot bootloader (owner consent "Dong y set_active a", 2026-12-08)
+[00:16:36] bootloader reachable: True
+[00:16:36] before product: munch
+[00:16:36] before current-slot: a
+[00:16:36] before unlocked: yes
+[00:16:36] before slot-retry-count:a: 4
+[00:16:36] before slot-unbootable:a: no
+[00:16:36] before slot-successful:a: no
+[00:16:36] before slot-retry-count:b: 7
+[00:16:36] before slot-unbootable:b: no
+[00:16:36] before slot-successful:b: no
+[00:16:43] RUN: fastboot set_active a
+[00:16:43] set_active a: Setting current slot to 'a'                        OKAY [  0.010s] | Finished. Total time: 0.014s
+[00:16:43] after current-slot: a
+[00:16:43] after slot-retry-count:a: 7
+[00:16:43] after slot-unbootable:a: no
+[00:16:43] after slot-successful:a: no
+[00:16:43] after slot-retry-count:b: 7
+[00:16:44] after slot-unbootable:b: no
+[00:16:48] RUN: fastboot reboot
+[00:16:49] reboot: Rebooting                                          OKAY [  0.001s] | Finished. Total time: 0.002s
+[00:17:28] after reboot: boot_completed=1 after ~31 s; 4.19.325-Ki-kernel-v1.6 | _a | bootloader | 00:17:29 up 0 min,  0 users,  load average: 5.71, 1.30, 0.43

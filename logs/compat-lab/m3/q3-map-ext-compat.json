@@ -1,0 +1,52 @@
+{
+ "inputs": {
+  "old": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/stock-upper/system_ext/etc/selinux/mapping/30.0.compat.cil",
+   "3bdbe8ff649d2514e12ef28f56f85a673ddf64497aa55e4f273eadc358869355"
+  ],
+  "bridge": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system_ext/etc/selinux/mapping/34.0.cil",
+   "10f758a84616f76adcefe8ecb4a1ab5b9b290aac0ef0a95594ec32b593b6e207"
+  ],
+  "policy": [
+   [
+    "D:/HyperOS4-munch/work/compat-lab/m4-gates/sel/plat/plat_sepolicy.cil",
+    "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+   ],
+   [
+    "D:/HyperOS4-munch/work/compat-lab/m4-gates/sel/ext/system_ext_sepolicy.cil",
+    "1802b2cd41e9eb3282a64d3adb98035962bf39b2d3807dc793a92c5f1f9a731e"
+   ]
+  ],
+  "also31": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system_ext/etc/selinux/mapping/31.0.cil",
+   "b40f003af651b289b0dc433cd215afcc2b2dbf566e4223f881d76d1260726a30"
+  ],
+  "compat31": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system_ext/etc/selinux/mapping/31.0.compat.cil",
+   "bc162a6f83a1bb766bec52cd43462c426aff435651c05c4e7605908406a1d784"
+  ]
+ },
+ "addedFrom31": {},
+ "definedTypesInA17Policy": 4835,
+ "bridgeEntries": 47,
+ "bridgeStubs": 0,
+ "membersMappedThroughBridge": 0,
+ "membersRenamedOrSplit": {},
+ "membersKeptDefined": 0,
+ "membersDropped": {},
+ "oldStubsDropped": [],
+ "oldStubsKept": [],
+ "stubsAddedFromBridge": [],
+ "typeattributeDropped": [],
+ "setsEmptied": [],
+ "otherStatements": 0,
+ "addedFromCompat31": [],
+ "bridgeMembersUndefined": [],
+ "output": [
+  "D:/HyperOS4-munch/work/compat-lab/m3-q3/sel/map_ext/30.0.compat.cil",
+  "97ce346d81e05859d70c550075808293e346dfd67c0edfe7874e4a274fbb512c",
+  0
+ ],
+ "membersDroppedCount": 0
+}

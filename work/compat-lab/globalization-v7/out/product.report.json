@@ -1,0 +1,57 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "bd9df28453c0ae70aea46241beff7ae87ac1adb6d25bb03ca220aab26a757e33",
+ "sourceBytes": 4484890624,
+ "outputBytes": 4242051072,
+ "outputSha256": "ddc1fdbffa005004a59ec21839470ef05ab0950fe042d8639ea6fc5bed351556",
+ "inodesBefore": 2381,
+ "inodesAfter": 2365,
+ "overlay": [],
+ "removed": [
+  {
+   "path": "data-app/wps-lite",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/BaiduIME",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/iFlytekIME",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIVirtualSim",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/VoiceAssistProxy",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIXiaoAiSpeechEngine",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/OS4VipAccount",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIMiDrive",
+   "inodes": 2
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

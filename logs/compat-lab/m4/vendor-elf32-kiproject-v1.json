@@ -1,0 +1,54 @@
+{
+ "elf32_exec": [
+  "bin/antdtx",
+  "bin/wifidisplayhalservice",
+  "bin/vsimd",
+  "bin/mm-vidc-omx-test",
+  "bin/boringssl_self_test32",
+  "bin/hw/vendor.qti.media.c2@1.0-service",
+  "bin/hw/android.hardware.cas@1.2-service",
+  "bin/hw/android.hardware.audio.service",
+  "bin/hw/android.hardware.media.omx@1.0-service"
+ ],
+ "elf64_exec": 225,
+ "elf32_lib": 908,
+ "elf64_lib": 975,
+ "services32": [
+  [
+   "vendor.antdtx",
+   "/vendor/bin/antdtx"
+  ],
+  [
+   "vendor.cas-hal-1-2",
+   "/vendor/bin/hw/android.hardware.cas@1.2-service"
+  ],
+  [
+   "vendor-qti-media-c2-hal-1-0",
+   "/vendor/bin/hw/vendor.qti.media.c2@1.0-service"
+  ],
+  [
+   "boringssl_self_test32_vendor",
+   "/vendor/bin/boringssl_self_test32"
+  ],
+  [
+   "vendor.media.omx",
+   "/vendor/bin/hw/android.hardware.media.omx@1.0-service"
+  ],
+  [
+   "vendor.vsimservice",
+   "/vendor/bin/vsimd"
+  ],
+  [
+   "vendor.audio-hal",
+   "/vendor/bin/hw/android.hardware.audio.service"
+  ],
+  [
+   "wifidisplayhalservice",
+   "/vendor/bin/wifidisplayhalservice"
+  ],
+  [
+   "vendor.audio-hal",
+   "/vendor/bin/hw/android.hardware.audio.service"
+  ]
+ ]
+}

@@ -1,0 +1,112 @@
+{
+  "status": "M4_FIRST_STAGE_METADATA_EXT4_FSCK_RUNTIME_PATH_UNKNOWN",
+  "vendorBootOriginalSha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4",
+  "vendorBootFstabSha256": "c132ed1cdfbbe72f0ccbce9fd29ac0ef039e410c09bbcfeb27a64f6f413a4cff",
+  "vendorPartitionFstabSha256": "c132ed1cdfbbe72f0ccbce9fd29ac0ef039e410c09bbcfeb27a64f6f413a4cff",
+  "vendorBootAndPartitionFstabsIdentical": true,
+  "vendorBootFirstStageMountRows": 13,
+  "vendorPartitionFirstStageMountRows": 13,
+  "metadataFirstStageCheck": {
+    "line": 73,
+    "device": "/dev/block/by-name/metadata",
+    "mount": "/metadata",
+    "fs": "ext4",
+    "mountFlags": "noatime,nosuid,nodev,discard",
+    "fsMgrFlags": "wait,check,formattable,wrappedkey,first_stage_mount",
+    "firstStage": true,
+    "check": true
+  },
+  "metadataCheckDependencyIsPresent": true,
+  "stockBootFstabE2fsckInRamdisk": true,
+  "stockBootE2fsckSha256": "f8d904521f8e0941dd76520eff57943166ad2c9b500be25951283fa11a62d739",
+  "stockBootE2fsckBytes": 1102712,
+  "stockBootE2fsckELF": {
+    "ELFClass": "ELF64",
+    "machine": "AArch64",
+    "neededLibraries": [],
+    "neededCount": 0,
+    "dynamicLoader": []
+  },
+  "m3A17GenericInitE2fsckPresent": false,
+  "donorAndroid17InitBootE2fsckPresent": false,
+  "donorAndroid17SystemE2fsckSha256": "5c4b2f39e3adf5c21ae1fcf9b1fae13ad03571e5fa8107b771bc3f903d0f63dc",
+  "donorAndroid17SystemE2fsckBytes": 284336,
+  "donorAndroid17SystemE2fsckELF": {
+    "ELFClass": "ELF64",
+    "machine": "AArch64",
+    "neededLibraries": [
+      "libext2fs.so",
+      "libext2_blkid.so",
+      "libext2_com_err.so",
+      "libext2_uuid.so",
+      "libext2_quota.so",
+      "libext2_e2p.so",
+      "libc++.so",
+      "libc.so",
+      "libdl.so"
+    ],
+    "neededCount": 9,
+    "dynamicLoader": []
+  },
+  "donorAndroid17E2fsckNeededLocationHints": {
+    "libext2fs.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "96b946f7d9447f852f3117197138ace28a86d4d0812df351af81955095a542e5",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libext2_blkid.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "fdf0060b438f8103275dcff07777a17088c35eb778bedf639fc3c5f87fad8e90",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libext2_com_err.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "de70a951e73151df076bc19273baab4fe680c8956b2f86442d4b523592002d1d",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libext2_uuid.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "db6bec3127785ff1f4c06b5e3e5e4bfcbd5f563bcd0b3f51017273ec6cd5be45",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libext2_quota.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "0d4756e6303b4465c1ab9272143abe2af2516570d94624a27aea9ab86408eab2",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libext2_e2p.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "77470d706d053f82d3abd65afded4e18758c447d72290412aee8fa71b9d84148",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libc++.so": {
+      "foundInDonorSystemLib64": true,
+      "donorSystemLibrarySha256": "cb118e98c74d3454858921123b9b51ba13df9cad7dfa141dd892c453661a4d78",
+      "mayBeProvidedByAnAPEX": false
+    },
+    "libc.so": {
+      "foundInDonorSystemLib64": false,
+      "donorSystemLibrarySha256": null,
+      "mayBeProvidedByAnAPEX": true
+    },
+    "libdl.so": {
+      "foundInDonorSystemLib64": false,
+      "donorSystemLibrarySha256": null,
+      "mayBeProvidedByAnAPEX": true
+    }
+  },
+  "originalStockBootE2fsckExecuted": false,
+  "donorAndroid17E2fsckExecuted": false,
+  "postSystemMountMayMakeSystemToolAvailable": true,
+  "actualFirstStageFsckToolResolutionAndOrderUnknown": true,
+  "firstStageBootValidated": false,
+  "sourceVendorBootAndFstabChanged": false,
+  "notFlashable": true,
+  "notes": [
+    "The actual stock vendor_boot first_stage_ramdisk/fstab.qcom has /metadata ext4 wait,check,formattable,wrappedkey,first_stage_mount and is the first-stage source of truth.",
+    "Stock boot generic ramdisk embeds first_stage_ramdisk/system/bin/e2fsck. M3 A17 generic CPIO does not embed it.",
+    "Donor Android17 system/bin/e2fsck exists but has dynamic linker dependencies, may require mounted /system/APEX before use. CPIO absence does NOT establish boot failure.",
+    "Do not transplant stock A14 e2fsck or donor dynamic binary into M3 generic ramdisk before verifying Android17 init/fs_mgr executable path and actual linker namespaces.",
+    "No filesystem check was actually run; running e2fsck on userdata or metadata is not authorized."
+  ]
+}

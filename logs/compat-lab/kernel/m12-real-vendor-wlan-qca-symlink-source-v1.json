@@ -1,0 +1,108 @@
+{
+  "status": "M12_AUTHENTIC_VENDOR_WLAN_QCA6390_6490_EROFS_SYMLINK_TARGETS_RECONCILED_SOURCE_ONLY",
+  "originalVendorSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "completeVendorIndexReportSha256": "0b20442c6ac2765cba5577668b2175c39c09eb9c821994da1fc76fffc6d58f26",
+  "vendorEtcWifiSourceDirectoryFiles": 10,
+  "originalWlanVariantSymlinks": [
+    {
+      "variant": "qca6390",
+      "configLinkTarget": "/vendor/etc/wifi/qca6390/WCNSS_qcom_cfg.ini",
+      "targetInOriginalVendorImage": true,
+      "sourceSymlinkVerified": true,
+      "originalDTSSelectedBoardVariantUnknown": true
+    },
+    {
+      "variant": "qca6490",
+      "configLinkTarget": "/vendor/etc/wifi/qca6490/WCNSS_qcom_cfg.ini",
+      "targetInOriginalVendorImage": false,
+      "sourceSymlinkVerified": true,
+      "originalDTSSelectedBoardVariantUnknown": true
+    }
+  ],
+  "resolvedSourceSymlinks": [
+    {
+      "originalPath": "firmware/wlan/qca_cld/qca6390/WCNSS_qcom_cfg.ini",
+      "target": "/vendor/etc/wifi/qca6390/WCNSS_qcom_cfg.ini",
+      "sourceInodeNid": 8528888,
+      "sourceSymlinkSize": 43,
+      "sourceSymlinkSha256": "18ff427b202e66070f5d30193bea3c7c86f0678f38dc74de8d3631fc2b17eb7a",
+      "targetCategory": "VENDOR_SOURCE_SYMLINK_TARGET_PRESENT",
+      "targetWithinVendorPath": "etc/wifi/qca6390/WCNSS_qcom_cfg.ini",
+      "vendorImageHasExactTarget": true,
+      "resolvedInRealDeviceRuntime": false
+    },
+    {
+      "originalPath": "firmware/wlan/qca_cld/qca6390/wlan_mac.bin",
+      "target": "/mnt/vendor/persist/wlan/wlan_mac.bin",
+      "sourceInodeNid": 8528891,
+      "sourceSymlinkSize": 37,
+      "sourceSymlinkSha256": "8aeb1576a3540d30160980f640393480e1171acca6e030fa1956301bd4d92206",
+      "targetCategory": "RUNTIME_MOUNT_OUTSIDE_VENDOR_SOURCE_UNINSPECTED",
+      "targetWithinVendorPath": null,
+      "vendorImageHasExactTarget": null,
+      "resolvedInRealDeviceRuntime": false
+    },
+    {
+      "originalPath": "firmware/wlan/qca_cld/qca6490/WCNSS_qcom_cfg.ini",
+      "target": "/vendor/etc/wifi/qca6490/WCNSS_qcom_cfg.ini",
+      "sourceInodeNid": 8506821,
+      "sourceSymlinkSize": 43,
+      "sourceSymlinkSha256": "73e244fb37d2d6ae0688a2b0a6fdd77dcd2a3f353a5e446c1ef2d6ea2307fcb0",
+      "targetCategory": "VENDOR_SOURCE_SYMLINK_TARGET_NOT_IN_STOCK_VENDOR",
+      "targetWithinVendorPath": "etc/wifi/qca6490/WCNSS_qcom_cfg.ini",
+      "vendorImageHasExactTarget": false,
+      "resolvedInRealDeviceRuntime": false
+    },
+    {
+      "originalPath": "firmware/wlan/qca_cld/qca6490/wlan_mac.bin",
+      "target": "/mnt/vendor/persist/wlan/wlan_mac.bin",
+      "sourceInodeNid": 8506824,
+      "sourceSymlinkSize": 37,
+      "sourceSymlinkSha256": "8aeb1576a3540d30160980f640393480e1171acca6e030fa1956301bd4d92206",
+      "targetCategory": "RUNTIME_MOUNT_OUTSIDE_VENDOR_SOURCE_UNINSPECTED",
+      "targetWithinVendorPath": null,
+      "vendorImageHasExactTarget": null,
+      "resolvedInRealDeviceRuntime": false
+    },
+    {
+      "originalPath": "firmware/wlan/qca_cld/WCNSS_qcom_cfg.ini",
+      "target": "/vendor/etc/wifi/WCNSS_qcom_cfg.ini",
+      "sourceInodeNid": 8528880,
+      "sourceSymlinkSize": 35,
+      "sourceSymlinkSha256": "f06e5dd25de8ef5e16f5dc5a57ae6e3b4e1d48950b89d46707dd5c9ba81a153b",
+      "targetCategory": "VENDOR_SOURCE_SYMLINK_TARGET_NOT_IN_STOCK_VENDOR",
+      "targetWithinVendorPath": "etc/wifi/WCNSS_qcom_cfg.ini",
+      "vendorImageHasExactTarget": false,
+      "resolvedInRealDeviceRuntime": false
+    },
+    {
+      "originalPath": "firmware/wlanmdsp.otaupdate",
+      "target": "/data/vendor/firmware/wlanmdsp.mbn",
+      "sourceInodeNid": 8506827,
+      "sourceSymlinkSize": 34,
+      "sourceSymlinkSha256": "65078e4e7855427c5b1440813c4abe584454373b65f76179fe43f7905abd2bd7",
+      "targetCategory": "RUNTIME_MOUNT_OUTSIDE_VENDOR_SOURCE_UNINSPECTED",
+      "targetWithinVendorPath": null,
+      "vendorImageHasExactTarget": null,
+      "resolvedInRealDeviceRuntime": false
+    }
+  ],
+  "sourceTargetCounts": {
+    "vendorSourceValid": 1,
+    "vendorSourceMissing": 2,
+    "externalRuntimePaths": 3
+  },
+  "originalVendorHasFingerprintFpcAndGoodixHalLib64": true,
+  "originalVendorFingerprintAndWifiServiceExecutablesPresentAsCompressedEROFInodes": true,
+  "compressedVendorServiceELFNeededDependenciesExtracted": false,
+  "qca6490ExactConfigTargetMissingInOriginalVendorImage": true,
+  "genericWcnssExactConfigTargetMissingInOriginalVendorImage": true,
+  "absenceInStockVendorDoesNotProveRuntimePathUnavailable": true,
+  "selectedWlanChipsetVariantUnknown": true,
+  "userPersistWlanMacContentAccessed": false,
+  "deviceRuntimeWifiFirmwareSelectedAndVerified": false,
+  "noFirmwareBinaryOrKernelOrInitAltered": true,
+  "noDeviceAccess": true,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_WLAN_QCA_VARIANT_VENDOR_LINK_TARGET_ABSENCE_AND_RUNTIME_NOT_VERIFIED"
+}

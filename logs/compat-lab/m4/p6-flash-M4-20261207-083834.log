@@ -1,0 +1,5 @@
+﻿[08:38:34] === flash-m4.ps1 Set=M4 Execute=False SkipWipe=False ===
+[08:38:39] OK sha256 system-v1-gl\out\system.img
+[08:38:42] OK sha256 system_ext-v1-gl\out\system_ext.img
+[08:39:00] OK sha256 product-v1-gl\out\product.img
+[08:39:06] OK sha256 mi_ext-v1-gl\mi_ext_v1_gl.zip

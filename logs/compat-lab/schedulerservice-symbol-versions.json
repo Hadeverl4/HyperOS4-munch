@@ -1,0 +1,37 @@
+{
+  "scope": "Static GNU nm version-qualified symbol names on donor framework, Bionic and stock scheduler overlay",
+  "status": "STATIC_VERSIONED_SYMBOL_DIAGNOSTIC_NOT_ANDROID_LINKER_PASS",
+  "providers": {
+    "libc++.so": "cb118e98c74d3454858921123b9b51ba13df9cad7dfa141dd892c453661a4d78",
+    "libcutils.so": "09ea7e79326ee62d7a35a14703456f2285b805dd3854ab35e489415dafb7fa32",
+    "libhidlbase.so": "d9f3447e3cfea742ac8eeb58eac5eb8f7646613d6882f109de029224122fcd7f",
+    "liblog.so": "601494f5b7a4d282eed1effadf8b40097b4182298de7e0bbc6a7ec69bda5667d",
+    "libmediautils.so": "208eb697aafedb39128e07ebcb1d5a5c18fe8009fa5dd490a4c07c500971bb15",
+    "libutils.so": "6bc35b75712c4fd262dd4fa2c297de532ad5f0ef0d7ecd3f5f3fa479abdbba57",
+    "libc.so": "b963b539545b64aa8fbcaed3228d04bcb6466bfd47055aa16e4ccdcadfdc461e",
+    "libm.so": "646b2a1cab7cb7b035df3fe9f7beee11ab22d5e6bd6dc7d66e96e2429a05586e",
+    "libdl.so": "9805c2a013d994bdefc1c124027c53de81060afc901d2188b6eafdf6783140d4",
+    "android.frameworks.schedulerservice@1.0.so": "05f820261a11c435b2bd80f1f229ae5e21fbcf95d1528ffa3994dc9328e7c47b",
+    "libschedulerservicehidl.so": "40d7089c683905bee9f9b7268e1e1d5318a1f300225df3f5d18deb912bbc4dce"
+  },
+  "perLibrary": {
+    "android.frameworks.schedulerservice@1.0.so": {
+      "undefinedCount": 146,
+      "versionedUndefinedCount": 7,
+      "unresolvedWithOverlayCount": 0,
+      "missingSamples": []
+    },
+    "libschedulerservicehidl.so": {
+      "undefinedCount": 31,
+      "versionedUndefinedCount": 1,
+      "unresolvedWithOverlayCount": 0,
+      "missingSamples": []
+    }
+  },
+  "limits": [
+    "GNU nm version matching is approximate and not a linker relocation, namespace or RTLD runtime test.",
+    "Symbol API may be binary-incompatible even with matching name and GNU version.",
+    "Overlay is theoretical, not installed in Android17 donor or tested on a phone.",
+    "Original donor firmware, munch images and source ELF files remain untouched."
+  ]
+}

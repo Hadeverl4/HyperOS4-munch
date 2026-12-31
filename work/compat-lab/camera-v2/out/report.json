@@ -1,0 +1,8 @@
+{
+ "status": "PC_PATCH_NOT_ON_DEVICE",
+ "class": "com/xiaomi/compat/camera2/CameraConstructCompat.smali",
+ "classes_in_dex": 7369,
+ "dex_version": "039",
+ "dex_bytes": 8658424,
+ "dex_sha256": "830aa331e250a8259e1aae13e6d13c13bdbcc33a9ef4b919d4842d477a7aafea"
+}

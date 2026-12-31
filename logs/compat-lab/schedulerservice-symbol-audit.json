@@ -1,0 +1,90 @@
+{
+  "status": "STATIC_SYMBOL_NAME_DIAGNOSTIC_NOT_RUNTIME_ABI_PASS",
+  "sourceAudit": "logs/compat-lab/schedulerservice-abi-audit.json",
+  "providers": {
+    "libc++.so": {
+      "sha256": "cb118e98c74d3454858921123b9b51ba13df9cad7dfa141dd892c453661a4d78",
+      "path": "/donor/system/lib64/libc++.so",
+      "exportedDynamicSymbolCount": 2335
+    },
+    "libcutils.so": {
+      "sha256": "09ea7e79326ee62d7a35a14703456f2285b805dd3854ab35e489415dafb7fa32",
+      "path": "/donor/system/lib64/libcutils.so",
+      "exportedDynamicSymbolCount": 129
+    },
+    "libhidlbase.so": {
+      "sha256": "d9f3447e3cfea742ac8eeb58eac5eb8f7646613d6882f109de029224122fcd7f",
+      "path": "/donor/system/lib64/libhidlbase.so",
+      "exportedDynamicSymbolCount": 1037
+    },
+    "liblog.so": {
+      "sha256": "601494f5b7a4d282eed1effadf8b40097b4182298de7e0bbc6a7ec69bda5667d",
+      "path": "/donor/system/lib64/liblog.so",
+      "exportedDynamicSymbolCount": 64
+    },
+    "libmediautils.so": {
+      "sha256": "208eb697aafedb39128e07ebcb1d5a5c18fe8009fa5dd490a4c07c500971bb15",
+      "path": "/donor/system/lib64/libmediautils.so",
+      "exportedDynamicSymbolCount": 466
+    },
+    "libutils.so": {
+      "sha256": "6bc35b75712c4fd262dd4fa2c297de532ad5f0ef0d7ecd3f5f3fa479abdbba57",
+      "path": "/donor/system/lib64/libutils.so",
+      "exportedDynamicSymbolCount": 365
+    }
+  },
+  "runtimeBionicProviders": {
+    "libc.so": {
+      "sha256": "b963b539545b64aa8fbcaed3228d04bcb6466bfd47055aa16e4ccdcadfdc461e",
+      "path": "/runtime/lib64/bionic/libc.so",
+      "exportedDynamicSymbolCount": 1474
+    },
+    "libm.so": {
+      "sha256": "646b2a1cab7cb7b035df3fe9f7beee11ab22d5e6bd6dc7d66e96e2429a05586e",
+      "path": "/runtime/lib64/bionic/libm.so",
+      "exportedDynamicSymbolCount": 286
+    },
+    "libdl.so": {
+      "sha256": "9805c2a013d994bdefc1c124027c53de81060afc901d2188b6eafdf6783140d4",
+      "path": "/runtime/lib64/bionic/libdl.so",
+      "exportedDynamicSymbolCount": 16
+    }
+  },
+  "stockLibraries": {
+    "android.frameworks.schedulerservice@1.0.so": {
+      "sourceSha256": "05f820261a11c435b2bd80f1f229ae5e21fbcf95d1528ffa3994dc9328e7c47b",
+      "undefinedDynamicSymbols": 146,
+      "missingWithOverlayBeforeBionic": 7,
+      "missingFromInspectedDonorDirectProviders": 0,
+      "missingAfterTheoreticalStockSchedulerOverlay": 0,
+      "sampleUnresolvedWithoutOverlay": [],
+      "sampleUnresolvedWithOverlay": []
+    },
+    "libschedulerservicehidl.so": {
+      "sourceSha256": "40d7089c683905bee9f9b7268e1e1d5318a1f300225df3f5d18deb912bbc4dce",
+      "undefinedDynamicSymbols": 31,
+      "missingWithOverlayBeforeBionic": 1,
+      "missingFromInspectedDonorDirectProviders": 10,
+      "missingAfterTheoreticalStockSchedulerOverlay": 0,
+      "sampleUnresolvedWithoutOverlay": [
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService11linkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEEm",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService12getDebugInfoENSt3__18functionIFvRKNS_4hidl4base4V1_09DebugInfoEEEE",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService12getHashChainENSt3__18functionIFvRKNS_8hardware8hidl_vecINS6_10hidl_arrayIhLm32EJEEEEEEEE",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService13unlinkToDeathERKNS_2spINS_8hardware20hidl_death_recipientEEE",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService14interfaceChainENSt3__18functionIFvRKNS_8hardware8hidl_vecINS6_11hidl_stringEEEEEE",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService19interfaceDescriptorENSt3__18functionIFvRKNS_8hardware11hidl_stringEEEE",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService21notifySyspropsChangedEv",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService21setHALInstrumentationEv",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService4pingEv",
+        "_ZN7android10frameworks16schedulerservice4V1_024ISchedulingPolicyService5debugERKNS_8hardware11hidl_handleERKNS4_8hidl_vecINS4_11hidl_stringEEE"
+      ],
+      "sampleUnresolvedWithOverlay": []
+    }
+  },
+  "limits": [
+    "Undefined dynamic-symbol comparison by base name ignores symbol versions, relocation types and symbol namespaces.",
+    "Only directly DT_NEEDED donor system/system_ext and genuine Android17 Runtime APEX Bionic libraries examined; other APEXes omitted.",
+    "Stock HIDL libraries are never loaded or executed and no production port/flash files produced.",
+    "Missing from inspected provider pool is not proof of unresolved runtime symbol because other APEXes can supply symbols."
+  ]
+}

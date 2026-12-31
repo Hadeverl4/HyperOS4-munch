@@ -1,0 +1,1599 @@
+{
+ "status": "READ_ONLY_INTERFACE_V1",
+ "vendorTargetLevel": [
+  "5"
+ ],
+ "vendorHals": [
+  {
+   "format": "hidl",
+   "name": "android.hardware.audio",
+   "versions": [
+    "6.0"
+   ],
+   "instances": [
+    "@6.0::IDevicesFactory/default",
+    "IDevicesFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.audio.effect",
+   "versions": [
+    "6.0"
+   ],
+   "instances": [
+    "@6.0::IEffectsFactory/default",
+    "IEffectsFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.bluetooth",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IBluetoothHci/default",
+    "IBluetoothHci/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.bluetooth.audio",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "@2.0::IBluetoothAudioProvidersFactory/default",
+    "IBluetoothAudioProvidersFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.camera.provider",
+   "versions": [
+    "2.4"
+   ],
+   "instances": [
+    "@2.4::ICameraProvider/legacy/0",
+    "ICameraProvider/legacy/0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.gatekeeper",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IGatekeeper/default",
+    "IGatekeeper/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.ir",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IConsumerIr/default",
+    "IConsumerIr/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.keymaster",
+   "versions": [
+    "4.0"
+   ],
+   "instances": [
+    "@4.0::IKeymasterDevice/default",
+    "IKeymasterDevice/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.media.omx",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IOmx/default",
+    "@1.0::IOmxStore/default",
+    "IOmx/default",
+    "IOmxStore/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.memtrack",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IMemtrack/default",
+    "IMemtrack/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.nfc",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "@1.2::INfc/default",
+    "INfc/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.radio",
+   "versions": [],
+   "instances": [
+    "@1.2::ISap/slot1",
+    "@1.2::ISap/slot2",
+    "@1.5::IRadio/slot1",
+    "@1.5::IRadio/slot2"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.radio.config",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::IRadioConfig/default",
+    "IRadioConfig/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.secure_element",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "@1.2::ISecureElement/SIM1",
+    "@1.2::ISecureElement/eSE1",
+    "ISecureElement/SIM1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.sensors",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ISensors/default",
+    "ISensors/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.soundtrigger",
+   "versions": [
+    "2.3"
+   ],
+   "instances": [
+    "@2.3::ISoundTriggerHw/default",
+    "ISoundTriggerHw/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.tetheroffload.config",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IOffloadConfig/default",
+    "IOffloadConfig/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.tetheroffload.control",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IOffloadControl/default",
+    "IOffloadControl/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "com.qualcomm.qti.bluetooth_audio",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IBluetoothAudio/default",
+    "IBluetoothAudio/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "com.qualcomm.qti.dpm.api",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IdpmQmi/dpmQmiService",
+    "IdpmQmi/dpmQmiService"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.nxp.hardware.nfc",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "@2.0::INqNfc/default",
+    "INqNfc/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.data.factory",
+   "versions": [
+    "2.2"
+   ],
+   "instances": [
+    "@2.2::IFactory/default",
+    "IFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.esepowermanager",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::IEsePowerManager/default",
+    "IEsePowerManager/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.alarm",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IAlarm/default",
+    "IAlarm/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.audiohalext",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IAudioHalExt/default",
+    "IAudioHalExt/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.bluetooth_audio",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "@2.0::IBluetoothAudioProvidersFactory/default",
+    "IBluetoothAudioProvidersFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.bluetooth_sar",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::IBluetoothSar/default",
+    "IBluetoothSar/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.btconfigstore",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IBTConfigStore/default",
+    "IBTConfigStore/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.cacert",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IService/default",
+    "IService/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.camera.postproc",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IPostProcService/camerapostprocservice",
+    "IPostProcService/camerapostprocservice"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.capabilityconfigstore",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ICapabilityConfigStore/default",
+    "ICapabilityConfigStore/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.data.connection",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::IDataConnection/slot1",
+    "@1.1::IDataConnection/slot2",
+    "IDataConnection/slot1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.data.iwlan",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IIWlan/slot1",
+    "@1.0::IIWlan/slot2",
+    "IIWlan/slot1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.data.latency",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ILinkLatency/default",
+    "ILinkLatency/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.dsp",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IDspService/dspservice",
+    "IDspService/dspservice"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.factory",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::IFactory/default",
+    "IFactory/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.iop",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "@2.0::IIop/default",
+    "IIop/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.perf",
+   "versions": [
+    "2.2"
+   ],
+   "instances": [
+    "@2.2::IPerf/default",
+    "IPerf/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.qccvndhal",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQccvndhal/qccvndhal",
+    "IQccvndhal/qccvndhal"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.qseecom",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQSEECom/default",
+    "IQSEECom/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.qteeconnector",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IAppConnector/default",
+    "@1.0::IGPAppConnector/default",
+    "IAppConnector/default",
+    "IGPAppConnector/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.am",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQcRilAudio/slot1",
+    "@1.0::IQcRilAudio/slot2",
+    "IQcRilAudio/slot1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.ims",
+   "versions": [
+    "1.7"
+   ],
+   "instances": [
+    "@1.7::IImsRadio/imsradio0",
+    "@1.7::IImsRadio/imsradio1",
+    "IImsRadio/imsradio0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.internal.deviceinfo",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IDeviceInfo/deviceinfo",
+    "IDeviceInfo/deviceinfo"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.lpa",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IUimLpa/UimLpa0",
+    "@1.0::IUimLpa/UimLpa1",
+    "IUimLpa/UimLpa0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.qcrilhook",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQtiOemHook/oemhook0",
+    "@1.0::IQtiOemHook/oemhook1",
+    "IQtiOemHook/oemhook0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.qtiradio",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQtiRadio/slot1",
+    "@1.0::IQtiRadio/slot2",
+    "IQtiRadio/slot1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.qtiradio",
+   "versions": [
+    "2.4"
+   ],
+   "instances": [
+    "@2.4::IQtiRadio/slot1",
+    "@2.4::IQtiRadio/slot2",
+    "IQtiRadio/slot1"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.uim",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "@1.2::IUim/Uim0",
+    "@1.2::IUim/Uim1",
+    "IUim/Uim0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.uim_remote_client",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IUimRemoteServiceClient/uimRemoteClient0",
+    "@1.0::IUimRemoteServiceClient/uimRemoteClient1",
+    "IUimRemoteServiceClient/uimRemoteClient0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.radio.uim_remote_server",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IUimRemoteServiceServer/uimRemoteServer0",
+    "@1.0::IUimRemoteServiceServer/uimRemoteServer1",
+    "IUimRemoteServiceServer/uimRemoteServer0"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.sensorscalibrate",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ISensorsCalibrate/default",
+    "ISensorsCalibrate/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.soter",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ISoter/default",
+    "ISoter/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.tui_comm",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ITuiComm/default",
+    "ITuiComm/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.vpp",
+   "versions": [
+    "1.3"
+   ],
+   "instances": [
+    "@1.3::IHidlVppService/vppService",
+    "IHidlVppService/vppService"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.wifi.wifilearner",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IWifiStats/wifiStats",
+    "IWifiStats/wifiStats"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.wifidisplaysession",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IWifiDisplaySession/wifidisplaysession",
+    "@1.0::IWifiDisplaySessionAudioTrack/wifidisplaysessionaudiotrack",
+    "@1.0::IWifiDisplaySessionImageTrack/wifidisplaysessionimagetrack",
+    "@1.0::IWifiDisplaySessionVideoTrack/wifidisplaysessionvideotrack",
+    "IWifiDisplaySession/wifidisplaysession",
+    "IWifiDisplaySessionAudioTrack/wifidisplaysessionaudiotrack",
+    "IWifiDisplaySessionImageTrack/wifidisplaysessionimagetrack",
+    "IWifiDisplaySessionVideoTrack/wifidisplaysessionvideotrack"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.imsrtpservice",
+   "versions": [
+    "3.0"
+   ],
+   "instances": [
+    "@3.0::IRTPService/imsrtpservice",
+    "IRTPService/imsrtpservice"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.qspmhal",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IQspmhal/default",
+    "IQspmhal/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.citsensorservice",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "@1.1::ICitSensorService/default",
+    "ICitSensorService/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.citvendorservice",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ICitVendorService/default",
+    "ICitVendorService/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.displayfeature",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IDisplayFeature/default",
+    "IDisplayFeature/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.fingerprintextension",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IXiaomiFingerprint/default",
+    "IXiaomiFingerprint/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.fx.tunnel",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::IMiFxTunnel/default",
+    "IMiFxTunnel/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.touchfeature",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "@1.0::ITouchFeature/default",
+    "ITouchFeature/default"
+   ],
+   "file": "etc/vintf/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.atrace",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IAtraceDevice/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.atrace@1.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.biometrics.fingerprint",
+   "versions": [
+    "2.1"
+   ],
+   "instances": [
+    "IBiometricsFingerprint/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.boot",
+   "versions": [],
+   "instances": [
+    "@1.1::IBootControl/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.boot@1.1.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.cas",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "IMediaCasService/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.cas@1.2-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.dumpstate",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "IDumpstateDevice/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.dumpstate@1.1-service.xiaomi.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.gnss",
+   "versions": [],
+   "instances": [
+    "@1.1::IGnss/default",
+    "@2.1::IGnss/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.gnss@2.1-service-qti.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.display.mapper",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "instances": [
+    "IQtiMapper/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.graphics.mapper",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "instances": [
+    "IMapper/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.health",
+   "versions": [],
+   "instances": [
+    "@2.1::IHealth/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.health@2.1.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "android.hardware.light",
+   "versions": [],
+   "instances": [
+    "ILights/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.lights-qti.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.neuralnetworks",
+   "versions": [],
+   "instances": [
+    "@1.3::IDevice/qti-hta"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti-hta.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.neuralnetworks",
+   "versions": [],
+   "instances": [
+    "@1.3::IDevice/qti-default",
+    "@1.3::IDevice/qti-dsp",
+    "@1.3::IDevice/qti-gpu"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.thermal",
+   "versions": [
+    "1.0",
+    "2.0"
+   ],
+   "instances": [
+    "IThermal/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.usb",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "@1.2::IUsb/default",
+    "IUsb/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.usb@1.2-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.wifi.hostapd",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "IHostapd/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.wifi.hostapd.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.wifi.hostapd",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "IHostapdVendor/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.wifi.hostapd.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.wifi",
+   "versions": [
+    "1.4"
+   ],
+   "instances": [
+    "IWifi/default"
+   ],
+   "file": "etc/vintf/manifest/android.hardware.wifi@1.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.media.c2",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IComponentStore/default"
+   ],
+   "file": "etc/vintf/manifest/c2_manifest_vendor.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.wifi.supplicant",
+   "versions": [
+    "1.3"
+   ],
+   "instances": [
+    "ISupplicant/default"
+   ],
+   "file": "etc/vintf/manifest/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.wifi.supplicant",
+   "versions": [
+    "2.2"
+   ],
+   "instances": [
+    "ISupplicantVendor/default"
+   ],
+   "file": "etc/vintf/manifest/manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.drm",
+   "versions": [],
+   "instances": [
+    "@1.3::ICryptoFactory/clearkey",
+    "@1.3::IDrmFactory/clearkey"
+   ],
+   "file": "etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.clearkey.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.drm",
+   "versions": [],
+   "instances": [
+    "@1.3::ICryptoFactory/widevine",
+    "@1.3::IDrmFactory/widevine"
+   ],
+   "file": "etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "com.fingerprints.extension",
+   "versions": [
+    "3.0"
+   ],
+   "instances": [
+    "IFingerprintNavigation/default",
+    "IFingerprintSensorTest/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_fpc.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.dolby.hardware.dms",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "IDms/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.dolby.hardware.dms.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.antdtx",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IAntdtxService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.antdtx.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.mfidoca",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IFidoService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.midevauth",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "IMidevauthService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.midevauth@ucar.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.mlipay",
+   "versions": [
+    "1.1"
+   ],
+   "instances": [
+    "IMlipayService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.mtdservice",
+   "versions": [
+    "1.3"
+   ],
+   "instances": [
+    "IMTService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.tidaservice",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "ITidaService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.vsimapp",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IVSIMService/default"
+   ],
+   "file": "etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "vendor.xiaomi.hardware.misight",
+   "versions": [],
+   "instances": [
+    "ILogMgr/default",
+    "IMiSight/default"
+   ],
+   "file": "etc/vintf/manifest/mi-misight.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "vendor.xiaomi.hardware.mrm",
+   "versions": [],
+   "instances": [
+    "IMiCertificate/default",
+    "IMrm/default",
+    "IMrmRemoteAuth/default"
+   ],
+   "file": "etc/vintf/manifest/mrm.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "android.hardware.power",
+   "versions": [],
+   "instances": [
+    "IPower/default"
+   ],
+   "file": "etc/vintf/manifest/power.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.gnss",
+   "versions": [],
+   "instances": [
+    "@1.2::ILocHidlGnss/gnss_vendor",
+    "@2.1::ILocHidlGnss/gnss_vendor",
+    "@3.0::ILocHidlGnss/gnss_vendor",
+    "@4.0::ILocHidlGnss/gnss_vendor"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.gnss",
+   "versions": [],
+   "instances": [
+    "@1.0::IGnss/gnss_vendor"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.graphics.allocator",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "instances": [
+    "IAllocator/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.display.allocator",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "instances": [
+    "IQtiAllocator/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.display.composer",
+   "versions": [
+    "3.0"
+   ],
+   "instances": [
+    "IQtiComposer/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "android.hardware.graphics.composer",
+   "versions": [
+    "2.4"
+   ],
+   "instances": [
+    "IComposer/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.display.config",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "IDisplayConfig/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.display.color",
+   "versions": [
+    "1.5"
+   ],
+   "instances": [
+    "IDisplayColor/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.display.postproc",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IDisplayPostproc/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.limits",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "ILimits/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.limits@1.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.qti.hardware.servicetracker",
+   "versions": [
+    "1.2"
+   ],
+   "instances": [
+    "IServicetracker/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.qti.hardware.servicetracker@1.2-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.cit.bluetooth",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IBluetoothService/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.cit.bluetooth@1.0_manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.cit.wifi",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IWifiService/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.cit.wifi@1.0_manifest.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.micharge",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IMiCharge/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.mimd",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IMimd/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.mimd@1.0-service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.mioob",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IMiOob/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.mioob@1.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.miperf",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IMiPerf/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.miperf@1.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.misys",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "IMiSys/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.misys",
+   "versions": [
+    "2.0"
+   ],
+   "instances": [
+    "IMiSys/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.misys",
+   "versions": [
+    "3.0"
+   ],
+   "instances": [
+    "IMiSys/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.hardware.misys",
+   "versions": [
+    "4.0"
+   ],
+   "instances": [
+    "IMiSys/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "android.hardware.vibrator",
+   "versions": [],
+   "instances": [
+    "IVibrator/vibratorfeature"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml"
+  },
+  {
+   "format": "hidl",
+   "name": "vendor.xiaomi.sensor.communicate",
+   "versions": [
+    "1.0"
+   ],
+   "instances": [
+    "ISensorCommunicate/default"
+   ],
+   "file": "etc/vintf/manifest/vendor.xiaomi.sensor.communicate@1.0_manifest.xml"
+  },
+  {
+   "format": "aidl",
+   "name": "android.hardware.vibrator",
+   "versions": [],
+   "instances": [
+    "IVibrator/default"
+   ],
+   "file": "etc/vintf/manifest/vibrator-bridge.xml"
+  }
+ ],
+ "vendorHalCount": 123,
+ "vendorFrameworkMatrix": [
+  {
+   "name": "android.frameworks.sensorservice",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "android.hidl.allocator",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "android.hidl.manager",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "android.hidl.memory",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "android.hidl.token",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "android.system.wifi.keystore",
+   "format": "hidl",
+   "optional": "false",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "vendor.qti.hardware.qccsyshal",
+   "format": "hidl",
+   "optional": "true",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "vendor.qti.hardware.sigma_miracast",
+   "format": "hidl",
+   "optional": "true",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  },
+  {
+   "name": "vendor.qti.hardware.wifi.keystore",
+   "format": "hidl",
+   "optional": "true",
+   "versions": [
+    "1.0"
+   ],
+   "file": "compatibility_matrix.xml"
+  }
+ ],
+ "vendorProps": {
+  "ro.board.api_level": "30",
+  "ro.board.first_api_level": "30",
+  "ro.board.platform": "kona",
+  "ro.boot.dynamic_partitions": "true",
+  "ro.bootimage.build.date": "Wed Apr 9 13:33:14 UTC 2025",
+  "ro.bootimage.build.date.utc": "1744205594",
+  "ro.bootimage.build.fingerprint": "Redmi/munch/munch:13/RKQ1.211001.001/V816.0.8.0.ULMIDXM:user/release-keys",
+  "ro.hardware.egl": "adreno",
+  "ro.hardware.fp.sideCap": "true",
+  "ro.hardware.fp.vendor": "fpc,goodix",
+  "ro.hardware.keystore_desede": "true",
+  "ro.hardware.vulkan": "adreno",
+  "ro.hardware.wlan.chip": "639x",
+  "ro.hardware.wlan.dbs": "2",
+  "ro.hardware.wlan.mimo": "1",
+  "ro.hardware.wlan.vendor": "qcom",
+  "ro.product.board": "munch",
+  "ro.product.first_api_level": "31",
+  "ro.product.vendor.device": "munch",
+  "ro.surface_flinger.enable_frame_rate_override": "false",
+  "ro.surface_flinger.force_hwc_copy_for_virtual_displays": "true",
+  "ro.surface_flinger.has_HDR_display": "true",
+  "ro.surface_flinger.has_wide_color_display": "true",
+  "ro.surface_flinger.max_frame_buffer_acquired_buffers": "3",
+  "ro.surface_flinger.max_virtual_display_dimension": "4096",
+  "ro.surface_flinger.protected_contents": "true",
+  "ro.surface_flinger.set_idle_timer_ms": "1000",
+  "ro.surface_flinger.set_touch_timer_ms": "200",
+  "ro.surface_flinger.use_color_management": "true",
+  "ro.surface_flinger.wcg_composition_dataspace": "143261696",
+  "ro.vendor.build.fingerprint": "Redmi/munch/munch:13/RKQ1.211001.001/V816.0.8.0.ULMIDXM:user/release-keys",
+  "ro.vendor.build.security_patch": "2025-04-01",
+  "ro.vendor.build.version.sdk": "30",
+  "ro.vndk.version": "30"
+ },
+ "plat_sepolicy_vers.txt": "30.0",
+ "vendorSepolicyFiles": [
+  "plat_pub_versioned.cil",
+  "plat_sepolicy_vers.txt",
+  "precompiled_sepolicy",
+  "precompiled_sepolicy.ki_inputs.sha256",
+  "precompiled_sepolicy.plat_sepolicy_and_mapping.sha256",
+  "precompiled_sepolicy.product_sepolicy_and_mapping.sha256",
+  "precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256",
+  "selinux_denial_metadata",
+  "vendor_file_contexts",
+  "vendor_hwservice_contexts",
+  "vendor_mac_permissions.xml",
+  "vendor_property_contexts",
+  "vendor_seapp_contexts",
+  "vendor_sepolicy.cil",
+  "vendor_service_contexts",
+  "vndservice_contexts"
+ ],
+ "kernel": {
+  "release": "4.19.325-cip136-st20-perf",
+  "imageSha256": "5ce38c21e4bd7b28cda88c4e57ff42aca9145971b055624520911702e5669e8e",
+  "configs": {
+   "CONFIG_ANDROID_BINDERFS": "y",
+   "CONFIG_ANDROID_BINDER_IPC": "y",
+   "CONFIG_BPF_SYSCALL": "y",
+   "CONFIG_CGROUP_BPF": "y",
+   "CONFIG_BPF_JIT": "y",
+   "CONFIG_BPFLOADER_UNAME_OVERRIDE": "y",
+   "CONFIG_BPFLOADER_UNAME_RELEASE": "\"5.10.199\"",
+   "CONFIG_PSI": "y",
+   "CONFIG_F2FS_FS_COMPRESSION": "y",
+   "CONFIG_FS_ENCRYPTION": "y",
+   "CONFIG_FS_VERITY": "y",
+   "CONFIG_USERFAULTFD": "y",
+   "CONFIG_MEMFD_ASHMEM_SHIM": "y",
+   "CONFIG_DEVTMPFS": "y",
+   "CONFIG_CGROUP_PIDS": "y",
+   "CONFIG_IKCONFIG_PROC": "y",
+   "CONFIG_SECURITY_SELINUX": "y",
+   "CONFIG_MODVERSIONS": "y"
+  }
+ }
+}

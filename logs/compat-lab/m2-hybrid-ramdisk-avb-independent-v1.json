@@ -1,0 +1,48 @@
+{
+  "status": "READ_ONLY_M2_BOOT_V3_A17_RAMDISK_INDEPENDENTLY_VERIFIED_NOT_FLASHABLE",
+  "bootlabSha256": "2ef6deef13f0ce67a2a21173b3901c5081938beef866c058ad47fed8e582436e",
+  "bootlabBytes": 55799808,
+  "bootHeaderVersion": 3,
+  "kernelBytes": 53534736,
+  "ramdiskBytes": 2254819,
+  "verifiedUncompressedCpioSha256": "d8961a2960a50ac593f7ad2f3ed844a4a4af8d8430e986f1c4fcf6ec4f273875",
+  "verifiedCpioFiles": 24,
+  "verifiedA17InitAArch64Elf": true,
+  "verifiedA17InitElfSha256": "909fde50583983d7298133d1d2259406fe2061ffc61b9f308df74be708fbe4fc",
+  "retainedDonorBuildPropLines": [
+    "ro.product.bootimage.brand=Xiaomi",
+    "ro.product.bootimage.device=missi",
+    "ro.product.bootimage.manufacturer=QUALCOMM",
+    "ro.product.bootimage.model=missi",
+    "ro.product.bootimage.name=missi",
+    "ro.product.exaid.supported=false"
+  ],
+  "donorBuildPropRequiresReview": true,
+  "stockOEMBootDescriptorBytes": 69308416,
+  "stockOriginalOEMAVBDigestValid": true,
+  "labOMAVBDigestValid": false,
+  "hypotheticalZeroPaddedLabDigest": "492d1c9d475f9034a2bcf3323fed788847af992a1590021b26b8b2936e0622b2",
+  "stockOEMBootDigest": "360f95d9f4c02b14b95600cbfd34891c60babf1cef964eeafd6dab1d467eacf3",
+  "stockVendorBootSha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4",
+  "fstabDonorOnlyMounts": [
+    "/boot",
+    "/dtbo",
+    "/init_boot",
+    "/recovery",
+    "/system_dlkm",
+    "/vendor_boot",
+    "/vendor_dlkm"
+  ],
+  "sourceImagesModified": false,
+  "unsafeBinariesExecuted": false,
+  "bootTested": false,
+  "avbDisabled": false,
+  "flashable": false,
+  "notes": [
+    "boot-v3 packaging and generic A17 cpio integrity have been independently checked; user-device boot is completely untested",
+    "DONOR build.prop is still unadapted in the research ramdisk; no assertion of correct munch properties",
+    "munch vendor_boot and its first-stage target fstab remain original; AVB is not bypassed or signed by OEM",
+    "original stock OEM vbmeta descriptor authenticates original image but does not authenticate shorter lab image",
+    "first-stage / init ELF ABI and vendor hardware HAL, charger/DTBO must be evaluated before any phone attempt"
+  ]
+}

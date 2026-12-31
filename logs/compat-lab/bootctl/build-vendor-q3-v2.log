@@ -1,0 +1,19 @@
+=== start 2026-12-08T01:12:51+07:00
+{
+ "name": "vendor-q3-v2",
+ "sourceBytes": 1093128192,
+ "outputBytes": 1093296128,
+ "inodesBefore": 4059,
+ "inodesAfter": 4062,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              ec69daa2-1294-52fb-ac87-31aab81723df"
+ ]
+}
+OK vendor-q3-v2
+EXIT 0 2026-12-08T01:22:07+07:00

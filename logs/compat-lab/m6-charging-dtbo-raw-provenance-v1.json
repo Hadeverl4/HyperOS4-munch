@@ -1,0 +1,790 @@
+{
+  "status": "M6_READ_ONLY_STOCK_CHARGING_PROPERTY_PROVENANCE_NO_GO",
+  "scope": "Read-only raw bytes, no firmware writes or charger driver runtime assertions",
+  "source": {
+    "path": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/dtbo.img",
+    "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+    "entries": 27
+  },
+  "trial": {
+    "path": "work/compat-lab/kernel-build-v1/dt/munch-sm8250-overlay.dtbo",
+    "sha256": "da6c4c9ff8461c70df556b8580428ca59e72d63c4f4ec7fd7e3453655d684ecc",
+    "matchingChargingPropertyInstances": 0
+  },
+  "selectedIndex": 16,
+  "selectedBoardId": [
+    [
+      50,
+      0
+    ]
+  ],
+  "expectedChargingNames": [
+    "qcom,cold-step-chg-ranges-1000",
+    "qcom,cold-step-chg-ranges-600",
+    "qcom,cold-step-chg-ranges-800",
+    "qcom,jeita-fcc-ranges-1000",
+    "qcom,jeita-fcc-ranges-600",
+    "qcom,jeita-fcc-ranges-800",
+    "qcom,jeita-fv-ranges-1000",
+    "qcom,jeita-fv-ranges-600",
+    "qcom,jeita-fv-ranges-800",
+    "qcom,step-chg-ranges-1000",
+    "qcom,step-chg-ranges-600",
+    "qcom,step-chg-ranges-800",
+    "ti,bq2597x,bus-ocp-alarm-disable",
+    "ti,bq2597x,bus-ocp-disable",
+    "ti,bq2597x,bus-ovp-alarm-disable"
+  ],
+  "selectedFoundChargingNames": [
+    "ti,bq2597x,bus-ovp-alarm-disable",
+    "ti,bq2597x,bus-ocp-disable",
+    "ti,bq2597x,bus-ocp-alarm-disable",
+    "qcom,jeita-fcc-ranges-600",
+    "qcom,jeita-fcc-ranges-800",
+    "qcom,jeita-fcc-ranges-1000",
+    "qcom,jeita-fv-ranges-600",
+    "qcom,jeita-fv-ranges-800",
+    "qcom,jeita-fv-ranges-1000",
+    "qcom,step-chg-ranges-600",
+    "qcom,step-chg-ranges-800",
+    "qcom,step-chg-ranges-1000",
+    "qcom,cold-step-chg-ranges-600",
+    "qcom,cold-step-chg-ranges-800",
+    "qcom,cold-step-chg-ranges-1000"
+  ],
+  "trialMissingChargingNames": [
+    "qcom,cold-step-chg-ranges-1000",
+    "qcom,cold-step-chg-ranges-600",
+    "qcom,cold-step-chg-ranges-800",
+    "qcom,jeita-fcc-ranges-1000",
+    "qcom,jeita-fcc-ranges-600",
+    "qcom,jeita-fcc-ranges-800",
+    "qcom,jeita-fv-ranges-1000",
+    "qcom,jeita-fv-ranges-600",
+    "qcom,jeita-fv-ranges-800",
+    "qcom,step-chg-ranges-1000",
+    "qcom,step-chg-ranges-600",
+    "qcom,step-chg-ranges-800",
+    "ti,bq2597x,bus-ocp-alarm-disable",
+    "ti,bq2597x,bus-ocp-disable",
+    "ti,bq2597x,bus-ovp-alarm-disable"
+  ],
+  "stockEntries": [
+    {
+      "index": 0,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi verthandi"
+      ],
+      "boardId": [
+        [
+          39,
+          0
+        ]
+      ],
+      "sha256": "c6dc80b1b924d6ba2c50a56d96bd20ede5fe1e7be05aa379683db22b91f33a06",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 1,
+      "model": [
+        "Qualcomm Technologies, Inc. kona XR 5G Fusion"
+      ],
+      "boardId": [
+        [
+          16908296,
+          0
+        ]
+      ],
+      "sha256": "75b842c919959240d32aa1ac79eb2cfaf52bbd41c5c6a168d73f3526d36e13a8",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 2,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi poussin"
+      ],
+      "boardId": [
+        [
+          49,
+          0
+        ]
+      ],
+      "sha256": "99bace8278abc9018300c2acd5f11a55ea872eca922cd7c587011db2f0cd7948",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 3,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi apollo"
+      ],
+      "boardId": [
+        [
+          42,
+          0
+        ]
+      ],
+      "sha256": "bd0627dfd724747eb7326ccf30663881e5b6bceee2e4b6a0f6b591974427c98c",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 4,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi psyche"
+      ],
+      "boardId": [
+        [
+          48,
+          0
+        ]
+      ],
+      "sha256": "c690ce166bfb42123815c8862b73bf64735b2f6deb826e1bedcbcd3b6a20c2b9",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 5,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi cmi"
+      ],
+      "boardId": [
+        [
+          36,
+          0
+        ]
+      ],
+      "sha256": "2209e9821c431dbb950b5ec7aa13969a651783c447315a259d130b13dffa9d27",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 6,
+      "model": [
+        "Qualcomm Technologies, Inc. kona CDP (LCD)"
+      ],
+      "boardId": [
+        [
+          65793,
+          0
+        ]
+      ],
+      "sha256": "077571e20b84fafcbbbb98d3f10265ceee2dd0a1149299c84e9dfd3acf16fc4f",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 7,
+      "model": [
+        "Qualcomm Technologies, Inc. kona MTP (WS)"
+      ],
+      "boardId": [
+        [
+          50397192,
+          0
+        ]
+      ],
+      "sha256": "3a6f0bbe67941509dac5b385ac202141952a45939512f17092bc62ba0ea42881",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 8,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi urd"
+      ],
+      "boardId": [
+        [
+          38,
+          0
+        ]
+      ],
+      "sha256": "0860631d9423ead4853c86fbbb407590b9a3d371a0da518319a58fc0e53d984f",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 9,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi skuld"
+      ],
+      "boardId": [
+        [
+          40,
+          0
+        ]
+      ],
+      "sha256": "3cb306c0479a2277f27e4ee6c572c11b7f8090b2569f221380cc83cb2fa1050a",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 10,
+      "model": [
+        "Qualcomm Technologies, Inc. kona AR Glass"
+      ],
+      "boardId": [
+        [
+          17039368,
+          0
+        ]
+      ],
+      "sha256": "69b4cea7c774bf2a75c29dd83aa6aafcd8101227b637afdddbf8f155a9928f69",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 11,
+      "model": [
+        "Qualcomm Technologies, Inc. kona QRD"
+      ],
+      "boardId": [
+        [
+          11,
+          0
+        ]
+      ],
+      "sha256": "fc85f42fb4a9269a76fd35d6963eaac6fe397b9b3ec31146c9d3beb831e2918e",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 12,
+      "model": [
+        "Qualcomm Technologies, Inc. XR kona Standalone"
+      ],
+      "boardId": [
+        [
+          16842760,
+          0
+        ]
+      ],
+      "sha256": "774e8775b173faa9c8da7b225fb1b48ae4da4d9ed800f79c8a3ff1aa37cdf9ff",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 13,
+      "model": [
+        "Qualcomm Technologies, Inc. kona CDP"
+      ],
+      "boardId": [
+        [
+          65537,
+          0
+        ]
+      ],
+      "sha256": "842fb99cf88dfdff3f26872a080c2c89011f53f855c65314f884451435a2973a",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 14,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi enuma"
+      ],
+      "boardId": [
+        [
+          46,
+          0
+        ]
+      ],
+      "sha256": "796c8f2cf45683dfe929a79212cbc4c15bc7632a07e69e60231d17ca760be679",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 15,
+      "model": [
+        "Qualcomm Technologies, Inc. kona RUMI"
+      ],
+      "boardId": [
+        [
+          65551,
+          0
+        ]
+      ],
+      "sha256": "3ab6c4a8b148281abd297bf144a30fbee2393ddc93b21589ad6726d976694153",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 16,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi munch"
+      ],
+      "boardId": [
+        [
+          50,
+          0
+        ]
+      ],
+      "sha256": "ec57a0a8eea46eafb52d2f00a8e5fe6735f2beaeb2bbe4b763fa52cb6fe0e4d8",
+      "chargingPropertyInstances": 18,
+      "records": [
+        {
+          "name": "ti,bq2597x,bus-ovp-alarm-disable",
+          "node": "/fragment@113/__overlay__/bq25970-master@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-disable",
+          "node": "/fragment@113/__overlay__/bq25970-master@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-alarm-disable",
+          "node": "/fragment@113/__overlay__/bq25970-master@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "ti,bq2597x,bus-ovp-alarm-disable",
+          "node": "/fragment@116/__overlay__/bq25970-slave@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-disable",
+          "node": "/fragment@116/__overlay__/bq25970-slave@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "ti,bq2597x,bus-ocp-alarm-disable",
+          "node": "/fragment@116/__overlay__/bq25970-slave@66",
+          "length": 0,
+          "hex": "",
+          "cells32": []
+        },
+        {
+          "name": "qcom,jeita-fcc-ranges-600",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c00000000000f42400000000100000032002191c00000003300000064002eff4000000065000000960050910000000097000001e000975e00000001e100000244002191c0",
+          "cells32": [
+            4294967196,
+            0,
+            1000000,
+            1,
+            50,
+            2200000,
+            51,
+            100,
+            3080000,
+            101,
+            150,
+            5280000,
+            151,
+            480,
+            9920000,
+            481,
+            580,
+            2200000
+          ]
+        },
+        {
+          "name": "qcom,jeita-fcc-ranges-800",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c00000000000f42400000000100000032002191c00000003300000064002eff4000000065000000960050910000000097000001e000975e00000001e100000244002191c0",
+          "cells32": [
+            4294967196,
+            0,
+            1000000,
+            1,
+            50,
+            2200000,
+            51,
+            100,
+            3080000,
+            101,
+            150,
+            5280000,
+            151,
+            480,
+            9920000,
+            481,
+            580,
+            2200000
+          ]
+        },
+        {
+          "name": "qcom,jeita-fcc-ranges-1000",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c00000000000c35000000000100000032001adb0000000033000000640025990000000065000000960040740000000097000001e000975e00000001e100000244002191c0",
+          "cells32": [
+            4294967196,
+            0,
+            800000,
+            1,
+            50,
+            1760000,
+            51,
+            100,
+            2464000,
+            101,
+            150,
+            4224000,
+            151,
+            480,
+            9920000,
+            481,
+            580,
+            2200000
+          ]
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-600",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c0000000000430ff8000000010000003200430ff8000000330000006400430ff8000000650000009600430ff800000097000001df004371a0000001e000000244003e6890",
+          "cells32": [
+            4294967196,
+            0,
+            4395000,
+            1,
+            50,
+            4395000,
+            51,
+            100,
+            4395000,
+            101,
+            150,
+            4395000,
+            151,
+            479,
+            4420000,
+            480,
+            580,
+            4090000
+          ]
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-800",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c0000000000424ca8000000010000003200424ca8000000330000006400424ca8000000650000009600424ca800000097000001df0042ae50000001e000000244003e6890",
+          "cells32": [
+            4294967196,
+            0,
+            4345000,
+            1,
+            50,
+            4345000,
+            51,
+            100,
+            4345000,
+            101,
+            150,
+            4345000,
+            151,
+            479,
+            4370000,
+            480,
+            580,
+            4090000
+          ]
+        },
+        {
+          "name": "qcom,jeita-fv-ranges-1000",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 72,
+          "hex": "ffffff9c000000000041895800000001000000320041895800000033000000640041895800000065000000960041895800000097000001df0041eb00000001e000000244003e6890",
+          "cells32": [
+            4294967196,
+            0,
+            4295000,
+            1,
+            50,
+            4295000,
+            51,
+            100,
+            4295000,
+            101,
+            150,
+            4295000,
+            151,
+            479,
+            4320000,
+            480,
+            580,
+            4090000
+          ]
+        },
+        {
+          "name": "qcom,step-chg-ranges-600",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 60,
+          "hex": "002dc6c000331a08000f424000331df0003f379800975e00003f3b800040be380078d9800040c220004244d80064b540004248c0004371a000509100",
+          "cells32": [
+            3000000,
+            3349000,
+            1000000,
+            3350000,
+            4143000,
+            9920000,
+            4144000,
+            4243000,
+            7920000,
+            4244000,
+            4343000,
+            6600000,
+            4344000,
+            4420000,
+            5280000
+          ]
+        },
+        {
+          "name": "qcom,step-chg-ranges-800",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 60,
+          "hex": "002dc6c000331a08000f424000331df0003f379800975e00003f3b800040be380078d9800040c220004181880064b540004185700042ae5000509100",
+          "cells32": [
+            3000000,
+            3349000,
+            1000000,
+            3350000,
+            4143000,
+            9920000,
+            4144000,
+            4243000,
+            7920000,
+            4244000,
+            4293000,
+            6600000,
+            4294000,
+            4370000,
+            5280000
+          ]
+        },
+        {
+          "name": "qcom,step-chg-ranges-1000",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 48,
+          "hex": "002dc6c000331a08000f424000331df0003f379800975e00003f3b800040be380078d9800040c2200041eb0000509100",
+          "cells32": [
+            3000000,
+            3349000,
+            1000000,
+            3350000,
+            4143000,
+            9920000,
+            4144000,
+            4243000,
+            7920000,
+            4244000,
+            4320000,
+            5280000
+          ]
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-600",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 24,
+          "hex": "002dc6c000401258000f42400040164000432380000a1220",
+          "cells32": [
+            3000000,
+            4199000,
+            1000000,
+            4200000,
+            4400000,
+            660000
+          ]
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-800",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 24,
+          "hex": "002dc6c000401258000f42400040164000426030000a1220",
+          "cells32": [
+            3000000,
+            4199000,
+            1000000,
+            4200000,
+            4350000,
+            660000
+          ]
+        },
+        {
+          "name": "qcom,cold-step-chg-ranges-1000",
+          "node": "/fragment@118/__overlay__/qcom,battery-data/qcom,psyche",
+          "length": 24,
+          "hex": "002dc6c000401258000c35000040164000419ce000080e80",
+          "cells32": [
+            3000000,
+            4199000,
+            800000,
+            4200000,
+            4300000,
+            528000
+          ]
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi elish"
+      ],
+      "boardId": [
+        [
+          47,
+          0
+        ]
+      ],
+      "sha256": "9132da6774c5540f5cbc7100aaa9dbc5d1e1fe6e0f3f62e4bba406f6076a37ae",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 18,
+      "model": [
+        "Qualcomm Technologies, Inc. kona HDK"
+      ],
+      "boardId": [
+        [
+          65567,
+          1
+        ]
+      ],
+      "sha256": "973c83a0287c21682237ec1b6ce17c1f75d1deed2510a12382e2ee44b04d5969",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 19,
+      "model": [
+        "Qualcomm Technologies, Inc. kona XR 5G UltraSound"
+      ],
+      "boardId": [
+        [
+          16973832,
+          0
+        ]
+      ],
+      "sha256": "f8f6aaa85e3a7f568f8325f9023c036093f9e2468a3c2559a76f790028c9e7d9",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 20,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi lmi"
+      ],
+      "boardId": [
+        [
+          37,
+          0
+        ]
+      ],
+      "sha256": "d5d55840dc76ca909c61d82c9e6fb93c8dfd1b359a986edca640172ed0a7ee26",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 21,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi thyme"
+      ],
+      "boardId": [
+        [
+          45,
+          0
+        ]
+      ],
+      "sha256": "db4a53145d732fd5ceec0fcb5b0acb18528d5d3623cc0e7229737ac68e09e837",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 22,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi umi"
+      ],
+      "boardId": [
+        [
+          43,
+          0
+        ]
+      ],
+      "sha256": "15ca1475666cdcf6811972011ace51ffd96d8309671887b9e8addd4b5c0ac876",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 23,
+      "model": [
+        "Qualcomm Technologies, Inc. kona standalone MTP"
+      ],
+      "boardId": [
+        [
+          33619976,
+          0
+        ]
+      ],
+      "sha256": "88885612aba2bd9f642cdc98771aef04931859bbc26e29015ce0a57da5d4b81a",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 24,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi cas"
+      ],
+      "boardId": [
+        [
+          41,
+          0
+        ]
+      ],
+      "sha256": "a9f07cd6c8b63ec5f27bc3acb1e78f123a584f23f7d1c4db12f4cc8afe0be2b3",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 25,
+      "model": [
+        "Qualcomm Technologies, Inc. kona MTP"
+      ],
+      "boardId": [
+        [
+          65544,
+          0
+        ]
+      ],
+      "sha256": "2598b38b99faeaa76790eb1c870aa5a0237bcc306acb0bd6f846aad11043c203",
+      "chargingPropertyInstances": 0,
+      "records": []
+    },
+    {
+      "index": 26,
+      "model": [
+        "Qualcomm Technologies, Inc. xiaomi alioth"
+      ],
+      "boardId": [
+        [
+          44,
+          0
+        ]
+      ],
+      "sha256": "7ad71dec73435bca2c89ff5439b78717fc60f9438becaa94fe4ad7cb00e63961",
+      "chargingPropertyInstances": 0,
+      "records": []
+    }
+  ],
+  "trialRecords": [],
+  "notFlashable": true,
+  "runtimeValidated": false,
+  "releaseDecision": "NO_GO_CHARGER_VALUES_NOT_PORTED_AND_NOT_RUNTIME_VERIFIED"
+}

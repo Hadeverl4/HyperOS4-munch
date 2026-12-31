@@ -1,0 +1,5825 @@
+{
+ "status": "READ_ONLY_COMPARISON_NOT_A_BUILD_PLAN",
+ "rows": [
+  {
+   "package": "android",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/framework/framework-res.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/framework/framework-res.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/framework/framework-res.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "android.ext.shared",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/app/ExtShared/ExtShared.apk",
+    "ver": "1"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "cn.wps.moffice_eng.xiaomi.lite",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/wps-lite/wps-lite.apk",
+    "ver": "4.4.0"
+   },
+   "cn3": {
+    "path": "product/data-app/wps-lite/wps-lite.apk",
+    "ver": "4.0.4"
+   },
+   "cn4": {
+    "path": "product/data-app/wps-lite/wps-lite.apk",
+    "ver": "4.0.4"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.appsearch.aiseal.config",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system/app/AppSearchAiSealConfig/AppSearchAiSealConfig.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/app/AppSearchAiSealConfig/AppSearchAiSealConfig.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.backupconfirm",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.bluetoothmidiservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/BluetoothMidiService/BluetoothMidiService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/BluetoothMidiService/BluetoothMidiService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/BluetoothMidiService/BluetoothMidiService.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.browser",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MIUIBrowser/MIUIBrowser.apk",
+    "ver": "20.8.160509"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIBrowser/MIUIBrowser.apk",
+    "ver": "20.8.390923"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.calendar",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Calendar/Calendar.apk",
+    "ver": "17.10.8.19"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUICalendar/MIUICalendar.apk",
+    "ver": "17.10.8.13"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUICalendar/MIUICalendar.apk",
+    "ver": "18.0.1.34"
+   },
+   "global4": {
+    "path": "product/app/Calendar/Calendar.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.calllogbackup",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/CallLogBackup/CallLogBackup.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/CallLogBackup/CallLogBackup.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/CallLogBackup/CallLogBackup.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.camera",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+    "ver": "6.3.008350.2"
+   },
+   "cn3": {
+    "path": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+    "ver": "6.3.008350.2"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+    "ver": "6.7.000480.0"
+   },
+   "global4": {
+    "path": "product/priv-app/MiuiCamera/MiuiCamera.apk",
+    "ver": "6.7.000280.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.cameraextensions",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.captiveportallogin",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/CaptivePortalLogin/CaptivePortalLogin.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/CaptivePortalLogin/CaptivePortalLogin.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/app/CaptivePortalLogin/CaptivePortalLogin.apk",
+    "ver": "17"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.carrierconfig",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/CarrierConfig/CarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.carrierdefaultapp",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/CarrierDefaultApp/CarrierDefaultApp.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.cellbroadcastreceiver",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/CellBroadcastAppPlatform/CellBroadcastAppPlatform.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/CellBroadcastAppPlatform/CellBroadcastAppPlatform.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/CellBroadcastAppPlatform/CellBroadcastAppPlatform.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/CellBroadcastLegacyApp/CellBroadcastLegacyApp.apk",
+    "ver": "R-initial"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.cellbroadcastservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/CellBroadcastServiceModulePlatform/CellBroadcastServiceModulePlatform.apk",
+    "ver": "17"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.certinstaller",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/app/CertInstaller/CertInstaller.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/CertInstaller/CertInstaller.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.contacts",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Contacts/Contacts.apk",
+    "ver": "17.20.10.51"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUIContactsT/MIUIContactsT.apk",
+    "ver": "17.20.10.44"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIContactsT/MIUIContactsT.apk",
+    "ver": "18.30.00.60"
+   },
+   "global4": {
+    "path": "mi_ext/product/priv-app/MIUIContactsTGlobal/MIUIContactsTGlobal.apk",
+    "ver": "18.30.00.60"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.credentialmanager",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/CredentialManager/CredentialManager.apk",
+    "ver": "2.0.0"
+   },
+   "cn3": {
+    "path": "product/app/MiuiCredentialManager/MiuiCredentialManager.apk",
+    "ver": "2.0.0"
+   },
+   "cn4": {
+    "path": "product/app/MiuiCredentialManager/MiuiCredentialManager.apk",
+    "ver": "4.0.4"
+   },
+   "global4": {
+    "path": "system/priv-app/CredentialManager/CredentialManager.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.deskclock",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/DeskClock/DeskClock.apk",
+    "ver": "17.71.0"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIDeskClock/MIUIDeskClock.apk",
+    "ver": "17.61.0"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIDeskClock/MIUIDeskClock.apk",
+    "ver": "18.28.0"
+   },
+   "global4": {
+    "path": "product/data-app/MIUIDeskClockGlobal/MIUIDeskClockGlobal.apk",
+    "ver": "18.28.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.deskclocklib.res20190812",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+    "ver": "2.0"
+   },
+   "cn3": {
+    "path": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+    "ver": "2.0"
+   },
+   "cn4": {
+    "path": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+    "ver": "2.0"
+   },
+   "global4": {
+    "path": "product/prebuilts/com.android.deskclocklib.res20190812/com.android.deskclocklib.res20190812.apk",
+    "ver": "2.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.dreams.basic",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/app/BasicDreams/BasicDreams.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/BasicDreams/BasicDreams.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.dynsystem",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.email",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/Email/Email.apk",
+    "ver": "V13_20251219_d1"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIEmail/MIUIEmail.apk",
+    "ver": "V13_20251219_d1"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIEmail/MIUIEmail.apk",
+    "ver": "V13_20260821_d3"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.externalstorage",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.fileexplorer",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/FileExplorer/FileExplorer.apk",
+    "ver": "8.2.3.4"
+   },
+   "cn3": {
+    "path": "product/app/MIUIFileExplorer/MIUIFileExplorer.apk",
+    "ver": "8.2.2.8"
+   },
+   "cn4": {
+    "path": "product/app/MIUIFileExplorer/MIUIFileExplorer.apk",
+    "ver": "9.3.0.4"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.htmlviewer",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/HTMLViewer/HTMLViewer.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/HTMLViewer/HTMLViewer.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/HTMLViewer/HTMLViewer.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/HTMLViewer/HTMLViewer.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.incallui",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/InCallUI/InCallUI.apk",
+    "ver": "31.01.07"
+   },
+   "cn3": {
+    "path": "product/priv-app/InCallUI/InCallUI.apk",
+    "ver": "31.01.02"
+   },
+   "cn4": {
+    "path": "product/priv-app/InCallUI/InCallUI.apk",
+    "ver": "40.01.58"
+   },
+   "global4": {
+    "path": "mi_ext/product/priv-app/InCallUI/InCallUI.apk",
+    "ver": "40.01.58"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.inputdevices",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/InputDevices/InputDevices.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/InputDevices/InputDevices.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/InputDevices/InputDevices.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.localtransport",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/LocalTransport/LocalTransport.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/LocalTransport/LocalTransport.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/LocalTransport/LocalTransport.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/LocalTransport/LocalTransport.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.location.fused",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/FusedLocation/FusedLocation.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/FusedLocation/FusedLocation.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/FusedLocation/FusedLocation.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.mms",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Mms/Mms.apk",
+    "ver": "17.0.3.8"
+   },
+   "cn3": {
+    "path": "product/priv-app/MiuiMms/MiuiMms.apk",
+    "ver": "17.0.2.35"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiuiMms/MiuiMms.apk",
+    "ver": "18.0.0.42"
+   },
+   "global4": {
+    "path": "mi_ext/product/priv-app/MiuiMmsGlobal/MiuiMmsGlobal.apk",
+    "ver": "18.0.0.42-gl"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.android.mms.service",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/MmsService/MmsService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/MmsService/MmsService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/MmsService/MmsService.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.modulemetadata",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/ModuleMetadata/ModuleMetadata.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.networkstack",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/NetworkStack/NetworkStack.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/NetworkStack/NetworkStack.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/NetworkStack/NetworkStack.apk",
+    "ver": "17"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.ons",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/ONS/ONS.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/ONS/ONS.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/ONS/ONS.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/ONS/ONS.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.pacprocessor",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/PacProcessor/PacProcessor.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/PacProcessor/PacProcessor.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/PacProcessor/PacProcessor.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.printservice.recommendation",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/app/PrintRecommendationService/PrintRecommendationService.apk",
+    "ver": "1.3.0"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.providers.blockednumber",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.providers.contactkeys",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.providers.downloads",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/DownloadProvider/DownloadProvider.apk",
+    "ver": "136.25.11.800010"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/DownloadProvider/DownloadProvider.apk",
+    "ver": "136.25.11.800010"
+   },
+   "cn4": {
+    "path": "system/priv-app/DownloadProvider/DownloadProvider.apk",
+    "ver": "137.26.07.800040"
+   },
+   "global4": {
+    "path": "system/priv-app/DownloadProvider/DownloadProvider.apk",
+    "ver": "26.03.24.108"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.providers.downloads.ui",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "ver": "126.03.24.800004"
+   },
+   "cn3": {
+    "path": "product/data-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "ver": "126.03.24.800001"
+   },
+   "cn4": {
+    "path": "product/data-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "ver": "126.07.02.800006"
+   },
+   "global4": {
+    "path": "product/priv-app/DownloadProviderUi/DownloadProviderUi.apk",
+    "ver": "26.07.01.106"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.providers.partnerbookmarks",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.providers.userdictionary",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.proxyhandler",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/ProxyHandler/ProxyHandler.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/ProxyHandler/ProxyHandler.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/priv-app/ProxyHandler/ProxyHandler.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.quicksearchbox",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MIUIQuickSearchBox/MIUIQuickSearchBox.apk",
+    "ver": "12.2.0.061011"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIQuickSearchBox/MIUIQuickSearchBox.apk",
+    "ver": "13.0.1.101326"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.se",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/SecureElement/SecureElement.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/SecureElement/SecureElement.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/app/SecureElement/SecureElement.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/app/SecureElement/SecureElement.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.security.fsverity_metadata.system",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system/system/etc/security/fsverity/BuildManifest.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/etc/security/fsverity/BuildManifest.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/etc/security/fsverity/BuildManifest.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.security.fsverity_metadata.system_ext",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system_ext/etc/security/fsverity/BuildManifestSystemExt.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/etc/security/fsverity/BuildManifestSystemExt.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/etc/security/fsverity/BuildManifestSystemExt.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.sharedstoragebackup",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.smspush",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/WAPPushManager/WAPPushManager.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/WAPPushManager/WAPPushManager.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.android.soundrecorder",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/SoundRecorder/SoundRecorder.apk",
+    "ver": "7.8.9.9-643c0d7ef"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUISoundRecorderTargetSdk30/MIUISoundRecorderTargetSdk30.apk",
+    "ver": "7.8.9.3-bc34f3e22"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUISoundRecorderTargetSdk30/MIUISoundRecorderTargetSdk30.apk",
+    "ver": "8.1.10-f70e15704"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/MIUISoundRecorderTargetSdk30Global/MIUISoundRecorderTargetSdk30Global.apk",
+    "ver": "8.1.6-056aff0d5"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.thememanager",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/ThemeManager/ThemeManager.apk",
+    "ver": "10.9.5.6"
+   },
+   "cn3": {
+    "path": "product/app/MIUIThemeManager/MIUIThemeManager.apk",
+    "ver": "10.8.0.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUIThemeManager/MIUIThemeManager.apk",
+    "ver": "11.5.4.0"
+   },
+   "global4": {
+    "path": "product/app/MIUIThemeManagerGlobal/MIUIThemeManagerGlobal.apk",
+    "ver": "3.4.1.25-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.android.updater",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/Updater/Updater.apk",
+    "ver": "19.1"
+   },
+   "cn3": {
+    "path": "product/app/Updater/Updater.apk",
+    "ver": "9.3.5"
+   },
+   "cn4": {
+    "path": "product/app/Updater/Updater.apk",
+    "ver": "9.7.3"
+   },
+   "global4": {
+    "path": "product/app/Updater/Updater.apk",
+    "ver": "9.7.3"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.vending",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Phonesky/Phonesky.apk",
+    "ver": "51.5.21-31 [0] [PR] 916190111"
+   },
+   "cn3": {
+    "path": "product/priv-app/GooglePlayServicesUpdater/GooglePlayServicesUpdater.apk",
+    "ver": "22.7.54-23 [2] [PR] 371265832"
+   },
+   "cn4": {
+    "path": "product/priv-app/GooglePlayServicesUpdater/GooglePlayServicesUpdater.apk",
+    "ver": "22.7.54-23 [2] [PR] 371265832"
+   },
+   "global4": {
+    "path": "product/priv-app/Phonesky/Phonesky.apk",
+    "ver": "52.6.26-34 [0] [PR] 959312099"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.wallpaperbackup",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/WallpaperBackup/WallpaperBackup.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/WallpaperBackup/WallpaperBackup.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/app/WallpaperBackup/WallpaperBackup.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system/app/WallpaperBackup/WallpaperBackup.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.wallpapercropper",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.wifi.dialog",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/MiuiWifiDialog/MiuiWifiDialog.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.android.wm.shell",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/app/MiuiWMShellResources-install/MiuiWMShellResources-install.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/app/MiuiWMShellResources-install/MiuiWMShellResources-install.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.baidu.input_mi",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/BaiduIME/BaiduIME.apk",
+    "ver": "10.6.124.543"
+   },
+   "cn4": {
+    "path": "product/data-app/BaiduIME/BaiduIME.apk",
+    "ver": "10.6.125.158"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.bsp.catchlog",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/CatchLog/CatchLog.apk",
+    "ver": "1.5.3"
+   },
+   "cn3": {
+    "path": "product/app/CatchLog/CatchLog.apk",
+    "ver": "1.5.3"
+   },
+   "cn4": {
+    "path": "product/app/CatchLog/CatchLog.apk",
+    "ver": "1.7.1"
+   },
+   "global4": {
+    "path": "product/app/CatchLog/CatchLog.apk",
+    "ver": "1.7.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.duokan.phone.remotecontroller",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/XMRemoteController/XMRemoteController.apk",
+    "ver": "7.2.3M"
+   },
+   "cn4": {
+    "path": "product/data-app/XMRemoteController/XMRemoteController.apk",
+    "ver": "7.2.5M"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/XMRemoteController/XMRemoteController.apk",
+    "ver": "7.2.5R"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.fido.asm",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/FidoAuthen/FidoAuthen.apk",
+    "ver": "220260320"
+   },
+   "cn3": {
+    "path": "product/app/FidoAuthen2/FidoAuthen2.apk",
+    "ver": "220260320"
+   },
+   "cn4": {
+    "path": "product/app/FidoAuthen2/FidoAuthen2.apk",
+    "ver": "220260918"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.google.android.accessibility.switchaccess",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/SwitchAccess/SwitchAccess.apk",
+    "ver": "1.16.1.798952610"
+   },
+   "cn4": {
+    "path": "product/app/SwitchAccess/SwitchAccess.apk",
+    "ver": "1.17.0.892789133"
+   },
+   "global4": {
+    "path": "product/app/SwitchAccess/SwitchAccess.apk",
+    "ver": "1.17.0.892789133"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.apps.restore",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/GoogleRestore/GoogleRestore.apk",
+    "ver": "1.0.833807547"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/GoogleRestore/GoogleRestore.apk",
+    "ver": "1.0.955827632"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.configupdater",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/priv-app/ConfigUpdater/ConfigUpdater.apk",
+    "ver": "36.0.6"
+   },
+   "global4": {
+    "path": "product/priv-app/ConfigUpdater/ConfigUpdater.apk",
+    "ver": "36.0.6"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.documentsui",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-xhdpi.apk",
+    "ver": ""
+   },
+   "cn3": {
+    "path": "system/system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk",
+    "ver": ""
+   },
+   "cn4": {
+    "path": "system/priv-app/DocumentsUIGoogleMiuiCn/DocumentsUIGoogleMiuiCn-hdpi.apk",
+    "ver": ""
+   },
+   "global4": {
+    "path": "system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle-hdpi.apk",
+    "ver": ""
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.ext.shared",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/GoogleExtShared/GoogleExtShared.apk",
+    "ver": "1"
+   },
+   "cn3": {
+    "path": "product/app/GoogleExtShared/GoogleExtShared.apk",
+    "ver": "1"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/GoogleExtShared/GoogleExtShared.apk",
+    "ver": "1"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.feedback",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk",
+    "ver": "16-14848146"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk",
+    "ver": "17-16114068"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.gms",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/GmsCore/GmsCore.apk",
+    "ver": "26.18.33 (260400-913931251)"
+   },
+   "cn3": {
+    "path": "product/priv-app/GmsCore/GmsCore.apk",
+    "ver": "26.04.38 (260400-867839860)"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.google.android.gms.location.history",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+    "ver": "1.2"
+   },
+   "cn3": {
+    "path": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+    "ver": "1.2"
+   },
+   "cn4": {
+    "path": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+    "ver": "1.2"
+   },
+   "global4": {
+    "path": "product/app/GoogleLocationHistory/GoogleLocationHistory.apk",
+    "ver": "1.2"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.gms.policy_sidecar_aps",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+    "ver": "251330800025.748366938.748366938"
+   },
+   "cn3": {
+    "path": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+    "ver": "251330800025.748366938.748366938"
+   },
+   "cn4": {
+    "path": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+    "ver": "251330800025.748366938.748366938"
+   },
+   "global4": {
+    "path": "product/priv-app/GmsCore/m/independent/AndroidPlatformServices.apk",
+    "ver": "251330800025.748366938.748366938"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.gms.supervision",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/FamilyLinkParentalControls/FamilyLinkParentalControls.apk",
+    "ver": "1.0.752902645.stub"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/FamilyLinkParentalControls/FamilyLinkParentalControls.apk",
+    "ver": "1.0.881395152.phone"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.googlequicksearchbox",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/Velvet/Velvet.apk",
+    "ver": "17.24.28.ve.arm64"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/VelvetCtS/VelvetCtS.apk",
+    "ver": "17.46.15.ve.arm64"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.inputmethod.latin",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/LatinImeGoogle/LatinImeGoogle.apk",
+    "ver": "18.0.3.954559732-release-arm64-v8a"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/app/LatinImeGoogle/LatinImeGoogle.apk",
+    "ver": "17.8.4.939743344-release-arm64-v8a"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.marvin.talkback",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/talkback/talkback.apk",
+    "ver": "17.0.1.926549743"
+   },
+   "cn3": {
+    "path": "product/app/talkback/talkback.apk",
+    "ver": "16.2.0.855052621"
+   },
+   "cn4": {
+    "path": "product/app/talkback/talkback.apk",
+    "ver": "17.0.1.926549743"
+   },
+   "global4": {
+    "path": "product/app/talkback/talkback.apk",
+    "ver": "17.0.1.926549743"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.modulemetadata",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk",
+    "ver": "2026-02-01S+"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/app/com.google.android.modulemetadata/com.google.android.modulemetadata.apk",
+    "ver": "2026-06-01S+"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.partnersetup",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+    "ver": "100.773392826"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+    "ver": "100.966231907"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.printservice.recommendation",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+    "ver": "1.3.0"
+   },
+   "cn3": {
+    "path": "product/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+    "ver": "1.3.0"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk",
+    "ver": "1.3.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.projection.gearhead",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/AndroidAutoStub/AndroidAutoStub.apk",
+    "ver": "1.2.558700-stub"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/AndroidAutoStub/AndroidAutoStub.apk",
+    "ver": "1.2.566220-stub"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.setupwizard",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "system_ext/priv-app/SetupWizard/SetupWizard.apk",
+    "ver": "236.871377611"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/SetupWizard/SetupWizard.apk",
+    "ver": "236.951275005"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.syncadapters.calendar",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+    "ver": "2025.10.0-735189449-release"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+    "ver": "2025.10.0-735189449-release"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.syncadapters.contacts",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk",
+    "ver": "12-8361351"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.google.android.trichromelibrary",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
+    "ver": "143.0.7499.192"
+   },
+   "cn3": {
+    "path": "product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
+    "ver": "143.0.7499.192"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "product/app/TrichromeLibrary64/TrichromeLibrary64.apk",
+    "ver": "150.0.7871.186"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.tts",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/GoogleTTS/GoogleTTS.apk",
+    "ver": "googletts.google-speech-apk_20251222.02_p0.847924619"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/app/SpeechServicesByGoogle/SpeechServicesByGoogle.apk",
+    "ver": "googletts.google-speech-apk_20260618.00_p0.934173343"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.google.android.webview",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+    "ver": "143.0.7499.192"
+   },
+   "cn3": {
+    "path": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+    "ver": "143.0.7499.192"
+   },
+   "cn4": {
+    "path": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+    "ver": "150.0.7871.181"
+   },
+   "global4": {
+    "path": "product/app/WebViewGoogle64/WebViewGoogle64.apk",
+    "ver": "150.0.7871.181"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.hyper.gallery.plugin",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/data-app/HyperGalleryPluginCn/HyperGalleryPluginCn.apk",
+    "ver": "5.4.2.6"
+   },
+   "global4": {
+    "path": "product/app/HyperGalleryPluginGlobal/HyperGalleryPluginGlobal.apk",
+    "ver": "5.4.2.6-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.iflytek.inputmethod.miui",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/iFlytekIME/iFlytekIME.apk",
+    "ver": "8.1.8316"
+   },
+   "cn4": {
+    "path": "product/data-app/iFlytekIME/iFlytekIME.apk",
+    "ver": "8.1.8523"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.mfashiongallery.emag",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiGalleryLockscreen/MiGalleryLockscreen.apk",
+    "ver": "25100307-CAROUSEL"
+   },
+   "cn3": {
+    "path": "product/data-app/MIGalleryLockscreen/MIGalleryLockscreen.apk",
+    "ver": "25100241-CAROUSEL"
+   },
+   "cn4": {
+    "path": "product/data-app/MIGalleryLockscreen/MIGalleryLockscreen.apk",
+    "ver": "25200035-CAROUSEL"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.mi.appfinder",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/AppFinder/AppFinder.apk",
+    "ver": "1.28.0"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "mi_ext/product/priv-app/AppFinder/AppFinder.apk",
+    "ver": "1.22.5"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.mi.globalbrowser",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/MiBrowser/MiBrowser.apk",
+    "ver": "14.62.0-gn"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "mi_ext/product/priv-app/MIBrowserGlobal_builtin_before_2021/MIBrowserGlobal_builtin_before_2021.apk",
+    "ver": "14.54.0.8-gn"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.mi.health",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/app/Health/Health.apk",
+    "ver": "2.17.1"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.microsoft.appmanager",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/LinkToWindows/LinkToWindows.apk",
+    "ver": "1.25044.13.0"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/LinkToWindows/LinkToWindows.apk",
+    "ver": "1.26052.191.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.microsoft.deviceintegrationservice",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/DeviceIntegrationService/DeviceIntegrationService.apk",
+    "ver": "2.25044.7.1.0"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/DeviceIntegrationService/DeviceIntegrationService.apk",
+    "ver": "2.26061.7.6.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.microsoftsdk.crossdeviceservicebroker",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "system_ext/app/CrossDeviceServiceBroker/CrossDeviceServiceBroker.apk",
+    "ver": "16"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/CrossDeviceServiceBroker/CrossDeviceServiceBroker.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.milink.service",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiLinkService/MiLinkService.apk",
+    "ver": "17.2.6.0.2609011721"
+   },
+   "cn3": {
+    "path": "product/app/MiLinkOS3Cn/MiLinkOS3Cn.apk",
+    "ver": "17.2.0.1.2601081906"
+   },
+   "cn4": {
+    "path": "product/app/MiLinkOS4Cn/MiLinkOS4Cn.apk",
+    "ver": "18.2.0.12.2608172246"
+   },
+   "global4": {
+    "path": "product/app/MiLinkOS4Global/MiLinkOS4Global.apk",
+    "ver": "18.2.0.11.2608151637-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.accessibility",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiAccessibility/MiuiAccessibility.apk",
+    "ver": "V0.7.6.GL"
+   },
+   "cn3": {
+    "path": "product/app/MIUIAccessibility/MIUIAccessibility.apk",
+    "ver": "V7.8.8.CN"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIAccessibility/MIUIAccessibility.apk",
+    "ver": "V8.1.2.CN"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUIAccessibility/MIUIAccessibility.apk",
+    "ver": "V0.9.3.GL"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "global",
+   "cn4Flavour": "cn",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.analytics",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/AnalyticsCore/AnalyticsCore.apk",
+    "ver": "6.19.0"
+   },
+   "cn4": {
+    "path": "product/app/AnalyticsCore/AnalyticsCore.apk",
+    "ver": "6.31.0"
+   },
+   "global4": {
+    "path": "product/app/AnalyticsCore/AnalyticsCore.apk",
+    "ver": "6.31.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.aod",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiAod/MiuiAod.apk",
+    "ver": "DEV-2349.0.0.1-08121022"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUIAod/MIUIAod.apk",
+    "ver": "DEV-2335.1.0.1-05070106"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIAod/MIUIAod.apk",
+    "ver": "DEV-2455.2.0.1-10230949"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUIAod/MIUIAod.apk",
+    "ver": "DEV-2455.1.0.1-09282249"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.audiomonitor",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+    "ver": "16.3.2"
+   },
+   "cn3": {
+    "path": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+    "ver": "16.3.2"
+   },
+   "cn4": {
+    "path": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+    "ver": "17.4.0.11"
+   },
+   "global4": {
+    "path": "system_ext/app/MiuiAudioMonitor/MiuiAudioMonitor.apk",
+    "ver": "17.4.0.11"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.autoui.ext",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/AutoUIExtension/AutoUIExtension.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.backup",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Backup/Backup.apk",
+    "ver": "7.1.2.4-OS3"
+   },
+   "cn3": {
+    "path": "product/priv-app/Backup/Backup.apk",
+    "ver": "7.1.0.6-OS3"
+   },
+   "cn4": {
+    "path": "product/priv-app/Backup/Backup.apk",
+    "ver": "7.2.1.1-OS4"
+   },
+   "global4": {
+    "path": "product/priv-app/Backup/Backup.apk",
+    "ver": "7.2.1.1-OS4"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.bugreport",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiBugReport/MiuiBugReport.apk",
+    "ver": "17.6.0.2"
+   },
+   "cn3": {
+    "path": "product/app/MiBugReportOS3/MiBugReportOS3.apk",
+    "ver": "17.2.0.6"
+   },
+   "cn4": {
+    "path": "product/app/MiBugReportOS4/MiBugReportOS4.apk",
+    "ver": "18.0.3.12"
+   },
+   "global4": {
+    "path": "product/app/MiBugReportOS4Global/MiBugReportOS4Global.apk",
+    "ver": "18.0.3.12"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.calculator",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/Calculator/Calculator.apk",
+    "ver": "16.3.5"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUICalculator/MIUICalculator.apk",
+    "ver": "16.2.8"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUICalculator/MIUICalculator.apk",
+    "ver": "17.3.0"
+   },
+   "global4": {
+    "path": "product/data-app/MIUICalculatorGlobal/MIUICalculatorGlobal.apk",
+    "ver": "17.3.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.carlink",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/CarWith/CarWith.apk",
+    "ver": "4.0.1-20260410"
+   },
+   "cn4": {
+    "path": "product/app/CarWith/CarWith.apk",
+    "ver": "4.0.20-20260923"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.cit",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiCit/MiuiCit.apk",
+    "ver": "1.7.8"
+   },
+   "cn3": {
+    "path": "product/app/MiuiCit/MiuiCit.apk",
+    "ver": "1.7.8"
+   },
+   "cn4": {
+    "path": "product/app/MiuiCit/MiuiCit.apk",
+    "ver": "2.0.0"
+   },
+   "global4": {
+    "path": "product/app/MiuiCit/MiuiCit.apk",
+    "ver": "2.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.cleaner",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/CleanMaster/CleanMaster.apk",
+    "ver": "1038.1.260629.release"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/MIUICleanMasterGlobal-cleaner/MIUICleanMasterGlobal-cleaner.apk",
+    "ver": "1064.1.260916.release"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.cleanmaster",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUICleanMaster/MIUICleanMaster.apk",
+    "ver": "1034.0.260507.release"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUICleanMaster/MIUICleanMaster.apk",
+    "ver": "1061.0.260825.release"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.cloudbackup",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/CloudBackup/CloudBackup.apk",
+    "ver": "1.12.1.6.42.8"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUICloudBackup/MIUICloudBackup.apk",
+    "ver": "1.12.1.6.42.8"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUICloudBackup/MIUICloudBackup.apk",
+    "ver": "1.12.1.6.62.3"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUICloudBackupGlobal/MIUICloudBackupGlobal.apk",
+    "ver": "1.12.1.6.52.2"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.cloudservice",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/CloudService/CloudService.apk",
+    "ver": "1.12.0.8.87"
+   },
+   "cn3": {
+    "path": "product/app/MIUICloudService/MIUICloudService.apk",
+    "ver": "1.12.0.8.81"
+   },
+   "cn4": {
+    "path": "product/app/MIUICloudService/MIUICloudService.apk",
+    "ver": "1.12.0.10.25"
+   },
+   "global4": {
+    "path": "product/app/MIUICloudServiceGlobal/MIUICloudServiceGlobal.apk",
+    "ver": "1.12.0.10.22"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.compass",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiCompass/MiuiCompass.apk",
+    "ver": "16.2.9.1"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUICompass/MIUICompass.apk",
+    "ver": "16.2.7.1"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUICompass/MIUICompass.apk",
+    "ver": "17.1.4.1"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/MIUICompassGlobal/MIUICompassGlobal.apk",
+    "ver": "17.1.4.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.contentcatcher",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiContentCatcher/MiuiContentCatcher.apk",
+    "ver": "4.2.0"
+   },
+   "cn3": {
+    "path": "product/app/ContentCatcherOS3_1/ContentCatcherOS3_1.apk",
+    "ver": "4.1.7"
+   },
+   "cn4": {
+    "path": "product/app/ContentCatcherOS4/ContentCatcherOS4.apk",
+    "ver": "5.1.7"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.contentextension",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MIUIContentExtension/MIUIContentExtension.apk",
+    "ver": "4.1.9"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIContentExtension/MIUIContentExtension.apk",
+    "ver": "5.1.5"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.core",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/XmsCore/XmsCore.apk",
+    "ver": "1.20.2.5-32"
+   },
+   "cn3": {
+    "path": "product/app/XmsCore/XmsCore.apk",
+    "ver": "1.20.2.5-32"
+   },
+   "cn4": {
+    "path": "product/app/XmsCore/XmsCore.apk",
+    "ver": "1.20.2.6-18"
+   },
+   "global4": {
+    "path": "product/app/XmsCore/XmsCore.apk",
+    "ver": "1.20.2.5-13"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.daemon",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/MiuiDaemon/MiuiDaemon.apk",
+    "ver": "2.2.2"
+   },
+   "cn3": {
+    "path": "system_ext/app/MiuiDaemon/MiuiDaemon.apk",
+    "ver": "2.2.2"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.dmregservice",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/RegService/RegService.apk",
+    "ver": "15.0.9"
+   },
+   "cn4": {
+    "path": "product/priv-app/RegService/RegService.apk",
+    "ver": "16.0.1"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.euicc",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/EsimLPA/EsimLPA.apk",
+    "ver": "4.0.9.1"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "mi_ext/product/priv-app/MIUIEsimLPA/MIUIEsimLPA.apk",
+    "ver": "5.1.2.1"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.extraphoto",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+    "ver": "2.1.4.4.0"
+   },
+   "cn3": {
+    "path": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+    "ver": "2.1.4.4.0"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+    "ver": "2.2.1.0.1"
+   },
+   "global4": {
+    "path": "product/priv-app/MiuiExtraPhoto/MiuiExtraPhoto.apk",
+    "ver": "2.2.1.0.1-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.findmy",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUIFindMy/MIUIFindMy.apk",
+    "ver": "1.0.10"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.gallery",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiGallery/MiuiGallery.apk",
+    "ver": "4.3.1.18-global"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIGallery/MIUIGallery.apk",
+    "ver": "5.0.6.6-0610-R"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIGallery/MIUIGallery.apk",
+    "ver": "5.4.2.29-1016-cn"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk",
+    "ver": "5.4.2.26-1008-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "global",
+   "cn4Flavour": "cn",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.greenguard",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIUIgreenguard/MIUIgreenguard.apk",
+    "ver": "3.13.04.29.00"
+   },
+   "cn4": {
+    "path": "product/app/MIUIgreenguard/MIUIgreenguard.apk",
+    "ver": "3.14.09.21.00"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.guardprovider",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/GuardProvider/GuardProvider.apk",
+    "ver": "3.0.1-20260708.1"
+   },
+   "cn3": {
+    "path": "product/app/MIUIGuardProvider/MIUIGuardProvider.apk",
+    "ver": "2.5.9-20260421.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUIGuardProvider/MIUIGuardProvider.apk",
+    "ver": "3.1.4-20260902.0"
+   },
+   "global4": {
+    "path": "product/app/MIUIGuardProviderGlobal/MIUIGuardProviderGlobal.apk",
+    "ver": "3.0.1-20260708.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.home",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiHome/MiuiHome.apk",
+    "ver": "RELEASE-7.50.06.2580-08201521"
+   },
+   "cn3": {
+    "path": "product/priv-app/MiuiHome/MiuiHome.apk",
+    "ver": "RELEASE-7.50.06.2579-08141427"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiuiHome/MiuiHome.apk",
+    "ver": "RELEASE-8.01.02.8602-260918-10261905-R"
+   },
+   "global4": {
+    "path": "product/priv-app/MiuiHome/MiuiHome.apk",
+    "ver": "RELEASE-8.01.02.9248-261013-11112305-R"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.huanji",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUIHuanji/MIUIHuanji.apk",
+    "ver": "4.5.6.2"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIHuanji/MIUIHuanji.apk",
+    "ver": "4.6.2.0"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/MIUIHuanjiGlobal/MIUIHuanjiGlobal.apk",
+    "ver": "4.6.2.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.hybrid",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/HybridPlatform/HybridPlatform.apk",
+    "ver": "1.30.7.3"
+   },
+   "cn4": {
+    "path": "product/app/HybridPlatform/HybridPlatform.apk",
+    "ver": "1.30.7.3"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.mediaeditor",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiMediaEditor/MiMediaEditor.apk",
+    "ver": "2.4.0.5.2-global"
+   },
+   "cn3": {
+    "path": "product/data-app/MIMediaEditor/MIMediaEditor.apk",
+    "ver": "2.3.0.8.3"
+   },
+   "cn4": {
+    "path": "product/data-app/MiMediaEditor/MiMediaEditor.apk",
+    "ver": "2.10.43.0.6"
+   },
+   "global4": {
+    "path": "product/data-app/MIMediaEditorGlobal/MIMediaEditorGlobal.apk",
+    "ver": "2.10.43.0.6-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "global",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.mediaviewer",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MediaViewer/MediaViewer.apk",
+    "ver": "v2103260402(MediaViewer-ROM)"
+   },
+   "cn3": {
+    "path": "product/app/MediaViewer/MediaViewer.apk",
+    "ver": "v2103260402(MediaViewer-ROM)"
+   },
+   "cn4": {
+    "path": "product/app/MediaViewer/MediaViewer.apk",
+    "ver": "v2104260901(MediaViewer-ROM)"
+   },
+   "global4": {
+    "path": "product/app/MediaViewerGlobal/MediaViewerGlobal.apk",
+    "ver": "v2104260902(MediaViewer-Global-ROM)"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.micloudsync",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiCloudSync/MiCloudSync.apk",
+    "ver": "1.12.0.1.41"
+   },
+   "cn3": {
+    "path": "product/app/MIUIMiCloudSync/MIUIMiCloudSync.apk",
+    "ver": "1.12.0.1.41"
+   },
+   "cn4": {
+    "path": "product/app/MIUIMiCloudSync/MIUIMiCloudSync.apk",
+    "ver": "1.12.0.2.00"
+   },
+   "global4": {
+    "path": "product/app/MIUIMiCloudSyncGlobal/MIUIMiCloudSyncGlobal.apk",
+    "ver": "1.12.0.2.00"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.miservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiService/MiService.apk",
+    "ver": "17.0.0.2"
+   },
+   "cn3": {
+    "path": "product/data-app/MIService/MIService.apk",
+    "ver": "17.0.0.2"
+   },
+   "cn4": {
+    "path": "product/data-app/MIService/MIService.apk",
+    "ver": "18.0.1.0"
+   },
+   "global4": {
+    "path": "product/priv-app/MIServiceGlobal/MIServiceGlobal.apk",
+    "ver": "18.0.1.0.gb"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.mishare.connectivity",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiShare/MiShare.apk",
+    "ver": "4.13.8"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIShare/MIShare.apk",
+    "ver": "4.13.7"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIShare/MIShare.apk",
+    "ver": "5.4.1_20260914_1646"
+   },
+   "global4": {
+    "path": "product/priv-app/MIShareGlobal/MIShareGlobal.apk",
+    "ver": "5.4.1.global_20260914_1648"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.misightservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/MiSightService/MiSightService.apk",
+    "ver": "0.9.5"
+   },
+   "cn3": {
+    "path": "system_ext/app/MiSightService/MiSightService.apk",
+    "ver": "0.9.5"
+   },
+   "cn4": {
+    "path": "product/app/MiSightServiceCn/MiSightServiceCn.apk",
+    "ver": "1.0.0.8.20260826001"
+   },
+   "global4": {
+    "path": "product/app/MiSightServiceGlobal/MiSightServiceGlobal.apk",
+    "ver": "1.0.0.8.20260826001"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.misound",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiSound/MiSound.apk",
+    "ver": "15-3.2-3-20260507"
+   },
+   "cn3": {
+    "path": "product/app/MiSound/MiSound.apk",
+    "ver": "15-3.2-3-20260507"
+   },
+   "cn4": {
+    "path": "product/app/MiSound/MiSound.apk",
+    "ver": "16-4.0-4-20260917"
+   },
+   "global4": {
+    "path": "product/app/MiSound/MiSound.apk",
+    "ver": "16-4.0-4-20260917"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.miwallpaper",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiWallpaper/MiuiWallpaper.apk",
+    "ver": "5.6.6-ALPHA-08211734"
+   },
+   "cn3": {
+    "path": "product/app/WallpaperOS3/WallpaperOS3.apk",
+    "ver": "5.6.3.1-ALPHA-06302108"
+   },
+   "cn4": {
+    "path": "product/app/MiWallpaper/MiWallpaper.apk",
+    "ver": "7.1.3-ALPHA-09201915"
+   },
+   "global4": {
+    "path": "product/app/MiWallpaper/MiWallpaper.apk",
+    "ver": "7.1.3-ALPHA-09201915"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.miwallpaper.earth",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperEarth/SuperWallpaperEarth.apk",
+    "ver": "ALPHA-2.7.582-06251451-vulkan"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.miwallpaper.geometry",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperGeometry/SuperWallpaperGeometry.apk",
+    "ver": "ALPHA-2.7.578-06091753-vulkan"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.miwallpaper.mars",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperMars/SuperWallpaperMars.apk",
+    "ver": "ALPHA-2.6.579-06251508-ogl-64"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.miwallpaper.moon",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperMoon/SuperWallpaperMoon.apk",
+    "ver": "ALPHA-2.7.581-06091750-vulkan"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.miwallpaper.saturn",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperSaturn/SuperWallpaperSaturn.apk",
+    "ver": "ALPHA-2.6.578-06091752-ogl-64"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.miwallpaper.snowmountain",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/SuperWallpaperSnowmountain/SuperWallpaperSnowmountain.apk",
+    "ver": "ALPHA-2.7.581-06091749-vulkan"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.newmidrive",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiDrive/MiDrive.apk",
+    "ver": "1.12.0.8.45"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIMiDrive/MIUIMiDrive.apk",
+    "ver": "1.12.0.8.45"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIMiDrive/MIUIMiDrive.apk",
+    "ver": "1.12.0.9.12"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.nextpay",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MINextpay/MINextpay.apk",
+    "ver": "26.01.30.1"
+   },
+   "cn4": {
+    "path": "product/app/MINextpay/MINextpay.apk",
+    "ver": "26.08.17.4"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.notes",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/Notes/Notes.apk",
+    "ver": "2.4.3.3"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUINotes/MIUINotes.apk",
+    "ver": "2.4.0.9"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUINotes/MIUINotes.apk",
+    "ver": "3.3.1.5"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/MIUINotes/MIUINotes.apk",
+    "ver": "3.2.7.9"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.notification",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/NotificationCenter/NotificationCenter.apk",
+    "ver": "2.1.1.54.0"
+   },
+   "cn3": {
+    "path": "product/app/MIUINotificationCenterT/MIUINotificationCenterT.apk",
+    "ver": "2.1.1.54.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUINotificationCenter/MIUINotificationCenter.apk",
+    "ver": "4.1.3.2.0"
+   },
+   "global4": {
+    "path": "product/app/MIUINotificationCenter/MIUINotificationCenter.apk",
+    "ver": "4.1.3.2.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.packageinstaller",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiPackageInstaller/MiuiPackageInstaller.apk",
+    "ver": "5.5.5.0.0-20260821"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUIPackageInstaller/MIUIPackageInstaller.apk",
+    "ver": "5.4.7.0.0-20260224"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIPackageInstaller/MIUIPackageInstaller.apk",
+    "ver": "5.5.5.0.0-20260821"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.password",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MiuiPassword/MiuiPassword.apk",
+    "ver": "1.0.15"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.passwords",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiPasswords/MiuiPasswords.apk",
+    "ver": "1.0.21"
+   },
+   "cn3": {
+    "path": "product/app/MiuiPasswords/MiuiPasswords.apk",
+    "ver": "1.0.15"
+   },
+   "cn4": {
+    "path": "product/app/MiuiPasswords/MiuiPasswords.apk",
+    "ver": "1.1.25"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.personalassistant",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/PersonalAssistant/PersonalAssistant.apk",
+    "ver": "25.31.31-07151812"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUIPersonalAssistantPhoneOS3/MIUIPersonalAssistantPhoneOS3.apk",
+    "ver": "25.30.79-05091946"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIPersonalAssistantPhoneOS4/MIUIPersonalAssistantPhoneOS4.apk",
+    "ver": "25.40.37.10-10082009"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.phrase",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiFrequentPhrase/MiuiFrequentPhrase.apk",
+    "ver": "4.8.0"
+   },
+   "cn3": {
+    "path": "product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+    "ver": "4.8.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+    "ver": "5.7.4"
+   },
+   "global4": {
+    "path": "product/app/MIUIFrequentPhrase/MIUIFrequentPhrase.apk",
+    "ver": "5.7.4"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.player",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/Music/Music.apk",
+    "ver": "9.41.01.082416i"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "product/priv-app/MIUIMusicGlobal/MIUIMusicGlobal.apk",
+    "ver": "9.41.02.090411i"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.powerinsight",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/PowerInsight/PowerInsight.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.powerkeeper",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+    "ver": "4.2.00"
+   },
+   "cn3": {
+    "path": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+    "ver": "4.2.00"
+   },
+   "cn4": {
+    "path": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+    "ver": "4.2.00"
+   },
+   "global4": {
+    "path": "system_ext/app/PowerKeeper/PowerKeeper.apk",
+    "ver": "4.2.00"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.qr",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+    "ver": "2026_03_25_11_11"
+   },
+   "cn3": {
+    "path": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+    "ver": "2026_03_25_11_11"
+   },
+   "cn4": {
+    "path": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+    "ver": "2026_09_03_20_41"
+   },
+   "global4": {
+    "path": "product/app/DeviceInfoQR/DeviceInfoQR.apk",
+    "ver": "2026_09_03_20_41"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.rom",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/framework/framework-ext-res/framework-ext-res.apk",
+    "ver": "1.11.0.0"
+   },
+   "cn3": {
+    "path": "system_ext/framework/framework-ext-res/framework-ext-res.apk",
+    "ver": "1.11.0.0"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/framework/framework-ext-res/framework-ext-res.apk",
+    "ver": "1.11.0.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.screenrecorder",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiScreenRecorder/MiuiScreenRecorder.apk",
+    "ver": "4.15.3.5.1"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk",
+    "ver": "4.15.3.0.1"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk",
+    "ver": "4.16.2.9.1"
+   },
+   "global4": {
+    "path": "product/data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk",
+    "ver": "4.16.2.9.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.screenshot",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiScreenshot/MiuiScreenshot.apk",
+    "ver": "RELEASE-1.6.2.36-06301012"
+   },
+   "cn3": {
+    "path": "product/app/MIUIScreenshot/MIUIScreenshot.apk",
+    "ver": "RELEASE-1.6.2.30-04281457"
+   },
+   "cn4": {
+    "path": "product/app/MIUIScreenshot/MIUIScreenshot.apk",
+    "ver": "RELEASE-1.6.3.41-09181700"
+   },
+   "global4": {
+    "path": "product/app/MIUIScreenshot/MIUIScreenshot.apk",
+    "ver": "RELEASE-1.6.3.41-09181700"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.securityadd",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/SecurityAdd/SecurityAdd.apk",
+    "ver": "9.12.11-260806.1.1"
+   },
+   "cn3": {
+    "path": "product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+    "ver": "9.12.05-260130.0.1"
+   },
+   "cn4": {
+    "path": "product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+    "ver": "9.12.12-260901.0.1"
+   },
+   "global4": {
+    "path": "product/app/MIUISecurityAdd/MIUISecurityAdd.apk",
+    "ver": "9.12.12-260901.1.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.securitycenter",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/SecurityCenter/SecurityCenter.apk",
+    "ver": "12.8.3-260831.0.1"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk",
+    "ver": "12.8.1-260816.0.1"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUISecurityCenter/MIUISecurityCenter.apk",
+    "ver": "13.6.6-261013.0.1"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUISecurityCenterGlobal/MIUISecurityCenterGlobal.apk",
+    "ver": "13.6.8-261019.1.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.securitycore",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "ver": "3.4.5-3-260629"
+   },
+   "cn3": {
+    "path": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "ver": "3.4.5-3-260629"
+   },
+   "cn4": {
+    "path": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "ver": "4.4.4.4-4-260914"
+   },
+   "global4": {
+    "path": "product/app/SecurityCoreAdd/SecurityCoreAdd.apk",
+    "ver": "4.4.4.4-4-260914"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.securityinputmethod",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIUISecurityInputMethod/MIUISecurityInputMethod.apk",
+    "ver": "3.8.9"
+   },
+   "cn4": {
+    "path": "product/app/MIUISecurityInputMethod/MIUISecurityInputMethod.apk",
+    "ver": "4.1.8"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.securitymanager",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUISecurityManager/MIUISecurityManager.apk",
+    "ver": "20.0"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUISecurityManager/MIUISecurityManager.apk",
+    "ver": "21.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.server.litert",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/priv-app/MiLiteRTServiceStub/MiLiteRTServiceStub.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/MiLiteRTServiceStub/MiLiteRTServiceStub.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.system",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/app/miuisystem/miuisystem.apk",
+    "ver": "1.15.0.0"
+   },
+   "global4": {
+    "path": "system_ext/app/miuisystem/miuisystem.apk",
+    "ver": "1.15.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.systemAdSolution",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MSA/MSA.apk",
+    "ver": "2025.07.19.06-release"
+   },
+   "cn4": {
+    "path": "product/app/MSA/MSA.apk",
+    "ver": "2026.05.20.26-release"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.themestore",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUIThemeStore/MIUIThemeStore.apk",
+    "ver": "23.0"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIThemeStore/MIUIThemeStore.apk",
+    "ver": "42.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.thirdappassistant",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/ThirdAppAssistant/ThirdAppAssistant.apk",
+    "ver": "5.9"
+   },
+   "cn4": {
+    "path": "product/app/ThirdAppAssistant/ThirdAppAssistant.apk",
+    "ver": "6.4"
+   },
+   "global4": {
+    "path": "product/app/ThirdAppAssistantGlobal/ThirdAppAssistantGlobal.apk",
+    "ver": "5.8-global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.miui.touchassistant",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/TouchAssistant/TouchAssistant.apk",
+    "ver": "16.0.1.9.1"
+   },
+   "cn3": {
+    "path": "product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+    "ver": "16.0.1.9.1"
+   },
+   "cn4": {
+    "path": "product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+    "ver": "17.0.0.9.1"
+   },
+   "global4": {
+    "path": "product/app/MIUITouchAssistant/MIUITouchAssistant.apk",
+    "ver": "17.0.0.9.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.tsmclient",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MITSMClient/MITSMClient.apk",
+    "ver": "26.06.16.1.f"
+   },
+   "cn4": {
+    "path": "product/app/MITSMClient/MITSMClient.apk",
+    "ver": "26.10.09.4.f"
+   },
+   "global4": {
+    "path": "mi_ext/product/app/MITSMClientGlobal/MITSMClientGlobal.apk",
+    "ver": "26.08.28.4.g"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.uireporter",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIUIReporter/MIUIReporter.apk",
+    "ver": "4.0.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUIReporter/MIUIReporter.apk",
+    "ver": "4.0.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.videoplayer",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/data-app/MiuiVideoPlayer/MiuiVideoPlayer.apk",
+    "ver": "2026082000(MiVideo-GP)"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": {
+    "path": "mi_ext/product/priv-app/MIUIVideoPlayer/MIUIVideoPlayer.apk",
+    "ver": "2025060109(MiVideo-GROM)"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.virtualsim",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk",
+    "ver": "9.1.2.0"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk",
+    "ver": "9.1.9.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.voiceassist",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/VoiceAssistAndroidT/VoiceAssistAndroidT.apk",
+    "ver": "7.12.2.0318"
+   },
+   "cn4": {
+    "path": "product/priv-app/VoiceAssistAndroidT/VoiceAssistAndroidT.apk",
+    "ver": "8.2.65.4714"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.voiceassistProxy",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/VoiceAssistProxy/VoiceAssistProxy.apk",
+    "ver": "1.5.0"
+   },
+   "cn4": {
+    "path": "product/data-app/VoiceAssistProxy/VoiceAssistProxy.apk",
+    "ver": "1.6.1"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.voicetrigger",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/VoiceTrigger/VoiceTrigger.apk",
+    "ver": "v-8.0.0.29-xiaomi"
+   },
+   "cn4": {
+    "path": "product/app/VoiceTrigger/VoiceTrigger.apk",
+    "ver": "10.0.19.0-xiaomi"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.vsimcore",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/VsimCore/VsimCore.apk",
+    "ver": "1.0.9"
+   },
+   "cn3": {
+    "path": "system_ext/app/VsimCore/VsimCore.apk",
+    "ver": "1.0.9"
+   },
+   "cn4": {
+    "path": "system_ext/app/VsimCore/VsimCore.apk",
+    "ver": "1.1.4"
+   },
+   "global4": {
+    "path": "system_ext/app/VsimCore/VsimCore.apk",
+    "ver": "1.1.4"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.weather2",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Weather/Weather.apk",
+    "ver": "17.0.3.28"
+   },
+   "cn3": {
+    "path": "product/data-app/MIUIWeather/MIUIWeather.apk",
+    "ver": "17.1.0.23-R"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIWeather/MIUIWeather.apk",
+    "ver": "18.0.1.2-R"
+   },
+   "global4": {
+    "path": "product/data-app/MIUIWeatherGlobal/MIUIWeatherGlobal.apk",
+    "ver": "G-18.0.0.28-R"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.miui.wmsvc",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/WMService/WMService.apk",
+    "ver": "1.1.6"
+   },
+   "cn4": {
+    "path": "product/app/WMService/WMService.apk",
+    "ver": "3.0.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.miui.yellowpage",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MIUIYellowPage/MIUIYellowPage.apk",
+    "ver": "23.0.260506"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIYellowPage/MIUIYellowPage.apk",
+    "ver": "24.0.260731"
+   },
+   "global4": {
+    "path": "mi_ext/product/priv-app/MIUIYellowPageGlobal/MIUIYellowPageGlobal.apk",
+    "ver": "24.0.260731"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.mobiletools.systemhelper",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/pangu/system/priv-app/SystemHelper/SystemHelper.apk",
+    "ver": "3.0.1-20260313"
+   },
+   "cn4": {
+    "path": "mi_ext/system/priv-app/com.mobiletools.systemhelper/com.mobiletools.systemhelper.apk",
+    "ver": "4.0.0-20260910"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.newcall",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/NewCall/NewCall.apk",
+    "ver": "1.0.11"
+   },
+   "cn4": {
+    "path": "product/priv-app/NewCall/NewCall.apk",
+    "ver": "1.0.11"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.os.callservice",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/app/VoipServiceKit/VoipServiceKit.apk",
+    "ver": "1.0.5"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qti.dcf",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/dcf/dcf.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/dcf/dcf.apk",
+    "ver": "1.0"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/dcf/dcf.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qti.dpmserviceapp",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/dpmserviceapp/dpmserviceapp.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qti.ltebc",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+    "ver": "MSDC_LA_5.4.05.00.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+    "ver": "MSDC_LA_5.4.05.00.0"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+    "ver": "MSDC_LA_5.4.06.00.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/QAS_DVC_MSP/QAS_DVC_MSP.apk",
+    "ver": "MSDC_LA_5.4.06.00.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qti.qcc",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/QCC/QCC.apk",
+    "ver": "QCC16.0-20250629-3722a4b"
+   },
+   "cn3": {
+    "path": "system_ext/app/QCC/QCC.apk",
+    "ver": "QCC16.0-20250629-3722a4b"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/QCC/QCC.apk",
+    "ver": "QCC17.0-20260527-b0d04e1"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qti.qualcomm.datastatusnotification",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/datastatusnotification/datastatusnotification.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/datastatusnotification/datastatusnotification.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qti.qualcomm.deviceinfo",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/DeviceInfo/DeviceInfo.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/DeviceInfo/DeviceInfo.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/DeviceInfo/DeviceInfo.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qti.service.colorservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/colorservice/colorservice.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/colorservice/colorservice.apk",
+    "ver": "1.0"
+   },
+   "cn4": {
+    "path": "system_ext/app/colorservice/colorservice.apk",
+    "ver": "1.0"
+   },
+   "global4": {
+    "path": "system_ext/app/colorservice/colorservice.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.atfwd",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/atfwd/atfwd.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/atfwd/atfwd.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/app/atfwd/atfwd.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/app/atfwd/atfwd.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.atfwd2",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/AtFwd2/AtFwd2.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/AtFwd2/AtFwd2.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.location",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+    "ver": "16.2025.7.29"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+    "ver": "16.2025.7.29"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+    "ver": "17.2026.04.07"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/com.qualcomm.location/com.qualcomm.location.apk",
+    "ver": "17.2026.04.07"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qcrilmsgtunnel",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.confdialer",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/ConferenceDialer/ConferenceDialer.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/ConferenceDialer/ConferenceDialer.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/ConferenceDialer/ConferenceDialer.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/ConferenceDialer/ConferenceDialer.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.devicestatisticsservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/DeviceStatisticsService/DeviceStatisticsService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/DeviceStatisticsService/DeviceStatisticsService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.qti.dynamicddsservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/DynamicDDSService/DynamicDDSService.apk",
+    "ver": "16.1"
+   },
+   "cn3": {
+    "path": "system_ext/app/DynamicDDSService/DynamicDDSService.apk",
+    "ver": "16.1"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.qti.ims",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/app/imssettings/imssettings.apk",
+    "ver": "1.0"
+   },
+   "global4": {
+    "path": "system_ext/app/imssettings/imssettings.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.poweroffalarm",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.powersavemode",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/PowerSaveMode/PowerSaveMode.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.qcolor",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/QColor/QColor.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/QColor/QColor.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/app/QColor/QColor.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.remoteSimlockAuth",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/remoteSimLockAuthentication/remoteSimLockAuthentication.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.server.wigig.tethering.rro",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+    "ver": "1.0"
+   },
+   "cn4": {
+    "path": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+    "ver": "1.0"
+   },
+   "global4": {
+    "path": "system_ext/app/WigigTetheringRRO/WigigTetheringRRO.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.services.systemhelper",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+    "ver": "1.1"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+    "ver": "1.1"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+    "ver": "1.1"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/com.qualcomm.qti.services.systemhelper/com.qualcomm.qti.services.systemhelper.apk",
+    "ver": "1.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.simcontacts",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/SimContact/SimContact.apk",
+    "ver": "1.1.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/SimContact/SimContact.apk",
+    "ver": "1.1.0"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.qti.telephonyservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/QtiTelephonyService/QtiTelephonyService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/QtiTelephonyService/QtiTelephonyService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.qti.uceShimService",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/uceShimService/uceShimService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/uceShimService/uceShimService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.qti.uim",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/remotesimlockservice/remotesimlockservice.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/remotesimlockservice/remotesimlockservice.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/remotesimlockservice/remotesimlockservice.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/remotesimlockservice/remotesimlockservice.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.uimGbaApp",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/uimgbaservice/uimgbaservice.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/uimgbaservice/uimgbaservice.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/uimgbaservice/uimgbaservice.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/uimgbaservice/uimgbaservice.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.workloadclassifier",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/app/workloadclassifier/workloadclassifier.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.xrcb",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/xrcbservice/xrcbservice.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.xrvd.service",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/xrvdservice/xrvdservice.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qti.xrwifi",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+    "ver": "0.1.3"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+    "ver": "0.1.3"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/xrwifiservice/xrwifiservice.apk",
+    "ver": "0.1.3"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.qtil.aptxacu",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/aptxacu/aptxacu.apk",
+    "ver": "16.0.3"
+   },
+   "cn3": {
+    "path": "system_ext/app/aptxacu/aptxacu.apk",
+    "ver": "16.0.3"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.qualcomm.uimremoteclient",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/uimremoteclient/uimremoteclient.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/uimremoteclient/uimremoteclient.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/uimremoteclient/uimremoteclient.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/uimremoteclient/uimremoteclient.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.uimremoteserver",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/uimremoteserver/uimremoteserver.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "product/app/uimremoteserver/uimremoteserver.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "product/app/uimremoteserver/uimremoteserver.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "product/app/uimremoteserver/uimremoteserver.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.qualcomm.wfd.service",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/WfdService/WfdService.apk",
+    "ver": "2.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/WfdService/WfdService.apk",
+    "ver": "2.0"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/WfdService/WfdService.apk",
+    "ver": "2.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/WfdService/WfdService.apk",
+    "ver": "2.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.rongcard.eid",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/EidService/EidService.apk",
+    "ver": "1.0.250812"
+   },
+   "cn3": {
+    "path": "product/app/EidService/EidService.apk",
+    "ver": "1.0.250812"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.sohu.inputmethod.sogou.xiaomi",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/SogouIME/SogouIME.apk",
+    "ver": "10.32.21.202603301837"
+   },
+   "cn4": {
+    "path": "product/app/SogouIME/SogouIME.apk",
+    "ver": "10.32.21.202609081832"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.st.android.nfc_extensions_16",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/StNfcExtensionService/StNfcExtensionService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/StNfcExtensionService/StNfcExtensionService.apk",
+    "ver": "16"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.tencent.soter.soterserver",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/SoterService/SoterService.apk",
+    "ver": "2.0.250811"
+   },
+   "cn3": {
+    "path": "product/app/SoterService/SoterService.apk",
+    "ver": "2.0.250811"
+   },
+   "cn4": {
+    "path": "product/app/SoterService/SoterService.apk",
+    "ver": "2.0.260920"
+   },
+   "global4": {
+    "path": "mi_ext/product/app/SoterService/SoterService.apk",
+    "ver": "2.0.260920"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.unionpay.tsmservice.mi",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/UPTsmService/UPTsmService.apk",
+    "ver": "01.00.57"
+   },
+   "cn4": {
+    "path": "product/app/UPTsmService/UPTsmService.apk",
+    "ver": "01.00.57"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.wapi.wapicertmanage",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system/system/app/WapiCertManage/WapiCertManage.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system/system/app/WapiCertManage/WapiCertManage.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system/app/WapiCertManage/WapiCertManage.apk",
+    "ver": "17"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.ab",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/system/system.apk",
+    "ver": "3.0.2.20260110"
+   },
+   "cn4": {
+    "path": "product/app/system/system.apk",
+    "ver": "3.0.3.20260907"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.account",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/XiaomiAccount/XiaomiAccount.apk",
+    "ver": "RG-26.08.05.00"
+   },
+   "cn3": {
+    "path": "product/app/MIUIXiaomiAccount/MIUIXiaomiAccount.apk",
+    "ver": "R-26.01.30.05"
+   },
+   "cn4": {
+    "path": "product/app/MIUIXiaomiAccount/MIUIXiaomiAccount.apk",
+    "ver": "R-26.09.24.00"
+   },
+   "global4": {
+    "path": "product/app/MIUIXiaomiAccountGlobal/MIUIXiaomiAccountGlobal.apk",
+    "ver": "R-26.09.24.00"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.aiasst.service",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIUIAiasstService/MIUIAiasstService.apk",
+    "ver": "6.0.3"
+   },
+   "cn4": {
+    "path": "product/app/MIUIAiasstService/MIUIAiasstService.apk",
+    "ver": "6.2.2"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.aiasst.vision",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/AiAsstVision/AiAsstVision.apk",
+    "ver": "5.12.6.60"
+   },
+   "cn3": {
+    "path": "product/app/AiasstVision/AiasstVision.apk",
+    "ver": "5.12.2.40"
+   },
+   "cn4": {
+    "path": "product/app/AiasstVision/AiasstVision.apk",
+    "ver": "5.14.3.40"
+   },
+   "global4": {
+    "path": "product/app/AiAsstVision/AiAsstVision.apk",
+    "ver": "5.14.4.60"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.aicr",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiAICR/MiAICR.apk",
+    "ver": "3.63.2"
+   },
+   "cn3": {
+    "path": "product/priv-app/MIUIAICR/MIUIAICR.apk",
+    "ver": "3.62.1"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIAICR/MIUIAICR.apk",
+    "ver": "4.12.26"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUIAICR/MIUIAICR.apk",
+    "ver": "4.12.27"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.aireco",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/XiaoaiRecommendation/XiaoaiRecommendation.apk",
+    "ver": "0.1.6"
+   },
+   "cn4": {
+    "path": "product/app/XiaoaiRecommendation/XiaoaiRecommendation.apk",
+    "ver": "0.1.7"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.aiservice",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/AIService/AIService.apk",
+    "ver": "3.12.3_8390455_260709_cn"
+   },
+   "cn3": {
+    "path": "product/priv-app/AIService/AIService.apk",
+    "ver": "3.12.2_dd2be79_260427_cn"
+   },
+   "cn4": {
+    "path": "product/priv-app/AIService/AIService.apk",
+    "ver": "4.2.12_8560455_260910_cn"
+   },
+   "global4": {
+    "path": "product/priv-app/AIService/AIService.apk",
+    "ver": "4.2.12_8560455_260910_exp"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "cn",
+   "cn4Flavour": "cn",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.aon",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiAONService/MiAONService.apk",
+    "ver": "5.0.123"
+   },
+   "cn3": {
+    "path": "product/app/MiAONServiceW/MiAONServiceW.apk",
+    "ver": "5.0.123"
+   },
+   "cn4": {
+    "path": "product/app/MiAONServiceW/MiAONServiceW.apk",
+    "ver": "5.0.131"
+   },
+   "global4": {
+    "path": "mi_ext/product/app/MiAONServiceW/MiAONServiceW.apk",
+    "ver": "5.0.131"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.apn",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/priv-app/CarrierStudioApn/CarrierStudioApn.apk",
+    "ver": "26.0.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/CarrierStudioApn/CarrierStudioApn.apk",
+    "ver": "26.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.app.toolbox",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/Toolbox/Toolbox.apk",
+    "ver": "1.0"
+   },
+   "cn4": {
+    "path": "product/priv-app/Toolbox/Toolbox.apk",
+    "ver": "1.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.barrage",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiBarrage/MiuiBarrage.apk",
+    "ver": "3.0.0.260508"
+   },
+   "cn3": {
+    "path": "product/priv-app/MiuiBarrage/MiuiBarrage.apk",
+    "ver": "3.0.0.251210"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiuiBarrage/MiuiBarrage.apk",
+    "ver": "3.0.0.260609"
+   },
+   "global4": {
+    "path": "product/priv-app/MIUIBarrage/MIUIBarrage.apk",
+    "ver": "1.1.13"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.bestphotos",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/data-app/MIUIBestPhotos/MIUIBestPhotos.apk",
+    "ver": "1.0.21"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.cameramind",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/CameraMind/CameraMind.apk",
+    "ver": "1.0.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/CameraMind/CameraMind.apk",
+    "ver": "1.0.0"
+   },
+   "cn4": {
+    "path": "system_ext/app/CameraMind/CameraMind.apk",
+    "ver": "1.0.0"
+   },
+   "global4": {
+    "path": "system_ext/app/CameraMind/CameraMind.apk",
+    "ver": "1.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.cameratools",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/CameraTools/CameraTools.apk",
+    "ver": "26.02.10.14.0"
+   },
+   "cn3": {
+    "path": "product/app/CameraTools_beta/CameraTools_beta.apk",
+    "ver": "26.02.10.14.0"
+   },
+   "cn4": {
+    "path": "product/app/CameraTools_beta/CameraTools_beta.apk",
+    "ver": "26.06.22.17.0"
+   },
+   "global4": {
+    "path": "product/app/CameraTools_beta/CameraTools_beta.apk",
+    "ver": "26.06.22.17.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.carrierconfig",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/priv-app/CarrierStudioCarrierConfig/CarrierStudioCarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/CarrierStudioCarrierConfig/CarrierStudioCarrierConfig.apk",
+    "ver": "1.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.continuity.sdkapp",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/LyraSdkApp/LyraSdkApp.apk",
+    "ver": "5.1.135.10.1207192"
+   },
+   "cn3": {
+    "path": "product/app/LyraSdkApp/LyraSdkApp.apk",
+    "ver": "5.1.135.10.1207192"
+   },
+   "cn4": {
+    "path": "product/app/LyraSdkSpp/LyraSdkSpp.apk",
+    "ver": "6.0.434.10.0905144"
+   },
+   "global4": {
+    "path": "product/app/LyraSdkSpp/LyraSdkSpp.apk",
+    "ver": "6.0.434.10.0905144"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.devauth",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiDevAuthService/MiDevAuthService.apk",
+    "ver": "1.0.250708"
+   },
+   "cn3": {
+    "path": "product/app/MiDevAuthService/MiDevAuthService.apk",
+    "ver": "1.0.250708"
+   },
+   "cn4": {
+    "path": "product/app/MiDevAuthService/MiDevAuthService.apk",
+    "ver": "1.0.260831"
+   },
+   "global4": {
+    "path": "product/app/MiDevAuthService/MiDevAuthService.apk",
+    "ver": "1.0.260831"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.digitalkey",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "system_ext/app/digitalkey/digitalkey.apk",
+    "ver": "13.0.47"
+   },
+   "cn4": {
+    "path": "system_ext/app/digitalkey/digitalkey.apk",
+    "ver": "13.0.53"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.ecc",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "system_ext/priv-app/CarrierStudioEcc/CarrierStudioEcc.apk",
+    "ver": "4.0.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/CarrierStudioEcc/CarrierStudioEcc.apk",
+    "ver": "4.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.finddevice",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk",
+    "ver": "20.13.62"
+   },
+   "cn4": {
+    "path": "product/priv-app/MIUIFindDeviceCN/MIUIFindDeviceCN.apk",
+    "ver": "20.15.75"
+   },
+   "global4": {
+    "path": "product/priv-app/MiuiFindDevice/MiuiFindDevice.apk",
+    "ver": "20.0.8"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.gamecenter.sdk.service",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MiGameCenterSDKService/MiGameCenterSDKService.apk",
+    "ver": "8.8.8.17"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiGameCenterSDKService/MiGameCenterSDKService.apk",
+    "ver": "8.8.8.20"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.healthkit",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/app/Healthkit/Healthkit.apk",
+    "ver": "1.0.1"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.hypercomm",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/HyperComm/HyperComm.apk",
+    "ver": "15.0.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/HyperComm/HyperComm.apk",
+    "ver": "15.0.0"
+   },
+   "cn4": null,
+   "global4": {
+    "path": "system_ext/priv-app/HyperComm/HyperComm.apk",
+    "ver": "15.0.0"
+   },
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.joyose",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/Joyose/Joyose.apk",
+    "ver": "2.4.99"
+   },
+   "cn3": {
+    "path": "product/pangu/system/app/Joyose/Joyose.apk",
+    "ver": "2.4.99"
+   },
+   "cn4": {
+    "path": "product/pangu/system/app/Joyose/Joyose.apk",
+    "ver": "2.5.32"
+   },
+   "global4": {
+    "path": "mi_ext/product/app/Joyose/Joyose.apk",
+    "ver": "2.5.32"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.location.fused",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/FusedLocationProvider/FusedLocationProvider.apk",
+    "ver": "16.2025.7.22.1"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.macro",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiMacro/MiuiMacro.apk",
+    "ver": "2.2.12.S"
+   },
+   "cn3": {
+    "path": "product/app/com.xiaomi.macro/com.xiaomi.macro.apk",
+    "ver": "2.2.12.S"
+   },
+   "cn4": {
+    "path": "product/app/com.xiaomi.macro/com.xiaomi.macro.apk",
+    "ver": "2.2.17.S"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.market",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIUISuperMarket/MIUISuperMarket.apk",
+    "ver": "4.116.1"
+   },
+   "cn4": {
+    "path": "product/app/MIUISuperMarket/MIUISuperMarket.apk",
+    "ver": "4.123.10"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.metoknlp",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MetokNLP/MetokNLP.apk",
+    "ver": "16.2025.12.01"
+   },
+   "cn4": {
+    "path": "product/priv-app/MetokNLP/MetokNLP.apk",
+    "ver": "17.2026.09.12"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.mi_connect_service",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/MiConnectService/MiConnectService.apk",
+    "ver": "5.1.251.10"
+   },
+   "cn3": {
+    "path": "product/app/LyraWOS3CN/LyraWOS3CN.apk",
+    "ver": "5.1.175.10"
+   },
+   "cn4": {
+    "path": "product/app/mi_connect_service/mi_connect_service.apk",
+    "ver": "6.0.434.10"
+   },
+   "global4": {
+    "path": "product/app/mi_connect_service/mi_connect_service.apk",
+    "ver": "6.0.434.10"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.mibrain.speech",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/MIUIXiaoAiSpeechEngine/MIUIXiaoAiSpeechEngine.apk",
+    "ver": "1.6.0"
+   },
+   "cn4": {
+    "path": "product/data-app/MIUIXiaoAiSpeechEngine/MIUIXiaoAiSpeechEngine.apk",
+    "ver": "1.6.5"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.micloud.sdk",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+    "ver": "2.0.0.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+    "ver": "2.0.0.0"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+    "ver": "2.0.0.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/RtMiCloudSDK/RtMiCloudSDK.apk",
+    "ver": "2.0.0.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.migameservice",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MiGameService_GameAI/MiGameService_GameAI.apk",
+    "ver": "3.0.0.0.1.2"
+   },
+   "cn4": {
+    "path": "product/app/MiGameService_GameAI/MiGameService_GameAI.apk",
+    "ver": "3.0.0.0.3.2"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.minigame",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/priv-app/MiniGameService/MiniGameService.apk",
+    "ver": "1.31.2.1"
+   },
+   "cn4": {
+    "path": "product/priv-app/MiniGameService/MiniGameService.apk",
+    "ver": "1.31.4.4"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.mirror",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/Mirror/Mirror.apk",
+    "ver": "17.01.31-07.10"
+   },
+   "cn3": {
+    "path": "product/priv-app/MirrorOS3/MirrorOS3.apk",
+    "ver": "17.01.22-04.13"
+   },
+   "cn4": {
+    "path": "product/priv-app/MirrorOS4/MirrorOS4.apk",
+    "ver": "18.02.01-26.09.10"
+   },
+   "global4": {
+    "path": "product/priv-app/MirrorOS4/MirrorOS4.apk",
+    "ver": "18.01.07-26.08.13.global"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "global"
+  },
+  {
+   "package": "com.xiaomi.mis",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/MIS/MIS.apk",
+    "ver": "2.3.7-2025102719"
+   },
+   "cn4": {
+    "path": "product/app/MIS/MIS.apk",
+    "ver": "3.0.7-2026062511"
+   },
+   "global4": {
+    "path": "product/app/MIS/MIS.apk",
+    "ver": "3.0.0-2026040919"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.misettings",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiSettings/MiSettings.apk",
+    "ver": "16.3.260508.00"
+   },
+   "cn3": {
+    "path": "product/priv-app/MISettings/MISettings.apk",
+    "ver": "16.3.260508.00"
+   },
+   "cn4": {
+    "path": "product/priv-app/MISettings/MISettings.apk",
+    "ver": "16.4.260921.00"
+   },
+   "global4": {
+    "path": "product/priv-app/MISettings/MISettings.apk",
+    "ver": "16.4.260921.00"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.otrpbroker",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/OTrPBroker/OTrPBroker.apk",
+    "ver": "1.0.240902"
+   },
+   "cn3": {
+    "path": "product/app/OTrPBroker/OTrPBroker.apk",
+    "ver": "1.0.240902"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.payment",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/PaymentService/PaymentService.apk",
+    "ver": "2.9.8"
+   },
+   "cn4": {
+    "path": "product/app/PaymentService/PaymentService.apk",
+    "ver": "2.10.0"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.registration",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/priv-app/AutoRegistration/AutoRegistration.apk",
+    "ver": "15.1.24"
+   },
+   "cn3": {
+    "path": "product/priv-app/AutoRegistration/AutoRegistration.apk",
+    "ver": "15.1.24"
+   },
+   "cn4": {
+    "path": "product/priv-app/AutoRegistration/AutoRegistration.apk",
+    "ver": "16.0.5"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.scanner",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/priv-app/MiuiScanner/MiuiScanner.apk",
+    "ver": "15.9.65"
+   },
+   "cn3": {
+    "path": "product/data-app/MiuiScanner/MiuiScanner.apk",
+    "ver": "15.9.46"
+   },
+   "cn4": {
+    "path": "product/data-app/MiuiScanner/MiuiScanner.apk",
+    "ver": "15.9.80"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/MiuiScanner/MiuiScanner.apk",
+    "ver": "13.2204.30"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.security.onetrack",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/app/SecurityOnetrackService/SecurityOnetrackService.apk",
+    "ver": "1.0.250813"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.simactivate.service",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/XiaomiSimActivateService/XiaomiSimActivateService.apk",
+    "ver": "26.08.04-R"
+   },
+   "cn3": {
+    "path": "product/app/XiaomiSimActivateServiceCn/XiaomiSimActivateServiceCn.apk",
+    "ver": "26.03.13-R"
+   },
+   "cn4": {
+    "path": "product/app/XiaomiSimActivateServiceCn/XiaomiSimActivateServiceCn.apk",
+    "ver": "26.09.08-R"
+   },
+   "global4": {
+    "path": "product/app/XiaomiSimActivateServiceGlobal/XiaomiSimActivateServiceGlobal.apk",
+    "ver": "26.09.08-R"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.smarthome",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/SmartHome/SmartHome.apk",
+    "ver": "10.8.825"
+   },
+   "cn4": {
+    "path": "product/data-app/SmartHome/SmartHome.apk",
+    "ver": "11.1.843"
+   },
+   "global4": {
+    "path": "mi_ext/product/data-app/SmartHome/SmartHome.apk",
+    "ver": "11.1.842"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.touchservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/TouchService/TouchService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/TouchService/TouchService.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/TouchService/TouchService.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/TouchService/TouchService.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.trustservice",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiTrustService/MiTrustService.apk",
+    "ver": "1.2.251216"
+   },
+   "cn3": {
+    "path": "product/app/MiTrustService/MiTrustService.apk",
+    "ver": "1.2.251216"
+   },
+   "cn4": {
+    "path": "product/app/MiTrustService/MiTrustService.apk",
+    "ver": "1.2.260901"
+   },
+   "global4": {
+    "path": "product/app/MiTrustService/MiTrustService.apk",
+    "ver": "1.2.260825"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.type",
+   "euDid": "NOT_IN_HOS3",
+   "eu3": null,
+   "cn3": null,
+   "cn4": {
+    "path": "product/app/MiType/MiType.apk",
+    "ver": "0.2.974.1cbd12c2"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.ugd",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+    "ver": "1.2.2"
+   },
+   "cn3": {
+    "path": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+    "ver": "1.2.2"
+   },
+   "cn4": {
+    "path": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+    "ver": "1.2.3"
+   },
+   "global4": {
+    "path": "product/app/com.xiaomi.ugd/com.xiaomi.ugd.apk",
+    "ver": "1.2.3"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.vipaccount",
+   "euDid": "REMOVED",
+   "eu3": null,
+   "cn3": {
+    "path": "product/data-app/OS2VipAccount/OS2VipAccount.apk",
+    "ver": "6.6.8"
+   },
+   "cn4": {
+    "path": "product/data-app/OS4VipAccount/OS4VipAccount.apk",
+    "ver": "6.7.5"
+   },
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": null,
+   "cn4Flavour": "?",
+   "global4Flavour": null
+  },
+  {
+   "package": "com.xiaomi.xmsf",
+   "euDid": "KEPT_OTHER_VERSION",
+   "eu3": {
+    "path": "product/app/XiaomiServiceFramework/XiaomiServiceFramework.apk",
+    "ver": "6.2.67-G"
+   },
+   "cn3": {
+    "path": "product/app/split-XiaomiServiceFrameworkCN/auth-master.apk",
+    "ver": "7.5.19-C"
+   },
+   "cn4": {
+    "path": "product/app/split-XiaomiServiceFrameworkCN/auth-master.apk",
+    "ver": "7.5.70-C"
+   },
+   "global4": {
+    "path": "product/app/XiaomiServiceFrameworkGlobal/XiaomiServiceFrameworkGlobal.apk",
+    "ver": "6.2.42-G"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "com.xiaomi.xmsfkeeper",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/XmsfKeeper/XmsfKeeper.apk",
+    "ver": "1.0.5"
+   },
+   "cn3": {
+    "path": "product/app/XMSFKeeperAll/XMSFKeeperAll.apk",
+    "ver": "1.0.5"
+   },
+   "cn4": {
+    "path": "product/app/XMSFKeeperCN/XMSFKeeperCN.apk",
+    "ver": "1.0.6"
+   },
+   "global4": {
+    "path": "product/app/XMSFKeeperAll/XMSFKeeperAll.apk",
+    "ver": "1.0.8"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "eu.xiaomi.ext",
+   "euDid": "ADDED",
+   "eu3": {
+    "path": "product/priv-app/XiaomiEUExt/XiaomiEUExt.apk",
+    "ver": "1.4.4"
+   },
+   "cn3": null,
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "miui.systemui.plugin",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/MiuiSystemUIPlugin/MiuiSystemUIPlugin.apk",
+    "ver": "17.1.4.71.0"
+   },
+   "cn3": {
+    "path": "product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+    "ver": "17.1.4.71.0"
+   },
+   "cn4": {
+    "path": "product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+    "ver": "18.3.2.57.0"
+   },
+   "global4": {
+    "path": "product/app/MIUISystemUIPlugin/MIUISystemUIPlugin.apk",
+    "ver": "18.3.2.57.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "miuix.stub",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/miuix/miuix.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/miuix/miuix.apk",
+    "ver": "1.0"
+   },
+   "cn4": {
+    "path": "system_ext/app/miuix/miuix.apk",
+    "ver": "1.0"
+   },
+   "global4": {
+    "path": "system_ext/app/miuix/miuix.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "org.codeaurora.ims",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/ims/ims.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/ims/ims.apk",
+    "ver": "1.0"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/ims/ims.apk",
+    "ver": "1.0"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/ims/ims.apk",
+    "ver": "1.0"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "org.ifaa.aidl.manager",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "product/app/IFAAService/IFAAService.apk",
+    "ver": "1.0.250812"
+   },
+   "cn3": {
+    "path": "product/app/IFAAService/IFAAService.apk",
+    "ver": "1.0.250812"
+   },
+   "cn4": {
+    "path": "product/app/IFAAService/IFAAService.apk",
+    "ver": "1.0.260928"
+   },
+   "global4": {
+    "path": "mi_ext/product/app/IFAAService/IFAAService.apk",
+    "ver": "1.0.260928"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "vendor.qti.bluetooth.xpan",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/priv-app/Xpan/Xpan.apk",
+    "ver": "1.0.1"
+   },
+   "cn3": {
+    "path": "system_ext/priv-app/Xpan/Xpan.apk",
+    "ver": "1.0.1"
+   },
+   "cn4": {
+    "path": "system_ext/priv-app/Xpan/Xpan.apk",
+    "ver": "1.0.1"
+   },
+   "global4": {
+    "path": "system_ext/priv-app/Xpan/Xpan.apk",
+    "ver": "1.0.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "vendor.qti.data.ntnsatapp",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+    "ver": "16.2"
+   },
+   "cn3": {
+    "path": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+    "ver": "16.2"
+   },
+   "cn4": {
+    "path": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+    "ver": "17.1"
+   },
+   "global4": {
+    "path": "system_ext/app/NtnSatApp/NtnSatApp.apk",
+    "ver": "17.1"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  },
+  {
+   "package": "vendor.qti.frameworks.utils",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/FrameworksUtilsSysService/FrameworksUtilsSysService.apk",
+    "ver": "1.0"
+   },
+   "cn3": {
+    "path": "system_ext/app/FrameworksUtilsSysService/FrameworksUtilsSysService.apk",
+    "ver": "1.0"
+   },
+   "cn4": null,
+   "global4": null,
+   "cn4OnDeviceNow": false,
+   "eu3Flavour": "?",
+   "cn4Flavour": null,
+   "global4Flavour": null
+  },
+  {
+   "package": "vendor.qti.imsdatachannel",
+   "euDid": "KEPT_SAME_VERSION",
+   "eu3": {
+    "path": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+    "ver": "16"
+   },
+   "cn3": {
+    "path": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+    "ver": "16"
+   },
+   "cn4": {
+    "path": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+    "ver": "17"
+   },
+   "global4": {
+    "path": "system_ext/app/ImsDataChannelService/ImsDataChannelService.apk",
+    "ver": "17"
+   },
+   "cn4OnDeviceNow": true,
+   "eu3Flavour": "?",
+   "cn4Flavour": "?",
+   "global4Flavour": "?"
+  }
+ ]
+}

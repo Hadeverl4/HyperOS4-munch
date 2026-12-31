@@ -1,0 +1,256 @@
+{
+  "status": "M6_STOCK_VENDOR_BOOT_BASE_DTB_SYMBOL_BINDINGS_SOURCE_ONLY_DEVICE_NO_GO",
+  "originalVendorBoot": {
+    "path": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/vendor_boot.img",
+    "sha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4",
+    "bytes": 100663296,
+    "headerVersion": 3,
+    "pageSize": 4096,
+    "ramdiskBytes": 2347,
+    "dtbOffset": 8192,
+    "dtbBytes": 1613352
+  },
+  "inputOverlayReportSha256": "c6f877c097c5462eebcec79b2fb02c9ac71cc6becf3c78ffc681eeac9886b29a",
+  "requiredExternalSymbols": [
+    "qupv3_se15_i2c",
+    "qupv3_se11_i2c",
+    "soc"
+  ],
+  "baseFdtEntries": [
+    {
+      "index": 0,
+      "offsetInVendorBootDtb": 0,
+      "bytes": 540035,
+      "sha256": "102fba3351351ea35efc927b1a114fc6e691035aaa18cf54906e21912cee6feb",
+      "rootModels": [
+        "Qualcomm Technologies, Inc. kona v2.1 SoC"
+      ],
+      "rootCompatible": [
+        "qcom,kona"
+      ],
+      "nodeCount": 3382,
+      "hasSymbolsNode": true,
+      "symbolCount": 1672,
+      "bindingSymbols": [
+        {
+          "symbol": "qupv3_se15_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@884000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1504,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "qupv3_se11_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@a8c000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1492,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "soc",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 854,
+          "targetNodeCompatible": [
+            "simple-bus"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        }
+      ],
+      "allThreeBindingTargetsExistWithPhandle": true
+    },
+    {
+      "index": 1,
+      "offsetInVendorBootDtb": 540035,
+      "bytes": 540031,
+      "sha256": "17a8c1aa193b7d0f0ce232565c8cc265342eb4a31db335fbf7d793044accbc3d",
+      "rootModels": [
+        "Qualcomm Technologies, Inc. kona v2 SoC"
+      ],
+      "rootCompatible": [
+        "qcom,kona"
+      ],
+      "nodeCount": 3382,
+      "hasSymbolsNode": true,
+      "symbolCount": 1672,
+      "bindingSymbols": [
+        {
+          "symbol": "qupv3_se15_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@884000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1504,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "qupv3_se11_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@a8c000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1492,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "soc",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 854,
+          "targetNodeCompatible": [
+            "simple-bus"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        }
+      ],
+      "allThreeBindingTargetsExistWithPhandle": true
+    },
+    {
+      "index": 2,
+      "offsetInVendorBootDtb": 1080066,
+      "bytes": 533113,
+      "sha256": "37afe3586f9887213835a0d790a544c40500fce8f160075403a353488ed312ab",
+      "rootModels": [
+        "Qualcomm Technologies, Inc. kona v1 SoC"
+      ],
+      "rootCompatible": [
+        "qcom,kona"
+      ],
+      "nodeCount": 3335,
+      "hasSymbolsNode": true,
+      "symbolCount": 1671,
+      "bindingSymbols": [
+        {
+          "symbol": "qupv3_se15_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@884000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1504,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "qupv3_se11_i2c",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc/i2c@a8c000"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 1492,
+          "targetNodeCompatible": [
+            "qcom,i2c-geni"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "soc",
+          "sourceSymbolPresent": true,
+          "targetPaths": [
+            "/soc"
+          ],
+          "targetNodeExists": true,
+          "targetNodePhandle": 854,
+          "targetNodeCompatible": [
+            "simple-bus"
+          ],
+          "sourceResolvedToBaseFdtNode": true,
+          "actualRuntimeOverlayApplied": false
+        }
+      ],
+      "allThreeBindingTargetsExistWithPhandle": true
+    },
+    {
+      "index": 3,
+      "offsetInVendorBootDtb": 1613179,
+      "bytes": 173,
+      "sha256": "f45c7c415670193ad4fd32f5bd2d30afdd54beae7caaac99ae5d2c7b217251b9",
+      "rootModels": [],
+      "rootCompatible": [],
+      "nodeCount": 1,
+      "hasSymbolsNode": false,
+      "symbolCount": 0,
+      "bindingSymbols": [
+        {
+          "symbol": "qupv3_se15_i2c",
+          "sourceSymbolPresent": false,
+          "targetPaths": [],
+          "targetNodeExists": false,
+          "targetNodePhandle": null,
+          "targetNodeCompatible": [],
+          "sourceResolvedToBaseFdtNode": false,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "qupv3_se11_i2c",
+          "sourceSymbolPresent": false,
+          "targetPaths": [],
+          "targetNodeExists": false,
+          "targetNodePhandle": null,
+          "targetNodeCompatible": [],
+          "sourceResolvedToBaseFdtNode": false,
+          "actualRuntimeOverlayApplied": false
+        },
+        {
+          "symbol": "soc",
+          "sourceSymbolPresent": false,
+          "targetPaths": [],
+          "targetNodeExists": false,
+          "targetNodePhandle": null,
+          "targetNodeCompatible": [],
+          "sourceResolvedToBaseFdtNode": false,
+          "actualRuntimeOverlayApplied": false
+        }
+      ],
+      "allThreeBindingTargetsExistWithPhandle": false
+    }
+  ],
+  "scannedFdtCount": 4,
+  "scannedTotalBytes": 1613352,
+  "actualSelectedHardwareDtbUnknown": true,
+  "actualSelectedBatteryProfileUnknown": true,
+  "sourceFixupToRuntimeDriverVerified": false,
+  "kernelChargingDriverSourceVerified": false,
+  "overlayMergedIntoBaseDtb": false,
+  "noImagesEdited": true,
+  "phoneTouched": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_BASE_DTB_SYMBOLS_ARE_SOURCE_ONLY_NOT_RUNTIME_HARDWARE_VALIDATION"
+}

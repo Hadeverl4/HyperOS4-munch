@@ -1,0 +1,826 @@
+{
+ "label": "global404",
+ "checks": {
+  "A_runtime_apex": {
+   "cn": {
+    "fs": "erofs",
+    "bin_linker32": true,
+    "bin_linker64": true,
+    "lib_bionic32": [
+     "libc.so",
+     "libdl.so",
+     "libdl_android.so",
+     "libm.so"
+    ],
+    "lib_dirs": [
+     "apex_manifest.pb",
+     "bin",
+     "etc",
+     "lib",
+     "lib64"
+    ]
+   },
+   "gl": {
+    "fs": "ext4",
+    "bin_linker32": false,
+    "bin_linker64": true,
+    "lib_bionic32": [],
+    "lib_dirs": [
+     "apex_manifest.pb",
+     "bin",
+     "etc",
+     "lib64",
+     "lost+found"
+    ]
+   },
+   "only_cn": [
+    "bin/crash_dump32",
+    "bin/linker",
+    "bin/linker_asan",
+    "lib/bionic/libc.so",
+    "lib/bionic/libdl.so",
+    "lib/bionic/libdl_android.so",
+    "lib/bionic/libm.so",
+    "lib/ld-android.so",
+    "lib/libbase.so",
+    "lib/libc++.so",
+    "lib/libc_malloc_debug.so",
+    "lib/libc_malloc_hooks.so",
+    "lib/liblzma.so",
+    "lib/libprocinfo.so",
+    "lib/libunwindstack.so"
+   ],
+   "only_gl": [],
+   "differ": [
+    "lib64/bionic/libc.so"
+   ],
+   "differ_64bit": [
+    "lib64/bionic/libc.so",
+    "lib64/bionic/libc.so"
+   ]
+  },
+  "B_cn_lib32_layer": {
+   "files": 824,
+   "bytes": 287012704,
+   "already_in_global": [
+    "system/bin/bootstrap/linker64",
+    "system/bin/bootstrap/linker_asan64",
+    "system/bin/bootstrap/linker_hwasan64",
+    "system/lib/modules"
+   ],
+   "bootstrap": [
+    "system/bin/bootstrap/linker",
+    "system/bin/bootstrap/linker64",
+    "system/bin/bootstrap/linker_asan",
+    "system/bin/bootstrap/linker_asan64",
+    "system/bin/bootstrap/linker_hwasan64",
+    "system/lib/bootstrap/libc.so",
+    "system/lib/bootstrap/libc.so.tango",
+    "system/lib/bootstrap/libdl.so",
+    "system/lib/bootstrap/libdl.so.tango",
+    "system/lib/bootstrap/libdl_android.so",
+    "system/lib/bootstrap/libdl_android.so.tango",
+    "system/lib/bootstrap/libm.so",
+    "system/lib/bootstrap/libm.so.tango"
+   ]
+  },
+  "C2_reachable_from_32bit_services": {
+   "roots": 186,
+   "reachable_objects": 585,
+   "missing_libraries_reachable": {}
+  },
+  "C_closure": {
+   "vendor_elf32_objects": 883,
+   "search_order": [
+    "vendor/lib",
+    "vendor/lib/hw",
+    "vendor/lib/egl",
+    "vendor/lib/soundfx",
+    "vendor/lib/mediadrm",
+    "vndk/lib",
+    "cn/system/lib",
+    "rt_cn/lib/bionic"
+   ],
+   "missing_libraries": {
+    "libMiVideoFilter.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libandroidicu.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudiocloudctrl.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcom.android.tethering.connectivity_native.so": [
+     "vendor/lib/lib-imscmservice.so",
+     "vendor/lib/lib-imsdpl.so",
+     "vendor/lib/lib-imsqimf.so",
+     "vendor/lib/lib-imsrcs-v2.so",
+     "vendor/lib/lib-imsxml.so",
+     "vendor/lib/lib-rcsconfig.so",
+     "vendor/lib/lib-rtpcommon.so",
+     "vendor/lib/lib-rtpcore.so",
+     "vendor/lib/lib-rtpsl.so",
+     "vendor/lib/lib-siputility.so",
+     "vendor/lib/lib-uceservice.so",
+     "vendor/lib/libcne.so",
+     "vendor/lib/libcneapiclient.so",
+     "vendor/lib/libwms.so",
+     "vendor/lib/libwqe.so"
+    ],
+    "libdynamicaudiolog.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediastub.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ]
+   },
+   "objects_with_undefined_symbols": 0,
+   "undefined_symbols_sample": {},
+   "system_libs_used_not_llndk": {
+    "aaudio-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "aconfig_mediacodec_flags_c_lib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.common-V2-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.common-V2-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.common.fmq-V1-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.common.fmq-V1-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.drm-V2-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.drm.common-V1-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.drm@1.4.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.graphics.common-V7-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.media.bufferpool2-V2-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.media.c2-V2-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.hardware.media.c2@1.2.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.media.audio.common.types-V5-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "android.media.audiopolicy-aconfig-cc.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "audio-permission-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "audioclient-types-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "audioflinger-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "audiopolicy-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "audiopolicy-types-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "av-types-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "camera_platform_flags_c_lib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "capture_state_listener-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "com.android.media.aaudio-aconfig-cc.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "com.android.media.audio-aconfig-cc.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "com.android.media.audioclient-aconfig-cc.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "com.android.media.audioserver-aconfig-cc.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "effect-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "framework-permission-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "graphicbuffersource-aidl-ndk.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "ld-android.so": [
+     "vendor/bin/antdtx",
+     "vendor/bin/boringssl_self_test32",
+     "vendor/bin/hw/android.hardware.audio.service",
+     "vendor/bin/hw/android.hardware.cas@1.2-service",
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/bin/vsimd",
+     "vendor/bin/wifidisplayhalservice",
+     "vendor/lib/android.hardware.audio.common-util.so"
+    ],
+    "lib-camera-compatibility-info-api.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "lib-platform-compat-native-api.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libSurfaceFlingerProp.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libaaudio_internal_core.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaaudio_internal_fifo.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaaudio_internal_mmap.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaaudio_internal_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaconfig_storage_read_api_cc.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libactivitymanager_aidl.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libandroid_runtime_lazy.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libapexsupport.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libaudio_aidl_conversion_common_cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudiobase.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudioclient.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudioclient_aidl_conversion.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudiofoundation.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudiomanager.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libaudiopolicy.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcamera_client.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcameracompatbilityinfo.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcesu8.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_aidl_client.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_client.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_hal_common.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_hidl_client@1.0.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_hidl_client@1.1.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcodec2_hidl_client@1.2.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libcxx.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libdatasource.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libdl_android.so": [
+     "vendor/bin/antdtx",
+     "vendor/bin/hw/android.hardware.audio.service",
+     "vendor/bin/hw/android.hardware.cas@1.2-service",
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/bin/vsimd",
+     "vendor/bin/wifidisplayhalservice",
+     "vendor/lib/android.hardware.audio.common-util.so",
+     "vendor/lib/android.hardware.audio.common@2.0-util.so"
+    ],
+    "libegl_flags.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libgraphicsenv.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libjni.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "liblog_rust.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia_codeclist.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia_codeclist_capabilities.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia_jni_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia_omx_client.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmedia_quality_include.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediadrm.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediadrmmetrics_lite.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediametrics.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediandk_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libmediautils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libnativebridge_lazy.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libnativeloader_lazy.so": [
+     "vendor/bin/hw/android.hardware.media.omx@1.0-service",
+     "vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+     "vendor/bin/mm-vidc-omx-test",
+     "vendor/lib/hw/displayfeature.default.so",
+     "vendor/lib/libMpeg4SwEncoder.so",
+     "vendor/lib/libOmxSwVencMpeg4.so",
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libcodec2_hidl@1.0.so",
+     "vendor/lib/libdisplayfeature.so",
+     "vendor/lib/libdisplayfeatureservice.so"
+    ],
+    "libnetd_client.so": [
+     "vendor/lib/lib-imscmservice.so",
+     "vendor/lib/lib-imsdpl.so",
+     "vendor/lib/lib-imsqimf.so",
+     "vendor/lib/lib-imsrcs-v2.so",
+     "vendor/lib/lib-imsxml.so",
+     "vendor/lib/lib-rcsconfig.so",
+     "vendor/lib/lib-rtpcommon.so",
+     "vendor/lib/lib-rtpcore.so",
+     "vendor/lib/lib-rtpsl.so",
+     "vendor/lib/lib-siputility.so"
+    ],
+    "libpermission.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libprotobuf-cpp-lite-6.33.5.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libsfplugin_ccodec.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libsfplugin_ccodec_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libshmemcompat.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libshmemutil.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libskuparser_cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libskuparser_ffi.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright_aidl_bufferpool2.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright_codecbase.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright_framecapture_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright_graphicbuffersource_aidl.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstagefright_surface_utils.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libstd.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libxml_rust.dylib.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "libxqos.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "media_quality_aidl_interface-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "mediametricsservice-aidl-V1-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "packagemanager_aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "process_info_service_aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "server_configurable_flags.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "shared-file-region-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "spatializer-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ],
+    "volumegroupcallback-aidl-cpp.so": [
+     "vendor/lib/libcamera2ndk_vendor.so",
+     "vendor/lib/libface3d_dev.so"
+    ]
+   },
+   "system_side_32bit_libs_used": [
+    "cn/system/lib/aaudio-aidl-cpp.so",
+    "cn/system/lib/aconfig_mediacodec_flags_c_lib.so",
+    "cn/system/lib/android.hardware.common-V2-cpp.so",
+    "cn/system/lib/android.hardware.common-V2-ndk.so",
+    "cn/system/lib/android.hardware.common.fmq-V1-cpp.so",
+    "cn/system/lib/android.hardware.common.fmq-V1-ndk.so",
+    "cn/system/lib/android.hardware.drm-V2-ndk.so",
+    "cn/system/lib/android.hardware.drm.common-V1-ndk.so",
+    "cn/system/lib/android.hardware.drm@1.4.so",
+    "cn/system/lib/android.hardware.graphics.common-V7-ndk.so",
+    "cn/system/lib/android.hardware.media.bufferpool2-V2-ndk.so",
+    "cn/system/lib/android.hardware.media.c2-V2-ndk.so",
+    "cn/system/lib/android.hardware.media.c2@1.2.so",
+    "cn/system/lib/android.media.audio.common.types-V5-cpp.so",
+    "cn/system/lib/android.media.audiopolicy-aconfig-cc.so",
+    "cn/system/lib/audio-permission-aidl-cpp.so",
+    "cn/system/lib/audioclient-types-aidl-cpp.so",
+    "cn/system/lib/audioflinger-aidl-cpp.so",
+    "cn/system/lib/audiopolicy-aidl-cpp.so",
+    "cn/system/lib/audiopolicy-types-aidl-cpp.so",
+    "cn/system/lib/av-types-aidl-cpp.so",
+    "cn/system/lib/camera_platform_flags_c_lib.so",
+    "cn/system/lib/capture_state_listener-aidl-cpp.so",
+    "cn/system/lib/com.android.media.aaudio-aconfig-cc.so",
+    "cn/system/lib/com.android.media.audio-aconfig-cc.so",
+    "cn/system/lib/com.android.media.audioclient-aconfig-cc.so",
+    "cn/system/lib/com.android.media.audioserver-aconfig-cc.so",
+    "cn/system/lib/effect-aidl-cpp.so",
+    "cn/system/lib/framework-permission-aidl-cpp.so",
+    "cn/system/lib/graphicbuffersource-aidl-ndk.so",
+    "cn/system/lib/ld-android.so",
+    "cn/system/lib/lib-camera-compatibility-info-api.so",
+    "cn/system/lib/lib-platform-compat-native-api.so",
+    "cn/system/lib/libEGL.so",
+    "cn/system/lib/libGLESv1_CM.so",
+    "cn/system/lib/libGLESv2.so",
+    "cn/system/lib/libSurfaceFlingerProp.so",
+    "cn/system/lib/libaaudio_internal_core.so",
+    "cn/system/lib/libaaudio_internal_fifo.so",
+    "cn/system/lib/libaaudio_internal_mmap.so",
+    "cn/system/lib/libaaudio_internal_utils.so",
+    "cn/system/lib/libaconfig_storage_read_api_cc.so",
+    "cn/system/lib/libactivitymanager_aidl.so",
+    "cn/system/lib/libandroid_net.so",
+    "cn/system/lib/libandroid_runtime_lazy.so",
+    "cn/system/lib/libapexsupport.so",
+    "cn/system/lib/libaudio_aidl_conversion_common_cpp.so",
+    "cn/system/lib/libaudiobase.so",
+    "cn/system/lib/libaudioclient.so",
+    "cn/system/lib/libaudioclient_aidl_conversion.so",
+    "cn/system/lib/libaudiofoundation.so",
+    "cn/system/lib/libaudiomanager.so",
+    "cn/system/lib/libaudiopolicy.so",
+    "cn/system/lib/libbinder_ndk.so",
+    "cn/system/lib/libcamera_client.so",
+    "cn/system/lib/libcameracompatbilityinfo.so",
+    "cn/system/lib/libcesu8.dylib.so",
+    "cn/system/lib/libcgrouprc.so",
+    "cn/system/lib/libcodec2_aidl_client.so",
+    "cn/system/lib/libcodec2_client.so",
+    "cn/system/lib/libcodec2_hal_common.so",
+    "cn/system/lib/libcodec2_hidl_client@1.0.so",
+    "cn/system/lib/libcodec2_hidl_client@1.1.so",
+    "cn/system/lib/libcodec2_hidl_client@1.2.so",
+    "cn/system/lib/libcxx.dylib.so",
+    "cn/system/lib/libdatasource.so",
+    "cn/system/lib/libegl_flags.so",
+    "cn/system/lib/libgraphicsenv.so",
+    "cn/system/lib/libjni.dylib.so",
+    "cn/system/lib/liblog.so",
+    "cn/system/lib/liblog_rust.dylib.so",
+    "cn/system/lib/libmedia.so",
+    "cn/system/lib/libmedia_codeclist.so",
+    "cn/system/lib/libmedia_codeclist_capabilities.so",
+    "cn/system/lib/libmedia_jni_utils.so",
+    "cn/system/lib/libmedia_omx_client.so",
+    "cn/system/lib/libmedia_quality_include.so",
+    "cn/system/lib/libmediadrm.so",
+    "cn/system/lib/libmediadrmmetrics_lite.so",
+    "cn/system/lib/libmediametrics.so",
+    "cn/system/lib/libmediandk.so",
+    "cn/system/lib/libmediandk_utils.so",
+    "cn/system/lib/libmediautils.so",
+    "cn/system/lib/libnativebridge_lazy.so",
+    "cn/system/lib/libnativeloader_lazy.so",
+    "cn/system/lib/libnativewindow.so",
+    "cn/system/lib/libnetd_client.so",
+    "cn/system/lib/libpermission.so",
+    "cn/system/lib/libprotobuf-cpp-lite-6.33.5.so",
+    "cn/system/lib/libsfplugin_ccodec.so",
+    "cn/system/lib/libsfplugin_ccodec_utils.so",
+    "cn/system/lib/libshmemcompat.so",
+    "cn/system/lib/libshmemutil.so",
+    "cn/system/lib/libskuparser_cpp.so",
+    "cn/system/lib/libskuparser_ffi.so",
+    "cn/system/lib/libstagefright.so",
+    "cn/system/lib/libstagefright_aidl_bufferpool2.so",
+    "cn/system/lib/libstagefright_codecbase.so",
+    "cn/system/lib/libstagefright_framecapture_utils.so",
+    "cn/system/lib/libstagefright_graphicbuffersource_aidl.so",
+    "cn/system/lib/libstagefright_surface_utils.so",
+    "cn/system/lib/libstd.dylib.so",
+    "cn/system/lib/libsync.so",
+    "cn/system/lib/libvndksupport.so",
+    "cn/system/lib/libvulkan.so",
+    "cn/system/lib/libxml_rust.dylib.so",
+    "cn/system/lib/libxqos.so",
+    "cn/system/lib/media_quality_aidl_interface-cpp.so",
+    "cn/system/lib/mediametricsservice-aidl-V1-cpp.so",
+    "cn/system/lib/packagemanager_aidl-cpp.so",
+    "cn/system/lib/process_info_service_aidl-cpp.so",
+    "cn/system/lib/server_configurable_flags.so",
+    "cn/system/lib/shared-file-region-aidl-cpp.so",
+    "cn/system/lib/spatializer-aidl-cpp.so",
+    "cn/system/lib/volumegroupcallback-aidl-cpp.so",
+    "rt_cn/lib/bionic/libc.so",
+    "rt_cn/lib/bionic/libdl.so",
+    "rt_cn/lib/bionic/libdl_android.so",
+    "rt_cn/lib/bionic/libm.so"
+   ],
+   "llndk_list_entries": 22
+  },
+  "E_missing_lib_providers": {
+   "libandroidicu.so": {
+    "cn": [
+     "com.android.i18n.apex:lib/libandroidicu.so",
+     "com.android.i18n.apex:lib64/libandroidicu.so"
+    ],
+    "gl": [
+     "com.android.i18n.apex:lib64/libandroidicu.so"
+    ]
+   },
+   "libcom.android.tethering.connectivity_native.so": {
+    "cn": [
+     "com.android.tethering.capex:lib/libcom.android.tethering.connectivity_native.so",
+     "com.android.tethering.capex:lib64/libcom.android.tethering.connectivity_native.so"
+    ],
+    "gl": [
+     "com.google.android.tethering_compressed.apex:lib64/libcom.android.tethering.connectivity_native.so"
+    ]
+   }
+  },
+  "D_lists": {
+   "llndk.libraries.txt": {
+    "only_cn": [
+     "libclang_rt.asan-arm-android.so"
+    ],
+    "only_gl": []
+   },
+   "sanitizer.libraries.txt": {
+    "only_cn": [
+     "libclang_rt.asan-arm-android.so",
+     "libclang_rt.ubsan_standalone-arm-android.so"
+    ],
+    "only_gl": []
+   }
+  }
+ },
+ "runtime_used_for_32bit": "cn (Global runtime APEX lacks 32-bit)",
+ "note_baseline": "Libraries/symbols listed in C also missing on CN (device boots today) are pre-existing, not M4 regressions.",
+ "apex_32bit_regressions": {
+  "libandroidicu.so": {
+   "cn": [
+    "com.android.i18n.apex:lib/libandroidicu.so",
+    "com.android.i18n.apex:lib64/libandroidicu.so"
+   ],
+   "gl": [
+    "com.android.i18n.apex:lib64/libandroidicu.so"
+   ]
+  },
+  "libcom.android.tethering.connectivity_native.so": {
+   "cn": [
+    "com.android.tethering.capex:lib/libcom.android.tethering.connectivity_native.so",
+    "com.android.tethering.capex:lib64/libcom.android.tethering.connectivity_native.so"
+   ],
+   "gl": [
+    "com.google.android.tethering_compressed.apex:lib64/libcom.android.tethering.connectivity_native.so"
+   ]
+  }
+ },
+ "apex_32bit_regressions_reachable": [],
+ "gate": "PASS_STATIC"
+}

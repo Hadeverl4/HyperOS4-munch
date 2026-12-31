@@ -1,0 +1,17 @@
+VENDOR_POLICY_VERSION=30.0
+TOOL_SHA256: 30cfd9950ad048b02b86cc1ae13cff1ca221792c369c5788cd3c061b22be50d9
+INPUT 8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df  /plat/plat_sepolicy.cil
+INPUT a3197210272b2f8636f361355bdc8aeb582ad3d6853f00b2bd574d569967c956  /map_sys/30.0.cil
+INPUT ba1b503300c418ddff935d31dfe4591aa70f99edad07046278dfadfc90f8d566  /map_sys/30.0.compat.cil
+INPUT 63491bd82a2c64e006f169d923e56b9511a99b04fc80b113830a3ff604bbeb51  /ext/system_ext_sepolicy.cil
+INPUT 942fdc251849354d2b238c64c2e1a894220de5a650fa621c39d451641a3c57b0  /map_ext/30.0.cil
+INPUT ba5fe3df2d90d47c3a8c38e8284e2b0c0df3ef74a0b7f677fe6b809589bce8a2  /map_ext/30.0.compat.cil
+INPUT 022c8ee986544c73abe29a4bbc2cc2ccc8bf3dfa53b862a272c0b0865de0cb02  /prod/product_sepolicy.cil
+INPUT 87cd4032fef3f609a017047e3b435d7ea11c61e38637a15a7f814df494ba71ef  /map_prod/30.0.cil
+INPUT c6c327fab4b3e365c9329f9dad1c13185f473d2b31ea84a0e040e5e5fa297361  /vendor/plat_pub_versioned.cil
+INPUT 50b977c6660e6cb8c662bbd3b908c49e9ab2707c5e550f125d7a1a8c8ed5a4c7  /vendor/vendor_sepolicy.cil
+CMD: secilc /plat/plat_sepolicy.cil -m -M true -G -N -v -c 30 /map_sys/30.0.cil -o /tmp/policy -f /dev/null /map_sys/30.0.compat.cil /ext/system_ext_sepolicy.cil /map_ext/30.0.cil /map_ext/30.0.compat.cil /prod/product_sepolicy.cil /map_prod/30.0.cil /vendor/plat_pub_versioned.cil /vendor/vendor_sepolicy.cil
+INIT_EQUIVALENT_EXIT=0
+POLICY_BYTES=1707937 POLICY_SHA256=fa14aa0bfda49baba3ba3da5c200c86bd6b39fdce1d04711e304a25fcd6c6e6e
+STRICT_NEVERALLOW_EXIT=255
+STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS=316

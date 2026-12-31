@@ -1,0 +1,29 @@
+﻿[22:56:45] state before: device uname=4.19.325-Ki-kernel-v1.6
+[22:56:45] RUN: adb reboot bootloader
+[22:57:00] bootloader reachable: True
+[22:57:00] product: munch
+[22:57:00] current-slot: a
+[22:57:01] unlocked: yes
+[22:57:01] slot-retry-count:a: 5
+[22:57:01] slot-unbootable:a: no
+[22:57:02] slot-successful:a: no
+[22:57:02] slot-retry-count:b: 7
+[22:57:02] slot-successful:b: no
+[22:57:34] CONTROL RUN: fastboot boot work/m3-backup/2026-11-26/boot_a.img (P0 Ki kernel + TWRP, RAM only)
+[22:57:44] Sending 'boot.img' (196608 KB)                     OKAY [  7.110s] | Booting                                            OKAY [  0.239s] | Finished. Total time: 9.089s
+[23:00:53] after control boot: adb state 'device' after ~183 s
+[23:01:30] control result: uname=4.19.325-Ki-kernel-v1.6 boot_completed=1
+[23:01:30] RUN: adb reboot bootloader
+[23:01:48] bootloader reachable: True
+[23:01:48] slot-retry-count:a: 5
+[23:01:48] slot-successful:a: no
+[23:01:48] TEST RUN: fastboot boot work/compat-lab/m3-q6/fbboot-v6-twrp/boot-v6-twrp.img (kernel v6 + Ki ramdisk, Ki DTB/dtbo/vendor_boot on flash, RAM only)
+[23:01:52] Sending 'boot.img' (84664 KB)                      OKAY [  3.204s] | Booting                                            OKAY [  0.241s] | Finished. Total time: 3.839s
+[23:16:48] after v6 RAM boot: uname=4.19.325-Ki-kernel-v1.6 uptime=[ 23:16:45 up 5 min,  0 users,  load average: 1.36, 2.09, 1.24] boot_completed=1 bootreason=bootloader sys.boot.reason=bootloader last=bootloader,73565
+bootloader,72778
+recovery,71671
+reboot,netd1shot-fail,71422
+[23:18:00] conclusion: control (Ki kernel, RAM) PASS; kernel v6 + Ki ramdisk + Ki DTB (RAM) FAILED: no adb after Booting OKAY 23:01:52; the phone reset by itself about 9 min later and booted M4 from flash (uptime 5 min at 23:16:45, system_server up at 23:11:15, bootreason=bootloader). DTB ruled out as the main cause (v6 fails with Lineage DTB on flash and Ki DTB here). Flash untouched by this test.
+[23:18:00] retry count: unchanged by the two RAM boots (5 at 22:57 and 23:01); the flash boot after the v6 reset is a normal slot-a boot, so the count is probably 4 now (not read: needs fastboot).
+[23:17:00] why slot a is not marked successful (logcat, read only): vold "AIDL IBootControl not available, falling back to HIDL" / "IBootControl HIDL versions 1.1 and earlier are no longer supported" / Checkpoint "Failed to get BootControl HAL, not marking slot as successful". Vendor only has android.hardware.boot@1.1 (HIDL, vendor.boot-hal-1-1); A17 matrix 202604 requires AIDL android.hardware.boot IBootControl/default. Stock munch vendor has the same HIDL 1.1 only (logs/vintf/unpacked/munch-vendor), so M3Base has the same problem.
+[23:20:00] system_server NightRebootController scheduled a night reboot alarm for 2026-12-08 03:00 (+07); conditions not known; each slot-a boot while successful=no uses one retry.

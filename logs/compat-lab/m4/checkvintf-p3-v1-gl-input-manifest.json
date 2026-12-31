@@ -1,0 +1,710 @@
+{
+ "status": "OFFLINE_CHECKVINTF_INPUT_NOT_FLASHABLE",
+ "sources": {
+  "system": {
+   "image": "/sysimg/system.img",
+   "sha256": "14f2a5ae71c72d22f90f8fdb04ebef33c957800e3b0d23f62a426dd34c7ff3a2"
+  },
+  "system_ext": {
+   "image": "/extimg/system_ext.img",
+   "sha256": "d5d4cdb0d9782cfdf0d8c562a8003b1bec1233ea287e586e93e89e6e66d79e10"
+  },
+  "product": {
+   "image": "/prodimg/product.img",
+   "sha256": "4dc5202091ae510c502f9728609b5cdd7d5cf62d9bbc0b438a56ea65b3b09fb6"
+  }
+ },
+ "overlay": [
+  {
+   "path": "system_ext/etc/vintf/manifest.xml",
+   "from": "patchset-v3-vintf",
+   "baseSha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5",
+   "sha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5"
+  }
+ ],
+ "modules": [
+  {
+   "moduleName": "com.android.apex.cts.shim",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.apex.cts.shim.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.bt",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.bt.capex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.i18n",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.i18n.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.npumanager",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.npumanager.capex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.runtime",
+   "versionCode": 1,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.runtime.apex",
+   "payloadFs": "erofs",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.telephonycore",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.telephonycore.capex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.virt",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.virt.apex",
+   "payloadFs": "erofs",
+   "vintf": [
+    "virtualizationservice.xml"
+   ]
+  },
+  {
+   "moduleName": "com.android.webapp",
+   "versionCode": 370399999,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.android.webapp.capex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.adbd",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.adbd_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.adservices",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.adservices_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.appsearch",
+   "versionCode": 370549320,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.appsearch_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.art",
+   "versionCode": 371000140,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.art_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.cellbroadcast",
+   "versionCode": 371017160,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.cellbroadcast_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.configinfrastructure",
+   "versionCode": 371017160,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.configinfrastructure_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.conscrypt",
+   "versionCode": 370549380,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.conscrypt_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.crashrecovery",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.crashrecovery_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.devicelock",
+   "versionCode": 344503000,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.devicelock.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.extservices",
+   "versionCode": 370549343,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.extservices_tplus_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.healthfitness",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.healthfitness_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.ipsec",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.ipsec_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.media.swcodec",
+   "versionCode": 371018040,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.media.swcodec_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.media",
+   "versionCode": 371018040,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.media_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.mediaprovider",
+   "versionCode": 371020440,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.mediaprovider_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.neuralnetworks",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.neuralnetworks_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.ondevicepersonalization",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.ondevicepersonalization_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.os.statsd",
+   "versionCode": 371020260,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.os.statsd_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.permission",
+   "versionCode": 371017160,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.permission_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.profiling",
+   "versionCode": 371020260,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.profiling_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.resolv",
+   "versionCode": 371020260,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.resolv_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.rkpd",
+   "versionCode": 370549040,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.rkpd_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.scheduling",
+   "versionCode": 370549100,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.scheduling_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.sdkext",
+   "versionCode": 370547060,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.sdkext_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.tethering",
+   "versionCode": 371021120,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.tethering_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.tzdata",
+   "versionCode": 371020540,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.tzdata6.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.uprobestats",
+   "versionCode": 370549240,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.uprobestats_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.uwb",
+   "versionCode": 371020500,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.uwb_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.wifi",
+   "versionCode": 371020400,
+   "partition": "SYSTEM",
+   "modulePath": "/system/apex/com.google.android.wifi_compressed.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.compos",
+   "versionCode": 370399999,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.compos.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.vndk.v30",
+   "versionCode": 1,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.vndk.v30.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.android.vndk.v34",
+   "versionCode": 1,
+   "partition": "SYSTEM_EXT",
+   "modulePath": "/system_ext/apex/com.android.vndk.v34.apex",
+   "payloadFs": "ext4",
+   "vintf": []
+  },
+  {
+   "moduleName": "com.google.android.gmssystem",
+   "versionCode": 2632320,
+   "partition": "PRODUCT",
+   "modulePath": "/product/apex/com.google.android.gmssystem.prodvic.apex",
+   "payloadFs": "erofs",
+   "vintf": []
+  }
+ ],
+ "fragments": [
+  {
+   "module": "com.android.virt",
+   "file": "virtualizationservice.xml",
+   "sha256": "24fe8c0384583e2ba1cde204ac9083699650ebcd7199884c81cd1b30ce525d76"
+  }
+ ],
+ "files": [
+  {
+   "path": "apex/apex-info-list.xml",
+   "sha256": "d4fa191d33e8707beb5f0a0cd6974e4bdd467f0f26d5b1fe3bf4d8c291cce5a8"
+  },
+  {
+   "path": "apex/com.android.virt/etc/vintf/virtualizationservice.xml",
+   "sha256": "24fe8c0384583e2ba1cde204ac9083699650ebcd7199884c81cd1b30ce525d76"
+  },
+  {
+   "path": "product/etc/vintf/compatibility_matrix.xml",
+   "sha256": "d28566e663605590cdb192f17c525ea39e79e5a28078946838c4e22046e6252c"
+  },
+  {
+   "path": "product/etc/vintf/manifest/vendor.qti.qvirt-service.xml",
+   "sha256": "c6c3a1e1c491453e5b86d63b9d51a99aee85ef6270a6076031a034a6d97f30fa"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.202404.xml",
+   "sha256": "9373d231207920dec970ecaac611817af723313e94c32bbf54cf0c5715645b2a"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.202504.xml",
+   "sha256": "a21eba5d7ccf35458f3ca2e8205ea0be5105c4206537b4c95eb32ec4ca10d3c8"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.202604.xml",
+   "sha256": "500741b818c61d0c71b65515ff99b98d7939620fbb961d8845929be49cc5393f"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.5.xml",
+   "sha256": "cd77d0b6e1168e5ac0c9c24aa957e94c0bb7e9bba71c20de14b8b09e2aca8ded"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.7.xml",
+   "sha256": "e268a08dd96b5d1198a4c4948d7f3a9c96727cc4395a8bb3a1da4707530826ff"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.8.xml",
+   "sha256": "d33b5d56e3d630bc9416427f3296db1cdbf457e840e939f63fb7bde85e692259"
+  },
+  {
+   "path": "system/etc/vintf/compatibility_matrix.device.xml",
+   "sha256": "431670e58b4153f85356fcdb40b00411924bbffd85786bc70137474264dc0ad3"
+  },
+  {
+   "path": "system/etc/vintf/manifest.xml",
+   "sha256": "b9a2ee3ab7e2edcf3dc20737336cb838e7aa2a401f842e36d3a6402fecd0e433"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.frameworks.stats-service.xml",
+   "sha256": "0a8c3597585cf9af2c7bdbb63307fe8b166eb353a1f61e29441d4a44c83ebacc"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.system.keystore2-service.xml",
+   "sha256": "297270541e7c2d576df080fca26b0208fcc5be095a971cda7a2c15ccc52b3430"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.system.mieed-service.xml",
+   "sha256": "3f150bbd7c50a00ad59e21febcaaf4754ddefd9811b7900b068cebaea2e204e7"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.system.net.netd-service.xml",
+   "sha256": "341b514fec4eba4685925ac4e6734bae6061f2a4f9d0254b88ae39ee004f218f"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.system.suspend-service.xml",
+   "sha256": "7eff4e114e33d1275dd99b0c1a5c91a04ef6f2ba84a7d1af32ad3635735371cb"
+  },
+  {
+   "path": "system/etc/vintf/manifest/android.system.vold-service.xml",
+   "sha256": "a211b21a679093c11afde045b54113268af6135edfa0d70ecb806a93e5fddd93"
+  },
+  {
+   "path": "system/etc/vintf/manifest/app_launcher_service.xml",
+   "sha256": "188994fa0b1cfb8265d04c097da26b2fd5853300bf2827ec7e6f5456915c0d02"
+  },
+  {
+   "path": "system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml",
+   "sha256": "997a729b5836499a0d4e6387a6019916070264fcf85645035e3b426b7a344d56"
+  },
+  {
+   "path": "system/etc/vintf/manifest/manifest_media_c2_software.xml",
+   "sha256": "efef93595686a610c379538578a5f42b70e27717d8d2ae3a9a4c47fb408a6cec"
+  },
+  {
+   "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.devicestate.xml",
+   "sha256": "cc09de50d211dfc2e707ffc9148c85bb854f350c212b94ab8fb0972d254ad898"
+  },
+  {
+   "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.location.xml",
+   "sha256": "fd47c69a3f5298243fcfc21ff33dbf6cc24a68cd28eb219ddf75c3123323ece9"
+  },
+  {
+   "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.vibrator.xml",
+   "sha256": "7cb3d23f37270e284f3979bb8c39316e4b3d58518cfd337d3fe5dd4718fdae85"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest.xml",
+   "sha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml",
+   "sha256": "b0444198fcfedc428719034c6fcb926a66fa00e866ce5b857c1e2a0de47751f4"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/manifest_hypsys_system.xml",
+   "sha256": "0a340d63e498f47acd83187c367e8491a5d7bc84d4adec42d197b31eb8bb98fc"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/manifest_mosey.xml",
+   "sha256": "7f30bfce083cdc81923ae15fd1533d7c8123eef28f176d5c5d9aea4b9223a883"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml",
+   "sha256": "77cfd4787e87a394fa178cb343b47954b42289a23bc7aa2bf5591cc94f64260d"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast_aidl.xml",
+   "sha256": "2753999b5d500f0362544ee07021cb7ac2b44901a9528cf71507dd9bbfe07873"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.systemhelperaidl.xml",
+   "sha256": "d33cb0b6c0f208eb30f633dd61691e24f1bbda26dcd874bf8bdf5f1e0c2a31ae"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/vendor.qti.qccsyshal_aidl-service.xml",
+   "sha256": "05251536915bb7727df26541eda2a75b6a5c3e147c373afad622e1b3024a81de"
+  },
+  {
+   "path": "system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml",
+   "sha256": "f85d88ae972197fae6796a899baaf2572bc899e179d628d6ffac9cb5675e6127"
+  },
+  {
+   "path": "vendor/build.prop",
+   "sha256": "443a15f80e5a3ccd650140fadf53943dff046cc8f2c4a1134a00f7a90794be94"
+  },
+  {
+   "path": "vendor/etc/vintf/compatibility_matrix.xml",
+   "sha256": "d88230363c875e51bb686e9213d17db24094fb73f3841a65becb37d77dee61cc"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest.xml",
+   "sha256": "3db75079dfc166c4fcf8c8ad6ca1e8d17d54963fd47551b023b081f2c673546f"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.atrace@1.0-service.xml",
+   "sha256": "49e4a804e77b653064e7cb8fc5dc6c6b4aeea2ae4a2a62dab0ff52e0c463ee01"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml",
+   "sha256": "473cf370500637de575dc89fbac74e4942d969717a0a72cb5adaa3511bdba693"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml",
+   "sha256": "d42cd4d5e3448ebe865ca20824031d411c7ea9a0600949454959894444c74a90"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml",
+   "sha256": "9357fb5a7b17fe81638ec82f79d06007bb35c19016e676104fa55449b5f0f0d2"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.dumpstate@1.1-service.xiaomi.xml",
+   "sha256": "388b9e7b24adf678fccf59dacc79b948093688bc34c40124c2563c2c3809747d"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.gnss@2.1-service-qti.xml",
+   "sha256": "b12c00daff67f15983eaf9952d0ded199b2868ad1b9fb512fcab5f6bf813773d"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml",
+   "sha256": "00105bbff83fa177fff8c10776678fddcf99179464d866bd688a1bf61ee563b4"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.health@2.1.xml",
+   "sha256": "d79a8058bf0dd9d4cf7bf65f6ef2f47c3fd9452e641ebc746465d619aabb509c"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.lights-qti.xml",
+   "sha256": "570ac710477a2e70c8c983e4eea18ddd398907af0502ac95557f4293e9f85cc9"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti-hta.xml",
+   "sha256": "7f64773bee106cd0fd1e7328490376951f3d95eb35bb2876a1da4eca598f8695"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti.xml",
+   "sha256": "1fe231b6b3fd8ec56d0d4063ec9e547be4248da930b9c471212ff9cc9f4afc99"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml",
+   "sha256": "963119de0310765a376a61ec01854f70c6daa91bff75f0d6eaedc6e4b7f2a8b3"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.usb@1.2-service.xml",
+   "sha256": "7f0bd8f15ad0f216869ae1de9c86893c67cd2ebbb6f8392bf0619afd755c5755"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml",
+   "sha256": "0987df34924f250448248c527127b2bb654e251a02e624156ef17b8a1158ad86"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
+   "sha256": "5b785b5e6f63baab071ca757ec3e5bf0ee7a877186c17e2b36ce5bc63112756e"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/c2_manifest_vendor.xml",
+   "sha256": "f91b889f1dee3d7740862fae4632df0e9e553fea8ba11b23d6ae86f97e088f29"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest.xml",
+   "sha256": "44eb838887d1bb904a0270bb80592691e0dcb01cea920012e681eb62bfb55b47"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.clearkey.xml",
+   "sha256": "4b9a9214df27df7f546dcd7b27efac3803f8d172548671c8d94903ef1d804aef"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml",
+   "sha256": "61cee1f6a061cf5348ca82f5326bd09cedda6bf2eea016c9ad3374f2cd03df7a"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_fpc.xml",
+   "sha256": "2fc4a86c55c53cce45058b234164babe08d4a17693530b473095f4ba2a9563c8"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.dolby.hardware.dms.xml",
+   "sha256": "9f83f02d98e92b4818e0cf5f223e9a8fd83c576756d5ac6fdc4e6badf0ec7892"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.rongcard.hardware.eid.xml",
+   "sha256": "eec154c48026356a909cf63dee55c84e9c1630d20c02fd3f45f0816a228a300c"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.antdtx.xml",
+   "sha256": "e424d6a85e6f749f8ff61b056eb9432235648d42e447dcea2e601b8716b46e15"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml",
+   "sha256": "45259bc6ec5b86a2f78055bca9f6735b512e461e7aa84fd0b2d1a9e4c7fda343"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.midevauth@ucar.xml",
+   "sha256": "b8b890c9dbb0432bbeee68ab9f557eda3e44253298a125b932f7c920b9e17a30"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml",
+   "sha256": "f56f457cd6ce24f24ded6b5557aaa02c3006dba497a9deca280019ecc3b36d46"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml",
+   "sha256": "976366fcd3f56df32ac5430a52f3c41fa2c8457ac0e6a745f637629ee47033a9"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.otrpagent@2.0.xml",
+   "sha256": "049263445c33a36bfb262b136cf0565dadd515efd0ff605a186d8156728ba183"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml",
+   "sha256": "aef5af99620a76ff1e134f4db776e3ce85639b537472005f316f1f0cef6662be"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml",
+   "sha256": "ed9f56830965353c71378e68ec5044bcfc9265e470095a869358cbb62e12ce34"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/mi-misight.xml",
+   "sha256": "c458fb374cd1657e0c577a549eb5eeb3cd4ab5bc55af40ea6b3c935b078961ab"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/mrm.xml",
+   "sha256": "77f575f3024475c53f4d0747cc022f8dd6be6c62fbdbe6a96104542d5e2306de"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/power.xml",
+   "sha256": "541769636e0fe848700a472da66eddaffdfd00de06aab236827edbb334ca8bc3"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml",
+   "sha256": "a2febcc396f453bdabfe60f8adc9b0bc89b110845b3bd4b0c582ce35054a5f4e"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml",
+   "sha256": "7a916b6ca645ff92e2f1df462ae44e8e7316ffe339d384cbfc352a8e395ae3f5"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml",
+   "sha256": "944b74f6eba32f03cf63d5e3b956dc3f270bce4244b6babf441816c7e3b286b9"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.limits@1.0-service.xml",
+   "sha256": "b7a7ec9cd9064450d650372f5c9a8f58ffe658190a613621c93fadbd69d63c70"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.servicetracker@1.2-service.xml",
+   "sha256": "f57b12f5747dc5ba00186e1254dabebd071561c72ce3ae866cf8f9ce0ef901e0"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.cit.bluetooth@1.0_manifest.xml",
+   "sha256": "c432201e9c8115d544934c2bff08b9c2ad7c1fb181c34b0109dae0b54994db7f"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.cit.wifi@1.0_manifest.xml",
+   "sha256": "4ebce8e33deeb5e52c56cc734c8c79b8f9ba5411ece5c3f3f0e300f7e557666c"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml",
+   "sha256": "6917fc87232c03ee17949ac056807c8debbc9fc7e232275b512ff60e0f5a34d2"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mimd@1.0-service.xml",
+   "sha256": "b0fb8d5f10fe6dd6a78920e2a4f15cd0c90faf92fd160ea5a3369a4d06d2cc17"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mioob@1.0.xml",
+   "sha256": "0328fdd7efd077cbff5e762de65f430bd05c14b0b3469859fb1738f888859a56"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.miperf@1.0.xml",
+   "sha256": "49fd86f85f1ff00aff0cf25b3d12919956ded7aa8a51af39b0747a486c1f9e99"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml",
+   "sha256": "602a8cfdc94b35daef282f36849223d6e23e88d5391d7af2f03debd66fcea2c4"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml",
+   "sha256": "08cb47e46714816eb8b3aac650b651e8c39e12c4dcaa709b10f79b337f684ab4"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml",
+   "sha256": "7a3c8ba2914cf7e10c6af6382586b1ec6f7354d18d6821ee4a42dcf95fe23478"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml",
+   "sha256": "d12c17f64453f3f5ac00aedd57658135def706d7c05b664b83054ffed96ebdcd"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml",
+   "sha256": "24d49bdb7721de21a8e0204d290da6464798af149f51d47b22b80669e561ad7e"
+  },
+  {
+   "path": "vendor/etc/vintf/manifest/vendor.xiaomi.sensor.communicate@1.0_manifest.xml",
+   "sha256": "f208db0b5d02980f8ef62836ed6092a993660c9ab547a894dd744722f43cd893"
+  }
+ ]
+}

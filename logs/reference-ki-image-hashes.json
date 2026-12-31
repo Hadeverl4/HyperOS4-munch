@@ -1,0 +1,38 @@
+﻿[
+    {
+        "Partition":  "system",
+        "Bytes":  887918592,
+        "ExpectedBytes":  887918592,
+        "SHA256":  "46792e51216bd25f0a22187d7f87c046b2f03d9ec70e03623737ad1112bc2a1a",
+        "ExpectedSHA256":  "46792e51216bd25f0a22187d7f87c046b2f03d9ec70e03623737ad1112bc2a1a",
+        "SizeMatch":  true,
+        "HashMatch":  true
+    },
+    {
+        "Partition":  "system_ext",
+        "Bytes":  770453504,
+        "ExpectedBytes":  770453504,
+        "SHA256":  "9bec085d541c62cbd58aa42d451174612a8a449398024d1b51a26e5d98727008",
+        "ExpectedSHA256":  "9bec085d541c62cbd58aa42d451174612a8a449398024d1b51a26e5d98727008",
+        "SizeMatch":  true,
+        "HashMatch":  true
+    },
+    {
+        "Partition":  "vendor",
+        "Bytes":  1113554944,
+        "ExpectedBytes":  1113554944,
+        "SHA256":  "a9a523e72608bdb8ec451e8886eea241871e0434741423d382eaba99fdc18fdb",
+        "ExpectedSHA256":  "a9a523e72608bdb8ec451e8886eea241871e0434741423d382eaba99fdc18fdb",
+        "SizeMatch":  true,
+        "HashMatch":  true
+    },
+    {
+        "Partition":  "product",
+        "Bytes":  2982072320,
+        "ExpectedBytes":  2982072320,
+        "SHA256":  "45de830290c7b37f0a4ea309b3b6d38cbdcdaa5a6bfb4f3e597e566008792d82",
+        "ExpectedSHA256":  "45de830290c7b37f0a4ea309b3b6d38cbdcdaa5a6bfb4f3e597e566008792d82",
+        "SizeMatch":  true,
+        "HashMatch":  true
+    }
+]

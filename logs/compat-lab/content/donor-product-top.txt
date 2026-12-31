@@ -1,0 +1,17 @@
+apex
+app
+bin
+data-app
+etc
+fonts
+framework
+lib
+lib64
+media
+opcust
+overlay
+pangu
+prebuilts
+priv-app
+usr
+vm-system

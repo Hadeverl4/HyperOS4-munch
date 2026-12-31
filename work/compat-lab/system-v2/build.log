@@ -1,0 +1,16 @@
+{
+ "name": "system",
+ "sourceBytes": 958926848,
+ "outputBytes": 975257600,
+ "inodesBefore": 4794,
+ "inodesAfter": 4794,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              d0ba6468-3695-5432-ae44-04a15c44806b"
+ ]
+}
+OK system

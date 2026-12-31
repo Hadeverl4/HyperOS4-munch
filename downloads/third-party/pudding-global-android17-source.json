@@ -1,0 +1,18 @@
+{
+  "status": "OFFICIAL_XIAOMI_17_GLOBAL_OTA_FULL_MD5_VERIFIED_RESEARCH_ONLY",
+  "url": "https://cdnorg.d.miui.com/OS4.0.3.0.XPCMIXM/pudding_global-ota_full-OS4.0.3.0.XPCMIXM-user-17.0-fd90ee41a7.zip",
+  "build": "OS4.0.3.0.XPCMIXM",
+  "device": "pudding",
+  "androidVersion": 17,
+  "expectedBytes": 8524711280,
+  "actualBytes": 8524711280,
+  "expectedMD5": "fd90ee41a71310b9def1b6fbd482ccce",
+  "actualMD5": "fd90ee41a71310b9def1b6fbd482ccce",
+  "httpRangeVerified": true,
+  "downloadSegments": 16,
+  "archiveUnpacked": false,
+  "otaInstallerExecuted": false,
+  "originalDonorOrImagesModified": false,
+  "phoneModified": false,
+  "notTargetMunchFirmware": true
+}

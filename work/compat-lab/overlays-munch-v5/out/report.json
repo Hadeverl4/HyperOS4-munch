@@ -1,0 +1,134 @@
+{
+ "status": "PC_TEST_OVERLAY_TEST_KEY_NOT_FOR_RELEASE",
+ "file": "MiuiFrameworkResOverlay.apk",
+ "package": "android.miui.overlay",
+ "target": "com.miui.rom",
+ "priority": 100,
+ "isStatic": true,
+ "donorNames": 78,
+ "builtNames": 79,
+ "replaced": [
+  "array/config_hightGrayBrightnessLevels",
+  "array/config_lowGrayBrightnessLevels",
+  "array/config_touch_cover_protection_rect",
+  "bool/config_frontcamera_circle_black",
+  "dimen/config_GammaLinearConvertAValue",
+  "dimen/config_GammaLinearConvertBValue",
+  "dimen/config_GammaLinearConvertCValue",
+  "dimen/config_GammaLinearConvertRValue",
+  "integer/config_auto_brightness_rates_slow",
+  "integer/config_autobrightness_dark_brightness",
+  "integer/config_autobrightness_dark_rate",
+  "integer/config_back_tap_touch_event_debounce",
+  "integer/config_backlightBit",
+  "integer/config_brightness_brightening_rate",
+  "integer/config_dynamicdebounce1",
+  "integer/config_hbmBacklightBit",
+  "integer/config_hbm_maxnit",
+  "integer/config_nightLightBrightnessMinimum",
+  "integer/config_nightLightColorDefault",
+  "integer/config_nightLightColorMaximum",
+  "integer/config_nightLightColorMinimum"
+ ],
+ "added": [
+  "bool/is_dirac_supported"
+ ],
+ "removedFromOtherConfigs": [],
+ "nonValueResDirs": [
+  "xml"
+ ],
+ "changedValues": {
+  "array/config_hightGrayBrightnessLevels": {
+   "donor": "#4 (Key=0x01000005): (color) #00001fff",
+   "munch": "#4 (Key=0x02000004): (color) #000007ff"
+  },
+  "array/config_lowGrayBrightnessLevels": {
+   "donor": "#4 (Key=0x01000005): (color) #00001fff",
+   "munch": "#4 (Key=0x02000004): (color) #000007ff"
+  },
+  "array/config_touch_cover_protection_rect": {
+   "donor": "#3 (Key=0x01000004): (color) #000002ee",
+   "munch": "#3 (Key=0x02000003): (color) #00000226"
+  },
+  "bool/config_frontcamera_circle_black": {
+   "donor": "(color) #00000000",
+   "munch": "(color) #ffffffff"
+  },
+  "bool/is_dirac_supported": {
+   "donor": "ABSENT",
+   "munch": "(color) #ffffffff"
+  },
+  "dimen/config_GammaLinearConvertAValue": {
+   "donor": "(float) 0.214599",
+   "munch": "(float) 0.314"
+  },
+  "dimen/config_GammaLinearConvertBValue": {
+   "donor": "(float) 0.284669",
+   "munch": "(float) 0.06"
+  },
+  "dimen/config_GammaLinearConvertCValue": {
+   "donor": "(float) 0.471893",
+   "munch": "(float) 0.221"
+  },
+  "dimen/config_GammaLinearConvertRValue": {
+   "donor": "(float) 0.4",
+   "munch": "(float) 0.2"
+  },
+  "integer/config_auto_brightness_rates_slow": {
+   "donor": "(color) #00000010",
+   "munch": "(color) #00000008"
+  },
+  "integer/config_autobrightness_dark_brightness": {
+   "donor": "(color) #000000c4",
+   "munch": "(color) #00000062"
+  },
+  "integer/config_autobrightness_dark_rate": {
+   "donor": "(color) #00000028",
+   "munch": "(color) #00000014"
+  },
+  "integer/config_back_tap_touch_event_debounce": {
+   "donor": "(color) #000003e8",
+   "munch": "(color) #000007d0"
+  },
+  "integer/config_backlightBit": {
+   "donor": "(color) #0000000e",
+   "munch": "(color) #0000000c"
+  },
+  "integer/config_brightness_brightening_rate": {
+   "donor": "(color) #00000384",
+   "munch": "(color) #000001c2"
+  },
+  "integer/config_dynamicdebounce1": {
+   "donor": "(color) #00002710",
+   "munch": "(color) #00001388"
+  },
+  "integer/config_hbmBacklightBit": {
+   "donor": "(color) #0000000d",
+   "munch": "(color) #0000000c"
+  },
+  "integer/config_hbm_maxnit": {
+   "donor": "(color) #000001f4",
+   "munch": "(color) #00000190"
+  },
+  "integer/config_nightLightBrightnessMinimum": {
+   "donor": "(color) #00000004",
+   "munch": "(color) #00000005"
+  },
+  "integer/config_nightLightColorDefault": {
+   "donor": "(color) #00000023",
+   "munch": "(color) #00000046"
+  },
+  "integer/config_nightLightColorMaximum": {
+   "donor": "(color) #0000002c",
+   "munch": "(color) #00000058"
+  },
+  "integer/config_nightLightColorMinimum": {
+   "donor": "(color) #0000001f",
+   "munch": "(color) #0000003e"
+  }
+ },
+ "valueMismatches": [],
+ "unexpectedNames": [],
+ "bytes": 16803,
+ "sha256": "26022162c45d7b40a3e5b54177142fb12bcc75a6de902ab2b8323199b9c4d5e8"
+}

@@ -1,0 +1,39 @@
+# M4Hal service test in Android, 2026-12-08 (owner consent 'Dong y flash M4Hal'; CP-0798)
+# flash: logs/compat-lab/m3/q6-flash-M4Hal-20261208-070239.log (vendor_a = vendor-ki-bootctl-v1, sha256 330bd97f...)
+## read at 2026-12-08 07:05:23 +0700
+== uptime / slot / kernel / boot_completed
+ 07:05:24 up 1 min,  0 users,  load average: 10.44, 3.68, 1.31
+_a
+4.19.325-Ki-kernel-v1.6
+1
+== processes (label, name)
+== servicemanager
+35	android.hardware.boot.IBootControl/default: []
+== vintf files
+-rw-r--r-- 1 root root u:object_r:vendor_configs_file:s0  191 2009-01-01 07:00 /vendor/etc/init/android.hardware.boot-service.munch.rc
+-rw-r--r-- 1 root root u:object_r:vendor_configs_file:s0  250 2009-01-01 07:00 /vendor/etc/init/android.hardware.boot@1.1-service.rc
+-rw-r--r-- 1 root root u:object_r:vendor_configs_file:s0  175 2009-01-01 07:00 /vendor/etc/vintf/manifest/android.hardware.boot-service.munch.xml
+-rw-r--r-- 1 root root u:object_r:vendor_configs_file:s0  221 2009-01-01 07:00 /vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml
+== logcat: munch-bootctl, bootcontrolhal, vold/update_engine boot control
+01-02 12:19:06.671   718   718 I vold    : Using AIDL version of IBootControl
+12-08 07:04:28.283   718   718 I vold    : Using AIDL version of IBootControl
+12-08 07:04:28.337   762   762 I munch-bootctl: markBootSuccessful (slot 0) from pid 718: 0
+12-08 07:04:28.337   718   718 I Checkpoint: Marked slot as booted successfully.
+12-08 07:04:30.321  1867  1867 I update_engine: [INFO:cleanup_previous_update_action.cc(209)] Boot completed, waiting on markBootSuccessful()
+12-08 07:04:30.332  1867  1867 I update_engine: [INFO:BootControlClient.cpp(402)] Using AIDL version of IBootControl
+12-08 07:04:30.341   762   762 I bootcontrolhal: set_snapshot_merge_status: MergeStatus = 0, current_slot = 0, returning: true 
+12-08 07:04:30.341   762   762 I munch-bootctl: setSnapshotMergeStatus(0) from pid 1867: 1
+12-08 07:04:49.561  2110  2110 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-b' 'all' '-s' 'munch-bootctl:V''
+== logcat: init lines for the boot HALs (start/exit/restart)
+12-08 07:04:49.122  2110  2110 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:getprop init.svc.vendor.boot-hal-aidl; getprop init.svc.vendor.boot-hal-1-1; getprop init.svc_debug_pid.vendor.boot-hal-aidl'
+12-08 07:04:49.145 10735 10735 W libc    : Access denied finding property "init.svc.vendor.boot-hal-aidl"
+12-08 07:04:49.154 10739 10739 W libc    : Access denied finding property "init.svc.vendor.boot-hal-1-1"
+12-08 07:04:49.169 10740 10740 W libc    : Access denied finding property "init.svc_debug_pid.vendor.boot-hal-aidl"
+== avc involving hal_bootctl_default (deduplicated)
+      2 avc: denied  { call } for  comm="service" scontext=u:r:shell:s0 tcontext=u:r:hal_bootctl_default:s0 tclass=binder permissive=0
+      4 avc: denied  { search } for  comm="android.hardwar" name="gsi" dev="sda18" ino=49 scontext=u:r:hal_bootctl_default:s0 tcontext=u:object_r:gsi_metadata_file:s0 tclass=dir permissive=0
+== tombstones / crashes for the HAL
+(end crash grep)
+== processes, retry (the grep alternation above matched nothing in toybox grep; plain 'boot' filter) at 07:05:33
+  762 u:r:hal_bootctl_default:s0           01:25 android.hardware.boot-service.munch
+  763 u:r:hal_bootctl_default:s0           01:25 android.hardware.boot@1.1-service

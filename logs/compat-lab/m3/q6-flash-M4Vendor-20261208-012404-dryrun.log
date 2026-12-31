@@ -1,0 +1,15 @@
+﻿[01:24:04] === flash-munch-base.ps1 Target=M4Vendor Execute=False Wipe=None ===
+[01:24:06] OK sha256+size work\reference-ki\partitions\vendor_a.img -> vendor_a (1,113,554,944 B)
+[01:24:06] device mode: android
+[01:24:06] mi_ext filesystem size (Android df): 1,139,179,520 B
+[01:24:06] kernel: 4.19.325-Ki-kernel-v1.6  (KiProject boot chain)
+[01:24:06] battery 100%
+[01:24:06] DRY-RUN would reboot to fastbootd and wait (from 'android')
+[01:24:06] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[01:24:06] DRY-RUN layout check uses the assumed start layout:
+[01:24:06] layout (assumed): system_a=912,646,144 system_ext_a=769,851,392 product_a=3,816,583,168 mi_ext_a=1,139,179,520 vendor_a=1,113,579,520 odm_a=57,344  sum_a=7,751,897,088 sum_b=0
+[01:24:06] budget: group limit 9,124,708,352; peak during this target 7,751,897,088 (free 1,372,811,264); with _b 7,751,897,088 of 9,125,756,928
+[01:24:06] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[01:24:06] DRY-RUN would run: fastboot.exe flash vendor_a D:\HyperOS4-munch\work\reference-ki\partitions\vendor_a.img
+[01:24:06] DRY-RUN would run: fastboot.exe reboot
+[01:24:06] === done (M4Vendor, Execute=False, Wipe=None). Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-M4Vendor-20261208-012404-dryrun.log ===

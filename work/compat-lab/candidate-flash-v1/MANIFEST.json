@@ -1,0 +1,177 @@
+{
+ "name": "HyperOS 4 (pudding, Android 17, CN) for munch — candidate flash set v1",
+ "status": "EXPERIMENTAL_CANDIDATE_NOT_APPROVED_QA_BLOCKED",
+ "created": "2026-11-24",
+ "meaning": "Physically flashable on an UNLOCKED munch via fastboot/fastbootd. Never booted. Project QA is BLOCKED with open release blockers; first boot may fail. Not signed with OEM keys; Verified Boot is disabled by design of this set.",
+ "flash": [
+  {
+   "partition": "vbmeta",
+   "file": "work/compat-lab/candidate-flash-v1/vbmeta-verification-disabled.img",
+   "what": "empty vbmeta, flags 3 (verification + hashtree disabled)",
+   "stage": "bootloader fastboot",
+   "bytes": 4096,
+   "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33"
+  },
+  {
+   "partition": "vbmeta_system",
+   "file": "work/compat-lab/candidate-flash-v1/vbmeta_system-verification-disabled.img",
+   "what": "empty vbmeta_system, flags 3",
+   "stage": "bootloader fastboot",
+   "bytes": 4096,
+   "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33"
+  },
+  {
+   "partition": "boot",
+   "file": "work/compat-lab/bootlab-v1/out/boot-kernel-v2-PC-LAB-NOT-FLASH.img",
+   "what": "trial kernel v2 4.19.325 (LineageOS lineage-24.0 + uname override) + ORIGINAL stock ramdisk, boot header v3, no AVB footer",
+   "stage": "bootloader fastboot",
+   "bytes": 72216576,
+   "sha256": "eefb1bc57fdedf1a8eff17d1065ccf4157eb1ff2baf00523d18fc512a5cbe204"
+  },
+  {
+   "partition": "system",
+   "file": "work/compat-lab/test-images-v1/out/system.img",
+   "what": "donor Android 17 system + FCM5 + device FCM + 30.0 mapping",
+   "stage": "fastbootd (logical)",
+   "bytes": 958926848,
+   "sha256": "68b5a27a0fb3412eac58009f12745c5e50002223a9982c4d57717537754c90a7"
+  },
+  {
+   "partition": "system_ext",
+   "file": "work/compat-lab/test-images-v1/out/system_ext.img",
+   "what": "donor system_ext + vendor-ndk 30 + 30.0 mapping + munch VNDK30 APEX",
+   "stage": "fastbootd (logical)",
+   "bytes": 854237184,
+   "sha256": "274cf0f5f99ce60bd3858bd46cdcff0a7b078b23ff21bc3f0381829455ce3fd0"
+  },
+  {
+   "partition": "mi_ext",
+   "file": "work/compat-lab/test-images-v2/out/mi_ext.img",
+   "what": "donor mi_ext, mod_device=munch",
+   "stage": "fastbootd (logical)",
+   "bytes": 168828928,
+   "sha256": "afbecc0b5c41ca4cd86fa5b3f10df5bbdb68d13698487fe237b558a949037124"
+  },
+  {
+   "partition": "product",
+   "file": "work/compat-lab/test-images-v3/out/product.img",
+   "what": "donor product, density 440, munch.xml, 3 munch device overlays",
+   "stage": "fastbootd (logical)",
+   "bytes": 4297646080,
+   "sha256": "c2ed0cc716f5d77cf02d5aa46fdd56589335479b2e355024fac821332dd2313e"
+  }
+ ],
+ "keepStockOnDevice": [
+  {
+   "partition": "dtbo",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/dtbo.img",
+   "what": "STOCK: keeps the original charging tables (the trial dtbo raises max voltage by 50 mV and lacks 15 charging properties)",
+   "stage": "not flashed",
+   "bytes": 33554432,
+   "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0"
+  },
+  {
+   "partition": "vendor_boot",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/vendor_boot.img",
+   "what": "STOCK first-stage fstab and base DTB",
+   "stage": "not flashed",
+   "bytes": 100663296,
+   "sha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4"
+  },
+  {
+   "partition": "vendor",
+   "file": "work/munch/partitions/vendor_a.img",
+   "what": "STOCK",
+   "stage": "not flashed",
+   "bytes": 1127686144,
+   "sha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2"
+  },
+  {
+   "partition": "odm",
+   "file": "work/munch/partitions/odm_a.img",
+   "what": "STOCK",
+   "stage": "not flashed",
+   "bytes": 134217728,
+   "sha256": "04e813b1d73327cd8cc888f92485145b3a5c1bb0cfb25e0ba78d3df8c88a0653"
+  }
+ ],
+ "rollbackStock": [
+  {
+   "partition": "boot",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/boot.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 134217728,
+   "sha256": "07fda2c3c9f6429cdfb74bf21a8f60534c2504f2425a53456fa6a93ffae02f53"
+  },
+  {
+   "partition": "dtbo",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/dtbo.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 33554432,
+   "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0"
+  },
+  {
+   "partition": "vendor_boot",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/vendor_boot.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 100663296,
+   "sha256": "a5d0bafe80d6beaf95fcf8b30d05ef845e06349ed437aaad27e7b23b8d0abeb4"
+  },
+  {
+   "partition": "vbmeta",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/vbmeta.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 8192,
+   "sha256": "4f674b425b4fe472b5f0c010361738eb164a93305850dd5039fab62afd21c929"
+  },
+  {
+   "partition": "vbmeta_system",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/vbmeta_system.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 4096,
+   "sha256": "25020e7239cfdb40747fc63aef805c39a4b026c2d5a1be3b97baa6bd56663cf1"
+  },
+  {
+   "partition": "super",
+   "file": "work/munch/munch_images_OS1.0.15.0.ULMCNXM_14.0/images/super.img",
+   "what": "original munch OS1.0.15.0.ULMCNXM",
+   "stage": "restore",
+   "bytes": 6531360316,
+   "sha256": "4775c41e2cc138253544c5ead94b471520f3a705f7c66edc2a8c567e8ffb5ec0"
+  }
+ ],
+ "alternatives": [
+  {
+   "partition": "product",
+   "file": "work/compat-lab/globalization-v5/out/product.img",
+   "what": "ALTERNATIVE, not default: product v5 (v3 + official GmsCore + vi-VN + Gboard); more changes, use only after v3 boots",
+   "stage": "optional",
+   "bytes": 4481449984,
+   "sha256": "6c9274c3359847b2c896cb744c46fd2f9da8dd913996a60a599dbdd72b229a18"
+  }
+ ],
+ "logicalBudget": {
+  "groupMaxBytes": 9122611200,
+  "newLogicalBytes": 7541542912
+ },
+ "knownOpenRisks": [
+  "Android 17 BPF programs on the backported 4.19 kernel: unverified (netbpfload failure = no boot)",
+  "44 stock vendor kernel modules cannot load on 4.19.325; functions rely on built-in drivers; sla/fragmentize/llcc_perfmon/mpq/rdbg/gspca/lcd have no built-in equivalent",
+  "Charging: stock dtbo is kept on purpose, but the LineageOS charger drivers reading the stock device tree are untested",
+  "SELinux: policy compiles like init does; runtime denials unknown",
+  "Features without framework client (M17): IR blaster, VoLTE/VoWiFi/IMS, NFC (NXP), Dolby",
+  "Mandatory AIDL HAL expectations of Android 17 not analysed (could block boot)",
+  "Donor product/mi_ext content mostly unadapted: camera app, CN apps, zh-CN default locale",
+  "userdata must be wiped: all data on the phone is lost"
+ ],
+ "neverDo": [
+  "relock the bootloader while this set is installed",
+  "flash any partition not listed under flash (no modem, xbl, abl, persist, etc.)",
+  "use flash_all_lock from the stock package"
+ ]
+}

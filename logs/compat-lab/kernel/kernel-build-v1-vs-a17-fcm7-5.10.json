@@ -1,0 +1,7 @@
+{
+ "status": "DIAGNOSTIC_ONLY_CROSS_VERSION",
+ "matrixKernel": "5.10.107",
+ "requirements": 267,
+ "satisfied": 267,
+ "notSatisfied": []
+}

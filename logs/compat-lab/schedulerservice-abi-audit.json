@@ -1,0 +1,140 @@
+{
+  "title": "Offline stock munch schedulerservice HIDL ABI dependency audit, NOT boot or libvintf PASS",
+  "stockSources": {
+    "android.frameworks.schedulerservice@1.0.so": {
+      "bytes": 79144,
+      "sha256": "05f820261a11c435b2bd80f1f229ae5e21fbcf95d1528ffa3994dc9328e7c47b",
+      "ELF": "ELF64 AArch64",
+      "soname": "android.frameworks.schedulerservice@1.0.so",
+      "needed": [
+        "libc++.so",
+        "libc.so",
+        "libcutils.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libutils.so"
+      ]
+    },
+    "libschedulerservicehidl.so": {
+      "bytes": 15864,
+      "sha256": "40d7089c683905bee9f9b7268e1e1d5318a1f300225df3f5d18deb912bbc4dce",
+      "ELF": "ELF64 AArch64",
+      "soname": "libschedulerservicehidl.so",
+      "needed": [
+        "android.frameworks.schedulerservice@1.0.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libmediautils.so",
+        "libutils.so"
+      ]
+    }
+  },
+  "donorSystemLib64Count": 922,
+  "donorSystemExtLib64Count": 733,
+  "directDependencyChecks": {
+    "android.frameworks.schedulerservice@1.0.so": [
+      {
+        "name": "libc++.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libc.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libcutils.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libdl.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libhidlbase.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "liblog.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libm.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libutils.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      }
+    ],
+    "libschedulerservicehidl.so": [
+      {
+        "name": "android.frameworks.schedulerservice@1.0.so",
+        "inDonorSystemLib64": false,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libc++.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libc.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libdl.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libhidlbase.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "liblog.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libm.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libmediautils.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      },
+      {
+        "name": "libutils.so",
+        "inDonorSystemLib64": true,
+        "inDonorSystemExtLib64": false
+      }
+    ]
+  },
+  "missingStockSchedulerLibrariesInDonor": [
+    "android.frameworks.schedulerservice@1.0.so",
+    "libschedulerservicehidl.so"
+  ],
+  "limitations": [
+    "DT_NEEDED library names do not validate ELF symbol versions, ABI compatibility, Android linker namespaces, SELinux, init/service registration or runtime HAL.",
+    "Bionic core libraries may be supplied by other runtime APEXes, not necessarily /system/lib64.",
+    "No firmware source, APEX archive or physical device modified."
+  ]
+}

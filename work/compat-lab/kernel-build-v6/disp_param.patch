@@ -1,0 +1,82 @@
+--- bsrc-v5/drivers/gpu/drm/drm_sysfs.c	2026-09-24 15:49:14.000000000 +0000
++++ bsrc-v6/drivers/gpu/drm/drm_sysfs.c	2026-12-07 03:53:39.161020118 +0000
+@@ -227,6 +227,42 @@
+ 	return written;
+ }
+ 
++/* HyperOS4-munch disp_param: Xiaomi displayfeature interface (backend in techpack/display dsi_display_mi.c) */
++extern int dsi_display_set_disp_param(struct drm_connector *connector, u32 param_type);
++extern int dsi_display_get_disp_param(struct drm_connector *connector, u32 *param_type);
++
++static ssize_t disp_param_store(struct device *device,
++				struct device_attribute *attr,
++				const char *buf, size_t count)
++{
++	struct drm_connector *connector = to_drm_connector(device);
++	char tmp[24];
++	size_t n = min(count, sizeof(tmp) - 1);
++	u32 param;
++	int ret;
++
++	if (connector->connector_type != DRM_MODE_CONNECTOR_DSI)
++		return -EINVAL;
++	memcpy(tmp, buf, n);
++	tmp[n] = 0;
++	ret = kstrtouint(strim(tmp), 16, &param);
++	if (ret)
++		return -EINVAL;
++	ret = dsi_display_set_disp_param(connector, param);
++	return ret ? ret : count;
++}
++
++static ssize_t disp_param_show(struct device *device,
++			       struct device_attribute *attr, char *buf)
++{
++	struct drm_connector *connector = to_drm_connector(device);
++	u32 param = 0;
++
++	dsi_display_get_disp_param(connector, &param);
++	return snprintf(buf, PAGE_SIZE, "0x%08X\n", param);
++}
++static DEVICE_ATTR_RW(disp_param);
++
+ static DEVICE_ATTR_RW(status);
+ static DEVICE_ATTR_RO(enabled);
+ static DEVICE_ATTR_RO(dpms);
+@@ -237,6 +273,7 @@
+ 	&dev_attr_enabled.attr,
+ 	&dev_attr_dpms.attr,
+ 	&dev_attr_modes.attr,
++	&dev_attr_disp_param.attr,
+ 	NULL
+ };
+ 
+--- bsrc-v5/techpack/display/msm/dsi/dsi_display_mi.c	2026-09-24 15:49:14.000000000 +0000
++++ bsrc-v6/techpack/display/msm/dsi/dsi_display_mi.c	2026-12-07 03:53:39.159537745 +0000
+@@ -70,6 +70,15 @@
+ 	return ret;
+ }
+ 
++/* HyperOS4-munch disp_param: last value for the sysfs show handler */
++int dsi_display_get_disp_param(struct drm_connector *connector, u32 *param_type)
++{
++	if (!param_type)
++		return -EINVAL;
++	*param_type = (u32)atomic64_read(&g_param);
++	return 0;
++}
++
+ int dsi_display_hbm_set_disp_param(struct drm_connector *connector,
+ 				u32 op_code)
+ {
+--- bsrc-v5/techpack/display/msm/dsi/dsi_display.h	2026-09-24 15:49:14.000000000 +0000
++++ bsrc-v6/techpack/display/msm/dsi/dsi_display.h	2026-12-07 03:53:39.159956987 +0000
+@@ -741,6 +741,8 @@
+ int dsi_display_cmd_engine_disable(struct dsi_display *display);
+ int dsi_host_alloc_cmd_tx_buffer(struct dsi_display *display);
+ 
++/* HyperOS4-munch disp_param */
++int dsi_display_get_disp_param(struct drm_connector *connector, u32 *param_type);
+ int dsi_display_hbm_set_disp_param(struct drm_connector *connector,
+ 				u32 param_type);
+ 

@@ -1,0 +1,18 @@
+{
+ "name": "product-v2-gl",
+ "sourceBytes": 3816583168,
+ "outputBytes": 3816583168,
+ "inodesBefore": 2194,
+ "inodesAfter": 2194,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              b5f20179-7d47-5db9-9c1a-362bd3163268"
+ ]
+}
+OK product-v2-gl
+EXIT 0

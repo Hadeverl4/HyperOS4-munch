@@ -1,0 +1,52 @@
+{
+  "status": "M5_A17_SYSTEM_SOURCE_INLINE_APEX_RUNTIME_LINKS_CONFIRMED",
+  "sourceSystemImageBytes": 958926848,
+  "sourceSystemImageSha256HostVerified": "68b5a27a0fb3412eac58009f12745c5e50002223a9982c4d57717537754c90a7",
+  "sourceImageHashCheck": "Get-FileHash on Windows source in CP-0399 session; this script checks only three source inode contents",
+  "inodeMetadataFromIndependentDumpErofs": true,
+  "inlineSymlinkRecords": [
+    {
+      "path": "/system/lib64/libc.so",
+      "nid": 27331384,
+      "fileBytes": 46,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/lib64/bionic/libc.so",
+      "linkContentSha256": "cf582a15c14e416f9f33722c39edeadc84a236a480af1767a2305859fc03f8fb"
+    },
+    {
+      "path": "/system/lib64/libdl.so",
+      "nid": 27334878,
+      "fileBytes": 47,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/lib64/bionic/libdl.so",
+      "linkContentSha256": "bd291499fed6ccee225c35e68ac2587d126ec408ed1b1af9fe71fece404289d8"
+    },
+    {
+      "path": "/system/bin/linker64",
+      "nid": 10842620,
+      "fileBytes": 38,
+      "sourceInodeMode": "0o120777",
+      "sourceInodeFormat": 4,
+      "sourceXattrCount": 2,
+      "target": "/apex/com.android.runtime/bin/linker64",
+      "linkContentSha256": "46a32ffba660f4092788b844d9e4bcba597fa83b5bd52c314a750ca792157e72"
+    }
+  ],
+  "allThreeCriticalLinksTargetRuntimeApex": true,
+  "donorA17E2fsckDirectNeededLibraries": 9,
+  "actualFirstStageRuntimeApexAvailabilityProven": false,
+  "sourceImagesModified": false,
+  "executableLaunched": false,
+  "deviceBootTested": false,
+  "notFlashable": true,
+  "notes": [
+    "Actual original EROFS libc/libdl/linker64 source links point to /apex/com.android.runtime, not standalone /system regular binaries.",
+    "First-stage fs_mgr can attempt /system/bin/e2fsck after the /system mount, but its ELF interpreter/required Bionic APEX may be unavailable at that instant.",
+    "AOSP fs_mgr skips missing e2fsck with log and still attempts mount; successful metadata health check is not proven.",
+    "No user filesystem or phone has been read, checked, repaired, formatted, mounted, or changed."
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "status": "STOCK_VENDOR_APK_SOURCE_AUDIT_ONLY_NOT_ROM_CHECK",
+  "sourceImage": "work/munch/partitions/vendor_a.img",
+  "sourceImageSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "fsckErofsExtractExit": 0,
+  "vendorApks": [
+    {
+      "source": "stock-vendor/app/CACertService/CACertService.apk",
+      "bytes": 41374,
+      "sha256": "ab6a9017c1e88c8dec759452229090623525ac5b627154456bfe378f89f5cd5f",
+      "package": "vendor.qti.hardware.cacert.server",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/CneApp/CneApp.apk",
+      "bytes": 323998,
+      "sha256": "e25ee01843ea4ee7bec157bd6548ee55173ea703a956faa041d559eb0b8338ba",
+      "package": "com.qualcomm.qti.cne",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/EidService/EidService.apk",
+      "bytes": 29086,
+      "sha256": "fad61d7c5c10496223dc220334771a5b948eed7a7c4d00756374e237d6067a42",
+      "package": "com.rongcard.eid",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/GFTest/GFTest.apk",
+      "bytes": 894022,
+      "sha256": "7258165f425ddc089ef66cd5d8ef6010ef03b939459c9ea45541e474b6215e1b",
+      "package": "com.goodix.gftest",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/IFAAService/IFAAService.apk",
+      "bytes": 24990,
+      "sha256": "52a30d660c335b54bca6df7fadd2bd67f5db72c129d0dcd7764cea7c8dac9db5",
+      "package": "org.ifaa.aidl.manager",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/IWlanService/IWlanService.apk",
+      "bytes": 999838,
+      "sha256": "38a096b579ae04e65e60f40f08df34c34758482c3f9d323bcdea39fae8759c5f",
+      "package": "vendor.qti.iwlan",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/MipayService/MipayService.apk",
+      "bytes": 20894,
+      "sha256": "423163c5a6ac746772c708a8849c34bc1f3b2c6f2b2b20ddafd480b796acf7ed",
+      "package": "org.mipay.android.manager",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/SensorTestTool/SensorTestTool.apk",
+      "bytes": 672057,
+      "sha256": "23f7f84ad8d0112a4a6252c2074911708267f9d94075a5395315fc241ab5ea9e",
+      "package": "com.fingerprints.sensortesttool",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/SoterService/SoterService.apk",
+      "bytes": 33182,
+      "sha256": "e86be02824b3568148e0159d999a41f5e106e5dec1084e219674c521928d534a",
+      "package": "com.tencent.soter.soterserver",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/TimeService/TimeService.apk",
+      "bytes": 16798,
+      "sha256": "264f198135600f20914f819503af370f9771134512ab67fb5f8241dd5569cf71",
+      "package": "com.qualcomm.timeservice",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/app/com.qualcomm.qti.gpudrivers.kona.api30/com.qualcomm.qti.gpudrivers.kona.api30.apk",
+      "bytes": 8503,
+      "sha256": "c72cb478d6cc5f8d722deec97e8f4944e4af4a1525b5b90aed30ab90389efec3",
+      "package": "com.qualcomm.qti.gpudrivers.kona.api30",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/overlay/FrameworksResTarget.apk",
+      "bytes": 20901,
+      "sha256": "90fffc52ac986292fadf9e28d05419f03560dc3ba9689171662a1a2e6d1c8dab",
+      "package": "android.overlay.target",
+      "parseMethod": "aapt1"
+    },
+    {
+      "source": "stock-vendor/overlay/WifiResTarget.apk",
+      "bytes": 8542,
+      "sha256": "dd8ca5e654e752fa6788374316dd5928d7ff82e201ff8d05b66f61a18773f35f",
+      "package": "com.android.wifi.resources.overlay.target",
+      "parseMethod": "aapt1"
+    }
+  ],
+  "odmApks": [],
+  "originalImageModified": false,
+  "deviceModified": false,
+  "notFlashable": true
+}

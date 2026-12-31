@@ -1,0 +1,60 @@
+{
+ "name": "vendor-q3-v2",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "tool": "q3-build-vendor.py",
+ "source": "/img/vendor-q3-v1.img",
+ "sourceSha256": "503aa908680cffb4bbd7bbf47aec497f2e6b9b05bf8e1d6a7cc788300926eb14",
+ "sourceBytes": 1093128192,
+ "outputBytes": 1093296128,
+ "outputSha256": "011ae45d336288000c5b16387389ac4a5dea47e1ca327024ce41647b7a1daca4",
+ "inodesBefore": 4059,
+ "inodesAfter": 4062,
+ "inodeCountOk": true,
+ "changes": [
+  {
+   "kind": "file",
+   "path": "bin/hw/android.hardware.boot-service.munch",
+   "replaced": false,
+   "labelFrom": "bin/hw/android.hardware.boot@1.1-service",
+   "selinux": "u:object_r:hal_bootctl_default_exec:s0",
+   "sha256": "1910cce9f37c7b6d6c35c65ae93146f0d453a19b121a122b50d51947fdac4e67"
+  },
+  {
+   "kind": "file",
+   "path": "etc/init/android.hardware.boot-service.munch.rc",
+   "replaced": false,
+   "labelFrom": "etc/init/android.hardware.boot@1.1-service.rc",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "c22e47810a76fd17a74307e7f83c5e31972bb10a125741e4252634191ee5600b"
+  },
+  {
+   "kind": "file",
+   "path": "etc/selinux/vendor_file_contexts",
+   "replaced": true,
+   "labelFrom": "etc/selinux/vendor_file_contexts",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "50ff139c6fc16a4f96e948fed17da8ec5ac471d896b634a996fba4f5f33e9ccf"
+  },
+  {
+   "kind": "file",
+   "path": "etc/vintf/manifest/android.hardware.boot-service.munch.xml",
+   "replaced": false,
+   "labelFrom": "etc/vintf/manifest/android.hardware.boot@1.1.xml",
+   "selinux": "u:object_r:vendor_configs_file:s0",
+   "sha256": "ca41da1135ce5128018d255b7c2589494e0f9691bdeaab8c5fdc46868c4399bc"
+  }
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "removedStillPresent": [],
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              ec69daa2-1294-52fb-ac87-31aab81723df"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U ec69daa2-1294-52fb-ac87-31aab81723df -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

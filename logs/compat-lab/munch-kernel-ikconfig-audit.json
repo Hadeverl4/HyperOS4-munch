@@ -1,0 +1,24 @@
+{
+  "input": "verified munch China stock boot.img",
+  "kernelSize": 50628624,
+  "bootHeaderVersion": 3,
+  "kernelSha256": "0bf255315335d8897fe92681929df4f76c97fd50f0dd501a6cda9b863d43f2c9",
+  "configurationIconfigMarkers": {
+    "start": [
+      22602296
+    ],
+    "end": [
+      22640707
+    ]
+  },
+  "extracted": true,
+  "reason": null,
+  "configSha256": "04e6c428b685dc148f8ee9aed717bb653628c3e18d65be366bd3bef19e71ed60",
+  "configCount": 5274,
+  "assumptionLimits": [
+    "CONFIG_IKCONFIG may be compiled out; marker absence cannot prove any CONFIG_ value.",
+    "A string-search over ARM64 Image is not a runtime kernel config test.",
+    "No phone, bootloader, partition or source image was modified."
+  ],
+  "configPath": "logs/compat-lab/munch-kernel-extracted.config"
+}

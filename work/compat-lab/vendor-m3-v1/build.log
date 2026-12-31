@@ -1,0 +1,16 @@
+{
+ "name": "vendor",
+ "sourceBytes": 1113554944,
+ "outputBytes": 1113415680,
+ "inodesBefore": 4053,
+ "inodesAfter": 4053,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              419941bf-190e-e1d3-d9ba-7d17f327f29d"
+ ]
+}
+OK vendor

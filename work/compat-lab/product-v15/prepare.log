@@ -1,0 +1,22 @@
+com.android.mms                    18.0.0.42-gl             priv-app/MiuiMmsGlobal/MiuiMmsGlobal.apk                       libs-missing=-
+com.miui.gallery                   5.4.2.26-1008-global     priv-app/MIUIGalleryGlobal/MIUIGalleryGlobal.apk               libs-missing=-
+com.hyper.gallery.plugin           5.4.2.6-global           app/HyperGalleryPluginGlobal/HyperGalleryPluginGlobal.apk      libs-missing=-
+com.miui.mediaeditor               2.10.43.0.6-global       data-app/MIMediaEditorGlobal/MIMediaEditorGlobal.apk           libs-missing=-
+com.xiaomi.account                 R-26.09.24.00            app/MIUIXiaomiAccountGlobal/MIUIXiaomiAccountGlobal.apk        libs-missing=-
+com.xiaomi.xmsf                    6.2.42-G                 app/XiaomiServiceFrameworkGlobal/XiaomiServiceFrameworkGlobal.apk libs-missing=-
+com.miui.accessibility             V0.9.3.GL                priv-app/MIUIAccessibility/MIUIAccessibility.apk               libs-missing=-
+com.android.thememanager           3.4.1.25-global          app/MIUIThemeManagerGlobal/MIUIThemeManagerGlobal.apk          libs-missing=-
+com.miui.screenrecorder            4.16.2.9.0               data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk             libs-missing=-
+com.duokan.phone.remotecontroller  7.2.5R                   data-app/XMRemoteController/XMRemoteController.apk             libs-missing=-
+com.xiaomi.smarthome               11.1.842                 data-app/SmartHome/SmartHome.apk                               libs-missing=-
+com.miui.huanji                    4.6.2.0                  data-app/MIUIHuanjiGlobal/MIUIHuanjiGlobal.apk                 libs-missing=-
+com.miui.weather2                  G-18.0.0.28-R            data-app/MIUIWeatherGlobal/MIUIWeatherGlobal.apk               libs-missing=-
+com.miui.cleaner                   1064.1.260916.release    priv-app/MIUICleanMasterGlobal-cleaner/MIUICleanMasterGlobal-cleaner.apk libs-missing=-
+com.miui.yellowpage                24.0.260731              priv-app/MIUIYellowPageGlobal/MIUIYellowPageGlobal.apk         libs-missing=-
+  allowlist com.android.mms: platform signature|privileged permissions known=393 requested=13 allowlisted=13 missing=0
+  allowlist com.miui.gallery: platform signature|privileged permissions known=393 requested=4 allowlisted=4 missing=0
+  allowlist com.miui.accessibility: platform signature|privileged permissions known=393 requested=8 allowlisted=8 missing=0
+  allowlist com.miui.cleaner: platform signature|privileged permissions known=393 requested=6 allowlisted=6 missing=0
+  allowlist com.miui.yellowpage: platform signature|privileged permissions known=393 requested=4 allowlisted=4 missing=0
+product: 28 removals, 14 new files, 7 replaced in place ['data-app/MIUIScreenRecorder/MIUIScreenRecorder.apk', 'data-app/SmartHome/SmartHome.apk', 'data-app/XMRemoteController/XMRemoteController.apk', 'etc/removable_apk_info.xml', 'fonts/MiSansLatinVF.ttf', 'media/bootanimation.zip', 'priv-app/MIUIAccessibility/MIUIAccessibility.apk']
+system_ext: 226 region folders, 226 new

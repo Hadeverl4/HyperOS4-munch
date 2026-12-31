@@ -1,0 +1,31 @@
+built_utc=2026-11-20T09:20:23Z
+compiler=Debian clang version 21.1.8 (13)
+cxxflags=-std=gnu++23 -stdlib=libc++ -O2 -g0 -D_FILE_OFFSET_BITS=64 -DFMT_HEADER_ONLY -w
+link=static, libc++ (Debian), glibc (Debian), zlib (Debian libz.a)
+libvintf_branch=android17-release
+hidl_metadata=genuine:/meta/hidl_metadata.cpp sha256=ab2bf1d31ca3d17cb7f9b2312e2aef71f619a6c404c12e10af4e20a4f1538da5
+aidl_metadata=EMPTY_STUB (only used by --check-one)
+aidl_use_unfrozen=undefined (release configuration)
+xsdc=built from pinned source with Debian commons-cli /usr/share/java/commons-cli-1.11.0.jar; Main.java getOptionValue null args cast to (String) in build copy
+binary_sha256=a4a99b7101727cdd3455f8f67d47955915996982e7ba15d5b50ce8272cc4fefe
+binary_file=ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, for GNU/Linux 3.2.0, BuildID[sha1]=2f0a3b6adf84d671f4b7ec384c4c07c52bbf617e, stripped
+--- archives ---
+d02e30bc40b826186800d12ba2345171c97573417751c87bc87e2b868a8883fc  ApexInfoList.xsd
+6fb5e9191d7fe923d4e24fa828116ac5ed0981d3e3c97d6a669784d1c3bc7ae6  aidl-metadata.tar.gz
+5beb882655d3168f02a29e10ec24c2cb19a2ae4610d605485c00fac52f376707  fcm-exclude.tar.gz
+b0c8378548f27a98676084455069c6fd859ba7cd648adde31f312a2464e7c501  fmtlib.tar.gz
+841428c204d13fdb12cb6daa8a44278cda893e4276cabc3e83781fff16a294e2  hidl-frameworks.tar.gz
+3205ac4eb6bb6809ba81b5d5129bb9b5a656f3c2f031c5185f2863c3560e9ca7  hidl-hardware.tar.gz
+9c52517a270cbef5ba4d929fdbd4c166e80f58b4dedabd36aeaef19aa257bd23  hidl-system.tar.gz
+2ee668592721e53d1d9434a3ae21e3f622bf20275e86e7913fe68c7bbdc52555  hidl.tar.gz
+a290aa8ee055fd29d8609f1034320733c98a00d97840ca909eaff4c7281dc512  jsoncpp.tar.gz
+6f39c6b8fa82b8957c764d2b44c11c24c1c383427ec91afd8a833a5f94cd9137  libbase.tar.gz
+429969591f657b68876ae967ff0d2ea611848673e1d8679390a277460ccbefe7  libcutils.tar.gz
+98526b6d70a6f5ddb01e8952ddc1aea8514b1dd43645290076e1ecb9840287f4  libhidl.tar.gz
+8e56f74a467f8a88f1900c63e0b9f2152e687da1a3da8c2211d22d55ac919c10  libhwbinder.tar.gz
+5b0c2c3098ede0a5b880c7f8abc6d7967dc2ff87d3b4ecf5d372ffe6e2e3f120  libkver.tar.gz
+ca5760e5094c0341262fa7dd319622b4ee17fa874662e05aaf7ffea6d8b8a52a  liblog.tar.gz
+900832280a424089792da6bb99738d99d06ba4a92e83feb69d0ee924a8765bab  libutils.tar.gz
+9a25eb7986b132fa0ba6f918a6fc694c9f1e8c3b166dbbb5e3e4fde6c6f22f05  libvintf.tar.gz
+54ebcb5abea03b1c9c6cfbccc535f30b4f787668492e7ebb962479bb12227636  tinyxml2.tar.gz
+076c98011a8ce237578edf65b680f6a5f08ec9e05d0747a1a853a2f6c325b07a  xsdc.tar.gz

@@ -1,0 +1,1418 @@
+{
+ "etc/camera/camxoverridesettings.txt": {
+  "ki": {
+   "bytes": 2221,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "#AIIEVersion",
+    "AIEnhancementVersion=2",
+    "colorBokehVersion=0",
+    "superVideoFilterVersion=1"
+   ]
+  },
+  "stock": {
+   "bytes": 2915,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "#AIIEVersion",
+    "AIEnhancementVersion=2",
+    "colorBokehVersion=0",
+    "superVideoFilterVersion=1"
+   ]
+  }
+ },
+ "etc/camera/com.xiaomi.dcal.wu.golden": {
+  "ki": {
+   "bytes": 419,
+   "buildId": null,
+   "codenames": [],
+   "tags": []
+  },
+  "stock": {
+   "bytes": 419,
+   "buildId": null,
+   "codenames": [],
+   "tags": []
+  }
+ },
+ "etc/camera/com.xiaomi.dcal.wu.golden2": {
+  "ki": {
+   "bytes": 419,
+   "buildId": null,
+   "codenames": [],
+   "tags": []
+  },
+  "stock": {
+   "bytes": 419,
+   "buildId": null,
+   "codenames": [],
+   "tags": []
+  }
+ },
+ "lib/camera/com.qti.sensormodule.munch_aac_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 120288,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 118016,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  }
+ },
+ "lib/camera/com.qti.sensormodule.munch_sunny_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 119120,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 116848,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.default.bin": {
+  "ki": {
+   "bytes": 39635944,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 67219096,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_aac_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 26657496,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 26656224,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_ofilm_gc02m1_macro.bin": {
+  "ki": {
+   "bytes": 5827584,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 5823768,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_ofilm_imx582_wide.bin": {
+  "ki": {
+   "bytes": 67228000,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 67219096,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_ofilm_imx596_front.bin": {
+  "ki": {
+   "bytes": 10600872,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 10599672,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_sunny_gc02m1_macro.bin": {
+  "ki": {
+   "bytes": 5827584,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 5823768,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_sunny_imx596_front.bin": {
+  "ki": {
+   "bytes": 10600872,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 10599672,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_sunny_ov64b40_wide.bin": {
+  "ki": {
+   "bytes": 39635944,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 39628312,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/com.qti.tuned.munch_sunny_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 26656296,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 26655024,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib/camera/components/com.qti.node.eisv2.so": {
+  "ki": {
+   "bytes": 131104,
+   "buildId": "ab30ff38579e2592423964c9d4f7869400000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed for request %llu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed for request %llu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d",
+    "ICA version is %d"
+   ]
+  },
+  "stock": {
+   "bytes": 131104,
+   "buildId": "c366de5aeb8b8fdf9043555ada05eb5d00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed for request %llu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed for request %llu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d",
+    "ICA version is %d"
+   ]
+  }
+ },
+ "lib/camera/components/com.qti.node.eisv3.so": {
+  "ki": {
+   "bytes": 144584,
+   "buildId": "413a9484144a917eceb441c72cfd217f00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed %p, %p",
+    "%s():%d Grid conversion failed for request %llu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed %p, %p",
+    "Grid conversion failed for request %llu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d"
+   ]
+  },
+  "stock": {
+   "bytes": 144584,
+   "buildId": "971cadf651a5983b84c8a61ef6c8d3ec00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed %p, %p",
+    "%s():%d Grid conversion failed for request %llu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed %p, %p",
+    "Grid conversion failed for request %llu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d"
+   ]
+  }
+ },
+ "lib/camera/components/com.qti.stats.aecwrapper.so": {
+  "ki": {
+   "bytes": 16836,
+   "buildId": "55128d69eb09d360c085c5788917aed100000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 16836,
+   "buildId": "49a000dd3699e9f44dae9ab53837b63200000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qti.stats.afwrapper.so": {
+  "ki": {
+   "bytes": 16452,
+   "buildId": "14af82c70ed42d761bd85c2c9f890a3300000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 16452,
+   "buildId": "3e1162e05879343c9a2ddeff2450a87a00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qti.stats.awbwrapper.so": {
+  "ki": {
+   "bytes": 22320,
+   "buildId": "fdd7a51f4fe4984281953bf472d27dcf00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 22320,
+   "buildId": "54ff439c988be9162cdd84069fc73f5100000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qtistatic.stats.aec.so": {
+  "ki": {
+   "bytes": 23556,
+   "buildId": "f310f6506dbb5c682f220399dee602f300000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 23552,
+   "buildId": "0b5b62f12e68df7704cbcf2ca51f345a00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qtistatic.stats.af.so": {
+  "ki": {
+   "bytes": 24380,
+   "buildId": "52c4d0fce655795feb02d5f6d5e74fdc00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 24380,
+   "buildId": "0bed19aa469c2d04ccf6663efa26944f00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qtistatic.stats.awb.so": {
+  "ki": {
+   "bytes": 22048,
+   "buildId": "aac120c97bbcecb7cdfa21350833f6ae00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 22048,
+   "buildId": "04da85f404769114c75747bd6e60ede700000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/camera/components/com.qtistatic.stats.pdlib.so": {
+  "ki": {
+   "bytes": 16716,
+   "buildId": "25b5ae418394803a2426ffea4d349ec500000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 16716,
+   "buildId": "bc386d4e363c552d77e75fed53563d8400000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib/hw/camera.qcom.so": {
+  "ki": {
+   "bytes": 10298032,
+   "buildId": "000e7427fd85c2e7601a8667915cb22f00000000",
+   "codenames": [
+    "alioth",
+    "lmi",
+    "munch",
+    "umi",
+    "venus"
+   ],
+   "tags": [
+    "!\"NcLibGetIpeIcaVersion - unsupported HW version\"",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "BuildHALOutput",
+    "Calibration version format = %u",
+    "EEBIN_VERSION",
+    "EEBinVersionPacketManager",
+    "FormatEEBinVersionData",
+    "GetHwVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 10297392,
+   "buildId": "e7ce51816d27ab2f8a2a7e1405ca78b100000000",
+   "codenames": [
+    "alioth",
+    "lmi",
+    "munch",
+    "umi",
+    "venus"
+   ],
+   "tags": [
+    "!\"NcLibGetIpeIcaVersion - unsupported HW version\"",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "BuildHALOutput",
+    "Calibration version format = %u",
+    "EEBIN_VERSION",
+    "EEBinVersionPacketManager",
+    "FormatEEBinVersionData",
+    "GetHwVersion"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.sensormodule.munch_aac_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 120288,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 118016,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.sensormodule.munch_sunny_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 119120,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 116848,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "sensorVersion"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.default.bin": {
+  "ki": {
+   "bytes": 39635944,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 67219096,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_aac_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 26657496,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 26656224,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_ofilm_gc02m1_macro.bin": {
+  "ki": {
+   "bytes": 5827584,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 5823768,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_ofilm_imx582_wide.bin": {
+  "ki": {
+   "bytes": 67228000,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 67219096,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_ofilm_imx596_front.bin": {
+  "ki": {
+   "bytes": 10600872,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 10599672,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_sunny_gc02m1_macro.bin": {
+  "ki": {
+   "bytes": 5827584,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 5823768,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_sunny_imx596_front.bin": {
+  "ki": {
+   "bytes": 10600872,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 10599672,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_sunny_ov64b40_wide.bin": {
+  "ki": {
+   "bytes": 39635944,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 39628312,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/com.qti.tuned.munch_sunny_ov8856_ultra.bin": {
+  "ki": {
+   "bytes": 26656296,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  },
+  "stock": {
+   "bytes": 26655024,
+   "buildId": null,
+   "codenames": [],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)"
+   ]
+  }
+ },
+ "lib64/camera/components/com.facepp.node.siq.so": {
+  "ki": {
+   "bytes": 32520,
+   "buildId": "26b9dcc1a57236f12781944ff1f1d1de00000000",
+   "codenames": [
+    "apollo"
+   ],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  },
+  "stock": {
+   "bytes": 32528,
+   "buildId": "c5d2033162ca657de0ebba616527599100000000",
+   "codenames": [
+    "apollo"
+   ],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.AIIE.so": {
+  "ki": {
+   "bytes": 102952,
+   "buildId": "c89e092af63e5c13b451a35a8d25910900000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "ALGO_IE_PreviewGetVersion",
+    "ALGO_VE_GetVersion",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiAIIENode Height:%d,Width:%d,AIIEMode:%d, algo Version = %s",
+    "ChiAIIENode in PostPipelineCreate m_AIIEVersion = %d,m_AIIEMode=%d",
+    "ChiAIIENode in PostPipelineCreate m_AIIEVideoSupportVersion = %d,m_AIIEMode=%d"
+   ]
+  },
+  "stock": {
+   "bytes": 102944,
+   "buildId": "a3b7f7798dc00a6e9c610276154b4cfd00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "ALGO_IE_PreviewGetVersion",
+    "ALGO_VE_GetVersion",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiAIIENode Height:%d,Width:%d,AIIEMode:%d, algo Version = %s",
+    "ChiAIIENode in PostPipelineCreate m_AIIEVersion = %d,m_AIIEMode=%d",
+    "ChiAIIENode in PostPipelineCreate m_AIIEVideoSupportVersion = %d,m_AIIEMode=%d"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.aiasd.so": {
+  "ki": {
+   "bytes": 3585336,
+   "buildId": "edb0f8d17018a6e74a14963e64aca78b00000000",
+   "codenames": [
+    "apollo",
+    "lmi",
+    "munch",
+    "umi"
+   ],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "ANDROID_INFO_SUPPORTED_BUFFER_MANAGEMENT_VERSION",
+    "ANDROID_INFO_VERSION",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiICAVersion",
+    "ChiNodeMajorVersion",
+    "ChiNodeMinorVersion",
+    "FwVersion",
+    "FwVersionChecksum",
+    "FwversionchecksumSize"
+   ]
+  },
+  "stock": {
+   "bytes": 3581856,
+   "buildId": "54042fa3007742ad2fce646c70d7d77e00000000",
+   "codenames": [
+    "apollo",
+    "lmi",
+    "munch",
+    "umi"
+   ],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "ANDROID_INFO_SUPPORTED_BUFFER_MANAGEMENT_VERSION",
+    "ANDROID_INFO_VERSION",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiICAVersion",
+    "ChiNodeMajorVersion",
+    "ChiNodeMinorVersion",
+    "FwVersion",
+    "FwVersionChecksum",
+    "FwversionchecksumSize"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.hdr.so": {
+  "ki": {
+   "bytes": 41592,
+   "buildId": "54d8effcfc1db91f2ded90016824d29300000000",
+   "codenames": [
+    "apollo",
+    "umi"
+   ],
+   "tags": [
+    "%s():%d [MIALGO_HDR][MIAI_HDR]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "XMI_HDR_GetVersion",
+    "[MIALGO_HDR][MIAI_HDR]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "[MIALGO_HDR][MIAI_HDR]: proc version=%s"
+   ]
+  },
+  "stock": {
+   "bytes": 41592,
+   "buildId": "f3ce8c837607976c150ebdd361fefc9f00000000",
+   "codenames": [
+    "apollo",
+    "umi"
+   ],
+   "tags": [
+    "%s():%d [MIALGO_HDR][MIAI_HDR]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "XMI_HDR_GetVersion",
+    "[MIALGO_HDR][MIAI_HDR]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "[MIALGO_HDR][MIAI_HDR]: proc version=%s"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.mimovie.so": {
+  "ki": {
+   "bytes": 24304,
+   "buildId": "5a144d0d2b6bc99be6cfedf8b288215700000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  },
+  "stock": {
+   "bytes": 24304,
+   "buildId": "2a2ab47fe7667264c3acebabe92d85fb00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.realtimebokeh.so": {
+  "ki": {
+   "bytes": 59912,
+   "buildId": "213178e39c2f983a5b2140a403f5e2aa00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "VER_1.0",
+    "[WA_RTB] Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "[WA_RTB] get algorithm library version: %s",
+    "_ZNK2wa5RTDof10getVersionEv"
+   ]
+  },
+  "stock": {
+   "bytes": 59912,
+   "buildId": "439aba292950f9a8ef3662c6a183fe7600000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "VER_1.0",
+    "[WA_RTB] Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "[WA_RTB] get algorithm library version: %s",
+    "_ZNK2wa5RTDof10getVersionEv"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.rearvideo.so": {
+  "ki": {
+   "bytes": 102104,
+   "buildId": "7190e91c78ff98996fc1a370e99e45d300000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiRearVideoNode Height:%d,Width:%d,videoMode:%d, algo Version = %s",
+    "IMAGE_COLOURKEEPING_GetVersion",
+    "MialgoVideoSegGetVersion",
+    "VIDEO_BOKEH_GetVersion",
+    "VIDEO_COLOURKEEPING_GetVersion",
+    "colorBokehVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 102104,
+   "buildId": "2711c1e537dce228dcb6ad79930a75b600000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "ChiRearVideoNode Height:%d,Width:%d,videoMode:%d, algo Version = %s",
+    "IMAGE_COLOURKEEPING_GetVersion",
+    "MialgoVideoSegGetVersion",
+    "VIDEO_BOKEH_GetVersion",
+    "VIDEO_COLOURKEEPING_GetVersion",
+    "colorBokehVersion"
+   ]
+  }
+ },
+ "lib64/camera/components/com.mi.node.superlowlightraw.so": {
+  "ki": {
+   "bytes": 58208,
+   "buildId": "3e3ef23abe8f79b6795c8d5b16a0828000000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d [ARCSOFT]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "ARC_SN_GetVersion",
+    "[ARCSOFT]: Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  },
+  "stock": {
+   "bytes": 58200,
+   "buildId": "0c2062d14f811b9aaccdb847aaf2c7e700000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d [ARCSOFT]: Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "ARC_SN_GetVersion",
+    "[ARCSOFT]: Chi API major version doesn't match (%d:%d) vs (%d:%d)"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qti.node.eisv2.so": {
+  "ki": {
+   "bytes": 123808,
+   "buildId": "8197eda200112489cd0ea5df1ae3e82600000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed for request %lu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed for request %lu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d",
+    "ICA version is %d"
+   ]
+  },
+  "stock": {
+   "bytes": 123808,
+   "buildId": "0a1c87554b164489ba4c72ff66ad750000000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed for request %lu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed for request %lu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d",
+    "ICA version is %d"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qti.node.eisv3.so": {
+  "ki": {
+   "bytes": 136320,
+   "buildId": "1f8bb508a4c81f0400bccde1c601381e00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed %p, %p",
+    "%s():%d Grid conversion failed for request %lu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed %p, %p",
+    "Grid conversion failed for request %lu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d"
+   ]
+  },
+  "stock": {
+   "bytes": 136320,
+   "buildId": "ed9610a9e652657aae06c8527a16b55300000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d Grid conversion failed %p, %p",
+    "%s():%d Grid conversion failed for request %lu",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "Grid conversion failed %p, %p",
+    "Grid conversion failed for request %lu",
+    "Grid conversion invalid input, ICA20 grid %p, ICA10 Grid %p, rows %d, columns %d, %d"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qti.stats.aecwrapper.so": {
+  "ki": {
+   "bytes": 20976,
+   "buildId": "d518e0263e4a12fb65f09fc90c2140e700000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 20976,
+   "buildId": "83ee27168710f8c52153b584a870092b00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qti.stats.afwrapper.so": {
+  "ki": {
+   "bytes": 20984,
+   "buildId": "8448d554eca4630908b44a9d49b76d6800000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 20984,
+   "buildId": "e6b53c04d69a0425dc4c46ee1cc92c3700000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qti.stats.awbwrapper.so": {
+  "ki": {
+   "bytes": 29288,
+   "buildId": "076ab93f28353b33fa9ed8d43b3a045600000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 29288,
+   "buildId": "f03aaf0b76eb4bbb92771192b0fd10e800000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qtistatic.stats.aec.so": {
+  "ki": {
+   "bytes": 29320,
+   "buildId": "9e5ed3c3d3f60696051ad3f68aa9bff000000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 29320,
+   "buildId": "6a6a72882c6884f3a8c33cfe56b044b200000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qtistatic.stats.af.so": {
+  "ki": {
+   "bytes": 29568,
+   "buildId": "a5632bb7aa4924ef723bfedeee240b6f00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 29568,
+   "buildId": "9d0be2b6b029cd9e0b93591f4c110e7b00000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qtistatic.stats.awb.so": {
+  "ki": {
+   "bytes": 29256,
+   "buildId": "8e596301495772a4574493ef11accec900000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 29256,
+   "buildId": "e481a6adea7c0dac30d77b92e292b13100000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.qtistatic.stats.pdlib.so": {
+  "ki": {
+   "bytes": 21104,
+   "buildId": "7b88957726a569f356e81806a79ff19200000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  },
+  "stock": {
+   "bytes": 21104,
+   "buildId": "e96db26178c217d4e6018cf592b6461500000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id"
+   ]
+  }
+ },
+ "lib64/camera/components/com.vidhance.stats.aec_dmbr.so": {
+  "ki": {
+   "bytes": 78656,
+   "buildId": "576a84cf2f29ffd93be50cd9ece18d4800000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "[VIDHANCE] %s(): Incorrect timestamp conversion type: %d",
+    "persist.vendor.vidhance.dmbr.timestampbaseconversion"
+   ]
+  },
+  "stock": {
+   "bytes": 78656,
+   "buildId": "92661439178d3dead165740b2114c88000000000",
+   "codenames": [],
+   "tags": [
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "[VIDHANCE] %s(): Incorrect timestamp conversion type: %d",
+    "persist.vendor.vidhance.dmbr.timestampbaseconversion"
+   ]
+  }
+ },
+ "lib64/camera/components/com.xiaomi.node.mibokeh.so": {
+  "ki": {
+   "bytes": 45608,
+   "buildId": "fbb98fd152c40184dec27292fc44397f00000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d MiBokeh, ChiNodeEntry func=%s, version=5",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "MiBokeh, ChiNodeEntry func=%s, version=5"
+   ]
+  },
+  "stock": {
+   "bytes": 45600,
+   "buildId": "3fca7effaf7e724031fd78062f6e4ee700000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "%s():%d MiBokeh, ChiNodeEntry func=%s, version=5",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "MiBokeh, ChiNodeEntry func=%s, version=5"
+   ]
+  }
+ },
+ "lib64/camera/components/com.xiaomi.node.misegment.so": {
+  "ki": {
+   "bytes": 33640,
+   "buildId": "d56e6d21528eada87b72e4210eacaaa400000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "MiSegment, ChiNodeEntry func=%s, version=5"
+   ]
+  },
+  "stock": {
+   "bytes": 33640,
+   "buildId": "aa9b5aa88b6f7784328b8a545a0d4de100000000",
+   "codenames": [],
+   "tags": [
+    "%s():%d Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "Chi API major version doesn't match (%d:%d) vs (%d:%d)",
+    "MiSegment, ChiNodeEntry func=%s, version=5"
+   ]
+  }
+ },
+ "lib64/hw/camera.qcom.so": {
+  "ki": {
+   "bytes": 9443496,
+   "buildId": "133b097f317b3e020f1ac2d28d4c312f00000000",
+   "codenames": [
+    "alioth",
+    "lmi",
+    "munch",
+    "umi",
+    "venus"
+   ],
+   "tags": [
+    "!\"NcLibGetIpeIcaVersion - unsupported HW version\"",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "BuildHALOutput",
+    "Calibration version format = %u",
+    "EEBIN_VERSION",
+    "EEBinVersionPacketManager",
+    "FormatEEBinVersionData",
+    "GetHwVersion"
+   ]
+  },
+  "stock": {
+   "bytes": 9443720,
+   "buildId": "e46bbbf14e26a2836125a0282e1c7e5500000000",
+   "codenames": [
+    "alioth",
+    "lmi",
+    "munch",
+    "umi",
+    "venus"
+   ],
+   "tags": [
+    "!\"NcLibGetIpeIcaVersion - unsupported HW version\"",
+    ".gnu.version",
+    ".gnu.version_r",
+    ".note.gnu.build-id",
+    "AIEnhancementVersion",
+    "AIEnhancementVideoSupportVersion",
+    "BuildHALOutput",
+    "Calibration version format = %u",
+    "EEBIN_VERSION",
+    "EEBinVersionPacketManager",
+    "FormatEEBinVersionData",
+    "GetHwVersion"
+   ]
+  }
+ },
+ "lib/camera/com.qti.sensormodule.munch_sunny_ov64b40_wide.bin": {
+  "ki": {
+   "bytes": 966376,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "SensorVersionOffset",
+    "sensorVersion"
+   ]
+  },
+  "stock": null
+ },
+ "lib64/camera/com.qti.sensormodule.munch_sunny_ov64b40_wide.bin": {
+  "ki": {
+   "bytes": 966376,
+   "buildId": null,
+   "codenames": [
+    "munch"
+   ],
+   "tags": [
+    "Parameter Parser V2.0.0 (1907311625)",
+    "SensorVersionOffset",
+    "sensorVersion"
+   ]
+  },
+  "stock": null
+ }
+}

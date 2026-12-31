@@ -1,0 +1,24 @@
+﻿[21:49:07] === flash-munch-base.ps1 Target=M3Boot Execute=False Wipe=None ===
+[21:49:15] OK sha256+size work\compat-lab\m3-bootlab-v3\out\boot.img -> boot_a (74,338,304 B)
+[21:49:15] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vendor_boot.img -> vendor_boot_a (1,433,600 B)
+[21:49:16] OK sha256+size work\compat-lab\m3-bootlab-v3\out\dtbo.img -> dtbo_a (33,554,432 B)
+[21:49:16] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta.img -> vbmeta_a (4,096 B)
+[21:49:16] OK sha256+size work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img -> vbmeta_system_a (4,096 B)
+[21:49:17] device mode: android
+[21:49:20] mi_ext filesystem size (Android df): 1,139,179,520 B
+[21:49:22] kernel: 4.19.325-Ki-kernel-v1.6  (KiProject boot chain)
+[21:49:23] battery 98%
+[21:49:26] DRY-RUN would reboot to fastbootd and wait (from 'android')
+[21:49:28] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[21:49:31] DRY-RUN layout check uses the assumed start layout:
+[21:49:33] layout (assumed): system_a=912,646,144 system_ext_a=769,851,392 product_a=3,816,583,168 mi_ext_a=1,139,179,520 vendor_a=1,113,554,944 odm_a=57,344  sum_a=7,751,872,512 sum_b=0
+[21:49:35] budget: group limit 9,124,708,352; peak during this target 7,751,872,512 (free 1,372,835,840); with _b 7,751,872,512 of 9,125,756,928
+[21:49:37] DRY-RUN would reboot to bootloader and wait (from 'fastbootd')
+[21:49:39] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[21:49:41] DRY-RUN would run: fastboot.exe flash boot_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\boot.img
+[21:49:42] DRY-RUN would run: fastboot.exe flash vendor_boot_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vendor_boot.img
+[21:49:44] DRY-RUN would run: fastboot.exe flash dtbo_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\dtbo.img
+[21:49:45] DRY-RUN would run: fastboot.exe flash vbmeta_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vbmeta.img
+[21:49:45] DRY-RUN would run: fastboot.exe flash vbmeta_system_a D:\HyperOS4-munch\work\compat-lab\m3-bootlab-v3\out\vbmeta_system.img
+[21:49:46] DRY-RUN would run: fastboot.exe reboot
+[21:49:46] === done (M3Boot, Execute=False, Wipe=None). Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-M3Boot-20261207-214907-dryrun.log ===

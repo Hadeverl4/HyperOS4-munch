@@ -1,0 +1,36 @@
+{
+  "changes": {
+    "expectedNewPaths": [
+      "app/LatinImeGoogle",
+      "app/LatinImeGoogle/LatinImeGoogle.apk"
+    ],
+    "gboardHashMismatch": false,
+    "missingApprovedPaths": [],
+    "unexpectedDifferenceCount": 0,
+    "unexpectedDifferences": []
+  },
+  "deviceModified": false,
+  "gboardApkSelinux": "u:object_r:system_file:s0",
+  "gboardApkSha256": "3099262121a201dcb2ae7e185bee6b2057287a5aeffae4be0e30f537e505e5b3",
+  "gboardAppDirSelinux": "u:object_r:system_file:s0",
+  "gboardPackage": "com.google.android.inputmethod.latin",
+  "gboardSignerApi37": "7ce83c1b71f3d572fed04c8d40c5cb10ff75e6d87d9df6fbd53f0468c2905053",
+  "limitations": [
+    "Does not validate Android17 runtime or signing privileges",
+    "No Gboard enabled as default input method",
+    "Not a ROM ZIP/super image; 8 release blockers remain",
+    "Public redistribution rights for Google proprietary APK not evaluated"
+  ],
+  "noAppRemoval": true,
+  "noBootImage": true,
+  "notFlashable": true,
+  "outputBytes": 4481449984,
+  "outputSha256": "6c9274c3359847b2c896cb744c46fd2f9da8dd913996a60a599dbdd72b229a18",
+  "resultInodes": 2286,
+  "sourceBytes": 4426354688,
+  "sourceInodes": 2284,
+  "sourceProductV4": "/in/product.img",
+  "sourceSha256": "5e3549df531115de6c08ad9ca70be0f8d4d93223fb8a0dee77f99963ef2cf1e1",
+  "status": "NON_FLASHABLE_V5_PRODUCT_IMAGE_PC_ONLY",
+  "unsigned": true
+}

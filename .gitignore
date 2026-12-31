@@ -1,0 +1,127 @@
+# HyperOS4-munch: only sources, documents and small evidence go to git.
+# Heavy files that can be downloaded, extracted or built again stay on the PC.
+
+# ---- ROM downloads (keep only the small source records) ----
+/downloads/**
+!/downloads/**/
+!/downloads/**/*.json
+
+# ---- work/: images, extracted partitions, builds. Default = ignored ----
+/work/**
+!/work/**/
+# checksums, build reports and notes
+!/work/**/SHA256SUMS*
+!/work/**/SOURCE.sha256
+!/work/**/report.json
+!/work/**/*.report.json
+!/work/**/report-build.json
+!/work/**/build-info.txt
+!/work/**/build.log
+!/work/**/prepare.log
+!/work/**/args.txt
+!/work/**/README*
+!/work/**/STATUS.md
+!/work/**/MANIFEST.json
+!/work/**/RESTORE.md
+# kernel patches and configs
+!/work/compat-lab/kernel-build-v*/*.patch
+!/work/compat-lab/kernel-build-v*/config
+# text files of the overlays and patch sets that the images are built from
+!/work/compat-lab/**/overlay*/**/*.rc
+!/work/compat-lab/**/overlay*/**/*.prop
+!/work/compat-lab/**/overlay*/**/*.xml
+!/work/compat-lab/**/overlay*/**/*.cil
+!/work/compat-lab/**/*-overlay/**/*.rc
+!/work/compat-lab/**/*-overlay/**/*.prop
+!/work/compat-lab/**/*-overlay/**/*.xml
+!/work/compat-lab/**/*-overlay/**/*.cil
+!/work/compat-lab/patchset-*/**/*.xml
+!/work/compat-lab/patchset-*/**/*.cil
+!/work/compat-lab/patchset-*/**/*.json
+# third-party sources and extracted stock files inside work/
+/work/compat-lab/aosp-*/
+/work/compat-lab/overlays-munch-*/out/*/
+/work/**/stock-*/
+
+# ---- logs/: reports yes; raw phone captures, images and extracted ROM trees no ----
+/logs/**/*.img
+/logs/**/*.sample
+/logs/**/*.gz
+/logs/**/*.tar
+/logs/vintf/unpacked/
+/logs/reference-ki/unpacked/
+# raw captures from the phone can hold personal data (apps, accounts, networks)
+/logs/**/*logcat*
+/logs/**/*crash*.txt
+/logs/**/packages.txt
+/logs/compat-lab/camera/repro*-all.txt
+/logs/compat-lab/camera/tomb*.txt
+/logs/compat-lab/recents/recents*.txt
+/logs/compat-lab/m28-device/*media-camera.txt
+
+# ---- research/: re-downloadable third-party material ----
+/research/*.zip
+/research/aosp-*/
+
+# ---- tools/: downloaded binaries ----
+/tools/platform-tools/
+/tools/*.exe
+/tools/*.zip
+/tools/*.tar.gz
+# files unpacked from the payload-dumper-go release
+/tools/CHANGELOG.md
+/tools/LICENSE
+/tools/README.md
+
+# ---- private working notes and PC helpers: local only ----
+/AGENTS.md
+/CLAUDE.md
+/HANDOFF.md
+/CHECKPOINTS.md
+/XEM-TIEN-DO.bat
+/check-status.ps1
+/tools/save-checkpoint.ps1
+/logs/compat-lab/docker-move-robocopy.log
+/logs/compat-lab/workspace-cleanup-m4.txt
+
+# ---- public repo: no phone data, no PC paths, no files copied from vendor ROMs ----
+/logs/compat-lab/docker-*
+/logs/compat-lab/device/*.txt
+/logs/compat-lab/device/*.log
+/logs/compat-lab/boot-v2/*.txt
+/logs/compat-lab/m2?-device/
+/logs/compat-lab/perf-blur/*.txt
+/logs/compat-lab/content/props/
+/logs/compat-lab/boot-stock-munch-v3.json
+/logs/compat-lab/bootlab-independent-kernel-v2.json
+/logs/compat-lab/hyperos3-targeted-apk-sdk36-v2.json
+/logs/compat-lab/m2-boot-independent-v3.json
+/logs/compat-lab/m3-boot-independent-v3.json
+/logs/compat-lab/mapping30-delta.diff
+/logs/munch-kernel-audit.json
+/logs/munch_super_metadata.json
+/logs/reference-ki-kernel-audit.json
+/logs/reference-ki-super-metadata.json
+/work/compat-lab/m3-bootlab-v[12]/out/report.json
+/work/**/*.prop
+/work/**/*.xml
+/work/**/*.cil
+/work/**/*.rc
+
+# ---- never commit ----
+*.pem
+*.pk8
+*.jks
+*.keystore
+.env*
+/.claude/
+modemst*
+persist*.img
+fsg*.img
+fsc*.img
+
+# ---- generated ----
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini

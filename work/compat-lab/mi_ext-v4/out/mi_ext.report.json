@@ -1,0 +1,54 @@
+{
+ "name": "mi_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/mi_ext.img",
+ "sourceSha256": "5438c05c8889ef80d1cccceb7042794faed58d5b6821f18af909478ad06e8e76",
+ "sourceBytes": 168828928,
+ "outputBytes": 168828928,
+ "outputSha256": "2ed053bf7e3f1e97b7c2f9dc11239973dffc8102c896ccd3f911b1de3fa838a9",
+ "inodesBefore": 190,
+ "inodesAfter": 193,
+ "overlay": [
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "89f173424f1a4a7e0a3920529be5f5cb4798c85683c0177d8a5e692aece6d5c7"
+  },
+  {
+   "path": "etc/init/clinetid_rsa_terr_gio3_1234.rc",
+   "replaced": false,
+   "labelFrom": "etc/init/init.miui.mi_ext.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3e1297a7b3dc401a4086d1fad4df6a9820573e4237c3583a0263ff55a974496e"
+  },
+  {
+   "path": "etc/init/init.miui.google_revenue_share_v4_tier3.rc",
+   "replaced": false,
+   "labelFrom": "etc/init/init.miui.mi_ext.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8934b713c4ed61a471441dd9fd53f5eac48783b43bf7243b6e41b3d1eac06105"
+  },
+  {
+   "path": "etc/init/init.munch.cpufreq.rc",
+   "replaced": false,
+   "labelFrom": "etc/init/init.miui.mi_ext.rc",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c78d414cd901416050b234feea8a86d755dd45286a871749896af29f05246be9"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 9e3d169a-6b13-5ec3-b3f6-4be8afde2f3c -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

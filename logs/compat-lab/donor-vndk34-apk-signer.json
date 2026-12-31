@@ -1,0 +1,27 @@
+﻿{
+    "status":  "SIGNED_APK_CERTIFICATE_MATCH_ONLY_NOT_ANDROID17_APEX_TRUST",
+    "source":  "Xiaomi17 pudding Android17 system_ext VNDK34",
+    "sourceApexSha256":  "e6dce9a41f4709ccc90554609a9d10f9983f3fab7e0acc65ac0871e3e83f182d",
+    "sourceBytes":  42348544,
+    "signerCertificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+    "comparedVndk30CertificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+    "apkVerifiedAtApi37":  true,
+    "v3SignatureVerified":  true,
+    "evidence":  [
+                     "Verifies",
+                     "Verified using v1 scheme (JAR signing): false",
+                     "Verified using v2 scheme (APK Signature Scheme v2): false",
+                     "Verified using v3 scheme (APK Signature Scheme v3): true",
+                     "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+                     "Verified using v4 scheme (APK Signature Scheme v4): false",
+                     "Number of signers: 1",
+                     "Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
+                     "Signer #1 certificate SHA-256 digest: c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                     "Signer #1 public key SHA-256 digest: b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59"
+                 ],
+    "limits":  [
+                   "Xiaomi17 VNDK34 APK and munch VNDK30 share Xiaomi signer certificate",
+                   "APEX vbmeta public key may differ; signer identity is distinct from APEX trust store or service activation",
+                   "No original ROM or physical device modified"
+               ]
+}

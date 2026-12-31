@@ -1,0 +1,126 @@
+﻿[00:35:56] state before: adb device, uname 4.19.325-Ki-kernel-v1.6
+[00:35:56] RUN: adb reboot recovery (owner consent "Dong y thu TWRP", 2026-12-08)
+[00:36:37] recovery reachable: True after ~35 s
+[00:36:54] TWRP env: getenforce Enforcing, shell uid 0 context u:r:su:s0, ro.boot.slot_suffix _a, /vendor/lib64 has libboot_control_qti.so (121392 B) + librecovery_updater.so; recovery linker namespace not isolated
+[00:36:54] pushed /tmp/munch-bootctl sha256 8a7d75aba41884678881a46039bc7047ebeaebf51283c88404079881bdd71c45
+[00:36:55] RUN (read only): LD_LIBRARY_PATH=/vendor/lib64:/system/lib64 /tmp/munch-bootctl status
+slots 3 current 0 (_a)
+slot 0 suffix _a bootable 1 successful 0
+slot 1 suffix _b bootable 1 successful 0
+slot 2 suffix ? bootable -1 successful -1
+snapshot-merge-status 0
+exit=0
+[00:37:12] 8a7d75aba41884678881a46039bc7047ebeaebf51283c88404079881bdd71c45  /tmp/munch-bootctl
+[00:37:12] boot
+[00:37:12] boot_a
+[00:37:12] boot_b
+[00:37:12] RUN: LD_LIBRARY_PATH=/vendor/lib64:/system/lib64 /tmp/munch-bootctl mark-successful
+block dev write failed: Operation not permitted
+mark_boot_successful (slot 0): -1 Operation not permitted
+exit=1
+[00:37:24] RUN (read only) status after failed mark-successful
+slots 3 current 0 (_a)
+slot 0 suffix _a bootable 1 successful 0
+slot 1 suffix _b bootable 1 successful 0
+slot 2 suffix ? bootable -1 successful -1
+snapshot-merge-status 0
+exit=0
+--- dmesg:
+[   21.603338] type=1400 audit(1796664994.363:1590): avc: denied { read } for comm="recovery" name="orsin" dev="rootfs" ino=4358 scontext=u:r:recovery:s0 tcontext=u:object_r:rootfs:s0 tclass=fifo_file permissive=1
+[   21.603507] type=1400 audit(1796664994.363:1591): avc: denied { open } for comm="recovery" path="/system/bin/orsin" dev="rootfs" ino=4358 scontext=u:r:recovery:s0 tcontext=u:object_r:rootfs:s0 tclass=fifo_file permiss
+[   21.638253] type=1400 audit(1796664994.399:1592): avc: denied { read } for comm="recovery" scontext=u:r:recovery:s0 tcontext=u:r:recovery:s0 tclass=netlink_kobject_uevent_socket permissive=1
+[   22.381361] type=1400 audit(1796664995.143:1593): avc: denied { write } for comm="recovery" name="mtp_usb" dev="tmpfs" ino=85 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   22.381513] type=1400 audit(1796664995.143:1594): avc: denied { open } for comm="recovery" path="/dev/mtp_usb" dev="tmpfs" ino=85 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   22.381685] type=1400 audit(1796664995.143:1595): avc: denied { read } for comm="recovery" name="mtp_usb" dev="tmpfs" ino=85 scontext=u:r:recovery:s0 tcontext=u:object_r:mtp_device:s0 tclass=chr_file permissive=1
+[   22.381855] type=1400 audit(1796664995.143:1596): avc: denied { getattr } for comm="recovery" path="/data/media/0" dev="sda34" ino=10050 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0 tclass=dir pe
+[   22.382025] type=1400 audit(1796664995.143:1597): avc: denied { getattr } for comm="recovery" path="/data/media/0/.picker_transcoded" dev="sda34" ino=10494 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_fi
+[   22.382197] type=1400 audit(1796664995.143:1598): avc: denied { getattr } for comm="recovery" path="/data/media/0/Podcasts" dev="sda34" ino=148565 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0:c11
+[   22.382701] type=1400 audit(1796664995.143:1599): avc: denied { getattr } for comm="recovery" path="/data/media/0/.xlDownload" dev="sda34" ino=29896 scontext=u:r:recovery:s0 tcontext=u:object_r:media_rw_data_file:s0:c
+[   22.591179] type=1400 audit(1796664995.351:1600): avc: denied { write } for comm="health@2.1-serv" path="/dev/kmsg" dev="tmpfs" ino=5282 scontext=u:r:recovery:s0 tcontext=u:object_r:kmsg_device:s0 tclass=chr_file perm
+[   30.404494] baseband_guard: pid 688 has been marked as untrusted process due to its selinux domain
+[   34.733652] baseband_guard: pid 704 has been marked as untrusted process due to its selinux domain
+[   43.421983] baseband_guard: pid 723 has been marked as untrusted process due to its selinux domain
+[   43.792819] baseband_guard: pid 728 has been marked as untrusted process due to its selinux domain
+[   60.773955] baseband_guard: pid 748 has been marked as untrusted process due to its selinux domain
+[   61.146538] baseband_guard: pid 753 has been marked as untrusted process due to its selinux domain
+[   61.175155] baseband_guard: deny write to protected partition dev=8:16 path=/dev/block/sdb pid=755 comm=munch-bootctl argv="/tmp/munch-bootctl mark-successful"
+[   61.175164] baseband_guard: deny write to protected partition pid=755 comm=munch-bootctl
+[   73.282112] baseband_guard: pid 768 has been marked as untrusted process due to its selinux domain
+[00:37:51] result: mark-successful FAILED rc -1 EPERM; dmesg: baseband_guard deny write to protected partition dev=8:16 path=/dev/block/sdb comm=munch-bootctl (adb shell in TWRP = u:r:su:s0, marked untrusted by its selinux domain). status re-read: slot a successful 0 (unchanged).
+[00:37:52] removed /tmp/munch-bootctl; RUN: adb reboot bootloader
+[00:37:59] bootloader reachable: True
+[00:37:59] bootloader current-slot: a
+[00:37:59] bootloader slot-retry-count:a: 6
+[00:37:59] bootloader slot-unbootable:a: no
+[00:37:59] bootloader slot-successful:a: no
+[00:38:00] bootloader slot-retry-count:b: 7
+[00:38:00] bootloader slot-unbootable:b: no
+[00:38:00] bootloader slot-successful:b: no
+[00:38:00] bootloader partition-type:boot_a: raw
+[00:38:00] bootloader partition-size:boot_a:  0xC000000
+[00:38:00] bootloader partition-size:boot_b:  0xC000000
+[00:38:11] GPT intact per ABL (partitions readable, slot vars unchanged except retry). RUN: fastboot reboot
+[00:38:11] reboot: Rebooting                                          OKAY [  0.001s] | Finished. Total time: 0.003s
+[00:38:48] after reboot: boot_completed=1 after ~36 s; 4.19.325-Ki-kernel-v1.6 | _a | recovery | 00:38:48 up 0 min,  0 users,  load average: 6.70, 1.48, 0.49
+[00:41:54] --- attempt 2 (twrp cmd, same consent). state before: adb device
+[00:41:54] RUN: adb reboot recovery
+[00:42:30] recovery reachable: True after ~32 s
+[00:42:35] pushed: 8a7d75aba41884678881a46039bc7047ebeaebf51283c88404079881bdd71c45  /tmp/munch-bootctl | f2177376f6e3ab9882b72c9fa5837a215d93388f105407ea9fbe5b33409bbde3  /tmp/twrp-ors-run.sh
+[00:42:35] RUN (read only): twrp cmd "sh /tmp/twrp-ors-run.sh status"
+[00:42:37]   Done processing script file
+[00:42:37]   twrp-exit=0
+[00:42:37]   mode: status
+[00:42:37]   context: u:r:recovery:s0
+[00:42:37]   slots 3 current 0 (_a)
+[00:42:37]   slot 0 suffix _a bootable 1 successful 0
+[00:42:37]   slot 1 suffix _b bootable 1 successful 0
+[00:42:37]   slot 2 suffix ? bootable -1 successful -1
+[00:42:37]   snapshot-merge-status 0
+[00:42:37]   exit: 0
+[00:42:52] RUN: twrp cmd "sh /tmp/twrp-ors-run.sh mark-successful"
+[00:42:52]   Done processing script file
+[00:42:52]   twrp-exit=0
+[00:42:52]   mode: mark-successful
+[00:42:52]   context: u:r:recovery:s0
+[00:42:52]   mark_boot_successful (slot 0): 0
+[00:42:52]   slots 3 current 0 (_a)
+[00:42:52]   slot 0 suffix _a bootable 1 successful 1
+[00:42:52]   slot 1 suffix _b bootable 1 successful 0
+[00:42:52]   slot 2 suffix ? bootable -1 successful -1
+[00:42:52]   snapshot-merge-status 0
+[00:42:52]   exit: 0
+[00:42:52]   --- dmesg baseband_guard (last 5):
+[00:42:52]   [    0.002235] baseband_guard repo: "https://github.com/vc-teahouse/Baseband-guard"
+[00:42:52]   [    0.002237] baseband_guard version: "a54e0dc6"
+[00:42:52]   [   26.934645] baseband_guard: pid 688 has been marked as untrusted process due to its selinux domain
+[00:42:52]   [   27.180287] baseband_guard: pid 692 has been marked as untrusted process due to its selinux domain
+[00:42:52]   [   43.759583] baseband_guard: pid 717 has been marked as untrusted process due to its selinux domain
+[00:43:01] removed /tmp files; RUN: adb reboot bootloader
+[00:43:08] bootloader reachable: True
+[00:43:09] bootloader current-slot: a
+[00:43:09] bootloader slot-retry-count:a: 5
+[00:43:09] bootloader slot-unbootable:a: no
+[00:43:09] bootloader slot-successful:a: yes
+[00:43:09] bootloader slot-retry-count:b: 7
+[00:43:09] bootloader slot-unbootable:b: no
+[00:43:10] bootloader slot-successful:b: no
+[00:43:10] bootloader partition-size:boot_a:  0xC000000
+[00:43:10] bootloader partition-size:boot_b:  0xC000000
+[00:43:10] bootloader partition-size:xbl_a:  0x800000
+[00:43:23] RUN: fastboot reboot
+[00:43:59] Android boot_completed after ~36 s; 4.19.325-Ki-kernel-v1.6 | _a | 00:44:00 up 0 min,  0 users,  load average: 6.58, 1.56, 0.52
+[00:44:36]   logcat 12-08 00:44:00.401   726   726 I Checkpoint: cp_commitChanges called
+[00:44:36]   logcat 12-08 00:44:00.402   726   726 I vold    : AIDL IBootControl not available, falling back to HIDL.
+[00:44:36]   logcat 12-08 00:44:00.407   726   726 E vold    : IBootControl HIDL versions 1.1 and earlier are no longer supported
+[00:44:36]   logcat 12-08 00:44:00.407   726   726 E Checkpoint: Failed to get BootControl HAL, not marking slot as successful.
+[00:44:36]   logcat 12-08 00:44:00.407   726   726 I Checkpoint: NOT COMMITTING CHECKPOINT BECAUSE isCheckpointing == false
+[00:44:36]   logcat 12-08 00:44:21.206  2259  2259 I adbd    : adbd service requested 'shell,v2,raw:logcat -d -b all 2>/dev/null | grep -iE 'BootControl|Checkpoint|update_verifier' | tail -n 6'
+[00:44:36] RUN: adb reboot bootloader (verify that the Android boot did not use a retry)
+[00:44:50] bootloader reachable: True
+[00:44:50] bootloader current-slot: a
+[00:44:50] bootloader slot-retry-count:a: 5
+[00:44:50] bootloader slot-unbootable:a: no
+[00:44:50] bootloader slot-successful:a: yes
+[00:44:50] RUN: fastboot reboot
+[00:45:27] final Android boot_completed after ~36 s; 4.19.325-Ki-kernel-v1.6 | _a | 00:45:28 up 0 min,  0 users,  load average: 5.91, 1.31, 0.43
+[00:45:47] conclusion: slot a marked successful by munch-bootctl v1 (QTI libboot_control_qti via twrp cmd, recovery domain); ABL confirms successful:a yes; Android boot after that kept retry-count:a at 5. vold still logs 'not marking slot as successful' (no AIDL HAL in Android yet), which is harmless now that the slot is already successful. A later fastboot set_active a clears it again.

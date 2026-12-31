@@ -1,0 +1,33 @@
+{
+ "name": "system_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "6a9e19dbd3fc3f5e90a251233f3f043d4ed40387f85a86a731589c27c854ca8b",
+ "sourceBytes": 855195648,
+ "outputBytes": 855195648,
+ "outputSha256": "085a823c5021703e9da9310b37cf3eca8a92541f30664f14aeaba70871462981",
+ "inodesBefore": 4139,
+ "inodesAfter": 4139,
+ "overlay": [
+  {
+   "path": "apex/com.android.vndk.v30.apex",
+   "replaced": true,
+   "labelFrom": "apex/com.android.vndk.v30.apex",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "108029fcb708628f5114d6e53ec36877de6d7c95ea28bfe54445fc81ecb81865"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              56461a5b-8557-5abe-b684-429992ba57b4"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 56461a5b-8557-5abe-b684-429992ba57b4 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

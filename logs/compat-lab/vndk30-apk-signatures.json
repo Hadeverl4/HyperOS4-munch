@@ -1,0 +1,105 @@
+﻿{
+    "tool":  "Official Android SDK Build Tools 36.0.0 apksigner.bat",
+    "status":  "APK_SIGNATURE_VALID_NO_PLATFORM_TRUST_CLAIM",
+    "packages":  [
+                     {
+                         "label":  "munch-stock",
+                         "sha256":  "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e",
+                         "size":  114446336,
+                         "results":  [
+                                         {
+                                             "minimumSdkVersion":  30,
+                                             "verified":  true,
+                                             "v3Scheme":  true,
+                                             "signerCount":  1,
+                                             "certificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                             "signerPublicKeySha256":  "b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59",
+                                             "evidence":  [
+                                                              "Verifies",
+                                                              "Verified using v1 scheme (JAR signing): false",
+                                                              "Verified using v2 scheme (APK Signature Scheme v2): false",
+                                                              "Verified using v3 scheme (APK Signature Scheme v3): true",
+                                                              "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+                                                              "Verified using v4 scheme (APK Signature Scheme v4): false",
+                                                              "Number of signers: 1",
+                                                              "Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
+                                                              "Signer #1 certificate SHA-256 digest: c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                                              "Signer #1 public key SHA-256 digest: b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59"
+                                                          ]
+                                         },
+                                         {
+                                             "minimumSdkVersion":  37,
+                                             "verified":  true,
+                                             "v3Scheme":  true,
+                                             "signerCount":  1,
+                                             "certificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                             "signerPublicKeySha256":  "b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59",
+                                             "evidence":  [
+                                                              "Verifies",
+                                                              "Verified using v1 scheme (JAR signing): false",
+                                                              "Verified using v2 scheme (APK Signature Scheme v2): false",
+                                                              "Verified using v3 scheme (APK Signature Scheme v3): true",
+                                                              "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+                                                              "Verified using v4 scheme (APK Signature Scheme v4): false",
+                                                              "Number of signers: 1",
+                                                              "Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
+                                                              "Signer #1 certificate SHA-256 digest: c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                                              "Signer #1 public key SHA-256 digest: b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59"
+                                                          ]
+                                         }
+                                     ]
+                     },
+                     {
+                         "label":  "kiproject",
+                         "sha256":  "acc061023e1db91fe870a3fbbdfbaffe165557508a8962eaf8155b8f23c7e0f7",
+                         "size":  114737152,
+                         "results":  [
+                                         {
+                                             "minimumSdkVersion":  30,
+                                             "verified":  true,
+                                             "v3Scheme":  true,
+                                             "signerCount":  1,
+                                             "certificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                             "signerPublicKeySha256":  "b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59",
+                                             "evidence":  [
+                                                              "Verifies",
+                                                              "Verified using v1 scheme (JAR signing): false",
+                                                              "Verified using v2 scheme (APK Signature Scheme v2): false",
+                                                              "Verified using v3 scheme (APK Signature Scheme v3): true",
+                                                              "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+                                                              "Verified using v4 scheme (APK Signature Scheme v4): false",
+                                                              "Number of signers: 1",
+                                                              "Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
+                                                              "Signer #1 certificate SHA-256 digest: c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                                              "Signer #1 public key SHA-256 digest: b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59"
+                                                          ]
+                                         },
+                                         {
+                                             "minimumSdkVersion":  37,
+                                             "verified":  true,
+                                             "v3Scheme":  true,
+                                             "signerCount":  1,
+                                             "certificateSha256":  "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                             "signerPublicKeySha256":  "b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59",
+                                             "evidence":  [
+                                                              "Verifies",
+                                                              "Verified using v1 scheme (JAR signing): false",
+                                                              "Verified using v2 scheme (APK Signature Scheme v2): false",
+                                                              "Verified using v3 scheme (APK Signature Scheme v3): true",
+                                                              "Verified using v3.1 scheme (APK Signature Scheme v3.1): false",
+                                                              "Verified using v4 scheme (APK Signature Scheme v4): false",
+                                                              "Number of signers: 1",
+                                                              "Signer #1 certificate DN: EMAILADDRESS=miui@xiaomi.com, CN=MIUI, OU=MIUI, O=Xiaomi, L=Beijing, ST=Beijing, C=CN",
+                                                              "Signer #1 certificate SHA-256 digest: c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025",
+                                                              "Signer #1 public key SHA-256 digest: b0a26d2a032d133a3f3f822432416360397e0f564a415fb9c6e1356168bdef59"
+                                                          ]
+                                         }
+                                     ]
+                     }
+                 ],
+    "caveats":  [
+                    "APK signature verification is cryptographic; it does not prove trust by Xiaomi 17 Android 17 APEX manager",
+                    "Apex payload AVB signature and APK outer signature are separate security layers",
+                    "Android17 runtime activation and linker compatibility remain untested"
+                ]
+}

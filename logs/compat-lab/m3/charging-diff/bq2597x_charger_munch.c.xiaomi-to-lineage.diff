@@ -1,0 +1,957 @@
+--- /k/xiaomi-munch-s-oss/drivers/power/supply/ti/bq2597x_charger_munch.c	2026-12-07 02:57:41.487697427 +0000
++++ /k/src/drivers/power/supply/ti/bq2597x_charger_munch.c	2026-09-24 15:49:14.000000000 +0000
+@@ -34,7 +34,6 @@
+ #include <linux/debugfs.h>
+ #include <linux/bitops.h>
+ #include <linux/math64.h>
+-#include <asm/neon.h>
+ #include "bq25970_reg.h"
+ /*#include "bq2597x.h"*/
+ 
+@@ -57,15 +56,11 @@
+ 	ADC_MAX_NUM,
+ };
+ 
+-static float sc8551_adc_lsb[] = {
+-	[ADC_IBUS]	= SC8551_IBUS_ADC_LSB,
+-	[ADC_VBUS]	= SC8551_VBUS_ADC_LSB,
+-	[ADC_VAC]	= SC8551_VAC_ADC_LSB,
+-	[ADC_VOUT]	= SC8551_VOUT_ADC_LSB,
+-	[ADC_VBAT]	= SC8551_VBAT_ADC_LSB,
+-	[ADC_IBAT]	= SC8551_IBAT_ADC_LSB,
+-	[ADC_TBUS]	= SC8551_TSBUS_ADC_LSB,
+-	[ADC_TBAT]	= SC8551_TSBAT_ADC_LSB,
++static int sc8551_adc_lsb[] = {
++	[ADC_IBUS] = SC8551_IBUS_ADC_LSB,  [ADC_VBUS] = SC8551_VBUS_ADC_LSB,
++	[ADC_VAC] = SC8551_VAC_ADC_LSB,	   [ADC_VOUT] = SC8551_VOUT_ADC_LSB,
++	[ADC_VBAT] = SC8551_VBAT_ADC_LSB,  [ADC_IBAT] = SC8551_IBAT_ADC_LSB,
++	[ADC_TBUS] = SC8551_TSBUS_ADC_LSB, [ADC_TBAT] = SC8551_TSBAT_ADC_LSB,
+ 	[ADC_TDIE]	= SC8551_TDIE_ADC_LSB,
+ };
+ 
+@@ -145,31 +139,40 @@
+ #define bq_err(fmt, ...)								\
+ do {											\
+ 	if (bq->mode == BQ25970_ROLE_MASTER)						\
+-		printk(KERN_ERR "[bq2597x-MASTER]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_ERR "[bq2597x-MASTER]:%s:" fmt, __func__,  \
++			       ##__VA_ARGS__);                                 \
+ 	else if (bq->mode == BQ25970_ROLE_SLAVE)					\
+-		printk(KERN_ERR "[bq2597x-SLAVE]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_ERR "[bq2597x-SLAVE]:%s:" fmt, __func__,   \
++			       ##__VA_ARGS__);                                 \
+ 	else										\
+-		printk(KERN_ERR "[bq2597x-STANDALONE]:%s:" fmt, __func__, ##__VA_ARGS__);\
++			printk(KERN_ERR "[bq2597x-STANDALONE]:%s:" fmt,        \
++			       __func__, ##__VA_ARGS__);                       \
+ } while (0);
+ 
+ #define bq_info(fmt, ...)								\
+ do {											\
+ 	if (bq->mode == BQ25970_ROLE_MASTER)						\
+-		printk(KERN_INFO "[bq2597x-MASTER]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_ERR "[bq2597x-MASTER]:%s:" fmt, __func__,  \
++			       ##__VA_ARGS__);                                 \
+ 	else if (bq->mode == BQ25970_ROLE_SLAVE)					\
+-		printk(KERN_INFO "[bq2597x-SLAVE]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_ERR "[bq2597x-SLAVE]:%s:" fmt, __func__,   \
++			       ##__VA_ARGS__);                                 \
+ 	else										\
+-		printk(KERN_INFO "[bq2597x-STANDALONE]:%s:" fmt, __func__, ##__VA_ARGS__);\
++			printk(KERN_ERR "[bq2597x-STANDALONE]:%s:" fmt,        \
++			       __func__, ##__VA_ARGS__);                       \
+ } while (0);
+ 
+ #define bq_dbg(fmt, ...)								\
+ do {											\
+ 	if (bq->mode == BQ25970_ROLE_MASTER)						\
+-		printk(KERN_DEBUG "[bq2597x-MASTER]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_DEBUG "[bq2597x-MASTER]:%s:" fmt,          \
++			       __func__, ##__VA_ARGS__);                       \
+ 	else if (bq->mode == BQ25970_ROLE_SLAVE)					\
+-		printk(KERN_DEBUG "[bq2597x-SLAVE]:%s:" fmt, __func__, ##__VA_ARGS__);	\
++			printk(KERN_DEBUG "[bq2597x-SLAVE]:%s:" fmt, __func__, \
++			       ##__VA_ARGS__);                                 \
+ 	else										\
+-		printk(KERN_DEBUG "[bq2597x-STANDALONE]:%s:" fmt, __func__, ##__VA_ARGS__);\
++			printk(KERN_DEBUG "[bq2597x-STANDALONE]:%s:" fmt,      \
++			       __func__, ##__VA_ARGS__);                       \
+ } while (0);
+ 
+ enum hvdcp3_type {
+@@ -411,8 +414,7 @@
+ 	return ret;
+ }
+ 
+-static int bq2597x_update_bits(struct bq2597x *bq, u8 reg,
+-				    u8 mask, u8 data)
++static int bq2597x_update_bits(struct bq2597x *bq, u8 reg, u8 mask, u8 data)
+ {
+ 	int ret;
+ 	u8 tmp;
+@@ -451,8 +453,8 @@
+ //		return ret;
+ 	pr_err("%s mode:%d \n", __func__, mode);
+ 	val = mode << SC8551_CHARGE_MODE_SHIFT;
+-	ret = bq2597x_update_bits(bq, SC8551_REG_31,
+-				SC8551_CHARGE_MODE_MASK, val);
++	ret = bq2597x_update_bits(bq, SC8551_REG_31, SC8551_CHARGE_MODE_MASK,
++				  val);
+ 	/* in bypass mode, ovp will be set to half value automatically */
+ 	/* in charge_pump mode, should set it manually */
+ 	if (mode == SC8551_CHARGE_MODE_DIV2) {
+@@ -488,8 +490,7 @@
+ 
+ 	val <<= BQ2597X_CHG_EN_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C,
+-				BQ2597X_CHG_EN_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C, BQ2597X_CHG_EN_MASK, val);
+ 	pr_err("%s enable:%d \n", __func__, enable);
+ 	return ret;
+ }
+@@ -518,8 +519,8 @@
+ 
+ 	val <<= BQ2597X_WATCHDOG_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0B,
+-				BQ2597X_WATCHDOG_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0B, BQ2597X_WATCHDOG_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_wdt);
+@@ -542,8 +543,8 @@
+ 
+ 	val <<= BQ2597X_WATCHDOG_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0B,
+-				BQ2597X_WATCHDOG_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0B, BQ2597X_WATCHDOG_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_wdt);
+@@ -560,8 +561,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OVP_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_00,
+-				BQ2597X_BAT_OVP_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_00, BQ2597X_BAT_OVP_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_batovp);
+@@ -578,8 +579,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OVP_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_00,
+-				BQ2597X_BAT_OVP_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_00, BQ2597X_BAT_OVP_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_batovp_th);
+@@ -614,8 +615,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OVP_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_01,
+-				BQ2597X_BAT_OVP_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_01, BQ2597X_BAT_OVP_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_batovp_alarm_th);
+@@ -632,8 +633,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OCP_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_02,
+-				BQ2597X_BAT_OCP_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_02, BQ2597X_BAT_OCP_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_batocp);
+@@ -650,8 +651,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OCP_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_02,
+-				BQ2597X_BAT_OCP_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_02, BQ2597X_BAT_OCP_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_batocp_th);
+@@ -686,8 +687,8 @@
+ 
+ 	val <<= BQ2597X_BAT_OCP_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_03,
+-				BQ2597X_BAT_OCP_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_03, BQ2597X_BAT_OCP_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_batocp_alarm_th);
+@@ -705,13 +705,8 @@
+ 
+ 	val <<= BQ2597X_BUS_OVP_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_06,
+-				BQ2597X_BUS_OVP_MASK, val);
+-
+-
+-	//ret = bq2597x_update_bits(bq, 0x31,
+-	//			0x20, 0x20);
+-	bq_err("diable busovp %d,val:%d,ret:%d\n", threshold,val,ret);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_06, BQ2597X_BUS_OVP_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_busovp_th);
+@@ -746,8 +741,8 @@
+ 
+ 	val <<= BQ2597X_BUS_OVP_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_07,
+-				BQ2597X_BUS_OVP_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_07, BQ2597X_BUS_OVP_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_busovp_alarm_th);
+@@ -764,8 +759,8 @@
+ 
+ 	val <<= BQ2597X_BUS_OCP_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_08,
+-				BQ2597X_BUS_OCP_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_08, BQ2597X_BUS_OCP_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_busocp);
+@@ -783,8 +777,8 @@
+ 
+ 	val <<= BQ2597X_BUS_OCP_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_08,
+-				BQ2597X_BUS_OCP_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_08, BQ2597X_BUS_OCP_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_busocp_th);
+@@ -819,8 +813,8 @@
+ 
+ 	val <<= BQ2597X_BUS_OCP_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_09,
+-				BQ2597X_BUS_OCP_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_09, BQ2597X_BUS_OCP_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_busocp_alarm_th);
+@@ -855,8 +849,8 @@
+ 
+ 	val <<= BQ2597X_BAT_UCP_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_04,
+-				BQ2597X_BAT_UCP_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_04, BQ2597X_BAT_UCP_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_batucp_alarm_th);
+@@ -876,11 +870,9 @@
+ 
+ 	val <<= BQ2597X_AC_OVP_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_05,
+-				BQ2597X_AC_OVP_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_05, BQ2597X_AC_OVP_MASK, val);
+ 
+ 	return ret;
+-
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_acovp_th);
+ 
+@@ -897,8 +889,7 @@
+ 	val <<= BQ2597X_VDROP_THRESHOLD_SET_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_05,
+-				BQ2597X_VDROP_THRESHOLD_SET_MASK,
+-				val);
++				  BQ2597X_VDROP_THRESHOLD_SET_MASK, val);
+ 
+ 	return ret;
+ }
+@@ -916,8 +907,7 @@
+ 	val <<= BQ2597X_VDROP_DEGLITCH_SET_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_05,
+-				BQ2597X_VDROP_DEGLITCH_SET_MASK,
+-				val);
++				  BQ2597X_VDROP_DEGLITCH_SET_MASK, val);
+ 	return ret;
+ }
+ 
+@@ -933,8 +923,8 @@
+ 
+ 	val <<= BQ2597X_TSBAT_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C,
+-				BQ2597X_TSBAT_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C, BQ2597X_TSBAT_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_bat_therm);
+@@ -963,8 +953,8 @@
+ 
+ 	val <<= BQ2597X_TSBUS_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C,
+-				BQ2597X_TSBUS_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C, BQ2597X_TSBUS_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_bus_therm);
+@@ -994,8 +983,8 @@
+ 
+ 	val <<= BQ2597X_TDIE_DIS_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C,
+-				BQ2597X_TDIE_DIS_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_0C, BQ2597X_TDIE_DIS_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_die_therm);
+@@ -1012,8 +1001,8 @@
+ 	val = (threshold - BQ2597X_TDIE_ALM_BASE) * BQ2597X_TDIE_ALM_LSB;
+ 	val <<= BQ2597X_TDIE_ALM_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_2A,
+-				BQ2597X_TDIE_ALM_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_2A, BQ2597X_TDIE_ALM_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_die_therm_th);
+@@ -1030,8 +1019,7 @@
+ 
+ 	val <<= BQ2597X_ADC_EN_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_14,
+-				BQ2597X_ADC_EN_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_14, BQ2597X_ADC_EN_MASK, val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_enable_adc);
+@@ -1048,8 +1036,8 @@
+ 
+ 	val <<= BQ2597X_ADC_AVG_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_14,
+-				BQ2597X_ADC_AVG_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_14, BQ2597X_ADC_AVG_MASK,
++				  val);
+ 	return 0;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_adc_average);
+@@ -1066,8 +1054,7 @@
+ 
+ 	val <<= BQ2597X_ADC_RATE_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_14,
+-				BQ2597X_ADC_EN_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_14, BQ2597X_ADC_EN_MASK, val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_adc_scanrate);
+@@ -1085,8 +1072,8 @@
+ 
+ 	val <<= BQ2597X_ADC_SAMPLE_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_14,
+-				BQ2597X_ADC_SAMPLE_MASK, val);
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_14, BQ2597X_ADC_SAMPLE_MASK,
++				  val);
+ 	return ret;
+ }
+ EXPORT_SYMBOL_GPL(bq2597x_set_adc_bits);
+@@ -1103,14 +1090,17 @@
+ 		return -EINVAL;
+ 
+ 	if (bq->chip_vendor == NU2105) {
+-		ret = bq2597x_read_byte(bq, ADC_REG_BASE + (channel << 1), &val_h);
+-		ret |= bq2597x_read_byte(bq, ADC_REG_BASE + (channel << 1) + 1, &val_l);
++		ret = bq2597x_read_byte(bq, ADC_REG_BASE + (channel << 1),
++					&val_h);
++		ret |= bq2597x_read_byte(bq, ADC_REG_BASE + (channel << 1) + 1,
++					 &val_l);
+ 		if (ret < 0)
+ 			return ret;
+ 		t = val_l + (val_h << 8);
+ 		*result = t;
+ 	} else {
+-		ret = bq2597x_read_word(bq, ADC_REG_BASE + (channel << 1), &val);
++		ret = bq2597x_read_word(bq, ADC_REG_BASE + (channel << 1),
++					&val);
+ 		if (ret < 0)
+ 			return ret;
+ 		t = val & 0xFF;
+@@ -1119,9 +1109,7 @@
+ 		*result = t;
+ 
+ 		if (bq->chip_vendor == SC8551) {
+-			kernel_neon_begin();
+-			*result = (int)(t * sc8551_adc_lsb[channel]);
+-			kernel_neon_end();
++			*result = (u64)t * (u64)sc8551_adc_lsb[channel] / 10000000;
+ 		}
+ 	}
+ 
+@@ -1252,8 +1239,7 @@
+ 	val <<= BQ2597X_SET_IBAT_SNS_RES_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_2B,
+-				BQ2597X_SET_IBAT_SNS_RES_MASK,
+-				val);
++				  BQ2597X_SET_IBAT_SNS_RES_MASK, val);
+ 	return ret;
+ }
+ 
+@@ -1272,8 +1258,7 @@
+ 	val <<= BQ2597X_IBUS_UCP_RISE_TH_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_2B,
+-				BQ2597X_IBUS_UCP_RISE_TH_MASK,
+-				val);
++				  BQ2597X_IBUS_UCP_RISE_TH_MASK, val);
+ 	return ret;
+ }
+ 
+@@ -1290,11 +1275,9 @@
+ 	val <<= BQ2597X_EN_REGULATION_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_2B,
+-				BQ2597X_EN_REGULATION_MASK,
+-				val);
++				  BQ2597X_EN_REGULATION_MASK, val);
+ 
+ 	return ret;
+-
+ }
+ 
+ static int bq2597x_enable_ucp(struct bq2597x *bq, bool enable)
+@@ -1309,8 +1292,7 @@
+ 
+ 	val <<= BQ2597X_IBUS_LOW_DG_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_2E,
+-				BQ2597X_IBUS_LOW_DG_MASK,
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_2E, BQ2597X_IBUS_LOW_DG_MASK,
+ 				val);
+ 
+ 	return ret;
+@@ -1355,8 +1336,7 @@
+ 	val <<= BQ2597X_SS_TIMEOUT_SET_SHIFT;
+ 
+ 	ret = bq2597x_update_bits(bq, BQ2597X_REG_2B,
+-				BQ2597X_SS_TIMEOUT_SET_MASK,
+-				val);
++				  BQ2597X_SS_TIMEOUT_SET_MASK, val);
+ 
+ 	return ret;
+ }
+@@ -1378,8 +1358,7 @@
+ 		val = BQ2597X_IBAT_REG_500MA;
+ 
+ 	val <<= BQ2597X_IBAT_REG_SHIFT;
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_2C,
+-				BQ2597X_IBAT_REG_MASK,
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_2C, BQ2597X_IBAT_REG_MASK,
+ 				val);
+ 
+ 	return ret;
+@@ -1402,8 +1380,7 @@
+ 
+ 	val <<= BQ2597X_VBAT_REG_SHIFT;
+ 
+-	ret = bq2597x_update_bits(bq, BQ2597X_REG_2C,
+-				BQ2597X_VBAT_REG_MASK,
++	ret = bq2597x_update_bits(bq, BQ2597X_REG_2C, BQ2597X_VBAT_REG_MASK,
+ 				val);
+ 
+ 	return ret;
+@@ -1454,34 +1429,33 @@
+ 	int ret;
+ 	struct device_node *np = dev->of_node;
+ 
+-	bq->cfg = devm_kzalloc(dev, sizeof(struct bq2597x_cfg),
+-					GFP_KERNEL);
++	bq->cfg = devm_kzalloc(dev, sizeof(struct bq2597x_cfg), GFP_KERNEL);
+ 
+ 	if (!bq->cfg)
+ 		return -ENOMEM;
+ 
+-	bq->cfg->bat_ovp_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-ovp-disable");
+-	bq->cfg->bat_ocp_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-ocp-disable");
+-	bq->cfg->bat_ovp_alm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-ovp-alarm-disable");
+-	bq->cfg->bat_ocp_alm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-ocp-alarm-disable");
+-	bq->cfg->bus_ocp_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bus-ocp-disable");
+-	bq->cfg->bus_ovp_alm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bus-ovp-alarm-disable");
+-	bq->cfg->bus_ocp_alm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bus-ocp-alarm-disable");
+-	bq->cfg->bat_ucp_alm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-ucp-alarm-disable");
+-	bq->cfg->bat_therm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bat-therm-disable");
+-	bq->cfg->bus_therm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,bus-therm-disable");
+-	bq->cfg->die_therm_disable = of_property_read_bool(np,
+-			"ti,bq2597x,die-therm-disable");
++	bq->cfg->bat_ovp_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-ovp-disable");
++	bq->cfg->bat_ocp_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-ocp-disable");
++	bq->cfg->bat_ovp_alm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-ovp-alarm-disable");
++	bq->cfg->bat_ocp_alm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-ocp-alarm-disable");
++	bq->cfg->bus_ocp_disable =
++		of_property_read_bool(np, "ti,bq2597x,bus-ocp-disable");
++	bq->cfg->bus_ovp_alm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bus-ovp-alarm-disable");
++	bq->cfg->bus_ocp_alm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bus-ocp-alarm-disable");
++	bq->cfg->bat_ucp_alm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-ucp-alarm-disable");
++	bq->cfg->bat_therm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bat-therm-disable");
++	bq->cfg->bus_therm_disable =
++		of_property_read_bool(np, "ti,bq2597x,bus-therm-disable");
++	bq->cfg->die_therm_disable =
++		of_property_read_bool(np, "ti,bq2597x,die-therm-disable");
+ 
+ 	ret = of_property_read_u32(np, "ti,bq2597x,bat-ovp-threshold",
+ 			&bq->cfg->bat_ovp_th);
+@@ -1715,12 +1688,14 @@
+ 		bq2597x_set_busovp_th(bq, BUS_OVP_FOR_QC);
+ 		bq2597x_set_busovp_alarm_th(bq, BUS_OVP_ALARM_FOR_QC);
+ 		bq2597x_set_busocp_th(bq, BUS_OCP_FOR_QC3P5_CLASS_A);
+-		bq2597x_set_busocp_alarm_th(bq, BUS_OCP_ALARM_FOR_QC3P5_CLASS_A);
++		bq2597x_set_busocp_alarm_th(bq,
++					    BUS_OCP_ALARM_FOR_QC3P5_CLASS_A);
+ 	} else if (hvdcp3_type == HVDCP3P5_CLASSB_27W) {
+ 		bq2597x_set_busovp_th(bq, BUS_OVP_FOR_QC);
+ 		bq2597x_set_busovp_alarm_th(bq, BUS_OVP_ALARM_FOR_QC);
+ 		bq2597x_set_busocp_th(bq, BUS_OCP_FOR_QC3P5_CLASS_B);
+-		bq2597x_set_busocp_alarm_th(bq, BUS_OCP_ALARM_FOR_QC3P5_CLASS_B);
++		bq2597x_set_busocp_alarm_th(bq,
++					    BUS_OCP_ALARM_FOR_QC3P5_CLASS_B);
+ 	} else {
+ 		bq2597x_set_busovp_th(bq, bq->cfg->bus_ovp_th);
+ 		bq2597x_set_busovp_alarm_th(bq, bq->cfg->bus_ovp_alm_th);
+@@ -1760,16 +1735,15 @@
+ 	 *	fault mask register, so you need call
+ 	 *	bq2597x_set_fault_int_mask for tsbus and tsbat alarm
+ 	 */
+-	ret = bq2597x_set_alarm_int_mask(bq, ADC_DONE
+-					| BAT_OCP_ALARM | BAT_UCP_ALARM
+-					| BAT_OVP_ALARM);
++	ret = bq2597x_set_alarm_int_mask(
++		bq, ADC_DONE | BAT_OCP_ALARM | BAT_UCP_ALARM | BAT_OVP_ALARM);
+ 	if (ret) {
+ 		bq_err("failed to set alarm mask:%d\n", ret);
+ 		return ret;
+ 	}
+ //#if 0
+-	ret = bq2597x_set_fault_int_mask(bq,
+-			TS_BUS_FAULT | TS_DIE_FAULT | TS_BAT_FAULT | BAT_OCP_FAULT);
++	ret = bq2597x_set_fault_int_mask(
++		bq, TS_BUS_FAULT | TS_DIE_FAULT | TS_BAT_FAULT | BAT_OCP_FAULT);
+ 	if (ret) {
+ 		bq_err("failed to set fault mask:%d\n", ret);
+ 		return ret;
+@@ -1889,7 +1863,8 @@
+ }
+ 
+ static ssize_t bq2597x_store_register(struct device *dev,
+-		struct device_attribute *attr, const char *buf, size_t count)
++				      struct device_attribute *attr,
++				      const char *buf, size_t count)
+ {
+ 	struct bq2597x *bq = dev_get_drvdata(dev);
+ 	int ret;
+@@ -1903,10 +1878,13 @@
+ 	return count;
+ }
+ 
+-static DEVICE_ATTR(registers, 0660, bq2597x_show_registers, bq2597x_store_register);
++static DEVICE_ATTR(registers, 0660, bq2597x_show_registers,
++		   bq2597x_store_register);
+ 
+ #ifdef CONFIG_DUAL_BQ2597X
+-static ssize_t bq2597x_show_diff_ti_bus_current(struct device *dev,struct device_attribute *attr,char *buf)
++static ssize_t bq2597x_show_diff_ti_bus_current(struct device *dev,
++						struct device_attribute *attr,
++						char *buf)
+ {
+ 	struct bq2597x *bq = dev_get_drvdata(dev);
+ 	static struct power_supply *bq2597x_slave = NULL;
+@@ -1922,14 +1900,16 @@
+ 	if(bq->mode == BQ25970_ROLE_MASTER){
+ 		/*get bq2597x_slave ti_bus_current*/
+ 		if(!bq2597x_slave){
+-			bq2597x_slave = power_supply_get_by_name("bq2597x-slave");
++			bq2597x_slave =
++				power_supply_get_by_name("bq2597x-slave");
+ 			if(!bq2597x_slave){
+ 				bq_dbg("failed get bq2597x-slave \n");
+ 				return 0;
+ 			}
+ 			bq_dbg("success get bq2597x-slave \n");
+ 		}
+-		rc = power_supply_get_property(bq2597x_slave,POWER_SUPPLY_PROP_TI_BUS_CURRENT,&pval);
++		rc = power_supply_get_property(
++			bq2597x_slave, POWER_SUPPLY_PROP_TI_BUS_CURRENT, &pval);
+ 		if (rc < 0) {
+ 			bq_dbg("failed get bq2597x-slave ti_bus_current \n");
+ 			return -EINVAL;
+@@ -1943,16 +1923,19 @@
+ 			ti_bus_current_master = bq->ibus_curr;
+ 		/* get diff_ti_bus_current = ti_bus_current_master - ti_bus_current_slave */
+ 		if(ti_bus_current_master > ti_bus_current_slave)
+-			diff_ti_bus_current = ti_bus_current_master - ti_bus_current_slave;
++			diff_ti_bus_current =
++				ti_bus_current_master - ti_bus_current_slave;
+ 		else
+-			diff_ti_bus_current = ti_bus_current_slave - ti_bus_current_master;
++			diff_ti_bus_current =
++				ti_bus_current_slave - ti_bus_current_master;
+ 	} else if (bq->mode == BQ25970_ROLE_SLAVE) {
+ 		diff_ti_bus_current = -1;
+ 	}
+ 	len = snprintf(buf, 1024, "%d\n", diff_ti_bus_current);
+ 	return len;
+ }
+-static DEVICE_ATTR(diff_ti_bus_current,0660,bq2597x_show_diff_ti_bus_current,NULL);
++static DEVICE_ATTR(diff_ti_bus_current, 0660, bq2597x_show_diff_ti_bus_current,
++		   NULL);
+ #endif
+ static struct attribute *bq2597x_attributes[] = {
+ 	&dev_attr_registers.attr,
+@@ -1985,7 +1968,6 @@
+ 	POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_QC3,
+ 	POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_PD,
+ 	POWER_SUPPLY_PROP_MODEL_NAME,
+-	POWER_SUPPLY_PROP_CHARGING_MODE,
+ };
+ static void bq2597x_check_alarm_status(struct bq2597x *bq);
+ static void bq2597x_check_fault_status(struct bq2597x *bq);
+@@ -2078,26 +2060,26 @@
+ 
+ 		bq2597x_check_alarm_status(bq);
+ 
+-		val->intval = ((bq->bat_ovp_alarm << BAT_OVP_ALARM_SHIFT)
+-			| (bq->bat_ocp_alarm << BAT_OCP_ALARM_SHIFT)
+-			| (bq->bat_ucp_alarm << BAT_UCP_ALARM_SHIFT)
+-			| (bq->bus_ovp_alarm << BUS_OVP_ALARM_SHIFT)
+-			| (bq->bus_ocp_alarm << BUS_OCP_ALARM_SHIFT)
+-			| (bq->bat_therm_alarm << BAT_THERM_ALARM_SHIFT)
+-			| (bq->bus_therm_alarm << BUS_THERM_ALARM_SHIFT)
+-			| (bq->die_therm_alarm << DIE_THERM_ALARM_SHIFT));
++		val->intval = ((bq->bat_ovp_alarm << BAT_OVP_ALARM_SHIFT) |
++			       (bq->bat_ocp_alarm << BAT_OCP_ALARM_SHIFT) |
++			       (bq->bat_ucp_alarm << BAT_UCP_ALARM_SHIFT) |
++			       (bq->bus_ovp_alarm << BUS_OVP_ALARM_SHIFT) |
++			       (bq->bus_ocp_alarm << BUS_OCP_ALARM_SHIFT) |
++			       (bq->bat_therm_alarm << BAT_THERM_ALARM_SHIFT) |
++			       (bq->bus_therm_alarm << BUS_THERM_ALARM_SHIFT) |
++			       (bq->die_therm_alarm << DIE_THERM_ALARM_SHIFT));
+ 		break;
+ 
+ 	case POWER_SUPPLY_PROP_TI_FAULT_STATUS:
+ 		bq2597x_check_fault_status(bq);
+ 
+-		val->intval = ((bq->bat_ovp_fault << BAT_OVP_FAULT_SHIFT)
+-			| (bq->bat_ocp_fault << BAT_OCP_FAULT_SHIFT)
+-			| (bq->bus_ovp_fault << BUS_OVP_FAULT_SHIFT)
+-			| (bq->bus_ocp_fault << BUS_OCP_FAULT_SHIFT)
+-			| (bq->bat_therm_fault << BAT_THERM_FAULT_SHIFT)
+-			| (bq->bus_therm_fault << BUS_THERM_FAULT_SHIFT)
+-			| (bq->die_therm_fault << DIE_THERM_FAULT_SHIFT));
++		val->intval = ((bq->bat_ovp_fault << BAT_OVP_FAULT_SHIFT) |
++			       (bq->bat_ocp_fault << BAT_OCP_FAULT_SHIFT) |
++			       (bq->bus_ovp_fault << BUS_OVP_FAULT_SHIFT) |
++			       (bq->bus_ocp_fault << BUS_OCP_FAULT_SHIFT) |
++			       (bq->bat_therm_fault << BAT_THERM_FAULT_SHIFT) |
++			       (bq->bus_therm_fault << BUS_THERM_FAULT_SHIFT) |
++			       (bq->die_therm_fault << DIE_THERM_FAULT_SHIFT));
+ 		break;
+ 
+ 	case POWER_SUPPLY_PROP_TI_REG_STATUS:
+@@ -2119,12 +2101,8 @@
+ 	case POWER_SUPPLY_PROP_TI_BUS_ERROR_STATUS:
+ 		val->intval = bq2597x_check_vbus_error_status(bq);
+ 		break;
+-	case POWER_SUPPLY_PROP_CHARGING_MODE:
+-		val->intval = sc8551_get_charge_mode(bq);
+-		break;
+ 	default:
+ 		return -EINVAL;
+-
+ 	}
+ 
+ 	return 0;
+@@ -2148,13 +2126,11 @@
+ 		bq2597x_set_bus_protection(bq, val->intval);
+ 		break;
+ 	case POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_PD:
+-		bq_info("set bus ovp: %d,ac ovp:%d\n",bq->cfg->bus_ovp_th,bq->cfg->ac_ovp_th);
++		bq_info("set bus ovp: %d,ac ovp:%d\n", bq->cfg->bus_ovp_th,
++			bq->cfg->ac_ovp_th);
+ 		bq2597x_set_busovp_th(bq, bq->cfg->bus_ovp_th);
+ 		bq2597x_set_acovp_th(bq, bq->cfg->ac_ovp_th);
+ 		break;
+-	case POWER_SUPPLY_PROP_CHARGING_MODE:
+-		sc8551_set_charge_mode(bq, val->intval);
+-		break;
+ 	default:
+ 		return -EINVAL;
+ 	}
+@@ -2171,7 +2147,6 @@
+ 	case POWER_SUPPLY_PROP_CHARGING_ENABLED:
+ 	case POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_QC3:
+ 	case POWER_SUPPLY_PROP_TI_SET_BUS_PROTECTION_FOR_PD:
+-	case POWER_SUPPLY_PROP_CHARGING_MODE:
+ 		ret = 1;
+ 		break;
+ 	default:
+@@ -2203,9 +2177,8 @@
+ 	bq->psy_desc.set_property = bq2597x_charger_set_property;
+ 	bq->psy_desc.property_is_writeable = bq2597x_charger_is_writeable;
+ 
+-
+-	bq->fc2_psy = devm_power_supply_register(bq->dev,
+-			&bq->psy_desc, &bq->psy_cfg);
++	bq->fc2_psy = devm_power_supply_register(bq->dev, &bq->psy_desc,
++						 &bq->psy_cfg);
+ 	if (IS_ERR(bq->fc2_psy)) {
+ 		bq_err("failed to register fc2_psy:%d\n", ret);
+ 		return PTR_ERR(bq->fc2_psy);
+@@ -2234,13 +2205,8 @@
+ 
+ static void bq2597x_dump_important_regs(struct bq2597x *bq)
+ {
+-
+ 	int ret;
+ 	u8 val;
+-	int result;
+-
+-	bq2597x_get_adc_data(bq, ADC_VBUS, &result);
+-	bq_err("dump VBUS = %d\n",result);
+ 	
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_0A, &val);
+ 	if (!ret)
+@@ -2249,38 +2215,28 @@
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_0D, &val);
+ 	if (!ret)
+-		bq_err("dump int stat Reg[%02X] = 0x%02X\n",
+-				BQ2597X_REG_0D, val);
++		bq_err("dump int stat Reg[%02X] = 0x%02X\n", BQ2597X_REG_0D,
++		       val);
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_0E, &val);
+ 	if (!ret)
+-		bq_err("dump int flag Reg[%02X] = 0x%02X\n",
+-				BQ2597X_REG_0E, val);
++		bq_err("dump int flag Reg[%02X] = 0x%02X\n", BQ2597X_REG_0E,
++		       val);
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_10, &val);
+ 	if (!ret)
+-		bq_err("dump fault stat Reg[%02X] = 0x%02X\n",
+-				BQ2597X_REG_10, val);
++		bq_err("dump fault stat Reg[%02X] = 0x%02X\n", BQ2597X_REG_10,
++		       val);
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_11, &val);
+ 	if (!ret)
+-		bq_err("dump fault flag Reg[%02X] = 0x%02X\n",
+-				BQ2597X_REG_11, val);
+-
+-	ret = bq2597x_read_byte(bq, BQ2597X_REG_06, &val);
+-	if (!ret)
+-		bq_err("dump fault flag Reg[%02X] = 0x%02X\n",
+-				BQ2597X_REG_06, val);
++		bq_err("dump fault flag Reg[%02X] = 0x%02X\n", BQ2597X_REG_11,
++		       val);
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_2D, &val);
+ 	if (!ret)
+ 		bq_err("dump regulation flag Reg[%02X] = 0x%02X\n",
+ 				BQ2597X_REG_2D, val);
+-
+-	ret = bq2597x_read_byte(bq, 0x31, &val);
+-	if (!ret)
+-		bq_err("dump regulation flag Reg0x31 = 0x%02X\n",
+-				 val);
+ }
+ 
+ static void bq2597x_check_alarm_status(struct bq2597x *bq)
+@@ -2365,22 +2320,18 @@
+ 	mutex_unlock(&bq->data_lock);
+ }
+ 
+-
+ static int bq2597x_check_vbus_error_status(struct bq2597x *bq)
+ {
+ 	int ret;
+ 	u8 stat = 0;
+ 
+ 	ret = bq2597x_read_byte(bq, BQ2597X_REG_0A, &stat);
+-	bq_err("BQ2597X_REG_0A:0x%02x\n", stat);
+ 	if (!ret) {
+-		bq_err("BQ2597X_REG_0A:0x%02x\n", stat);
++		bq_info("BQ2597X_REG_0A:0x%02x\n", stat);
+ 		if (stat & VBUS_ERROR_LOW_MASK)
+ 			return VBUS_ERROR_LOW;
+ 		else if (stat & VBUS_ERROR_HIGH_MASK)
+ 			return VBUS_ERROR_HIGH;
+-		else
+-			return VBUS_ERROR_NONE;
+ 	}
+ 
+ 	return VBUS_ERROR_NONE;
+@@ -2472,18 +2420,13 @@
+ 		bq_err("Failed to create debug dir\n");
+ 
+ 	if (bq->debug_root) {
+-		debugfs_create_file("registers",
+-					S_IFREG | S_IRUGO,
++		debugfs_create_file("registers", S_IFREG | S_IRUGO,
+ 					bq->debug_root, bq, &reg_debugfs_ops);
+ 
+-		debugfs_create_x32("skip_reads",
+-					S_IFREG | S_IWUSR | S_IRUGO,
+-					bq->debug_root,
+-					&(bq->skip_reads));
+-		debugfs_create_x32("skip_writes",
+-					S_IFREG | S_IWUSR | S_IRUGO,
+-					bq->debug_root,
+-					&(bq->skip_writes));
++		debugfs_create_x32("skip_reads", S_IFREG | S_IWUSR | S_IRUGO,
++				   bq->debug_root, &(bq->skip_reads));
++		debugfs_create_x32("skip_writes", S_IFREG | S_IWUSR | S_IRUGO,
++				   bq->debug_root, &(bq->skip_writes));
+ 	}
+ }
+ static const struct i2c_device_id bq2597x_charger_id[] = {
+@@ -2493,19 +2436,13 @@
+ 	{},
+ };
+ static struct of_device_id bq2597x_charger_match_table[] = {
+-	{
+-		.compatible = "ti,bq2597x-standalone",
+-		.data = (void *) BQ25970_ROLE_STDALONE
+-	},
+-	{
+-		.compatible = "ti,bq2597x-master",
+-		.data = (void *) BQ25970_ROLE_MASTER
+-	},
++	{ .compatible = "ti,bq2597x-standalone",
++	  .data = (void *)BQ25970_ROLE_STDALONE },
++	{ .compatible = "ti,bq2597x-master",
++	  .data = (void *)BQ25970_ROLE_MASTER },
+ 
+-	{
+-		.compatible = "ti,bq2597x-slave",
+-		.data = (void *) BQ25970_ROLE_SLAVE
+-	},
++	{ .compatible = "ti,bq2597x-slave",
++	  .data = (void *)BQ25970_ROLE_SLAVE },
+ 	{},
+ };
+ MODULE_DEVICE_TABLE(of, bq2597x_charger_match_table);
+@@ -2510,20 +2447,22 @@
+ };
+ MODULE_DEVICE_TABLE(of, bq2597x_charger_match_table);
+ 
+-
+ static int bq2597x_get_dev_role(struct i2c_client *client)
+ {
+ 	const struct of_device_id *of_id;
+ 
+-	of_id = of_match_device(of_match_ptr(bq2597x_charger_match_table), &client->dev);
++	of_id = of_match_device(of_match_ptr(bq2597x_charger_match_table),
++				&client->dev);
+ 	if (of_id == NULL) {
+-		dev_err(&client->dev, "%s: fail to matched of_device_id\n", __func__);
++		dev_err(&client->dev, "%s: fail to matched of_device_id\n",
++			__func__);
+ 		return -EINVAL;
+ 	}
+ 
+-	dev_info(&client->dev, "%s: matched to %s\n", __func__, of_id->compatible);
++	dev_info(&client->dev, "%s: matched to %s\n", __func__,
++		 of_id->compatible);
+ 
+-	return (int)of_id->data;
++	return (uintptr_t)of_id->data;
+ }
+ 
+ static int bq2597x_charger_probe(struct i2c_client *client,
+@@ -2575,9 +2514,10 @@
+ 		return ret;
+ 
+ 	if (client->irq) {
+-		ret = devm_request_threaded_irq(&client->dev, client->irq,
+-				NULL, bq2597x_charger_interrupt,
+-				IRQF_TRIGGER_FALLING | IRQF_ONESHOT,
++		ret = devm_request_threaded_irq(&client->dev, client->irq, NULL,
++						bq2597x_charger_interrupt,
++						IRQF_TRIGGER_FALLING |
++							IRQF_ONESHOT,
+ 				"bq2597x charger irq", bq);
+ 		if (ret < 0) {
+ 			bq_err("request irq for irq=%d failed, ret =%d\n",
+@@ -2598,9 +2538,9 @@
+ 	}
+ 
+ 	/* determine_initial_status(bq); */
++	if (sc8551_get_charge_mode(bq))
+ 	sc8551_set_charge_mode(bq, 0);
+-	bq_info("bq2597x probe successfully, Part Num:%d\n!",
+-				bq->part_no);
++	bq_info("bq2597x probe successfully, Part Num:%d\n!", bq->part_no);
+ 
+ 	return 0;
+ 
+@@ -2635,7 +2574,8 @@
+ 	struct bq2597x *bq = i2c_get_clientdata(client);
+ 
+ 	if (bq->irq_waiting) {
+-		pr_err_ratelimited("Aborting suspend, an interrupt was detected while suspending\n");
++		pr_err_ratelimited(
++			"Aborting suspend, an interrupt was detected while suspending\n");
+ 		return -EBUSY;
+ 	}
+ 	return 0;

@@ -1,0 +1,45 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "ae837ce6deaeb71730494629ee5de92a38baa20a89aede05a3aad6acfb0a031a",
+ "sourceBytes": 4239765504,
+ "outputBytes": 4216352768,
+ "outputSha256": "56570549ef22a0ccb7469c32b3ae35689879f0c8d28a032e17823024c6efa6c5",
+ "inodesBefore": 2281,
+ "inodesAfter": 2282,
+ "overlay": [
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e1bd9e0fc7b73a965d5b57370b1d0fda14464cb40f291861712c5292ae3bc5cb"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cc18049be68b2cac61c8731c7fd3d4441cc96891e74cf70a410d569e6d389486"
+  }
+ ],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "overlay/DevicesOverlay.apk",
+   "inodes": 1
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

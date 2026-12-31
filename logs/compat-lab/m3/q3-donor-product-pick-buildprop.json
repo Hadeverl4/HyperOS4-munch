@@ -1,0 +1,18 @@
+{
+ "tool": "erofs-pick.py",
+ "image": "work/pudding-global-404/partitions/product.img",
+ "imageSize": 3939577856,
+ "uuid": "b5f201797d475db99c1a362bd3163268",
+ "buildTime": 1230768000,
+ "blockSize": 4096,
+ "featureIncompat": "0x1",
+ "files": [],
+ "skipped": [
+  {
+   "path": "etc/build.prop",
+   "layout": "COMPRESSED_COMPACT",
+   "size": 15868
+  }
+ ],
+ "missing": []
+}

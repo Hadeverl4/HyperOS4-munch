@@ -1,0 +1,94 @@
+{
+ "status": "PC_TEST_OVERLAYS_TEST_KEY_NOT_FOR_RELEASE",
+ "overlays": [
+  {
+   "file": "MunchDeviceAndroidOverlay.apk",
+   "package": "com.hyperos4munch.overlay.android",
+   "target": "android",
+   "priority": 3000,
+   "isStatic": true,
+   "resources": [
+    "array/config_ambientBrighteningThresholds",
+    "array/config_autoBrightnessDisplayValuesNits",
+    "array/config_autoBrightnessLcdBacklightValues",
+    "array/config_autoBrightnessLevels",
+    "bool/config_adaptive_sleep_available",
+    "dimen/config_screenBrightnessDimFloat",
+    "dimen/config_screenBrightnessSettingDefaultFloat",
+    "dimen/config_screenBrightnessSettingMinimumFloat",
+    "dimen/rounded_corner_radius",
+    "dimen/rounded_corner_radius_bottom",
+    "dimen/rounded_corner_radius_top",
+    "dimen/status_bar_height_default",
+    "dimen/status_bar_height_portrait",
+    "integer/config_brightness_ramp_rate_fast",
+    "integer/config_brightness_ramp_rate_slow",
+    "string/config_mainBuiltInDisplayCutout"
+   ],
+   "entries": 22,
+   "configs": [
+    "values",
+    "values-440dpi"
+   ],
+   "sha256": "9f5cbae00ee58bb9c63cfb890c5b87ec57bb73fc5483639c6f683d640a1045a6",
+   "bytes": 16722,
+   "valueMismatches": []
+  },
+  {
+   "file": "MunchDeviceMiuiOverlay.apk",
+   "package": "com.hyperos4munch.overlay.miui",
+   "target": "com.miui.rom",
+   "priority": 3000,
+   "isStatic": true,
+   "resources": [
+    "array/config_hightGrayBrightnessLevels",
+    "array/config_lowGrayBrightnessLevels",
+    "array/config_touch_cover_protection_rect",
+    "bool/config_frontcamera_circle_black",
+    "dimen/config_GammaLinearConvertAValue",
+    "dimen/config_GammaLinearConvertBValue",
+    "dimen/config_GammaLinearConvertCValue",
+    "dimen/config_GammaLinearConvertRValue",
+    "integer/config_auto_brightness_rates_slow",
+    "integer/config_autobrightness_dark_brightness",
+    "integer/config_autobrightness_dark_rate",
+    "integer/config_back_tap_touch_event_debounce",
+    "integer/config_backlightBit",
+    "integer/config_brightness_brightening_rate",
+    "integer/config_dynamicdebounce1",
+    "integer/config_hbmBacklightBit",
+    "integer/config_hbm_maxnit",
+    "integer/config_nightLightBrightnessMinimum",
+    "integer/config_nightLightColorDefault",
+    "integer/config_nightLightColorMaximum",
+    "integer/config_nightLightColorMinimum"
+   ],
+   "entries": 21,
+   "configs": [
+    "values"
+   ],
+   "sha256": "cd39e3e76d322f2035632468a5d8dc7d1713fe4feaebd3496325f79069909510",
+   "bytes": 12626,
+   "valueMismatches": []
+  },
+  {
+   "file": "MunchDeviceSystemUIOverlay.apk",
+   "package": "com.hyperos4munch.overlay.systemui",
+   "target": "com.android.systemui",
+   "priority": 3000,
+   "isStatic": true,
+   "resources": [
+    "dimen/rounded_corner_content_padding"
+   ],
+   "entries": 2,
+   "configs": [
+    "values",
+    "values-440dpi"
+   ],
+   "sha256": "59551263821972162df1ddfff21b761c47c6207eda1c2a57280d23ef248edbc6",
+   "bytes": 8530,
+   "valueMismatches": []
+  }
+ ],
+ "signer": "self-generated PC test key (work/compat-lab/overlays-munch-v1/key); NOT a platform or release key"
+}

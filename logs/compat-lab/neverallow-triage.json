@@ -1,0 +1,340 @@
+{
+  "source": "logs/compat-lab/debian-3_11/selinux/strict.stderr.log",
+  "totalNeverallowConflicts": 316,
+  "uniqueNeverallowExpressions": 305,
+  "byNeverallowOrigin": [
+    [
+      "donor_system/system/etc/selinux/plat_sepolicy.cil",
+      218
+    ],
+    [
+      "target_vendor/etc/selinux/plat_pub_versioned.cil",
+      92
+    ],
+    [
+      "donor_ext/etc/selinux/system_ext_sepolicy.cil",
+      5
+    ],
+    [
+      "donor_product/etc/selinux/product_sepolicy.cil",
+      1
+    ]
+  ],
+  "byAllowOrigin": [
+    [
+      "target_vendor/etc/selinux/plat_pub_versioned.cil",
+      305
+    ],
+    [
+      "donor_system/system/etc/selinux/plat_sepolicy.cil",
+      162
+    ],
+    [
+      "target_vendor/etc/selinux/vendor_sepolicy.cil",
+      30
+    ],
+    [
+      "ref_system/system/etc/selinux/mapping/30.0.compat.cil",
+      7
+    ],
+    [
+      "donor_ext/etc/selinux/system_ext_sepolicy.cil",
+      6
+    ]
+  ],
+  "topAllowPolicySources": [
+    [
+      "system/sepolicy/private/domain.te",
+      26
+    ],
+    [
+      "system/sepolicy/private/app.te",
+      12
+    ],
+    [
+      "system/sepolicy/public/property.te",
+      9
+    ],
+    [
+      "system/sepolicy/private/init.te",
+      9
+    ],
+    [
+      "system/sepolicy/private/artd.te",
+      7
+    ],
+    [
+      "system/sepolicy/private/apexd.te",
+      6
+    ],
+    [
+      "system/sepolicy/private/shell.te",
+      6
+    ],
+    [
+      "system/sepolicy/private/init_dev_config.te",
+      6
+    ],
+    [
+      "system/sepolicy/private/priv_app_all.te",
+      6
+    ],
+    [
+      "system/sepolicy/private/dexopt_chroot_setup.te",
+      5
+    ],
+    [
+      "vendor/xiaomi/proprietary/file_system/io_prefetcher/launch_boost/sepolicy/system/public/iorapd.te",
+      4
+    ],
+    [
+      "system/sepolicy/private/hal_health.te",
+      4
+    ],
+    [
+      "system/sepolicy/private/charger_type.te",
+      3
+    ],
+    [
+      "system/sepolicy/private/hal_audio.te",
+      3
+    ],
+    [
+      "system/sepolicy/private/update_engine.te",
+      3
+    ],
+    [
+      "system/sepolicy/private/crosvm.te",
+      3
+    ],
+    [
+      "system/sepolicy/private/network_stack.te",
+      3
+    ],
+    [
+      "system/sepolicy/private/vold.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/adbd_common.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/system_app.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/file.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/system_server.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/platform_app_all.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/isolated_app_all.te",
+      2
+    ],
+    [
+      "system/sepolicy/private/pcc_component.te",
+      2
+    ]
+  ],
+  "topNeverallowExpressions": [
+    [
+      "base_typeattr_223_30_0 -> exported3_default_prop_30_0 / property_service",
+      2
+    ],
+    [
+      "fs_type -> file_type / filesystem",
+      2
+    ],
+    [
+      "sdk_sandbox_all -> media_rw_data_file / file",
+      2
+    ],
+    [
+      "sdk_sandbox_all -> media_rw_data_file / dir",
+      2
+    ],
+    [
+      "base_typeattr_347 -> fs_bpf_tethering / file",
+      2
+    ],
+    [
+      "base_typeattr_350 -> fs_bpf_netd_shared / file",
+      2
+    ],
+    [
+      "base_typeattr_349 -> fs_bpf_netd_readonly / file",
+      2
+    ],
+    [
+      "base_typeattr_348 -> fs_bpf_net_shared / file",
+      2
+    ],
+    [
+      "base_typeattr_347 -> fs_bpf_net_private / file",
+      2
+    ],
+    [
+      "base_typeattr_341 -> fs_bpf_loader / file",
+      2
+    ],
+    [
+      "base_typeattr_339 -> base_typeattr_248 / bpf",
+      2
+    ],
+    [
+      "vold_30_0 -> base_typeattr_536_30_0 / binder",
+      1
+    ],
+    [
+      "base_typeattr_535_30_0 -> vold_service_30_0 / service_manager",
+      1
+    ],
+    [
+      "base_typeattr_534_30_0 -> vold_metadata_file_30_0 / file",
+      1
+    ],
+    [
+      "base_typeattr_532_30_0 -> vold_metadata_file_30_0 / file",
+      1
+    ],
+    [
+      "base_typeattr_309_30_0 -> vold_metadata_file_30_0 / dir",
+      1
+    ],
+    [
+      "vendor_init_30_0 -> base_typeattr_527_30_0 / unix_stream_socket",
+      1
+    ],
+    [
+      "shell_30_0 -> dev_type / blk_file",
+      1
+    ],
+    [
+      "base_typeattr_496_30_0 -> adbd_prop_30_0 / property_service",
+      1
+    ],
+    [
+      "base_typeattr_482_30_0 -> base_typeattr_492_30_0 / file",
+      1
+    ],
+    [
+      "base_typeattr_482_30_0 -> base_typeattr_483_30_0 / property_service",
+      1
+    ],
+    [
+      "base_typeattr_474_30_0 -> base_typeattr_477_30_0 / file",
+      1
+    ],
+    [
+      "base_typeattr_223_30_0 -> media_variant_prop_30_0 / property_service",
+      1
+    ],
+    [
+      "base_typeattr_214_30_0 -> default_prop_30_0 / property_service",
+      1
+    ],
+    [
+      "base_typeattr_214_30_0 -> bpf_progs_loaded_prop_30_0 / file",
+      1
+    ]
+  ],
+  "examples": [
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow vold_30_0 base_typeattr_536_30_0 (binder",
+      "allowExamples": [
+        "system/sepolicy/private/vold.te",
+        "system/sepolicy/private/vold.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_535_30_0 vold_service_30_0 (service_manager",
+      "allowExamples": [
+        "system/sepolicy/private/gsid.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_534_30_0 vold_metadata_file_30_0 (file",
+      "allowExamples": [
+        "system/sepolicy/private/apexd.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_532_30_0 vold_metadata_file_30_0 (file",
+      "allowExamples": [
+        "system/sepolicy/private/apexd.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_309_30_0 vold_metadata_file_30_0 (dir",
+      "allowExamples": [
+        "system/sepolicy/private/apexd.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow vendor_init_30_0 base_typeattr_527_30_0 (unix_stream_socket",
+      "allowExamples": [
+        "system/sepolicy/private/domain.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow shell_30_0 dev_type (blk_file",
+      "allowExamples": [
+        "system/sepolicy/private/shell.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_496_30_0 adbd_prop_30_0 (property_service",
+      "allowExamples": [
+        "system/sepolicy/private/adbd_common.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_482_30_0 base_typeattr_492_30_0 (file",
+      "allowExamples": [
+        "system/sepolicy/private/charger_type.te",
+        "system/sepolicy/private/charger_type.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_482_30_0 base_typeattr_483_30_0 (property_service",
+      "allowExamples": [
+        "system/sepolicy/private/charger_type.te",
+        "system/sepolicy/private/hal_power.te"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_474_30_0 base_typeattr_477_30_0 (file",
+      "allowExamples": [
+        "/src/target_vendor/etc/selinux/vendor_sepolicy.cil",
+        "/src/target_vendor/etc/selinux/vendor_sepolicy.cil"
+      ]
+    },
+    {
+      "neverallowOrigin": "/src/target_vendor/etc/selinux/plat_pub_versioned.cil",
+      "expression": "  (neverallow base_typeattr_223_30_0 media_variant_prop_30_0 (property_service",
+      "allowExamples": [
+        "system/sepolicy/private/init_dev_config.te"
+      ]
+    }
+  ],
+  "note": "A count of compiler diagnostic blocks, not a count of independently unsafe behaviors. Do not bypass neverallow checks."
+}

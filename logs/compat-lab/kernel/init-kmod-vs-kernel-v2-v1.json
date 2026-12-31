@@ -1,0 +1,971 @@
+{
+  "status": "READ_ONLY_INIT_MODULE_COMPATIBILITY_BLOCKED",
+  "trialKernelImageSha256": "3041c9fe551858e1e601fa8e492162acb17ed6ad23e30f611c6ccbf0cedd2bc5",
+  "stockKernelRelease": "4.19.157-perf",
+  "trialKernelRelease": "4.19.325-cip136-st20-perf",
+  "sourceVendorModuleCount": 44,
+  "stats": {
+    "initCommands": 28,
+    "moduleReferences": 54,
+    "insmodCommands": 5,
+    "modprobeCommands": 23,
+    "removeCommands": 6,
+    "stockKoMismatchReferences": 27,
+    "builtinModuleReferences": 22,
+    "rmnetPerfShsReferences": 12,
+    "rmnetBuiltinUnloadRequests": 4,
+    "rmnetBuiltinParamLoadRequests": 4
+  },
+  "rows": [
+    {
+      "file": "etc/init/exfat.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/exfat.ko",
+      "method": "insmod",
+      "action": "load",
+      "modules": [
+        "exfat"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/exfat.ko",
+      "assessments": [
+        {
+          "name": "exfat",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_EXFAT_FS",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.qcom.rc",
+      "line": 727,
+      "command": "insmod /system/lib/modules/pronto/pronto_wlan.ko con_mode=5",
+      "method": "insmod",
+      "action": "load",
+      "modules": [
+        "pronto_wlan"
+      ],
+      "parameters": [],
+      "modulePath": "/system/lib/modules/pronto/pronto_wlan.ko",
+      "assessments": [
+        {
+          "name": "pronto_wlan",
+          "existsAsStockKo": false,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "MISSING_FROM_STOCK_VENDOR_KO_OR_UNKNOWN_BUILTIN"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 38,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules audio_q6_pdr audio_q6_notifier audio_snd_event audio_apr audio_adsp_loader audio_q6 audio_native audio_usf audio_pinctrl_wcd audio_pinctrl_lpi audio_swr audio_platform audio_hdmi audio_stub audio_wcd_core audio_wsa881x audio_bolero_cdc audio_wsa_macro audio_va_macro audio_rx_macro audio_tx_macro audio_wcd938x audio_wcd938x_slave audio_cs35l41 audio_tfa98xx audio_machine_kona",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "audio_q6_pdr",
+        "audio_q6_notifier",
+        "audio_snd_event",
+        "audio_apr",
+        "audio_adsp_loader",
+        "audio_q6",
+        "audio_native",
+        "audio_usf",
+        "audio_pinctrl_wcd",
+        "audio_pinctrl_lpi",
+        "audio_swr",
+        "audio_platform",
+        "audio_hdmi",
+        "audio_stub",
+        "audio_wcd_core",
+        "audio_wsa881x",
+        "audio_bolero_cdc",
+        "audio_wsa_macro",
+        "audio_va_macro",
+        "audio_rx_macro",
+        "audio_tx_macro",
+        "audio_wcd938x",
+        "audio_wcd938x_slave",
+        "audio_cs35l41",
+        "audio_tfa98xx",
+        "audio_machine_kona"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "audio_q6_pdr",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_q6_notifier",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_snd_event",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_apr",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_adsp_loader",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_q6",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_native",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_usf",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_pinctrl_wcd",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_pinctrl_lpi",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_swr",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_platform",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_hdmi",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_stub",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_wcd_core",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_wsa881x",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_bolero_cdc",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_wsa_macro",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_va_macro",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_rx_macro",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_tx_macro",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_wcd938x",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_wcd938x_slave",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_cs35l41",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_tfa98xx",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        },
+        {
+          "name": "audio_machine_kona",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 159,
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_wlan",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "qca_cld3_wlan"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/",
+      "options": [],
+      "assessments": [
+        {
+          "name": "qca_cld3_wlan",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_QCA_CLD_WLAN",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/hw/init.target.rc",
+      "line": 188,
+      "command": "exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/ qca_cld3_qca6390 qca_cld3_qca6490",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "qca_cld3_qca6390",
+        "qca_cld3_qca6490"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/",
+      "options": [],
+      "assessments": [
+        {
+          "name": "qca_cld3_qca6390",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_QCA_CLD_WLAN",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        },
+        {
+          "name": "qca_cld3_qca6490",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_QCA_CLD_WLAN",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/init.fpc1540_ko.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/fpc1540.ko",
+      "method": "insmod",
+      "action": "load",
+      "modules": [
+        "fpc1540"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/fpc1540.ko",
+      "assessments": [
+        {
+          "name": "fpc1540",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_FINGERPRINT_FPC",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/init.gf_spi_ko.rc",
+      "line": 2,
+      "command": "insmod /vendor/lib/modules/gf_spi.ko",
+      "method": "insmod",
+      "action": "load",
+      "modules": [
+        "gf_spi"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/gf_spi.ko",
+      "assessments": [
+        {
+          "name": "gf_spi",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_FINGERPRINT_GOODIX",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 16,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_ctl",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_ctl"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_ctl",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_CTL",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 17,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_core",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_core"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_core",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 18,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_ctl",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_ctl"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_ctl",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_CTL",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 19,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_core",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_core"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_core",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET",
+          "v1Value": "y",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 48,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_shs",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_shs",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_SHS",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 49,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_shs",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_SHS",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 52,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_shs",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_shs",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_SHS",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "CANNOT_UNLOAD_BUILTIN_DRIVER"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 53,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_shs",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_shs"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_shs",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_SHS",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "CANNOT_UNLOAD_BUILTIN_DRIVER"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 56,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_ingress_deag=N",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [
+        "rmnet_perf_ingress_deag=N"
+      ],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "BUILTIN_MODULE_PARAMETERS_REQUIRE_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 57,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_ingress_deag=N",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [
+        "rmnet_perf_ingress_deag=N"
+      ],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "BUILTIN_MODULE_PARAMETERS_REQUIRE_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 60,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [
+        "rmnet_perf_opt_mode=\"udp\""
+      ],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "BUILTIN_MODULE_PARAMETERS_REQUIRE_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 61,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -d /vendor/lib/modules/5.4-gki rmnet_perf rmnet_perf_opt_mode=\"udp\"",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [
+        "rmnet_perf_opt_mode=\"udp\""
+      ],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "BUILTIN_MODULE_PARAMETERS_REQUIRE_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 64,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_perf",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 65,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "MODPROBE_OR_INSMOD_FOR_BUILTIN_REQUIRES_INIT_REVIEW"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 68,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_perf",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "CANNOT_UNLOAD_BUILTIN_DRIVER"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 69,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_perf",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_perf"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_perf",
+          "existsAsStockKo": true,
+          "knownKconfig": "CONFIG_RMNET_PERF",
+          "v1Value": "m",
+          "v2Value": "y",
+          "builtInByConfig": true,
+          "risk": "CANNOT_UNLOAD_BUILTIN_DRIVER"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 72,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules rmnet_offload",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_offload",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_OFFLOAD",
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "MISSING_FROM_STOCK_VENDOR_KO_OR_UNKNOWN_BUILTIN"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 73,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "method": "modprobe",
+      "action": "load",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_offload",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_OFFLOAD",
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "MISSING_FROM_STOCK_VENDOR_KO_OR_UNKNOWN_BUILTIN"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 76,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules rmnet_offload",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_offload",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_OFFLOAD",
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "MISSING_FROM_STOCK_VENDOR_KO_OR_UNKNOWN_BUILTIN"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/netmgrd.rc",
+      "line": 77,
+      "command": "exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -r -d /vendor/lib/modules/5.4-gki rmnet_offload",
+      "method": "modprobe",
+      "action": "remove",
+      "modules": [
+        "rmnet_offload"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/5.4-gki",
+      "options": [],
+      "assessments": [
+        {
+          "name": "rmnet_offload",
+          "existsAsStockKo": false,
+          "knownKconfig": "CONFIG_RMNET_OFFLOAD",
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "MISSING_FROM_STOCK_VENDOR_KO_OR_UNKNOWN_BUILTIN"
+        }
+      ]
+    },
+    {
+      "file": "etc/init/slad.rc",
+      "line": 17,
+      "command": "insmod /vendor/lib/modules/sla.ko",
+      "method": "insmod",
+      "action": "load",
+      "modules": [
+        "sla"
+      ],
+      "parameters": [],
+      "modulePath": "/vendor/lib/modules/sla.ko",
+      "assessments": [
+        {
+          "name": "sla",
+          "existsAsStockKo": true,
+          "knownKconfig": null,
+          "v1Value": "UNKNOWN",
+          "v2Value": "UNKNOWN",
+          "builtInByConfig": false,
+          "risk": "ORIGINAL_KO_ABI_MISMATCH"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "modprobe behavior can depend on runtime properties, service triggers, and vendor scripts not established here",
+    "CONFIG_*=y and System.map do not prove functional hardware driver replacement",
+    "a module load failure might be optional and does not alone prove a bootloop",
+    "no actual boot, telephony, audio, fingerprint or charger testing"
+  ],
+  "next": [
+    "Review init action trigger contexts and fstab before any vendor init edit",
+    "Preserve SELinux and AVB behavior; do not disable security to hide failures",
+    "Audit runtime behavior of builtin RMNET vs modprobe -r and parameter passing",
+    "Restore-safe consent required before any device boot/flash"
+  ],
+  "notFlashable": true,
+  "phoneModified": false,
+  "sourceImagesModified": false
+}

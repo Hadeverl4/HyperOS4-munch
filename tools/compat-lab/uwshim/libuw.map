@@ -1,0 +1,10 @@
+{
+  global:
+    _Umunch_GetIP;
+    _Umunch_GetLanguageSpecificData;
+    _Umunch_GetRegionStart;
+    _Umunch_SetGR;
+    _Umunch_SetIP;
+  local:
+    *;
+};

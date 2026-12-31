@@ -1,0 +1,30 @@
+{
+ "name": "system_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "274cf0f5f99ce60bd3858bd46cdcff0a7b078b23ff21bc3f0381829455ce3fd0",
+ "sourceBytes": 854237184,
+ "outputBytes": 853843968,
+ "outputSha256": "ca8cb56e78c1231a25372f2b47e4d46aeefbcf896dbf1c36270292f557ed14fe",
+ "inodesBefore": 3701,
+ "inodesAfter": 3695,
+ "overlay": [],
+ "newDirectories": [],
+ "removed": [
+  {
+   "path": "priv-app/com.qualcomm.location",
+   "inodes": 6
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              56461a5b-8557-5abe-b684-429992ba57b4"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 56461a5b-8557-5abe-b684-429992ba57b4 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

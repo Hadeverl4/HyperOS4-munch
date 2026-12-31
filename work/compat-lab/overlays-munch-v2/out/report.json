@@ -1,0 +1,59 @@
+{
+ "status": "PC_TEST_OVERLAYS_TEST_KEY_NOT_FOR_RELEASE",
+ "overlays": [
+  {
+   "file": "MunchDeviceAndroidOverlay2.apk",
+   "package": "com.hyperos4munch.overlay.android2",
+   "target": "android",
+   "targetApk": "/cn/system/framework/framework-res.apk",
+   "priority": 3001,
+   "isStatic": true,
+   "fromStockOverlay": "AospFrameworkResOverlay.apk",
+   "resources": [
+    "array/correct_brightness_video",
+    "bool/config_allowAllRotations",
+    "dimen/CameraCircleBlackView_height",
+    "dimen/CameraCircleBlackView_radius",
+    "dimen/CameraCircleBlackView_width",
+    "integer/config_screenBrightnessDim",
+    "integer/config_screenBrightnessSettingDefault",
+    "integer/config_screenBrightnessSettingMaximum",
+    "integer/config_screenBrightnessSettingMinimum"
+   ],
+   "kiNamesWithStockValueNotInCnTarget": [],
+   "entries": 9,
+   "configs": [
+    "values"
+   ],
+   "sha256": "8b2b938156aadd08d94316736ae339bb73e06d6a435ed374e4c178394c8bd924",
+   "bytes": 8530,
+   "valueMismatches": []
+  },
+  {
+   "file": "MunchDeviceMiuiOverlay2.apk",
+   "package": "com.hyperos4munch.overlay.miui2",
+   "target": "com.miui.rom",
+   "targetApk": "/cn/system_ext/framework/framework-ext-res/framework-ext-res.apk",
+   "priority": 3001,
+   "isStatic": true,
+   "fromStockOverlay": "MiuiFrameworkResOverlay.apk",
+   "resources": [
+    "bool/is_dirac_supported"
+   ],
+   "kiNamesWithStockValueNotInCnTarget": [
+    "array/config_hbm_backlight_levels",
+    "array/config_hbm_lux_levels",
+    "array/config_hbm_nit_levels",
+    "bool/config_nightLightSupported"
+   ],
+   "entries": 1,
+   "configs": [
+    "values"
+   ],
+   "sha256": "b98ce8a725e4ab72975293a75b46439b5432d9a48525623749abbe33c7e108aa",
+   "bytes": 8530,
+   "valueMismatches": []
+  }
+ ],
+ "signer": "self-generated PC test key (work/compat-lab/overlays-munch-v1/key); NOT a platform or release key"
+}

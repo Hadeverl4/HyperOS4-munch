@@ -1,0 +1,1835 @@
+{
+ "name": "system_ext",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "7fa8c73628cef944978502307743e672cbc8fa71b00e9e3aae4c070eeb1e640a",
+ "sourceBytes": 855916544,
+ "outputBytes": 856018944,
+ "outputSha256": "93ac1289e4710ec08e4b286a0a2ac835a8f7ea6487b58ab41eb3294d73728a23",
+ "inodesBefore": 3691,
+ "inodesAfter": 4143,
+ "overlay": [
+  {
+   "path": "etc/cust/ab/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "088a63c1e81a1fa9db02ed5e120b330d9db40561c9212c6608fed90b8349850b"
+  },
+  {
+   "path": "etc/cust/ad/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d38fc9216d29989a6e9ab61d2170e0a5c0082d99a16bef90eec0116a303cab9e"
+  },
+  {
+   "path": "etc/cust/ae/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "97b2f50f2b60e059dd8db4f1896c5422b63df89f10bf19a57f59d1188748a8ab"
+  },
+  {
+   "path": "etc/cust/af/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8297735fac903c93db84fe625dc17232d7316ee8f22c8e986a397f78b7320796"
+  },
+  {
+   "path": "etc/cust/ag/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5e4509e93b12a8b3d3f5e8cea5f11a7e673f1ff23e4f6e7d2bd3f8a6bd51f8b4"
+  },
+  {
+   "path": "etc/cust/ai/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ca14c78307271ec71fc27a95e412df16d9ca4d5cbcde059d816b0483a39cda6a"
+  },
+  {
+   "path": "etc/cust/al/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5d00dda9dd3ae56a960bfa692499f828d47251105cedcf3d12d57efa6173c1aa"
+  },
+  {
+   "path": "etc/cust/am/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "efdb83e0cc63c598f0f1c4fd35aef0542f736d2dedde83e5df5a7375d0f1f538"
+  },
+  {
+   "path": "etc/cust/ao/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e3b4461286863e0e3ec8a139ca56999e87369d604b31d6a25e192389f30374f0"
+  },
+  {
+   "path": "etc/cust/ar/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6eba3bca4fbf2a6e978ecd19c4b16c9d28eba23d2bacef2812356f5c0c165594"
+  },
+  {
+   "path": "etc/cust/as/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fd3d631db4b7802c04d53fbf6cc1642731eb1aaa9f5156e8deb8aa3291d39f8b"
+  },
+  {
+   "path": "etc/cust/at/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0cca3f001eca04df5e36f5f260950682435a3d348499ac7d1c9ad2ca7dafdf47"
+  },
+  {
+   "path": "etc/cust/au/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e83c2be601ac87b10fbe7cf01f989f2fdadcafb042b123176c7aa109b2b92b2b"
+  },
+  {
+   "path": "etc/cust/aw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "07b49c396dcb79d8f4b7e97ac4e47b53c88ffca4ab031c7951b95023f5bd0ba1"
+  },
+  {
+   "path": "etc/cust/az/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0f44cb84c03bcbf2c31c038e23210603f8ca20c6f410596a6c0bd2e7f7fc9462"
+  },
+  {
+   "path": "etc/cust/ba/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3d1f370cad3ccacb7ef337cd4611b0980b300ae514e8768e7295067ddd85dd01"
+  },
+  {
+   "path": "etc/cust/bb/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4a5fca6a1ff7bc58909b5bad7585d090270362ad94c586f8ede38f225688f9d7"
+  },
+  {
+   "path": "etc/cust/bd/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "70d99adbf1094e3057afdeac23ca2f5b27096472d94ee5b7128a8b9b7d852978"
+  },
+  {
+   "path": "etc/cust/be/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d2c89cb2223f6525f1fe7419f141924c8258ee9d71b1f9251f2bff97bb5aa73e"
+  },
+  {
+   "path": "etc/cust/bf/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9e5b9739926a649b1f11b3abdefabe6a37431e8cc872b312f0f84d955551f5fa"
+  },
+  {
+   "path": "etc/cust/bg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c25e82ea1fb4e1239968678ba0ca225794103f2ecd9795f59aa99b6bd41aa65a"
+  },
+  {
+   "path": "etc/cust/bh/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "93408f07d4d9f2516a4b229e2e2a71ab86f70304898339e40637f88c928749fb"
+  },
+  {
+   "path": "etc/cust/bi/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bc7dcfb46f0aaa79db1d36c02f26ee8657a2862f241a38553e65508c074fce77"
+  },
+  {
+   "path": "etc/cust/bj/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d3282e15df6ba5db4534632f2d6e3474b077e145c8c7ba3dd3cc441402df8d44"
+  },
+  {
+   "path": "etc/cust/bn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e0bbad54408dedc1c1497ab1a9674ac204d1aa65c19113f3a385e148bc1c9a86"
+  },
+  {
+   "path": "etc/cust/bo/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d3b682de36e41b42a88a9f3221886785e98cb02693b2cf3c4c84b435556e1de9"
+  },
+  {
+   "path": "etc/cust/bq/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "15a7adbe2d1db5d0ff1d2eb7edcf192ffd67930643c6d7b38c527da10806e747"
+  },
+  {
+   "path": "etc/cust/br/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5c5e7e73175adb0dc875f91100de1bec07f78bcef7580d6250ff6e8c73e8a9d8"
+  },
+  {
+   "path": "etc/cust/bs/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5d98d82903e802da141468504c9f01821d40839b57c4c538bf08a406b7185a46"
+  },
+  {
+   "path": "etc/cust/bt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bb995fa507da1af893d18e9fc1029a13d58128f3dedf4ae5d5f9bec2d852ccc9"
+  },
+  {
+   "path": "etc/cust/bw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2a20ede6b30af1361155304e041c33a1a7c3bd9ce47373655c07a56de0b55219"
+  },
+  {
+   "path": "etc/cust/by/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fdfe9ca7d82eec69a9de282173fabc804fba6176be1b42e68e493339c5c5fd88"
+  },
+  {
+   "path": "etc/cust/bz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "646f8aa58035f8f69c080f0bd4250d9601962b23b5d920032fdbae0697a2fdd6"
+  },
+  {
+   "path": "etc/cust/ca/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d23729ee40b41ac73f25641702b8e36d29edd837c9386b784ec5cfd8078be0a1"
+  },
+  {
+   "path": "etc/cust/cd/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7b3982de580e5d1244b9ff74e5ab43ce37c0ca1e1dee4ab0118261ad7c7fa328"
+  },
+  {
+   "path": "etc/cust/ch/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "90e801237a8597daa4663af8303a8e45ee8e7ad53258ea80c8bab97f61d11693"
+  },
+  {
+   "path": "etc/cust/ci/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "23e9494255c55a8373094ae2823f98ead681d8a93f7d6e44326c18b749d38079"
+  },
+  {
+   "path": "etc/cust/ck/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e6a8a97908772f3d4fe4cd5328749c7c63af17e397da1272fe50d6a9f5a8c5f0"
+  },
+  {
+   "path": "etc/cust/cl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "164eeeeb5376577a887179dcde1609f10093aa7eb009ac2ca570c87190fb2212"
+  },
+  {
+   "path": "etc/cust/cm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "369bfacb5b0c52078c50977f9631307f478a752302823d2ef6497bed89434c6a"
+  },
+  {
+   "path": "etc/cust/co/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8fa7fa3f5fdd599ff264a954b37f6eaba4f1cd9c346c82cd05efdf9d9b16a25a"
+  },
+  {
+   "path": "etc/cust/cr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9513c828102a008828b291690ba1170a407132e0bb0eb99f274483826798581f"
+  },
+  {
+   "path": "etc/cust/cu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ded8f596816a094e4bb246cbb3da3faa7f98eed1836e933eb868bc2b56f2ae93"
+  },
+  {
+   "path": "etc/cust/cv/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "478598a9b70f0f6042ee82a1b103ffe7593fb0d720807b070096020d861cb790"
+  },
+  {
+   "path": "etc/cust/cy/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8aa0afa52663ec96168712094486046068116281f7a3e71cbc5e2e21fcd09439"
+  },
+  {
+   "path": "etc/cust/cz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "dc8a6c2739cd18f3507524ff8775a9dc017d1b1ba17acfb590e8819fad80c344"
+  },
+  {
+   "path": "etc/cust/de/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9e4054a88857f1c4e5f1bf469e320c9966a86e0fb199d52152c1f2f2ffbaa5b2"
+  },
+  {
+   "path": "etc/cust/dj/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3adaa9b32b88eca5bdbb72db5fc485dc0a0baa49c7959e5dcc85c64e9b819ab6"
+  },
+  {
+   "path": "etc/cust/dk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ffdb1b472a6a55a817e6ce526d62da2137d1daa61f35dd223662f753d5ce0048"
+  },
+  {
+   "path": "etc/cust/dm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d418cae68cb5e02575f15a0310de4a43a7e57d565ca5f363266ccfbcd7b2315a"
+  },
+  {
+   "path": "etc/cust/do/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "21d8772ec1fbd19a01e7da30b76714bc6f8da931ac9fb0c2bfdbf70cd17b50f6"
+  },
+  {
+   "path": "etc/cust/dz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0e40414b502bacfcf504517114f165739907fa7fa13ec677fdcb012f6cc3536c"
+  },
+  {
+   "path": "etc/cust/ec/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f06d1ac4336779ead17f82fdb7cff9087d18e94d7d072fda0c44eed063f9ead5"
+  },
+  {
+   "path": "etc/cust/ee/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f53887c2ff1411fb8aadba40db90f2e06ea9bf1c4c52a41e07532dff5277210e"
+  },
+  {
+   "path": "etc/cust/eg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "99204956ba834026fb7443ee4ee4e2225292df62e55ce2852902381fbde7c875"
+  },
+  {
+   "path": "etc/cust/er/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ae9ff8bca51fa52df454ce00bb6e6365443e656555d98b6a2a59d819fd669477"
+  },
+  {
+   "path": "etc/cust/es/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "de14bb23a909ead450ba9d99ae2e72839f23d7ded2f4a736154e6cca181266a4"
+  },
+  {
+   "path": "etc/cust/et/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f889283b1612fe5cf7c98296da036191c6bc194d8afad81b621215a2fc328fab"
+  },
+  {
+   "path": "etc/cust/fi/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "464d9f097294f5570df5123b4e379b66efe95a4c50f06cc30f14062b9bfefd66"
+  },
+  {
+   "path": "etc/cust/fj/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6bed1919c974b5c2e1167f9441d86a4d63c05e42aeb9a1c7f65e471630bac0f6"
+  },
+  {
+   "path": "etc/cust/fk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a10645743238a0dd6f50f4b9d1b1577605090ef784b6063f14050fdf99d9f068"
+  },
+  {
+   "path": "etc/cust/fm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1674552d5faa16960009d7e2094666951195d937e03f719c3e3e56799ffe0ac0"
+  },
+  {
+   "path": "etc/cust/fo/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a280db8cd8f9401d49907b5f2e68a9c986a6a935a31ca6f91e95e1023e0f375f"
+  },
+  {
+   "path": "etc/cust/fr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "819f6be7a5be858493c3a8e730b97c1f15c3e4f2af1900e23d853be4a3e20bbd"
+  },
+  {
+   "path": "etc/cust/ga/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f3139f8b9223c9465469fa7591225ea4871082ba32a3bccb6ad21e42b01e9e74"
+  },
+  {
+   "path": "etc/cust/gb/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "134c757a1cbb0a9b159699e22aadf1fff354e6be735fc8e23249f231ea43fcdf"
+  },
+  {
+   "path": "etc/cust/gd/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4fbc9c4cb1a5cf5c20a51763c64303d3139e94600911c2d3113ebf0e30897f2c"
+  },
+  {
+   "path": "etc/cust/ge/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cbcd7d16e5186ab9e937ee84dd7d90811bb2e1eefac6270aadaa21b1432c9652"
+  },
+  {
+   "path": "etc/cust/gf/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0dc7547b8d49e0f2d712776c5d44a411c71cf9ae32df3b5e804f5aba23e01d2e"
+  },
+  {
+   "path": "etc/cust/gg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5f316c8f8c28b34cb587ae190920470aa28454fc7d9a4208b4ccdba509c1adf4"
+  },
+  {
+   "path": "etc/cust/gh/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e609571f623b2d1574063457918a1122cb6ca90d71f76444697ef35fe351da96"
+  },
+  {
+   "path": "etc/cust/gi/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4b6c3a7b4b201e24e77fe78374bbf60cd17393d16218cb0a27ba6c0adbf536d6"
+  },
+  {
+   "path": "etc/cust/gl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6a125461bec89be4ce13ede5c5211389013dcf5dbfb24c5765689d1354dcac2f"
+  },
+  {
+   "path": "etc/cust/gm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "85ad4345aefede7c28eefaeb5368c1983deaa815a9f3b79c8e907d1b8468949d"
+  },
+  {
+   "path": "etc/cust/gn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "45f0bb9806940b05ab701bc34397f8666fb8ccaae3e1474c2ba0aad3657714a0"
+  },
+  {
+   "path": "etc/cust/gp/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c2c1bd55fd3df396f997ff156fccb401138dfec29e8b0cda6912b3129d4deb60"
+  },
+  {
+   "path": "etc/cust/gq/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "97749da0d792522288b22a4995cfec1110d9871e0db5263cce1af55e0b58a40d"
+  },
+  {
+   "path": "etc/cust/gr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "eb2ab581fcecccda2073292adf9c94d749638a370fa169e657edd15f5e6d8324"
+  },
+  {
+   "path": "etc/cust/gs/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "af7069591939739142875f2ff3a33155793d708402b0cede4ee43c6c1e1a2a83"
+  },
+  {
+   "path": "etc/cust/gt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "157e50990ada7743cf4721a1e3f77f8e0f3477716c59305c17de30f726d41113"
+  },
+  {
+   "path": "etc/cust/gu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9a867a6b13304ddb2dc4c175c6ed9288e74b99e59375fcebb870db1462d2bfea"
+  },
+  {
+   "path": "etc/cust/gw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4519023398da56635376c30cf9997526c2745c79e5325a995c34c18ff1d5c947"
+  },
+  {
+   "path": "etc/cust/gy/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "881a566248548ea24a6afc7c0baa382c0998bcf891f6e7b352d91f64693a5fed"
+  },
+  {
+   "path": "etc/cust/hk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1e3d8c6c396c6b7e34da637c73c2a03fe43ad5638e79a09ba2548ab4b49b64cd"
+  },
+  {
+   "path": "etc/cust/hn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4033e55bea4278de6ac820674a06e0fbfe4296240e594dc75301d8c0c15768ff"
+  },
+  {
+   "path": "etc/cust/hr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a9f40d8f4923c1e61ae1086b286627a98a0783a76a6c651da181d8f921a9d8e6"
+  },
+  {
+   "path": "etc/cust/ht/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1e325065fd01190b3e0bf79ec8dff976971132ca8f06e39cceae5e8774948a30"
+  },
+  {
+   "path": "etc/cust/hu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8425331e725f4879a0532e6ce370c2739bdad855c8db1cb47d894da192fabb35"
+  },
+  {
+   "path": "etc/cust/id/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "468a764973ac4a18bafe5c8ab844177550d1ee76d8d78af95593ed50648777c2"
+  },
+  {
+   "path": "etc/cust/ie/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1336746d1b5c637cc9ebfc53f7d9eadd21a278a0c988893bd020368e4c659383"
+  },
+  {
+   "path": "etc/cust/il/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "eba065fe9ddc0c43d7f565129d8d489af328f459e607bfa099c4aa527739bbb8"
+  },
+  {
+   "path": "etc/cust/im/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3cf7056d8f7dc50c082d6f00ceda2f488b5350fb4f7f65d8d52c4b67e03e0a1c"
+  },
+  {
+   "path": "etc/cust/in/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "81dc6183187bb8ebbbf5282ea21fb1a0daa22a30afcd0ef3b78c7db348fc6fb5"
+  },
+  {
+   "path": "etc/cust/iq/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d6996f363996b510aaee65afb97111e458675f63557b7e8b58a3b9ba7ae2c7d1"
+  },
+  {
+   "path": "etc/cust/ir/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "061e8a599df0f05c43f5a10fcb0f263ed41339c69b57b76ca479eca08f55604b"
+  },
+  {
+   "path": "etc/cust/is/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b4103dedabbe1de20bd1c7eeb0e65390a945454bb74039136bf9c31529b63a59"
+  },
+  {
+   "path": "etc/cust/it/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fa293e07a2d118f401fdc50bef7bad3d4b98ff0990d6d59baef688a581dc1fdd"
+  },
+  {
+   "path": "etc/cust/je/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3d6c1b4893a10b93deb3dac2fd2363a7a2c9b4c5696a35a32e699fe6960a72e9"
+  },
+  {
+   "path": "etc/cust/jm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8002700fc172d3f682c9aff8d724caef9a9489ab7f08ee3bd7b3f47b87877108"
+  },
+  {
+   "path": "etc/cust/jo/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b7026c954650171398caf6d99e9a82b23bc65b0b3c82481bab0d34da9d8493b9"
+  },
+  {
+   "path": "etc/cust/jp/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2e6a53920a5c6e532a9c1f249901b0cdb5d473b58c0f10e4457d01d3495be1f7"
+  },
+  {
+   "path": "etc/cust/ke/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "dea575064bb6b7cf7022ab7d551523c30d38d3f289d455598c1d979d3a32e8ca"
+  },
+  {
+   "path": "etc/cust/kg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bf4ca4cdec8288809aa3c7608a32ca3b52314de3a36dade302bd5462e316d9c2"
+  },
+  {
+   "path": "etc/cust/kh/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fee5153f00f96d264b7428209547f9d3695ba172b93da89bd1751ebcc453bcbd"
+  },
+  {
+   "path": "etc/cust/ki/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4c4b8f9b20d1b2b8571bc255dbed9f334b4d6616ba48e563094909e210c276f2"
+  },
+  {
+   "path": "etc/cust/km/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1a2aa111884954b7c3e96ac9489c2bd3f170f57ef1621a1ee1fc03341e693b48"
+  },
+  {
+   "path": "etc/cust/kn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "13596b38118da66b195651e0fff3dc2aba859646fa93d908e6fc5ddaac1855bb"
+  },
+  {
+   "path": "etc/cust/kp/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "25d8b4130002cf620ab54ef29cc5b7f917ef38f5857f9d0a84fb2a453ff39e56"
+  },
+  {
+   "path": "etc/cust/kr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "84d2212299037446ad3f7dffb64dabcbba36aa4ce81dc3ffc39a0dc235fd452e"
+  },
+  {
+   "path": "etc/cust/kw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c24cf596ee1dcfe20227d6f9a518c5ff0a90b2429d1a4e809ef5a4455f53732a"
+  },
+  {
+   "path": "etc/cust/ky/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a9237492767b26aa9c2a2c15f6fb90829496d6f1670aa8ac7b62c6821faea730"
+  },
+  {
+   "path": "etc/cust/kz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2f4530353ed4aff9d889a4d77ac92ccc8fcb1a730b9eb20e805b69a3bd7eb28d"
+  },
+  {
+   "path": "etc/cust/la/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0f016f3a4d12bc53e4ba2aae7a594ef80ff54e8e5475136cbffda41bb98ccc5a"
+  },
+  {
+   "path": "etc/cust/lb/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7e6378ed1d197b25feba9201c2c013fc462ee0f8608682ce21e67c619710aa24"
+  },
+  {
+   "path": "etc/cust/lc/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ab9b5b710e4c4e776dd8dd907bc815a3d9825df4fcb35560ca32840b83522e81"
+  },
+  {
+   "path": "etc/cust/li/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "317aeaf3c91008422a0fa028a04e50a10e657b0c17e6c57fac578dfa4a4264d9"
+  },
+  {
+   "path": "etc/cust/lk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "abcaff717d40339cb84a8f84a152eb51a42b5bf6c04817dd668c8d2391a6b5f7"
+  },
+  {
+   "path": "etc/cust/lr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "631686a997cf9b40ad2e49ddf3a3836be016d1b696a340ba06abe4d85eaf1cab"
+  },
+  {
+   "path": "etc/cust/ls/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "753e0519581109576a24e77166e7968a633920a1338b3124eedd476ebbd5c067"
+  },
+  {
+   "path": "etc/cust/lt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1f2dbf54130980808538eff5c50b9f0a79d3dc0acde40396444f6527e27ea2be"
+  },
+  {
+   "path": "etc/cust/lu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c2d2299856a5de8d2233806a16694248f41de639d0f656b9b66eb91c4e85dd44"
+  },
+  {
+   "path": "etc/cust/lv/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "539ec5b4bb74a9ca3bf66581237399b3c6bc5ecee3be8dbe0a5986f1d1ee4941"
+  },
+  {
+   "path": "etc/cust/ly/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f2850a0e9abdaaf262f858671da10ed8c158ddecd99b1d4dd9e365c464f9482b"
+  },
+  {
+   "path": "etc/cust/ma/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4b05723cdb8956a067a11fe6250b611ce859d257e22469285fe5e1b513ac8e47"
+  },
+  {
+   "path": "etc/cust/mc/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6dab6e44d37f48bec39cc417dea41f8050273eae58369392bc9a4b23433c0349"
+  },
+  {
+   "path": "etc/cust/md/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0dff674974c06d76e4d89c3067c0ff31104e8dfd97a72d7ca9cbbcb84297ea11"
+  },
+  {
+   "path": "etc/cust/me/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "be246e79e3593484b1b11fe1755f2b5a5e749bd5d60f99800f25631071b43705"
+  },
+  {
+   "path": "etc/cust/mg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bbc1f65681e0716272e03f207cb2fb247f8b06f7b210456f464d2e5a3df4768b"
+  },
+  {
+   "path": "etc/cust/mh/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f5c28df9fb1be05c58a28519b010fd48bf432582af3fe0654169f07f83192233"
+  },
+  {
+   "path": "etc/cust/mk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1143b0e3f75164ae5e9f5f0bf835348f3040d580da878926e845f0b3a3266139"
+  },
+  {
+   "path": "etc/cust/ml/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4b642d7335baac7e5d9c3d7978a39fbc5aef62b88655641c9d5926b336fa6f00"
+  },
+  {
+   "path": "etc/cust/mm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "446da3a0e95c173c1f80a9e54cec1fb36edffb849c876c7b8c690dd3a4047f55"
+  },
+  {
+   "path": "etc/cust/mn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f01d7c301d075b8529435975444b5a88d325b26e13bec4f7254db1a495d1b73a"
+  },
+  {
+   "path": "etc/cust/mo/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f92c72dfbffa3791de28db1234538f998a49cc702e077f56210d92e8842fd93d"
+  },
+  {
+   "path": "etc/cust/mp/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "747a66372998386b94afa918c03e7956ef6fa92e990e57af7cf41416e606c971"
+  },
+  {
+   "path": "etc/cust/mq/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d3e399c23e587a2402f3f3ab9e4b2bb9c7ca4683b6888f9c56bc439bbdf36dac"
+  },
+  {
+   "path": "etc/cust/mr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c64216e3f84ceddd88de2c949c8b81706427ba18005999098ae46a5a02d54d53"
+  },
+  {
+   "path": "etc/cust/ms/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9848773e6a9f2f1a3f6e65fa9dcc7954e79cb74a9340c35421f535314c8fcd1d"
+  },
+  {
+   "path": "etc/cust/mt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2693789b2e5d9538746a966627e9f4320fbf8308804e91af6da805f36214b46c"
+  },
+  {
+   "path": "etc/cust/mu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "16ae4051891d5ad1ecfef670db1a514d1e2af8f51f56a4c236c467c710da58dd"
+  },
+  {
+   "path": "etc/cust/mv/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bdca1c7a34e439d8305921b85b263a811f11f86c6d64cae8e0d222ca2d3e4f81"
+  },
+  {
+   "path": "etc/cust/mw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a030730e17fc429407daf77c04ec58944b3d6edb25c52a6158aae594df3c378e"
+  },
+  {
+   "path": "etc/cust/mx/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "433a98777d8af1cdd2646c98d6428a944bfd64acdcd6d85c1dbc919b328b42b1"
+  },
+  {
+   "path": "etc/cust/my/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "89c62e18928c48caba7b24677adeb7e066d838c6df093a6cd3f00197e60c1baf"
+  },
+  {
+   "path": "etc/cust/mz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "62f6f655ad7d97ff1fc44e1f378eeca5a4013315a5f5442cc5295dbcf0761a2a"
+  },
+  {
+   "path": "etc/cust/na/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7dfc106e13a708b68dd3d17a0805466cd1789d9844b64593bcfb75afdd5171d6"
+  },
+  {
+   "path": "etc/cust/nc/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "42e42d1b4796b5f465883cb805ab321573185e9f97b29cbbc5addc65d741417e"
+  },
+  {
+   "path": "etc/cust/nf/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f29541a73381bf77426ad8528a33b42720f7101e61165176c8ee5713c7ecf803"
+  },
+  {
+   "path": "etc/cust/ng/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "dfdbdd2fcf179974262579e22849381bd7e09f83cfbb416871eb5bdc60b543b6"
+  },
+  {
+   "path": "etc/cust/ni/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0fc6223998d59120a7a5bc6b5d64a787549b101d4d619c91ec10056f218b7357"
+  },
+  {
+   "path": "etc/cust/nl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "226d9a722d876a134652f33d15c3ef8959828d185b74d1f76cdc6dae51e4d64d"
+  },
+  {
+   "path": "etc/cust/no/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "952e4de33d9942fed732695ed0925420d390725dca3f4e26e7f0c7dbcad754e8"
+  },
+  {
+   "path": "etc/cust/np/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f3f2e10e57c035f130e1f0ceb58640e729061cdbad2d0dd8b0aae0ca79b25eec"
+  },
+  {
+   "path": "etc/cust/nr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3928bde8393a9e7c54fef79c154aebc330fd33475c06d173e3b2dd387158f30d"
+  },
+  {
+   "path": "etc/cust/nu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5591d7addedbdde8a29ce2ef014e250ed065d284b62383f8e83cd03f270dd7c3"
+  },
+  {
+   "path": "etc/cust/nz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f81f95b4c0fc8a45e30e112ab4c9a9d69b2c18b9cd45fbc0c956a98bf5651d62"
+  },
+  {
+   "path": "etc/cust/om/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "dab49e520eb52c0e9c5ee31e1b6fe0c2e0a7cb73d6f64e26d5b371da04ddb387"
+  },
+  {
+   "path": "etc/cust/pa/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0eeda75824528599b578db636eda7ba6da23e6be9a3555c4c949d58754f669d9"
+  },
+  {
+   "path": "etc/cust/pe/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3f57c0bc6717883a69650e6853252e331fef42f1177f16b1ac64172062bc6067"
+  },
+  {
+   "path": "etc/cust/pf/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3fa7882b0dbac8b471bc2f0255f18677b0fd41ede1fde1308bb6f3d066b0b1bd"
+  },
+  {
+   "path": "etc/cust/pg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "398fabb863ede39ab7bfc91a0f788069965162df5c0039a1ef1062e085257ce2"
+  },
+  {
+   "path": "etc/cust/ph/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ee0defb44873b44071c4cc93022e6af5d6c260e2122bc990c6d0f47e522040a5"
+  },
+  {
+   "path": "etc/cust/pk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0d0e2b005f25eb8fa532dc252ec4e0360e1b875cceff499e14f5023bf21fabd6"
+  },
+  {
+   "path": "etc/cust/pl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "581a302d14195702c6f2548ed74de3495e39ce30ff5634a71aead9a4c0b5cafa"
+  },
+  {
+   "path": "etc/cust/pm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "03833985fc7b09316a9694afa3977cc7292413be742f44ec1eb3b9fe271e9d5a"
+  },
+  {
+   "path": "etc/cust/pr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9ca2bd0f0b61a94867ff97c0c281c1d8f7c022621fa97da22393442d452422ef"
+  },
+  {
+   "path": "etc/cust/ps/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6a2afc041e1e385353295f19b56ce33dbcfb18d12b94bd64165aee8cdb1230c0"
+  },
+  {
+   "path": "etc/cust/pt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "628198d02eddb0ae870dbe56b9d61f3c15efce3a65c18049860db13a6dc69488"
+  },
+  {
+   "path": "etc/cust/pw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "67705d9d6ce90d543e40f7c0197c45661d1d475f7f9214e4e90a06de4dba37f1"
+  },
+  {
+   "path": "etc/cust/py/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "56da5cc4602e93e38787be7db62a3811712b85846596293d7c81337ae8519a3a"
+  },
+  {
+   "path": "etc/cust/qa/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a261ad7bcaba6d7416cbf3a492d54bb81f75f98e95b5efa74349f0665c970adb"
+  },
+  {
+   "path": "etc/cust/re/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "78c1abd3950cdd7cfcef177a540d7ba6010dc870eb23075a90dffc6bc57dd983"
+  },
+  {
+   "path": "etc/cust/ro/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "cd29b52b6e50afe4adfa76479e50481ad47413f1ea255c80cfc0e267f346a2ba"
+  },
+  {
+   "path": "etc/cust/rs/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "676068e1f5f5dac9e2c1472e28a9b901cee904d70a503e6813c702a526a935b6"
+  },
+  {
+   "path": "etc/cust/ru/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "db3976f6c858eaa064d70383abbc4b1fbd7914519f3043b512f672ac28be6a6c"
+  },
+  {
+   "path": "etc/cust/rw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b8f6373bbd319cef2617c758ac2501fb5222e9419dddc6af3bcda7a8dc188383"
+  },
+  {
+   "path": "etc/cust/sa/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4c5affd912bb58d53df1d444401d1ac553c32c7ee9f01f7faa0e67ecebe07835"
+  },
+  {
+   "path": "etc/cust/sb/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "460933a6067309afa87b57a4ff602c173643985f8a752c7598343a498c671144"
+  },
+  {
+   "path": "etc/cust/sc/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a19aeaaacc7be04bac8d4d9b306f78920ad73fe3dedd918527fb0a34cc60d98c"
+  },
+  {
+   "path": "etc/cust/sd/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d79c434b48c37fa6040144a2c8facc8affe26de76d7f1b0680dbdc4bb3ba07c2"
+  },
+  {
+   "path": "etc/cust/se/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f89d55b30e4a93831559ae8a20117fc04cd8a9f92302c53d8d1c84ddbe5938b9"
+  },
+  {
+   "path": "etc/cust/sg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "61de334e0a15538408a0ecc96e39ba656ae8c47bf8259be686f523c4066c9e54"
+  },
+  {
+   "path": "etc/cust/sh/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "81b0c30dc00e1936af1dbc4fbac9372d560657caedbe5f974e5a63198eaf099d"
+  },
+  {
+   "path": "etc/cust/si/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "45934e0b43619e0b4f6594793bc1bb9f5ef9672a973fd9034f51393fdadb616d"
+  },
+  {
+   "path": "etc/cust/sk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d7f0601f1ae72d036116cd86b9c6ac5998c097a653f742faa7fc6860a4ced8f7"
+  },
+  {
+   "path": "etc/cust/sl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bbfed88dd3473cd444d71a76d00a37bbaff61d30614102cd669812a56665193a"
+  },
+  {
+   "path": "etc/cust/sm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8ed5ed47739f084e05e664c907ae799018e90f1343ae16b863601013c039e9d0"
+  },
+  {
+   "path": "etc/cust/sn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c7c596ca47459d1fc81689a5de4bd87daf510c00a9c8057fdf3fc6d6720b66a7"
+  },
+  {
+   "path": "etc/cust/so/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7644de490f899b8d7c7594ca643de4310c6db44a02bab59cf6cf42057f8b603e"
+  },
+  {
+   "path": "etc/cust/sr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5641266f8da7124707407f667fb77463e08d7811cb5fef0a3dd725c214474fa8"
+  },
+  {
+   "path": "etc/cust/ss/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3b93a1eb709998b3931380f5297afed8f3f8b26ecb1d486946570eea60eead1b"
+  },
+  {
+   "path": "etc/cust/st/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fe1e0cb4dfedd800d80e1cf52c3c86347dd761b7a87c1c91383dff35ded44258"
+  },
+  {
+   "path": "etc/cust/sv/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b05a7b32cc612776dc601196e1028bae9f894b26a494cd58fb455ca65085fc3c"
+  },
+  {
+   "path": "etc/cust/sy/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a340d4f4a8c17a4ae3dba16026842b733dedcd48a26a9bbe84b8dda5513d6a00"
+  },
+  {
+   "path": "etc/cust/sz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "40248b6fa5469bd9b067f8b107491d287a0c838c64f0fd315a1143c2a47bbc9f"
+  },
+  {
+   "path": "etc/cust/td/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ca7eb9fd52c2c8682c91522772baa95840b9ebdaa6f6ef3316751f61508f3b37"
+  },
+  {
+   "path": "etc/cust/tg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8f3a02ffb0581b356e0ef7d8ef3c92d719a15072b4453c88379e09863169e8c1"
+  },
+  {
+   "path": "etc/cust/th/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "67b7d130ef247bc34a493ecedd35cf016737b5dbf676b2ad47de92fe58fcd592"
+  },
+  {
+   "path": "etc/cust/tj/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2a9a4ab0e26ac154ec53ea2e1254a7580a087079d7a0b6bc0f4775f0e7ce35a7"
+  },
+  {
+   "path": "etc/cust/tk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d8fb1e16a7646aae58800101057efeeb681996dc0f48cc78aaf952110ac43f26"
+  },
+  {
+   "path": "etc/cust/tl/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c9f92570563ec66b056afb42dc1e62af29cb9178e45f5e5b258e5f75066d6fd0"
+  },
+  {
+   "path": "etc/cust/tm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8fa9a0316a070de38ea4f100b0932da86cac403599996df11cb3b106da57ee3b"
+  },
+  {
+   "path": "etc/cust/tn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "04e411c2a7124ca885c6f6b6d4b4b8b9d0dd588e1f71b820304c8a70593085ce"
+  },
+  {
+   "path": "etc/cust/to/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d02501c8a31a20772e5a17d249dbee0d6fbd4633200d91153f6637e1d88b2eb8"
+  },
+  {
+   "path": "etc/cust/tr/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "241c4e0da363bc460189d55575812c43b2a4b97b50b387e116f24e2231537cbc"
+  },
+  {
+   "path": "etc/cust/tt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "547692e744f94788b7c0a8bbfd635f935c503d212789214e16046fd3dc9959ba"
+  },
+  {
+   "path": "etc/cust/tv/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "81351fb96df4a0028676c1c3cba75fa2450307b4f28f2713d623303b35787389"
+  },
+  {
+   "path": "etc/cust/tw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a78408bae44a0db13ce9a73bc30bd3daad8e6f68faf90d3db9910f35dd76b5d5"
+  },
+  {
+   "path": "etc/cust/tz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "21bca5bd0ee294bdff010f7f039a8ea9237ffddf67dc995530edd691a28f2688"
+  },
+  {
+   "path": "etc/cust/ua/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bef68c245b1425a208ba1d80d5be169887465a361c3b194d8567400205ceeb52"
+  },
+  {
+   "path": "etc/cust/ug/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ffa5a65bbdb51107d8fed79619d6cc877c282a2a959a67a65ab29f6ae400a795"
+  },
+  {
+   "path": "etc/cust/us/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "24112f9513de5409730d2a4468d0f2ce7484db95e622836b14ffd07baa746a72"
+  },
+  {
+   "path": "etc/cust/uy/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a93517d373f40b2c5c4ca76b48bd1c74af1e99af9133cc341a7a4a7984d6165d"
+  },
+  {
+   "path": "etc/cust/uz/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e2262335438cea58cf05234033b52bf294ef2eb9cd38d248982edd94df8e4f8f"
+  },
+  {
+   "path": "etc/cust/vc/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "af43d401b4475530656f311cb8397ab02c7a49d500a184126e1f04e0462f6bfb"
+  },
+  {
+   "path": "etc/cust/ve/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3b0f0a21855c9348c20ec9c6fd96d3e2827c51d3fbefda07e3b6daff2bbfbba2"
+  },
+  {
+   "path": "etc/cust/vg/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a0003a6bb84cd9d8c7e1ba4ba256a562bcb43350b7b8d3b9476f146efd4498ac"
+  },
+  {
+   "path": "etc/cust/vn/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f3e2a5a8773f767eb78b3dafc819dc96000ff37ce5f8028ff34ed35eff83377a"
+  },
+  {
+   "path": "etc/cust/vu/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4403d3fe11229049678f9de4a10ec19a4fd8b380a09a30c4c490136807a0cab5"
+  },
+  {
+   "path": "etc/cust/ws/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3b92b6e7be811bbfd4de2eddcab384060426284125e74d976f790bd7496e253e"
+  },
+  {
+   "path": "etc/cust/xk/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d81e80e78131afe893f59bdc41c6c67a4c27d3591c27f7f60bffb836bab03bd0"
+  },
+  {
+   "path": "etc/cust/ye/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d0fb329eb5a9805d560057e47f595924cf074a68ba6f6301689ab1e466d353ac"
+  },
+  {
+   "path": "etc/cust/yt/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c78520b4c75b6ceea57bd0dd5569db6087e6e6e769ebdabddd45ba5939814ddf"
+  },
+  {
+   "path": "etc/cust/za/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4dbca4ab116a79d7010298cf5653fd48399b72ef971ad51d0b17b6681070f758"
+  },
+  {
+   "path": "etc/cust/zm/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fbfea011d1f096a0d538040ab2404a0d9753e8b0c82ccc2406702e3dda418d49"
+  },
+  {
+   "path": "etc/cust/zw/cust.prop",
+   "replaced": false,
+   "labelFrom": "etc/cust/cn/cust.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1cd9b5a6b749fbcef4b75a9e2392c6a24693df8e822a67bbf6fe604ffc126952"
+  }
+ ],
+ "newDirectories": [
+  "etc/cust/ab",
+  "etc/cust/ad",
+  "etc/cust/ae",
+  "etc/cust/af",
+  "etc/cust/ag",
+  "etc/cust/ai",
+  "etc/cust/al",
+  "etc/cust/am",
+  "etc/cust/ao",
+  "etc/cust/ar",
+  "etc/cust/as",
+  "etc/cust/at",
+  "etc/cust/au",
+  "etc/cust/aw",
+  "etc/cust/az",
+  "etc/cust/ba",
+  "etc/cust/bb",
+  "etc/cust/bd",
+  "etc/cust/be",
+  "etc/cust/bf",
+  "etc/cust/bg",
+  "etc/cust/bh",
+  "etc/cust/bi",
+  "etc/cust/bj",
+  "etc/cust/bn",
+  "etc/cust/bo",
+  "etc/cust/bq",
+  "etc/cust/br",
+  "etc/cust/bs",
+  "etc/cust/bt",
+  "etc/cust/bw",
+  "etc/cust/by",
+  "etc/cust/bz",
+  "etc/cust/ca",
+  "etc/cust/cd",
+  "etc/cust/ch",
+  "etc/cust/ci",
+  "etc/cust/ck",
+  "etc/cust/cl",
+  "etc/cust/cm",
+  "etc/cust/co",
+  "etc/cust/cr",
+  "etc/cust/cu",
+  "etc/cust/cv",
+  "etc/cust/cy",
+  "etc/cust/cz",
+  "etc/cust/de",
+  "etc/cust/dj",
+  "etc/cust/dk",
+  "etc/cust/dm",
+  "etc/cust/do",
+  "etc/cust/dz",
+  "etc/cust/ec",
+  "etc/cust/ee",
+  "etc/cust/eg",
+  "etc/cust/er",
+  "etc/cust/es",
+  "etc/cust/et",
+  "etc/cust/fi",
+  "etc/cust/fj",
+  "etc/cust/fk",
+  "etc/cust/fm",
+  "etc/cust/fo",
+  "etc/cust/fr",
+  "etc/cust/ga",
+  "etc/cust/gb",
+  "etc/cust/gd",
+  "etc/cust/ge",
+  "etc/cust/gf",
+  "etc/cust/gg",
+  "etc/cust/gh",
+  "etc/cust/gi",
+  "etc/cust/gl",
+  "etc/cust/gm",
+  "etc/cust/gn",
+  "etc/cust/gp",
+  "etc/cust/gq",
+  "etc/cust/gr",
+  "etc/cust/gs",
+  "etc/cust/gt",
+  "etc/cust/gu",
+  "etc/cust/gw",
+  "etc/cust/gy",
+  "etc/cust/hk",
+  "etc/cust/hn",
+  "etc/cust/hr",
+  "etc/cust/ht",
+  "etc/cust/hu",
+  "etc/cust/id",
+  "etc/cust/ie",
+  "etc/cust/il",
+  "etc/cust/im",
+  "etc/cust/in",
+  "etc/cust/iq",
+  "etc/cust/ir",
+  "etc/cust/is",
+  "etc/cust/it",
+  "etc/cust/je",
+  "etc/cust/jm",
+  "etc/cust/jo",
+  "etc/cust/jp",
+  "etc/cust/ke",
+  "etc/cust/kg",
+  "etc/cust/kh",
+  "etc/cust/ki",
+  "etc/cust/km",
+  "etc/cust/kn",
+  "etc/cust/kp",
+  "etc/cust/kr",
+  "etc/cust/kw",
+  "etc/cust/ky",
+  "etc/cust/kz",
+  "etc/cust/la",
+  "etc/cust/lb",
+  "etc/cust/lc",
+  "etc/cust/li",
+  "etc/cust/lk",
+  "etc/cust/lr",
+  "etc/cust/ls",
+  "etc/cust/lt",
+  "etc/cust/lu",
+  "etc/cust/lv",
+  "etc/cust/ly",
+  "etc/cust/ma",
+  "etc/cust/mc",
+  "etc/cust/md",
+  "etc/cust/me",
+  "etc/cust/mg",
+  "etc/cust/mh",
+  "etc/cust/mk",
+  "etc/cust/ml",
+  "etc/cust/mm",
+  "etc/cust/mn",
+  "etc/cust/mo",
+  "etc/cust/mp",
+  "etc/cust/mq",
+  "etc/cust/mr",
+  "etc/cust/ms",
+  "etc/cust/mt",
+  "etc/cust/mu",
+  "etc/cust/mv",
+  "etc/cust/mw",
+  "etc/cust/mx",
+  "etc/cust/my",
+  "etc/cust/mz",
+  "etc/cust/na",
+  "etc/cust/nc",
+  "etc/cust/nf",
+  "etc/cust/ng",
+  "etc/cust/ni",
+  "etc/cust/nl",
+  "etc/cust/no",
+  "etc/cust/np",
+  "etc/cust/nr",
+  "etc/cust/nu",
+  "etc/cust/nz",
+  "etc/cust/om",
+  "etc/cust/pa",
+  "etc/cust/pe",
+  "etc/cust/pf",
+  "etc/cust/pg",
+  "etc/cust/ph",
+  "etc/cust/pk",
+  "etc/cust/pl",
+  "etc/cust/pm",
+  "etc/cust/pr",
+  "etc/cust/ps",
+  "etc/cust/pt",
+  "etc/cust/pw",
+  "etc/cust/py",
+  "etc/cust/qa",
+  "etc/cust/re",
+  "etc/cust/ro",
+  "etc/cust/rs",
+  "etc/cust/ru",
+  "etc/cust/rw",
+  "etc/cust/sa",
+  "etc/cust/sb",
+  "etc/cust/sc",
+  "etc/cust/sd",
+  "etc/cust/se",
+  "etc/cust/sg",
+  "etc/cust/sh",
+  "etc/cust/si",
+  "etc/cust/sk",
+  "etc/cust/sl",
+  "etc/cust/sm",
+  "etc/cust/sn",
+  "etc/cust/so",
+  "etc/cust/sr",
+  "etc/cust/ss",
+  "etc/cust/st",
+  "etc/cust/sv",
+  "etc/cust/sy",
+  "etc/cust/sz",
+  "etc/cust/td",
+  "etc/cust/tg",
+  "etc/cust/th",
+  "etc/cust/tj",
+  "etc/cust/tk",
+  "etc/cust/tl",
+  "etc/cust/tm",
+  "etc/cust/tn",
+  "etc/cust/to",
+  "etc/cust/tr",
+  "etc/cust/tt",
+  "etc/cust/tv",
+  "etc/cust/tw",
+  "etc/cust/tz",
+  "etc/cust/ua",
+  "etc/cust/ug",
+  "etc/cust/us",
+  "etc/cust/uy",
+  "etc/cust/uz",
+  "etc/cust/vc",
+  "etc/cust/ve",
+  "etc/cust/vg",
+  "etc/cust/vn",
+  "etc/cust/vu",
+  "etc/cust/ws",
+  "etc/cust/xk",
+  "etc/cust/ye",
+  "etc/cust/yt",
+  "etc/cust/za",
+  "etc/cust/zm",
+  "etc/cust/zw"
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              56461a5b-8557-5abe-b684-429992ba57b4"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 56461a5b-8557-5abe-b684-429992ba57b4 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

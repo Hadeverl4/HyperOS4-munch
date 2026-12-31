@@ -1,0 +1,818 @@
+{
+ "name": "product",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "source": "/img/product.img",
+ "sourceSha256": "49434ce151fae17a6802d42b0300f9d19ce13ab99642fc4e3ec592e61003c0fd",
+ "sourceBytes": 4243517440,
+ "outputBytes": 3637313536,
+ "outputSha256": "2c84a90d7e668e264e424705e594012ae6ec28aacb663722ee5786994868be46",
+ "inodesBefore": 2283,
+ "inodesAfter": 2286,
+ "overlay": [
+  {
+   "path": "app/LatinImeGoogle/LatinImeGoogle.apk",
+   "replaced": false,
+   "labelFrom": "app/MIUIThemeManager/MIUIThemeManager.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3099262121a201dcb2ae7e185bee6b2057287a5aeffae4be0e30f537e505e5b3"
+  },
+  {
+   "path": "etc/build.prop",
+   "replaced": true,
+   "labelFrom": "etc/build.prop",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "86f3ef66be2ab37891ee005efbb8c3e5b7595f737b36d1479e957256516b02d4"
+  },
+  {
+   "path": "overlay/L10nVi_android.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "72eefc71ff62da8ed3a7ba7ba2aa6642b0847946aa2f65a7d5e32b8577e5449e"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_apps_tag.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b05f6f2ff7fbb204f6371b6b21d917f5b56413c0fbd4d5ab0a7b3cba19036078"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_avatarpicker.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0454a55b0b4a02869e87db8d256c2150ffdc4b9284a6a3539f39ea51e70eb026"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_backupconfirm.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d101a412245bfbfc59b6bea6b1eac73a4ea2b91bcc8e2243618f6afcdc8bc710"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_bips.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "23dbcbe1cfd035f21d3e023f67f368034305502d61e6ceaa59eeb83384b14e8c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_calendar.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2f2668a8e0396a9654e673bd5ac33d20952615176766a2571df99d42b2179489"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_camera.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fd7413a8dd82c43319cd348a61127c34171b8cb5bac02d123c1f873dab15b7b3"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_carrierdefaultapp.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b98ee97603114ef4043fed785d15df8e9ab1276b3f0bc368230a36cfe476fe85"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_cellbroadcastreceiver.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9213add65e835373660411eb30f9f9262db62b6c95bf48d0b8d4d4d5a737d01b"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_certinstaller.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "14e4f1e164721ad85c0c8ea7cabe892acc80771793604d1f1dee700910ba65a8"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_companiondevicemanager.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "68768ded5e367e7a05e7cf34306ad02863af16e0df39e24dca6cc974b415b591"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_contactspicker.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "969835a37cba39eb15be39b16e0d35b655d1286c596b7067e99e303d9b852b47"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_credentialmanager.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "a55217d7875b52ca9976955f2209a6c34dd6df7b1131a04ccc5439edb2a09175"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_DeviceAsWebcam.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6c546746463683fc8e89fb45e5ce0ffe7251bb316c2b6fc1d6200b0bfe7efa91"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_devicediagnostics.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "07c8c2e02a9c068511cae8bd66c1795aeb897aa758ce2d2594559748bea33f41"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_dreams_basic.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55c8508c614474d467d84e1994059205ce94c631f5a945ece8441141a41fe69a"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_dynsystem.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fb5ad65ff8b9e29b3c2316eeaf4bad2f1ec40c81171dc332aaf0821130681f20"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_egg.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d44f1f45c0a5cb2cf58b579e7f5cb85d7cd5241c945f914e32a5cf8de7f46636"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_emergency.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9de6d85f4d68a551d06ab72c1cd93c0c150e0f2b64f15594e2c973c7e42327dd"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_externalstorage.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "100ff4f78cf2ff962626f2302d6b3063d8c318eebdd3b6956dd69dbc86f71baf"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_eyedropper.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b4675c2a8947f4ac9a56dd5a9056c92570d44f283cc82bf5f25747995dc8a703"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_htmlviewer.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e4a348733f9f20278cd7fbf8526f083ed806a8d078f7d0a06001283397de6b07"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_imsserviceentitlement.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3b5beb98580333105329c500993b8dde65d61a656600444491e1cbd57ff33701"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_inputdevices.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "60f301b913ef6ac54cfc32b5dd3849af6a9f9759e369ab8f6dbb0280b3246205"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_intentresolver.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "98873ea5b28aea966a4cef88b14889f65e3cbdbb8213138ef6985f0b39d9ad3f"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_keychain.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d459333e332eab2edd12b220609b870fcab16046f4768750483517d92d7ecbdf"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_location_fused.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "90fc173e6ec74aa40930b9b3b3d2baa855ce9d3f178b386c914a7f7c48d9ad05"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_managedprovisioning.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "77da53480a082c75129f0d06f8b34b85d7eae0e9db0f215dbc9e320f765a590e"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_mms.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b12dd161a513c1e83dbf39b1b92731563c33aad6be91767cbe4f0fe153e1fbd8"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_mtp.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f169b06202163faeca207b21306b1f91d0345a49b737b6adae347bc39377a4e7"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_musicfx.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "587b89d8f8289b19064dca14248f1b4b2b0a50d0f80c9256fc6bb1d6b3306aa3"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_nfc.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ae88c324bd2939e44b628f2f3f4be10ff2a1b3258f8231dd0f7152dab12471eb"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_packageinstaller.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b9c73c9b929b297a9f5331f90594b42128cb1b7cb2745d20cf9643165124cf29"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_phone.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "320c8123ac5ec0f519441028c5c65e15de25e5dbed3f9fe44b249a12d5ef9907"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_printspooler.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "84eef22636681c58f391b710dfa87f6fa26d39caeba67cc8ddd1a8e81f67b454"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_privatespace.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c3e784304e4df735f37b0397e3d02745b4039b42ec71129127df685297b1be54"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_blockednumber.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e544bca511a8a2c897790dc986187c5d7cef10f0c3b827e6065f7596323226d1"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_calendar.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "727e205f174ec0633d5d614b656d3213e9c7a78ef1ab3a6a368c89634671bb23"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_contacts.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "bc158f188c34ff0bde0cd04ed4cbda90b7280e4ff0c0499096df9e31fc5b6a7c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_downloads.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e3d4f485402836c236d2d41899a6c3101fc2af60cd730d70901d95113874bd8f"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_downloads_ui.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "903e1b2fe401749fec79ed1c0fcddc5b86f3ed35e32e736b7d8676be5e3bc80c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_settings.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "0374c733dcfa52faa13fbcbf9e1b36a737add4cc40658f891627499483831593"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_telephony.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b32b2963212e77b2fcbfc536e2a90562da16920ea1e4a47fc4c253eb19c507d5"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_providers_userdictionary.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "230129f28adf5ebd54acf86533350a716a93f43ede79adecfc50e5d2281141cf"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_provision.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "437270b8de26f682570ff423bdf80c6cd9504880227d0197983333cf708f33c8"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_server_telecom.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9d5540d8a61beb611f4654f3ed06f504435d32b22bb695ec0220fadb3976336e"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_server_telecomui.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7f13344e4f13420b50db08a1a4cb384be41f34398ab3de3def0fe711b4d9705f"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_settings.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "148c9c1a5324d31e267ced9aed568ce89d675e3c0d8085698dc5a0656a1e0590"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_settings_intelligence.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "61fe38a8f40c1a6c4dc9adc16820453cd209e4f84ce7177c72195737a036a93a"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_shell.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c6b8d6643bdd972429f41f73c23916ba8311618e68854bdbb61b62d797e2866c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_simappdialog.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "5fe4063d35dfccfabe8f62cc8c265a75c1e2185b22a0d7ef44700a6ee9a934d8"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_soundpicker.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "06b9bd0b13706c33c834c8e6561211970c33fb854c52897c01bc132d61b07a16"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_stk.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "599fd17519d1057e29952de4a940298676f7f93a335ef9fff60e6995d70493c5"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_storagemanager.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "592f627effad5fda3581ab0b40ad46120b3d20c42fb306f593fd4ea9c05b4d65"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_systemui.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ffc7fa339cb8ee1c3ae3e2d9e22d10392812e507c42e303969dc680ee9649f9c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_systemui_accessibility_accessibilitymenu.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "fbb1542dcc3d0409d946b4a0ad1f1e348f8430b4f6c5ec5ed131ccb8eee1e1f3"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_thememanager.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f5decb21649a8df4a44cf4e3904a7370eb1a3e1bfa004cfb21d2788a1f285e38"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_traceur.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d39551d1c4d99c1136904a5af11b3e68fbd8ebffaa5f0499f5153a6bb5823a60"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_vpndialogs.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "2acbfb6ee93be69566bf7acf85be090034505040b66ca6f2d49f90168d0d721c"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_wallpapercropper.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "6aa5dcf456550d19ec5a8fcc2f2f075eba2af04f660b7d9c51dbb313bf89a3aa"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_wallpaper_livepicker.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f98703f832e5d2cb2263107dabce9c554834b8d71330d5b6e3201423f58fb252"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_wifi_dialog.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1687c9ade0a5ed2f3f7e49f0f34710d37693eb17e2a95b928751c59bfba5a5d7"
+  },
+  {
+   "path": "overlay/L10nVi_com_android_wm_shell.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1ee4b138fd5b3fd50b994882a84d60879970b397ca8146056dd9c7a33a81b556"
+  },
+  {
+   "path": "overlay/L10nVi_com_hyper_gallery_plugin.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "96c250e82f209af3eefc3fdfab3811140432f38bdd8c780abfb71ffcedad77b2"
+  },
+  {
+   "path": "overlay/L10nVi_com_lbe_security_miui.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1a5b6fe2d2b0aa1c97555ac1f82c9338063acd995935184a27a3bddbe0094bf5"
+  },
+  {
+   "path": "overlay/L10nVi_com_milink_service.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e3c73eb8aef7fd3c59d15d90121f247b9ccbdd4dda744aa1a8670f2f61ed6b25"
+  },
+  {
+   "path": "overlay/L10nVi_com_miuix_editor.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9fbc17332269a2e61d57487d8cbe2b8d1e010cac46eb8680a600f773833ab6f7"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_accessibility.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7d5911b22954ee58154134e0d44571b63b2eff11ff4478b4cd52b1572fe48915"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_audiomonitor.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "9ece17f331082aa8632d513bae25a0dbdc8690ee83d1443cb5ddf4b3ce18f3fa"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_cloudbackup.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "aa4a2775352cfb791617a7cfa4fe9493c7be2118984a0a6471ddc5493237b03d"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_cloudservice.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "edfd41410bcc45c6a0c6904ad3e8a5a08f4f9b63625619e949a6946641b146d4"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_extraphoto.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "f962f1995a58c4cd0fe79708a293d9614e5913ed51771980a2dbe06a5ffee768"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_guardprovider.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "94effe99e85a1d3766ec67a51a70f44d52f4a6d4087d540df6ed0ea14f9c0220"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_huanji.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8c9f890133489fec0a665f692af23b0b2093edc0cb433e5461c64d37282a5d51"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_mediaeditor.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "66eee77de4b2737b0f20bbcbdbd20b954d77a07f95b46133794a9ddc2e220b09"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_mediaviewer.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "80ea8c66e66fbd1b159c1e5cb301d6084f54bd5a350b632cdb02aa0c7a89ddd8"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_mishare_connectivity.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "3c4d51ec8ef9898e5eb9ab51657a3d9613fa5227653738fa84a3e3892e5e0798"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_powerinsight.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "48539bff53f77700b873b6e478eb74cc12a0c2c7e916deb02ffade85cd252f14"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_powerkeeper.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "e4ad8cf5c63af34ce4fd82ecb71ba3e377ab7c9631a4a33f21f14413aed53189"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_rom.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d7181596a34631703735331aecde25456d19290eb59bbe3bcd1f8143c19e775b"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_securitycenter.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "073d16152a87b2eef0a4d6e4eb718136aa3b7e27203958aa3302b5490a01a339"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_system.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "1c016701ac374abcfc022bf591aa1581d8471fe82bc2318237a436aa092eb3ca"
+  },
+  {
+   "path": "overlay/L10nVi_com_miui_thirdappassistant.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "663239616b8bec45338350ff89b29543ccb7088f076fbdf071d80f414ba5bebf"
+  },
+  {
+   "path": "overlay/L10nVi_com_qualcomm_qti_server_qtiwifi.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "b18f80a97a2f4b2c5028ebe5d1fcb4387ad38753ebc548da20a7fa581ad337ce"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_account.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c116befa8bc88bb8fd1f8769f4b7c7aee3c5b219dc0b9d20ca0699a36d5e5428"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_bluetooth.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "87ca62cf17138558dba75ea791695a30ca782449b610f437960868d9185c4d10"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_finddevice.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "933b1241deb5c39b8eb3a00698cb1dbdf5682669822ef8dd115819b9865e6e36"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_hypercomm.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "55baa7dbc198698c4b5282a178c4a948b169903fa2b52f04eec940a2e70f2968"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_mirror.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "7e4b4a656643e719aa6405fd48c3757c923d6a3cf2fa66f96c953df00a98650f"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_mi_connect_service.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "83f39c35e9cd62038a06792df98371e2f2b95ff76d1853555cd106f2722d5eac"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_mtb.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8f933c26597be688905dd5dd9af75682d401f05e9039756ca7150be823a5ed5e"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_phone.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4512d924fc26532d42136b770563328d17c3a15f6f044a6317d1628b3c3ed5ad"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_scanner.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "c5f2ac1d958792fa89babe289e89270f8fddddf997444c3c5e83a04b7cc7e936"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_simactivate_service.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "ee304cfb685ccaa7f5115cd2a1094f8bedc97b03eabd49566041cd5865e26c13"
+  },
+  {
+   "path": "overlay/L10nVi_com_xiaomi_smarthome.apk",
+   "replaced": false,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay2.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "d99cd749b9099790475a3f2072a67d73ee058c6ee0cdf83bf730aed714e9caf9"
+  },
+  {
+   "path": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceAndroidOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "8890e7ea7a8c08c95af81d39ee27f324efb153c801c1003de73c41b8f93d72bb"
+  },
+  {
+   "path": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "replaced": true,
+   "labelFrom": "overlay/MunchDeviceSystemUIOverlay3.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "abaf8c1d3c52d3bab02389773a51b9f8f9385ae96325a1e670a109a9a69ea4b1"
+  },
+  {
+   "path": "priv-app/Phonesky/Phonesky.apk",
+   "replaced": false,
+   "labelFrom": "priv-app/MiuiCamera/MiuiCamera.apk",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "4f96fff1150509c76714e2c03e230f9f67d25b3cbd80f0c272f17fe87d550833"
+  }
+ ],
+ "newDirectories": [
+  "app/LatinImeGoogle",
+  "priv-app/Phonesky"
+ ],
+ "removed": [
+  {
+   "path": "data-app/wps-lite",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/BaiduIME",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/iFlytekIME",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIVirtualSim",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/VoiceAssistProxy",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIXiaoAiSpeechEngine",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/OS4VipAccount",
+   "inodes": 2
+  },
+  {
+   "path": "data-app/MIUIMiDrive",
+   "inodes": 2
+  },
+  {
+   "path": "priv-app/GooglePlayServicesUpdater",
+   "inodes": 6
+  },
+  {
+   "path": "overlay/MunchDeviceSysUIPluginOverlay3.apk",
+   "inodes": 1
+  },
+  {
+   "path": "app/CarWith",
+   "inodes": 2
+  },
+  {
+   "path": "app/HybridPlatform",
+   "inodes": 2
+  },
+  {
+   "path": "app/MINextpay",
+   "inodes": 6
+  },
+  {
+   "path": "app/UPTsmService",
+   "inodes": 13
+  },
+  {
+   "path": "app/PaymentService",
+   "inodes": 2
+  },
+  {
+   "path": "app/MIUIgreenguard",
+   "inodes": 6
+  },
+  {
+   "path": "app/MSA",
+   "inodes": 6
+  },
+  {
+   "path": "app/VoiceTrigger",
+   "inodes": 2
+  },
+  {
+   "path": "app/XiaoaiRecommendation",
+   "inodes": 6
+  },
+  {
+   "path": "priv-app/VoiceAssistAndroidT",
+   "inodes": 2
+  },
+  {
+   "path": "priv-app/MiniGameService",
+   "inodes": 2
+  },
+  {
+   "path": "priv-app/MiGameCenterSDKService",
+   "inodes": 24
+  }
+ ],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7db39a7c-bc3d-5265-abb0-af89e190c252"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7db39a7c-bc3d-5265-abb0-af89e190c252 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

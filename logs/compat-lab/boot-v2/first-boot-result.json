@@ -1,0 +1,58 @@
+{
+ "date": "2026-11-24",
+ "checkpoint": "CP-0569..0570",
+ "status": "HYBRID_V2_BOOTED_TO_SETUP_AND_HOME_HARDWARE_UNVERIFIED",
+ "flashed": {
+  "system": "work/compat-lab/test-images-v1/out/system.img",
+  "system_ext": "work/compat-lab/test-images-v1/out/system_ext.img",
+  "mi_ext": "work/compat-lab/test-images-v2/out/mi_ext.img",
+  "product": "work/compat-lab/product-v3b/out/product.img"
+ },
+ "keptFromKiProject": [
+  "boot",
+  "dtbo",
+  "vendor_boot",
+  "vbmeta",
+  "vbmeta_system",
+  "vendor",
+  "odm"
+ ],
+ "onDeviceHashesMatchPc": true,
+ "observed": {
+  "ro.build.version.incremental": "OS4.0.6.0.XPCCNXM",
+  "sdk": 37,
+  "sys.boot_completed": "1",
+  "selinux": "Enforcing",
+  "kernel": "4.19.325-Ki-kernel-v1.6",
+  "ro.zygote": "zygote64",
+  "uptimeAtRead": "1:19",
+  "wifi": "enabled and connected",
+  "sensors": 51,
+  "cameraDevices": 4,
+  "audioOutputThreads": 4,
+  "display": "1080x2400, refresh rates 120/90/60",
+  "basebandVersionPresent": true,
+  "sim": "ABSENT,ABSENT",
+  "nativeTombstones": 0,
+  "avcDeniedInLogcatBuffer": 4
+ },
+ "problems": [
+  "com.qualcomm.location (system_ext/priv-app) crash loop: RuntimeException 'gnssService is null!' (31 crashes in buffer)",
+  "init service traced restarting: 'Failed to start the traced service'"
+ ],
+ "notTested": [
+  "calls/SMS/mobile data (no SIM)",
+  "camera capture",
+  "speaker/mic",
+  "fingerprint enrol",
+  "NFC",
+  "IR",
+  "Bluetooth pairing",
+  "GPS fix",
+  "charging behaviour",
+  "sleep/wake stability",
+  "long-run stability",
+  "Vietnamese product v9"
+ ],
+ "evidence": "logs/compat-lab/boot-v2/first-boot-state.txt"
+}

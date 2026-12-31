@@ -1,0 +1,37 @@
+﻿[16:58:22] === flash-munch-base.ps1 Target=KiM4 Execute=False Wipe=Erase ===
+[16:58:22] OK sha256+size work\m3-backup\2026-11-26\boot_a.img -> boot_a (201,326,592 B)
+[16:58:22] OK sha256+size work\m3-backup\2026-11-26\vendor_boot_a.img -> vendor_boot_a (100,663,296 B)
+[16:58:22] OK sha256+size work\m3-backup\2026-11-26\dtbo_a.img -> dtbo_a (33,554,432 B)
+[16:58:22] OK sha256+size work\m3-backup\2026-11-26\vbmeta_a.img -> vbmeta_a (131,072 B)
+[16:58:22] OK sha256+size work\m3-backup\2026-11-26\vbmeta_system_a.img -> vbmeta_system_a (131,072 B)
+[16:58:22] OK sha256+size work\compat-lab\m3-q5\rollback\odm_a-p0.img -> odm_a (57,344 B)
+[16:58:26] OK sha256+size work\compat-lab\system-v1-gl\out\system.img -> system_a (912,646,144 B)
+[16:58:28] OK sha256+size work\compat-lab\system_ext-v1-gl\out\system_ext.img -> system_ext_a (769,851,392 B)
+[16:58:43] OK sha256+size work\compat-lab\product-v1-gl\out\product.img -> product_a (3,816,583,168 B)
+[16:58:47] OK sha256+size work\reference-ki\partitions\vendor_a.img -> vendor_a (1,113,554,944 B)
+[16:58:47] WARNING: -Wipe Erase deletes ALL user data on the phone, including photos and files (/data/media). Back them up first.
+[16:58:47] device mode: none
+[16:58:47] DRY-RUN: no device connected (ok for a dry run)
+[16:58:47] DRY-RUN would reboot to fastbootd and wait (from 'none')
+[16:58:47] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[16:58:47] DRY-RUN layout check uses the assumed start layout:
+[16:58:47] layout (assumed): system_a=912,646,144 system_ext_a=769,851,392 product_a=3,816,583,168 mi_ext_a=1,139,179,520 vendor_a=1,093,128,192 odm_a=134,217,728  sum_a=7,865,606,144 sum_b=0
+[16:58:47] budget: group limit 9,124,708,352; peak during this target 7,886,032,896 (free 1,238,675,456); with _b 7,886,032,896 of 9,125,756,928
+[16:58:47] DRY-RUN would check in fastbootd: product munch, current-slot a, is-userspace yes; log 'getvar all' (masked)
+[16:58:47] DRY-RUN would run: fastboot.exe flash odm_a D:\HyperOS4-munch\work\compat-lab\m3-q5\rollback\odm_a-p0.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash product_a D:\HyperOS4-munch\work\compat-lab\product-v1-gl\out\product.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash system_ext_a D:\HyperOS4-munch\work\compat-lab\system_ext-v1-gl\out\system_ext.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash system_a D:\HyperOS4-munch\work\compat-lab\system-v1-gl\out\system.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash vendor_a D:\HyperOS4-munch\work\reference-ki\partitions\vendor_a.img
+[16:58:47] DRY-RUN would reboot to bootloader and wait (from 'fastbootd')
+[16:58:47] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:58:47] DRY-RUN would run: fastboot.exe flash boot_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\boot_a.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash vendor_boot_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vendor_boot_a.img
+[16:58:47] DRY-RUN would run: fastboot.exe flash dtbo_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\dtbo_a.img
+[16:58:48] DRY-RUN would run: fastboot.exe flash vbmeta_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vbmeta_a.img
+[16:58:48] DRY-RUN would run: fastboot.exe flash vbmeta_system_a D:\HyperOS4-munch\work\m3-backup\2026-11-26\vbmeta_system_a.img
+[16:58:48] DRY-RUN would check in bootloader: product munch, current-slot a, unlocked yes; log 'getvar all' (masked)
+[16:58:48] DRY-RUN would run: fastboot.exe erase metadata
+[16:58:48] DRY-RUN would run: fastboot.exe erase userdata
+[16:58:48] DRY-RUN would run: fastboot.exe reboot
+[16:58:48] === done (KiM4, Execute=False, Wipe=Erase). First boot after a wipe can take several minutes. Log: D:\HyperOS4-munch\logs\compat-lab\m3\q6-flash-KiM4-20261207-165822-dryrun.log ===

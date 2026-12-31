@@ -1,0 +1,770 @@
+{
+  "status": "M8_FOUR_CHARGER_TUPLE_RANGES_AND_BATTERY_SELECTOR_SOURCE_AUDITED_RUNTIME_NO_GO",
+  "scope": "Original-vs-trial FDT source tuples, exact range_data type/max checks and C-code clamp simulation only, not electrical approval",
+  "sourceM7BoardIdSha256": "36c999816e705685dda6f0cb683170dbaa582dda6b1d7fafa338aebb694adfc2",
+  "sourceM7ChargerSha256": "e8f4a1457f2dc4eb136ee717cd0cfe0f3eeb56babd4cac3d976cc75fa4ceb1c3",
+  "sourceGitBundleSha256": "0c1567eaab236be623dcf820c96afe8196f416386994d7d5683a95dc826b2905",
+  "pinnedKernelCommit": "6b34d24765327d746074c8e53b5ad0d24a51acc7",
+  "sourceOriginalDtboSha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+  "sourceTrialDtboSha256": "da6c4c9ff8461c70df556b8580428ca59e72d63c4f4ec7fd7e3453655d684ecc",
+  "batterySelection": {
+    "reader": "POWER_SUPPLY_PROP_RESISTANCE_ID ohms / 1000 -> of_batterydata_get_best_profile",
+    "originalKohm": 100,
+    "trialKohm": 100,
+    "originalIdRangePct": 15,
+    "trialIdRangePct": 15,
+    "originalCandidateKohmInclusive": [
+      85,
+      115
+    ],
+    "trialCandidateKohmInclusive": [
+      85,
+      115
+    ],
+    "actualMeasuredBmsResistanceUnknown": true,
+    "realSelectedProfileUnknown": true
+  },
+  "originalMaxVoltageUv": 4440000,
+  "trialMaxVoltageUv": 4490000,
+  "deltaTrialMinusOriginalVoltageUv": 50000,
+  "originalMaxFastChargeMa": 12400,
+  "trialMaxFastChargeMa": 12400,
+  "namedDirectReaderCount": 4,
+  "decodedOriginalAndTrialTables": [
+    {
+      "name": "qcom,jeita-fcc-ranges",
+      "semantics": "TEMPERATURE",
+      "tupleMaxFromPinnedHeader": 6,
+      "originalTuples": [
+        {
+          "lowThreshold": -100,
+          "highThreshold": 0,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 1,
+          "highThreshold": 50,
+          "value": 2200000
+        },
+        {
+          "lowThreshold": 51,
+          "highThreshold": 100,
+          "value": 3080000
+        },
+        {
+          "lowThreshold": 101,
+          "highThreshold": 150,
+          "value": 5280000
+        },
+        {
+          "lowThreshold": 151,
+          "highThreshold": 479,
+          "value": 12400000
+        },
+        {
+          "lowThreshold": 480,
+          "highThreshold": 580,
+          "value": 2200000
+        }
+      ],
+      "trialTuples": [
+        {
+          "lowThreshold": -100,
+          "highThreshold": 0,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 1,
+          "highThreshold": 50,
+          "value": 2200000
+        },
+        {
+          "lowThreshold": 51,
+          "highThreshold": 100,
+          "value": 3080000
+        },
+        {
+          "lowThreshold": 101,
+          "highThreshold": 150,
+          "value": 5280000
+        },
+        {
+          "lowThreshold": 151,
+          "highThreshold": 480,
+          "value": 12400000
+        },
+        {
+          "lowThreshold": 481,
+          "highThreshold": 580,
+          "value": 2200000
+        }
+      ],
+      "changedTuples": [
+        {
+          "tupleIndex": 4,
+          "original": {
+            "lowThreshold": 151,
+            "highThreshold": 479,
+            "value": 12400000
+          },
+          "trial": {
+            "lowThreshold": 151,
+            "highThreshold": 480,
+            "value": 12400000
+          },
+          "changedFields": [
+            "highThreshold"
+          ]
+        },
+        {
+          "tupleIndex": 5,
+          "original": {
+            "lowThreshold": 480,
+            "highThreshold": 580,
+            "value": 2200000
+          },
+          "trial": {
+            "lowThreshold": 481,
+            "highThreshold": 580,
+            "value": 2200000
+          },
+          "changedFields": [
+            "lowThreshold"
+          ]
+        }
+      ],
+      "changedCellCount": 2,
+      "originalDriverStaticProjection": {
+        "maxThreshold": 600,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 2200000
+          },
+          {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 3080000
+          },
+          {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 5280000
+          },
+          {
+            "lowThreshold": 151,
+            "highThreshold": 479,
+            "value": 12400000
+          },
+          {
+            "lowThreshold": 480,
+            "highThreshold": 580,
+            "value": 2200000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "trialDriverStaticProjection": {
+        "maxThreshold": 600,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 2200000
+          },
+          {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 3080000
+          },
+          {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 5280000
+          },
+          {
+            "lowThreshold": 151,
+            "highThreshold": 480,
+            "value": 12400000
+          },
+          {
+            "lowThreshold": 481,
+            "highThreshold": 580,
+            "value": 2200000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "bothConfigsSourceCheckPass": true,
+      "actualBatteryChargeBehaviorValidated": false
+    },
+    {
+      "name": "qcom,jeita-fv-ranges",
+      "semantics": "TEMPERATURE",
+      "tupleMaxFromPinnedHeader": 6,
+      "originalTuples": [
+        {
+          "lowThreshold": -100,
+          "highThreshold": 0,
+          "value": 4415000
+        },
+        {
+          "lowThreshold": 1,
+          "highThreshold": 50,
+          "value": 4415000
+        },
+        {
+          "lowThreshold": 51,
+          "highThreshold": 100,
+          "value": 4415000
+        },
+        {
+          "lowThreshold": 101,
+          "highThreshold": 150,
+          "value": 4415000
+        },
+        {
+          "lowThreshold": 151,
+          "highThreshold": 479,
+          "value": 4440000
+        },
+        {
+          "lowThreshold": 480,
+          "highThreshold": 580,
+          "value": 4090000
+        }
+      ],
+      "trialTuples": [
+        {
+          "lowThreshold": -100,
+          "highThreshold": 0,
+          "value": 4450000
+        },
+        {
+          "lowThreshold": 1,
+          "highThreshold": 50,
+          "value": 4450000
+        },
+        {
+          "lowThreshold": 51,
+          "highThreshold": 100,
+          "value": 4450000
+        },
+        {
+          "lowThreshold": 101,
+          "highThreshold": 150,
+          "value": 4450000
+        },
+        {
+          "lowThreshold": 151,
+          "highThreshold": 480,
+          "value": 4480000
+        },
+        {
+          "lowThreshold": 481,
+          "highThreshold": 580,
+          "value": 4100000
+        }
+      ],
+      "changedTuples": [
+        {
+          "tupleIndex": 0,
+          "original": {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 4415000
+          },
+          "trial": {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 4450000
+          },
+          "changedFields": [
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 1,
+          "original": {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 4415000
+          },
+          "trial": {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 4450000
+          },
+          "changedFields": [
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 2,
+          "original": {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 4415000
+          },
+          "trial": {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 4450000
+          },
+          "changedFields": [
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 3,
+          "original": {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 4415000
+          },
+          "trial": {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 4450000
+          },
+          "changedFields": [
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 4,
+          "original": {
+            "lowThreshold": 151,
+            "highThreshold": 479,
+            "value": 4440000
+          },
+          "trial": {
+            "lowThreshold": 151,
+            "highThreshold": 480,
+            "value": 4480000
+          },
+          "changedFields": [
+            "highThreshold",
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 5,
+          "original": {
+            "lowThreshold": 480,
+            "highThreshold": 580,
+            "value": 4090000
+          },
+          "trial": {
+            "lowThreshold": 481,
+            "highThreshold": 580,
+            "value": 4100000
+          },
+          "changedFields": [
+            "lowThreshold",
+            "value"
+          ]
+        }
+      ],
+      "changedCellCount": 8,
+      "originalDriverStaticProjection": {
+        "maxThreshold": 600,
+        "maxValue": 4440000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 4415000
+          },
+          {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 4415000
+          },
+          {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 4415000
+          },
+          {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 4415000
+          },
+          {
+            "lowThreshold": 151,
+            "highThreshold": 479,
+            "value": 4440000
+          },
+          {
+            "lowThreshold": 480,
+            "highThreshold": 580,
+            "value": 4090000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "trialDriverStaticProjection": {
+        "maxThreshold": 600,
+        "maxValue": 4490000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": -100,
+            "highThreshold": 0,
+            "value": 4450000
+          },
+          {
+            "lowThreshold": 1,
+            "highThreshold": 50,
+            "value": 4450000
+          },
+          {
+            "lowThreshold": 51,
+            "highThreshold": 100,
+            "value": 4450000
+          },
+          {
+            "lowThreshold": 101,
+            "highThreshold": 150,
+            "value": 4450000
+          },
+          {
+            "lowThreshold": 151,
+            "highThreshold": 480,
+            "value": 4480000
+          },
+          {
+            "lowThreshold": 481,
+            "highThreshold": 580,
+            "value": 4100000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "bothConfigsSourceCheckPass": true,
+      "actualBatteryChargeBehaviorValidated": false
+    },
+    {
+      "name": "qcom,step-chg-ranges",
+      "semantics": "OCV_OR_SOC",
+      "tupleMaxFromPinnedHeader": 6,
+      "originalTuples": [
+        {
+          "lowThreshold": 3000000,
+          "highThreshold": 3349000,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 3350000,
+          "highThreshold": 4193000,
+          "value": 12400000
+        },
+        {
+          "lowThreshold": 4194000,
+          "highThreshold": 4293000,
+          "value": 7920000
+        },
+        {
+          "lowThreshold": 4294000,
+          "highThreshold": 4363000,
+          "value": 6600000
+        },
+        {
+          "lowThreshold": 4364000,
+          "highThreshold": 4440000,
+          "value": 5280000
+        }
+      ],
+      "trialTuples": [
+        {
+          "lowThreshold": 3000000,
+          "highThreshold": 3349000,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 3350000,
+          "highThreshold": 4200000,
+          "value": 12400000
+        },
+        {
+          "lowThreshold": 4201000,
+          "highThreshold": 4300000,
+          "value": 8220000
+        },
+        {
+          "lowThreshold": 4301000,
+          "highThreshold": 4400000,
+          "value": 6900000
+        },
+        {
+          "lowThreshold": 4401000,
+          "highThreshold": 4480000,
+          "value": 5580000
+        }
+      ],
+      "changedTuples": [
+        {
+          "tupleIndex": 1,
+          "original": {
+            "lowThreshold": 3350000,
+            "highThreshold": 4193000,
+            "value": 12400000
+          },
+          "trial": {
+            "lowThreshold": 3350000,
+            "highThreshold": 4200000,
+            "value": 12400000
+          },
+          "changedFields": [
+            "highThreshold"
+          ]
+        },
+        {
+          "tupleIndex": 2,
+          "original": {
+            "lowThreshold": 4194000,
+            "highThreshold": 4293000,
+            "value": 7920000
+          },
+          "trial": {
+            "lowThreshold": 4201000,
+            "highThreshold": 4300000,
+            "value": 8220000
+          },
+          "changedFields": [
+            "lowThreshold",
+            "highThreshold",
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 3,
+          "original": {
+            "lowThreshold": 4294000,
+            "highThreshold": 4363000,
+            "value": 6600000
+          },
+          "trial": {
+            "lowThreshold": 4301000,
+            "highThreshold": 4400000,
+            "value": 6900000
+          },
+          "changedFields": [
+            "lowThreshold",
+            "highThreshold",
+            "value"
+          ]
+        },
+        {
+          "tupleIndex": 4,
+          "original": {
+            "lowThreshold": 4364000,
+            "highThreshold": 4440000,
+            "value": 5280000
+          },
+          "trial": {
+            "lowThreshold": 4401000,
+            "highThreshold": 4480000,
+            "value": 5580000
+          },
+          "changedFields": [
+            "lowThreshold",
+            "highThreshold",
+            "value"
+          ]
+        }
+      ],
+      "changedCellCount": 10,
+      "originalDriverStaticProjection": {
+        "maxThreshold": 4440000,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": 3000000,
+            "highThreshold": 3349000,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 3350000,
+            "highThreshold": 4193000,
+            "value": 12400000
+          },
+          {
+            "lowThreshold": 4194000,
+            "highThreshold": 4293000,
+            "value": 7920000
+          },
+          {
+            "lowThreshold": 4294000,
+            "highThreshold": 4363000,
+            "value": 6600000
+          },
+          {
+            "lowThreshold": 4364000,
+            "highThreshold": 4440000,
+            "value": 5280000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "trialDriverStaticProjection": {
+        "maxThreshold": 4490000,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": 3000000,
+            "highThreshold": 3349000,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 3350000,
+            "highThreshold": 4200000,
+            "value": 12400000
+          },
+          {
+            "lowThreshold": 4201000,
+            "highThreshold": 4300000,
+            "value": 8220000
+          },
+          {
+            "lowThreshold": 4301000,
+            "highThreshold": 4400000,
+            "value": 6900000
+          },
+          {
+            "lowThreshold": 4401000,
+            "highThreshold": 4480000,
+            "value": 5580000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "bothConfigsSourceCheckPass": true,
+      "actualBatteryChargeBehaviorValidated": false
+    },
+    {
+      "name": "qcom,cold-step-chg-ranges",
+      "semantics": "OCV",
+      "tupleMaxFromPinnedHeader": 2,
+      "originalTuples": [
+        {
+          "lowThreshold": 3000000,
+          "highThreshold": 4199000,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 4200000,
+          "highThreshold": 4420000,
+          "value": 660000
+        }
+      ],
+      "trialTuples": [
+        {
+          "lowThreshold": 3000000,
+          "highThreshold": 4199000,
+          "value": 1000000
+        },
+        {
+          "lowThreshold": 4200000,
+          "highThreshold": 4450000,
+          "value": 660000
+        }
+      ],
+      "changedTuples": [
+        {
+          "tupleIndex": 1,
+          "original": {
+            "lowThreshold": 4200000,
+            "highThreshold": 4420000,
+            "value": 660000
+          },
+          "trial": {
+            "lowThreshold": 4200000,
+            "highThreshold": 4450000,
+            "value": 660000
+          },
+          "changedFields": [
+            "highThreshold"
+          ]
+        }
+      ],
+      "changedCellCount": 1,
+      "originalDriverStaticProjection": {
+        "maxThreshold": 4440000,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": 3000000,
+            "highThreshold": 4199000,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 4200000,
+            "highThreshold": 4420000,
+            "value": 660000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "trialDriverStaticProjection": {
+        "maxThreshold": 4490000,
+        "maxValue": 12400000,
+        "issues": [],
+        "sourceChecksPass": true,
+        "projectedClampOnlyNotActualRuntime": [
+          {
+            "lowThreshold": 3000000,
+            "highThreshold": 4199000,
+            "value": 1000000
+          },
+          {
+            "lowThreshold": 4200000,
+            "highThreshold": 4450000,
+            "value": 660000
+          }
+        ],
+        "inputWouldClamp": false
+      },
+      "bothConfigsSourceCheckPass": true,
+      "actualBatteryChargeBehaviorValidated": false
+    }
+  ],
+  "totalDifferingCells": 21,
+  "staticRangeValidationPassedForBoth": true,
+  "sourceClampSimulationOnly": true,
+  "chargerHardwareSafetyValidated": false,
+  "physicalBatteryProfileSelected": false,
+  "noParameterApplied": true,
+  "noBatterySafetySettingsChanged": true,
+  "noImagesModified": true,
+  "noPhoneActions": true,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_OEM_VS_TRIAL_JEITA_TUPLE_DRIFT_PHYSICAL_BATTERY_NOT_VERIFIED"
+}

@@ -1,0 +1,129 @@
+=== manifest-delta 2026-12-07T13:40:07+07:00
+system PASS changed 2 undeclared [] meta []
+system_ext PASS changed 2 undeclared [] meta []
+product PASS changed 2 undeclared [] meta []
+MANIFEST_DELTA PASS
+=== selinux 2026-12-07T13:40:07+07:00
+INIT_EQUIVALENT_EXIT=0
+POLICY_BYTES=1721399 POLICY_SHA256=c0ba873db2f4120ed117b87d0f985b03ff7a3e3316ee035964b8459aa31f3b37
+STRICT_NEVERALLOW_EXIT=255
+STRICT_NEVERALLOW_DIAGNOSTIC_BLOCKS=321
+Q4_SELINUX_GATE_DONE
+=== p0-lib32 2026-12-07T13:41:06+07:00
+p0 exit 0
+gate PASS_STATIC | runtime for 32-bit: global
+A gl linker32 True gl bionic32 4 cn bionic32 4 | rt only_cn 0 only_gl 0 differ 0
+B layer files 824 bytes 287012704
+C objects 880 missing libs 6 objs w/ undefined syms 0 non-llndk system libs 104 sys libs used 119
+E apex 32-bit regressions: ['libandroidicu.so', 'libcom.android.tethering.connectivity_native.so']
+C2 roots 187 reachable 586 missing reachable {}
+E reachable regressions: []
+=== runtime-libc 2026-12-07T13:50:09+07:00
+libc exit 0
+{
+ "gate": "PASS",
+ "libc64_exports_cn": 1474,
+ "libc64_exports_gl": 1474,
+ "only_in_cn": [],
+ "only_in_gl": [],
+ "apex_manifest_equal": true,
+ "build_id_note": [
+  "Build ID: 48c4b18304acf519b26457ccbc3d435f",
+  "Build ID: 48c4b18304acf519b26457ccbc3d435f"
+ ]
+}
+=== static 2026-12-07T13:54:22+07:00
+static exit 0
+  "mi_ext/product/etc/permissions/privapp-permissions-product-miext.xml",
+  "mi_ext/product/etc/cust_features/cust_features.xml",
+  "mi_ext/product/etc/default-permissions/default-permissions-gt_tg.xml",
+  "mi_ext/product/etc/sysconfig/whitelist_com.dti.millicom.xml",
+  "mi_ext/product/opcust/TG/cust_features.xml"
+ ],
+ "com.facebook.appmanager": [
+  "system/system/etc/default-permissions/default-permissions-meta.xml",
+  "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml",
+  "product/pangu/system/etc/permissions/facebook-miui.xml"
+ ],
+ "com.facebook.services": [
+  "system/system/etc/permissions/privapp-permissions-miui-system.xml",
+  "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml",
+  "product/pangu/system/etc/permissions/facebook-miui.xml"
+ ],
+ "com.facebook.system": [
+  "system/system/etc/permissions/privapp-permissions-miui-system.xml",
+  "product/pangu/system/etc/permissions/facebook-hiddenapi-package-whitelist.xml"
+ ],
+ "com.qualcomm.location": [
+  "system/system/etc/sysconfig/qti_whitelist.xml",
+  "system_ext/etc/permissions/privapp-permissions-com.qualcomm.location.xml",
+  "system_ext/etc/permissions/com.qualcomm.location.xml",
+  "system_ext/etc/sysconfig/qti_whitelist_system_ext.xml"
+ ],
+ "com.xiaomi.mipicks": [
+  "mi_ext/product/etc/cust_features/cust_features.xml"
+ ]
+}
+=== inventories 2026-12-07T14:25:18+07:00
+inv ki exit 0
+inv cn exit 0
+inv odm exit 0
+inv stock upper exit 0
+{"label": "ki-system", "fs": "erofs", "files": 3659, "links": 300, "dirs": 269, "imageSha256": "46792e51216bd25f0a22187d7f87c046b2f03d9ec70e03623737ad1112bc2a1a"}
+{"label": "ki-system_ext", "fs": "erofs", "files": 2588, "links": 49, "dirs": 488, "imageSha256": "9bec085d541c62cbd58aa42d451174612a8a449398024d1b51a26e5d98727008"}
+{"label": "ki-product", "fs": "erofs", "files": 1850, "links": 0, "dirs": 596, "imageSha256": "45de830290c7b37f0a4ea309b3b6d38cbdcdaa5a6bfb4f3e597e566008792d82"}
+{"label": "ki-mi_ext", "fs": "erofs", "files": 141, "links": 0, "dirs": 138, "imageSha256": "67885821d0b0b37450b1c1c56e2a62636973b53908b1ed16554376997b7a9f5b"}
+{"label": "ki-vendor", "fs": "erofs", "files": 3631, "links": 271, "dirs": 150, "imageSha256": "a9a523e72608bdb8ec451e8886eea241871e0434741423d382eaba99fdc18fdb"}
+INVENTORY_DONE
+{"label": "cn-system", "fs": "erofs", "files": 4095, "links": 421, "dirs": 274, "imageSha256": "65462005fd605b6816e29a6b7aa3d2150c32d4209cd590cac62aea3323c44e81"}
+INVENTORY_DONE
+{"label": "stock-odm", "fs": "erofs", "files": 21, "links": 0, "dirs": 3, "imageSha256": "04e813b1d73327cd8cc888f92485145b3a5c1bb0cfb25e0ba78d3df8c88a0653"}
+INVENTORY_DONE
+{"label": "stock-system", "fs": "erofs", "files": 3027, "links": 307, "dirs": 258, "imageSha256": "6f9e5caf39d9e71ae42a1c8aa36f9de82294aa47b628c5c07c87645d549b8772"}
+{"label": "stock-system_ext", "fs": "erofs", "files": 2004, "links": 10, "dirs": 248, "imageSha256": "0199e9958dc571eae478b5790167e4b67f5a76d926581d5b2a9456c8019b6e51"}
+{"label": "stock-product", "fs": "erofs", "files": 1236, "links": 0, "dirs": 499, "imageSha256": "db2aadf4cfe5afa9c5430690646301921165d6b1778ed005c1af1ed4ae2fc7a1"}
+INVENTORY_DONE
+=== qk 2026-12-07T14:35:13+07:00
+{
+ "result": "FAIL",
+ "fails": 3,
+ "namedException": 1,
+ "kiOnlyHashes": 1587,
+ "origin": {
+  "system": {
+   "source": 3035,
+   "legit-other": 815,
+   "project": 3
+  },
+  "system_ext": {
+   "source": 2625,
+   "legit-other": 0,
+   "project": 5
+  },
+  "product": {
+   "source": 1622,
+   "legit-other": 1,
+   "project": 17
+  },
+  "mi_ext": {
+   "source": 171,
+   "legit-other": 0,
+   "project": 1
+  },
+  "vendor": {
+   "source": 3625,
+   "legit-other": 1,
+   "project": 6
+  },
+  "odm": {
+   "source": 21,
+   "legit-other": 0,
+   "project": 0
+  }
+ }
+}
+FAIL system_ext etc/vintf/manifest.xml ['system_ext:etc/vintf/manifest.xml']
+FAIL product etc/displayconfig/display_id_4630946736638489729.xml ['product:etc/displayconfig/display_id_4630946736638489729.xml']
+FAIL product pangu/system/app/XMNfcNci/XMNfcNci.apk ['product:pangu/system/app/XMNfcNci/XMNfcNci.apk']
+EXCEPTION product priv-app/MiuiCamera/MiuiCamera.apk
+Q4_GATES_DONE

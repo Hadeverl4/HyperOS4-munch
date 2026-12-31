@@ -1,0 +1,78 @@
+{
+ "status": "DIAGNOSTIC_ONLY_CROSS_VERSION",
+ "matrixKernel": "5.10.107",
+ "requirements": 267,
+ "satisfied": 253,
+ "notSatisfied": [
+  {
+   "key": "CONFIG_ANDROID_PARANOID_NETWORK",
+   "want": "n",
+   "have": "y"
+  },
+  {
+   "key": "CONFIG_AS_IS_LLVM",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_HIDRAW",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_HID_PLAYSTATION",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_LD_IS_LLD",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_NET_ACT_BPF",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_NET_ACT_POLICE",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_NET_CLS_MATCHALL",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_NET_SCH_TBF",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_PLAYSTATION_FF",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_RD_LZ4",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_SONY_FF",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_TRACE_GPU_MEM",
+   "want": "y",
+   "have": "n"
+  },
+  {
+   "key": "CONFIG_XFRM_MIGRATE",
+   "want": "y",
+   "have": "n"
+  }
+ ]
+}

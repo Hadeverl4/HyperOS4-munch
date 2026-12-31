@@ -1,0 +1,32 @@
+{
+  "apexArchiveSources": {
+    "munch-stock": {
+      "source": "/ref/stock-system_ext-full/apex/com.android.vndk.v30.apex",
+      "bytes": 114446336,
+      "sha256": "11f1adb99e5eb4b5d0f2956bfd7917fb1d82dec695f3c73e794e40db3ed8ae1e"
+    },
+    "kiproject": {
+      "source": "/ref/com.android.vndk.v30.apex",
+      "bytes": 114737152,
+      "sha256": "acc061023e1db91fe870a3fbbdfbaffe165557508a8962eaf8155b8f23c7e0f7"
+    }
+  },
+  "extracted": {
+    "munch-stock/apex_payload.img": {
+      "bytes": 114360320,
+      "sha256": "8948745de8d27cae3fbdf23f6185ae4b6aec680b6a6febf2a2f0eaba1ab59b9e"
+    },
+    "munch-stock/apex_pubkey": {
+      "bytes": 1032,
+      "sha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57"
+    },
+    "kiproject/apex_payload.img": {
+      "bytes": 114651136,
+      "sha256": "11c7af15bb45ee63ace1ff2bc37ec569b3bd67b8a46728630795a200ceefb3ae"
+    },
+    "kiproject/apex_pubkey": {
+      "bytes": 1032,
+      "sha256": "d6d8ad13076fc78a2f74d2f5ea8f121dbbcdaab10b76dc220b9b335429ffbf57"
+    }
+  }
+}

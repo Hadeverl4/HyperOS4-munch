@@ -1,0 +1,38 @@
+CMD: checkvintf --check-compat --dirmap /system:/p/system --dirmap /vendor:/p/vendor --dirmap /odm:/p/odm --dirmap /product:/p/product --dirmap /system_ext:/p/system_ext --dirmap /apex:/tmp/empty/apex --kernel 4.19.157:/kernel/config --property ro.product.first_api_level=31
+TOOL_SHA256: a4a99b7101727cdd3455f8f67d47955915996982e7ba15d5b50ce8272cc4fefe
+===== STDERR (errors/warnings) =====
+ERROR: files are incompatible: Framework manifest and device compatibility matrix are incompatible: Vndk version 30 is not supported. Supported versions in framework manifest are: [ 34]: Success
+===== STDOUT =====
+[INFO] "4.19.157" is not a mainline kernel.
+[INFO] Successfully parsed "4.19.157"
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] getFrameworkHalManifest: Reading VINTF information.
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] getDeviceHalManifest: Reading VINTF information.
+[INFO] Sysprop ro.boot.product.vendor.sku is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop ro.boot.product.hardware.sku is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] getDeviceHalManifest: Successfully processed VINTF information
+[INFO] getFrameworkHalManifest: Successfully processed VINTF information
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] fetched kernel level from RuntimeInfo ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] getFrameworkCompatibilityMatrix: Reading VINTF information.
+[INFO] getFrameworkCompatibilityMatrix: Successfully processed VINTF information
+[INFO] getDeviceCompatibilityMatrix: Reading VINTF information.
+[INFO] getDeviceCompatibilityMatrix: Successfully processed VINTF information
+[INFO] fetched kernel version 4.19.157
+[INFO] read kernel configs from /kernel/config
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+[INFO] Sysprop apex.all.ready is missing, default to ''
+INCOMPATIBLE
+INFO_FETCH_LINES_OMITTED=136
+EXIT=65

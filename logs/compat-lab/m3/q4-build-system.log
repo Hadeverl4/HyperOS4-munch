@@ -1,0 +1,18 @@
+{
+ "name": "system-v2-gl",
+ "sourceBytes": 912646144,
+ "outputBytes": 912646144,
+ "inodesBefore": 4486,
+ "inodesAfter": 4486,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              f18bd630-c101-5bcb-b6f6-55f99b5d4d0d"
+ ]
+}
+OK system-v2-gl
+EXIT 0

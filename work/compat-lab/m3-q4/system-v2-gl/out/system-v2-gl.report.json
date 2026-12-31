@@ -1,0 +1,44 @@
+{
+ "name": "system-v2-gl",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "tool": "q3-build-vendor.py",
+ "source": "/img/system.img",
+ "sourceSha256": "14f2a5ae71c72d22f90f8fdb04ebef33c957800e3b0d23f62a426dd34c7ff3a2",
+ "sourceBytes": 912646144,
+ "outputBytes": 912646144,
+ "outputSha256": "e91d16335345762b230cf7cb85626cde234060e20178897f977a413588fbe0f8",
+ "inodesBefore": 4486,
+ "inodesAfter": 4486,
+ "inodeCountOk": true,
+ "changes": [
+  {
+   "kind": "file",
+   "path": "system/etc/selinux/mapping/30.0.cil",
+   "replaced": true,
+   "labelFrom": "system/etc/selinux/mapping/30.0.cil",
+   "selinux": "u:object_r:sepolicy_file:s0",
+   "sha256": "39b6d14f3d566e929eaabb6d896a2b2124b21c332b1729f4011f4d587f58b60b"
+  },
+  {
+   "kind": "file",
+   "path": "system/etc/selinux/mapping/30.0.compat.cil",
+   "replaced": true,
+   "labelFrom": "system/etc/selinux/mapping/30.0.compat.cil",
+   "selinux": "u:object_r:sepolicy_file:s0",
+   "sha256": "617318140021e584a7dae1e0bcfd46b6dc4dab9f9e325889d6f2ac1a37f61032"
+  }
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "removedStillPresent": [],
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              f18bd630-c101-5bcb-b6f6-55f99b5d4d0d"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U f18bd630-c101-5bcb-b6f6-55f99b5d4d0d -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

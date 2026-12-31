@@ -1,0 +1,52 @@
+{
+ "name": "system_ext-v2-gl",
+ "status": "PC_TEST_IMAGE_NOT_FOR_FLASHING",
+ "tool": "q3-build-vendor.py",
+ "source": "/img/system_ext.img",
+ "sourceSha256": "d5d4cdb0d9782cfdf0d8c562a8003b1bec1233ea287e586e93e89e6e66d79e10",
+ "sourceBytes": 769851392,
+ "outputBytes": 769851392,
+ "outputSha256": "2bfeb88c940f12810d466a9d89ce7053d8c43c97609640e2f85b36e00740a2d0",
+ "inodesBefore": 3167,
+ "inodesAfter": 3167,
+ "inodeCountOk": true,
+ "changes": [
+  {
+   "kind": "file",
+   "path": "etc/selinux/mapping/30.0.cil",
+   "replaced": true,
+   "labelFrom": "etc/selinux/mapping/30.0.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "939c5f231ec70ce0a366566644508af658068a3028310029fc048da7035405b2"
+  },
+  {
+   "kind": "file",
+   "path": "etc/selinux/mapping/30.0.compat.cil",
+   "replaced": true,
+   "labelFrom": "etc/selinux/mapping/30.0.compat.cil",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "97ce346d81e05859d70c550075808293e346dfd67c0edfe7874e4a274fbb512c"
+  },
+  {
+   "kind": "file",
+   "path": "etc/vintf/manifest.xml",
+   "replaced": true,
+   "labelFrom": "etc/vintf/manifest.xml",
+   "selinux": "u:object_r:system_file:s0",
+   "sha256": "30f929772c421a965fa9100ee5d5c1c724f9539fcd5500bc0279f36c67c0ab27"
+  }
+ ],
+ "removed": [],
+ "unexpectedDifferences": [],
+ "unexpectedDifferenceCount": 0,
+ "removedStillPresent": [],
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7e755919-221a-5e68-95f3-78a357c59ed8"
+ ],
+ "mkfs": "mkfs.erofs -zlz4hc -b4096 -T 1230768000 -U 7e755919-221a-5e68-95f3-78a357c59ed8 -E ^xattr-name-filter",
+ "mkfsVersion": "mkfs.erofs (erofs-utils) 1.9.4"
+}

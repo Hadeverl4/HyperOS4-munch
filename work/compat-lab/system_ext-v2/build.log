@@ -1,0 +1,17 @@
+{
+ "name": "system_ext",
+ "sourceBytes": 854237184,
+ "outputBytes": 853843968,
+ "inodesBefore": 3701,
+ "inodesAfter": 3695,
+ "unexpectedDifferenceCount": 0,
+ "overlayNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              56461a5b-8557-5abe-b684-429992ba57b4"
+ ]
+}
+OK system_ext
+EXIT=0

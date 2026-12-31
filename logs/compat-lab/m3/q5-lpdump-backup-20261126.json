@@ -1,0 +1,204 @@
+{
+ "image": "work/m3-backup/2026-11-26/super.img",
+ "slot": 0,
+ "geometry": {
+  "metadataMaxSize": 65536,
+  "metadataSlotCount": 3,
+  "logicalBlockSize": 4096,
+  "checksumOk": true
+ },
+ "header": {
+  "version": "10.0",
+  "headerSize": 128,
+  "flags": 0,
+  "headerChecksumOk": true,
+  "tablesChecksumOk": true
+ },
+ "blockDevices": [
+  {
+   "firstLogicalSector": 2048,
+   "alignment": 8192,
+   "alignmentOffset": 0,
+   "size": 9126805504,
+   "name": "super",
+   "flags": 0
+  }
+ ],
+ "groups": [
+  {
+   "name": "default",
+   "flags": 0,
+   "maximumSize": 0,
+   "usedBytes": 0
+  },
+  {
+   "name": "qti_dynamic_partitions_a",
+   "flags": 0,
+   "maximumSize": 9124708352,
+   "usedBytes": 6355726336
+  },
+  {
+   "name": "qti_dynamic_partitions_b",
+   "flags": 0,
+   "maximumSize": 9124708352,
+   "usedBytes": 0
+  }
+ ],
+ "partitions": [
+  {
+   "name": "mi_ext_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 168828928,
+   "extents": [
+    {
+     "sectors": 329744,
+     "startSector": 2048,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "mi_ext_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  },
+  {
+   "name": "odm_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 57344,
+   "extents": [
+    {
+     "sectors": 112,
+     "startSector": 1288192,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "odm_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  },
+  {
+   "name": "product_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 3242008576,
+   "extents": [
+    {
+     "sectors": 5824368,
+     "startSector": 1290240,
+     "type": 0
+    },
+    {
+     "sectors": 507680,
+     "startSector": 634112,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "product_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  },
+  {
+   "name": "system_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 975257600,
+   "extents": [
+    {
+     "sectors": 1734224,
+     "startSector": 7114752,
+     "type": 0
+    },
+    {
+     "sectors": 138688,
+     "startSector": 331792,
+     "type": 0
+    },
+    {
+     "sectors": 560,
+     "startSector": 633552,
+     "type": 0
+    },
+    {
+     "sectors": 31328,
+     "startSector": 1141792,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "system_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  },
+  {
+   "name": "system_ext_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 856018944,
+   "extents": [
+    {
+     "sectors": 1504800,
+     "startSector": 8849408,
+     "type": 0
+    },
+    {
+     "sectors": 162864,
+     "startSector": 470480,
+     "type": 0
+    },
+    {
+     "sectors": 4048,
+     "startSector": 13408848,
+     "type": 0
+    },
+    {
+     "sectors": 200,
+     "startSector": 633344,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "system_ext_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  },
+  {
+   "name": "vendor_a",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_a",
+   "bytes": 1113554944,
+   "extents": [
+    {
+     "sectors": 2174912,
+     "startSector": 10354688,
+     "type": 0
+    }
+   ]
+  },
+  {
+   "name": "vendor_b",
+   "attributes": 0,
+   "group": "qti_dynamic_partitions_b",
+   "bytes": 0,
+   "extents": []
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "inputs": {
+  "old": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/stock-upper/system/etc/selinux/mapping/30.0.compat.cil",
+   "1175e95bee74172cee330fffd8b341a641cfb3dd7229bc618649e87d220b58d9"
+  ],
+  "bridge": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system/etc/selinux/mapping/34.0.cil",
+   "d7bc36a0ac232eea5cd0e671e29a31e15c395d1a6c239494e9f5ed0323f705fd"
+  ],
+  "policy": [
+   [
+    "D:/HyperOS4-munch/work/compat-lab/m4-gates/sel/plat/plat_sepolicy.cil",
+    "8be91bf28cbefad3fc4bf556f5baa6de3d027a8cd86247b9317411b056b1e6df"
+   ]
+  ],
+  "also31": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system/etc/selinux/mapping/31.0.cil",
+   "09cc851b7559965eab108b4631e4e63c3852863952283a7b1eccf2bbf0312674"
+  ],
+  "compat31": [
+   "D:/HyperOS4-munch/work/compat-lab/m3-q3/donor-upper/system/etc/selinux/mapping/31.0.compat.cil",
+   "e9cb98cfe6ef780dec5ebb158886844e3bb2fd7dd5a8aaebe0e0b9b3f9d1dc9c"
+  ]
+ },
+ "addedFrom31": {},
+ "definedTypesInA17Policy": 3693,
+ "bridgeEntries": 1355,
+ "bridgeStubs": 16,
+ "membersMappedThroughBridge": 0,
+ "membersRenamedOrSplit": {},
+ "membersKeptDefined": 0,
+ "membersDropped": {},
+ "oldStubsDropped": [],
+ "oldStubsKept": [],
+ "stubsAddedFromBridge": [],
+ "typeattributeDropped": [],
+ "setsEmptied": [],
+ "otherStatements": 6,
+ "addedFromCompat31": [
+  "(allow domain ashmem_libcutils_device (chr_file (open)))",
+  "(type vendor_qvr_hidraw_device)",
+  "(typeattributeset dev_type (vendor_qvr_hidraw_device))",
+  "(allow system_server vendor_qvr_hidraw_device (dir (open getattr read search ioctl lock watch watch_reads)))",
+  "(allow system_server vendor_qvr_hidraw_device (chr_file (getattr open read ioctl lock map watch watch_reads append write)))"
+ ],
+ "bridgeMembersUndefined": [],
+ "output": [
+  "D:/HyperOS4-munch/work/compat-lab/m3-q3/sel/map_sys/30.0.compat.cil",
+  "617318140021e584a7dae1e0bcfd46b6dc4dab9f9e325889d6f2ac1a37f61032",
+  12
+ ],
+ "membersDroppedCount": 0
+}

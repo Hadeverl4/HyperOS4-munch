@@ -1,0 +1,70 @@
+{
+ "status": "PC_LAB_BOOT_SET_V3_NOT_FLASHED",
+ "kiProjectComponents": 0,
+ "kernel": {
+  "dir": "work/compat-lab/kernel-build-v6",
+  "release": "4.19.325-cip136-st20-perf",
+  "image_sha256": "cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6"
+ },
+ "files": {
+  "boot.img": {
+   "bytes": 74338304,
+   "sha256": "2fef618d8f40b2261280b429b42c7d83de9354c76f6224f72335069eb7e260c7",
+   "source": "stock header v3 + stock ramdisk + own kernel",
+   "ramdisk_sha256": "32d413ed1eb88a8e202bc763be8e8fcbcf59d1eb4caa540b127e77d47d74817e",
+   "kernel_sha256": "cc134fb2471c2fa1d5a4667ba786133e79dcf3906427bd7dea844ae1c56bc0f6",
+   "os_version": 570425770,
+   "os_version_decoded": "17.0.0 patch 2026-10",
+   "stock_os_version": "13.0.0 patch 2025-03",
+   "cmdline": "",
+   "partition_bytes": 201326592
+  },
+  "vendor_boot.img": {
+   "bytes": 1433600,
+   "sha256": "952ad67d9fe9025043a92ca009e7e9a4c08454a81f2a3f9db0163ab35f8fdc8d",
+   "source": "stock header v3 + own fstab transform nofbe + own kernel DTBs",
+   "fstab_lines_changed": 14,
+   "fstab_sha256": "0629c5c14d5363dcf8a83fa4d4556db4be83184a4b33d7acafc15be59473dce2",
+   "vendor_ramdisk_sha256": "52de22e33c0f6c50145b71b3839ff7caaac9e05816a5f07ccd2ceaebca1b1cb8",
+   "dtb_sha256": "dc0dabd0671edb7a5e5b5db494f2471e1ba547255323c9afd9f3599ebe9ba5fd",
+   "dtb_files": [
+    "kona-v2.1.dtb",
+    "kona-v2.dtb",
+    "kona.dtb"
+   ],
+   "partition_bytes": 100663296
+  },
+  "vendor_boot-fbe.img": {
+   "bytes": 1433600,
+   "sha256": "ed4afeab582f44646c8453bc781d60e6af63ca6ea996fd4c1a1d93509f4b095f",
+   "source": "stock header v3 + own fstab transform fbe + own kernel DTBs",
+   "fstab_lines_changed": 12,
+   "fstab_sha256": "334735481e140dfe08be0fa67513152b65f993021e93374695b282a190ba1643",
+   "vendor_ramdisk_sha256": "bb2ff7278e54db42aa716518154a826b6fe771e9adf2d8450fc22a7003fb52fb",
+   "dtb_sha256": "dc0dabd0671edb7a5e5b5db494f2471e1ba547255323c9afd9f3599ebe9ba5fd",
+   "dtb_files": [
+    "kona-v2.1.dtb",
+    "kona-v2.dtb",
+    "kona.dtb"
+   ],
+   "partition_bytes": 100663296
+  },
+  "dtbo.img": {
+   "bytes": 33554432,
+   "sha256": "69634ba4cd8c47a7ade2ad22d70c36a173a8e2bf7e6746c0d5960765fc6e9bf0",
+   "source": "stock OS1.0.15.0 dtbo.img byte for byte",
+   "partition_bytes": 33554432
+  },
+  "vbmeta.img": {
+   "bytes": 4096,
+   "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33",
+   "source": "avbtool make_vbmeta_image --flags 3 (NONE)"
+  },
+  "vbmeta_system.img": {
+   "bytes": 4096,
+   "sha256": "8f70c5b73592e5797c4fedf0d847550151d18f40810222dcec0a8e3209a6be33",
+   "source": "avbtool make_vbmeta_image --flags 3 (NONE)"
+  }
+ }
+}
+BOOTLAB_V3_BUILT

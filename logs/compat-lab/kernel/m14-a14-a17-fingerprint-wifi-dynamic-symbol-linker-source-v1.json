@@ -1,0 +1,358 @@
+{
+  "status": "M14_ORIGINAL_A14_VS_DONOR_A17_ELF_DYNAMIC_SYMBOL_AND_LINKER_SOURCE_TRIAGE_NOT_RUNTIME",
+  "sourceM13ReportSha256": "fce204c7767adbea0a3d437ea406adb0ea33bff90dac6c94dddd7071595d441b",
+  "sourceM12OriginalVendorSha256": "8c2e52e2fe2aee06b252ae822b23ff2b7bc5b0a525c74cf0a29d9fb0a26f10d2",
+  "sources": [
+    {
+      "id": "stockA14WifiIface",
+      "path": "work/compat-lab/stock-system-full/system/lib64/libwifi-system-iface.so",
+      "sha256": "29aa3c84ca1d18e619e4150fbfb4eb6782f2f26df82edc68b4124b769d00e2c0",
+      "bytes": 19568,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 39,
+      "exportedCount": 11,
+      "importedCount": 27
+    },
+    {
+      "id": "stockA14FingerprintExtension",
+      "path": "work/compat-lab/stock-system_ext-full/lib64/vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+      "sha256": "2c22a44a19769c2029742b9ab36ff7d7b99ccb622e2a4f882d870b44f21ee4e1",
+      "bytes": 79032,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 223,
+      "exportedCount": 78,
+      "importedCount": 144
+    },
+    {
+      "id": "donorA17FingerprintExtension",
+      "path": "work/compat-lab/donor-system_ext-full/lib64/vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+      "sha256": "d9605eeaeea9228c8213574715d2b0ec1b39c9921a9f3a3cf67ec4152583963c",
+      "bytes": 102144,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 207,
+      "exportedCount": 67,
+      "importedCount": 139
+    },
+    {
+      "id": "originalFingerprintService",
+      "path": "work/compat-lab/m13-stock-hal-elf/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-service",
+      "sha256": "860ed40302d6149f80bda8027910617491cbce81c7c622b899e5e5042564cc55",
+      "bytes": 35016,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 85,
+      "exportedCount": 2,
+      "importedCount": 82
+    },
+    {
+      "id": "originalWifiService",
+      "path": "work/compat-lab/m13-stock-hal-elf/vendor/bin/hw/android.hardware.wifi@1.0-service",
+      "sha256": "0000bf5683fbab08558468875fd87ed3b89a73de834c8c5b0688219c51cf9024",
+      "bytes": 463576,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 344,
+      "exportedCount": 16,
+      "importedCount": 327
+    },
+    {
+      "id": "originalVendorWifiHal",
+      "path": "work/compat-lab/m13-stock-hal-elf/vendor/lib64/libwifi-hal.so",
+      "sha256": "7e1a24ee767fffb549280e5766bca1a491d0898fb10350e5da718ddb870efd7c",
+      "bytes": 460800,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 703,
+      "exportedCount": 565,
+      "importedCount": 137
+    },
+    {
+      "id": "originalVendorWifiHalQcom",
+      "path": "work/compat-lab/m13-stock-hal-elf/vendor/lib64/libwifi-hal-qcom.so",
+      "sha256": "d42f46166b445c39da8dd86189eb291cf33917161a8c06bc28c510e087288530",
+      "bytes": 450648,
+      "architecture": "ELF64_AARCH64",
+      "dynamicSymbolEntryCount": 670,
+      "exportedCount": 545,
+      "importedCount": 124
+    }
+  ],
+  "fingerprintExtension": {
+    "stockSoname": "vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+    "donorSoname": "vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+    "stockA14Exported": 78,
+    "donorA17Exported": 67,
+    "commonExports": 67,
+    "stockOnlyExports": [
+      "_ZN7android8hardware7details13castInterfaceIN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprintENS_4hidl4base4V1_05IBaseENS7_21BpHwXiaomiFingerprintEEENS0_6ReturnINS_2spIT_EEEENSF_IT0_EEPKcb",
+      "_ZN7android8hardware7details18getServiceInternalIN6vendor6xiaomi8hardware20fingerprintextension4V1_021BpHwXiaomiFingerprintENS7_18IXiaomiFingerprintEvvEENS_2spIT0_EERKNSt3__112basic_stringIcNSD_11char_traitsIcEENSD_9allocatorIcEEEEbb",
+      "_ZNSt3__113__tree_removeIPNS_16__tree_node_baseIPvEEEEvT_S5_",
+      "_ZNSt3__127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_4hidl4base4V1_05IBaseEEEPvEEEEENS_19__map_value_compareIS7_SJ_NS_4lessIS7_EELb1EEENS5_ISJ_EEE12__find_equalIS7_EERPNS_16__tree_node_baseISG_EERPNS_15__tree_end_nodeIST_EERKT_",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_4hidl4base4V1_05IBaseEEEPvEEEEENS_19__map_value_compareIS7_SJ_NS_4lessIS7_EELb1EEENS5_ISJ_EEE4findIS7_EENS_15__tree_iteratorISJ_PNS_11__tree_nodeISJ_SG_EElEERKT_",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_4hidl4base4V1_05IBaseEEEPvEEEEENS_19__map_value_compareIS7_SJ_NS_4lessIS7_EELb1EEENS5_ISJ_EEE5eraseENS_21__tree_const_iteratorISJ_PNS_11__tree_nodeISJ_SG_EElEE",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_8hardware7IBinderEEEPvEEEEENS_19__map_value_compareIS7_SH_NS_4lessIS7_EELb1EEENS5_ISH_EEE12__find_equalIS7_EERPNS_16__tree_node_baseISE_EERPNS_15__tree_end_nodeISR_EERKT_",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_8hardware7IBinderEEEPvEEEEENS_19__map_value_compareIS7_SH_NS_4lessIS7_EELb1EEENS5_ISH_EEE4findIS7_EENS_15__tree_iteratorISH_PNS_11__tree_nodeISH_SE_EElEERKT_",
+      "_ZNSt3__16__treeINS_12__value_typeINS_12basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_8functionIFN7android2spINS9_8hardware7IBinderEEEPvEEEEENS_19__map_value_compareIS7_SH_NS_4lessIS7_EELb1EEENS5_ISH_EEE5eraseENS_21__tree_const_iteratorISH_PNS_11__tree_nodeISH_SE_EElEE",
+      "_ZNSt3__16vectorIN7android2spINS1_8hardware27hidl_binder_death_recipientEEENS_9allocatorIS5_EEE21__push_back_slow_pathIS5_EEvOT_"
+    ],
+    "donorOnlyExports": [],
+    "originalFingerprintServiceUndefinedSymbolsExportedByStockExtension": [
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint11linkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEEm",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint12getDebugInfoENSt3__18functionIFvRKN7android4hidl4base4V1_09DebugInfoEEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint12getHashChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_10hidl_arrayIhLm32EJEEEEEEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint13unlinkToDeathERKN7android2spINS5_8hardware20hidl_death_recipientEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint14interfaceChainENSt3__18functionIFvRKN7android8hardware8hidl_vecINS8_11hidl_stringEEEEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint17registerAsServiceERKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint19interfaceDescriptorENSt3__18functionIFvRKN7android8hardware11hidl_stringEEEE",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint21notifySyspropsChangedEv",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint21setHALInstrumentationEv",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint4pingEv",
+      "_ZN6vendor6xiaomi8hardware20fingerprintextension4V1_018IXiaomiFingerprint5debugERKN7android8hardware11hidl_handleERKNS6_8hidl_vecINS6_11hidl_stringEEE"
+    ],
+    "thoseOriginalServiceImportsMissingFromExaminedDonorExtensionExports": [],
+    "matchingMangledSymbolsNotCxxAbiOrVtableEquivalence": true
+  },
+  "wifiSystemIface": {
+    "sourcePath": "work/compat-lab/stock-system-full/system/lib64/libwifi-system-iface.so",
+    "sourceSha256": "29aa3c84ca1d18e619e4150fbfb4eb6782f2f26df82edc68b4124b769d00e2c0",
+    "sourceElf64Arm": true,
+    "directDtNeeded": [
+      "libbase.so",
+      "libc++.so",
+      "libc.so",
+      "libm.so",
+      "libdl.so"
+    ],
+    "sourceSoname": "libwifi-system-iface.so",
+    "stockExportedSymbolCount": 11,
+    "originalImportSymbolMatches": [
+      {
+        "requestor": "originalWifiService",
+        "originalSourceWifiInterfaceExportSymbolImportMatches": [
+          "_ZTVN7android11wifi_system13InterfaceToolE"
+        ]
+      },
+      {
+        "requestor": "originalVendorWifiHal",
+        "originalSourceWifiInterfaceExportSymbolImportMatches": []
+      },
+      {
+        "requestor": "originalVendorWifiHalQcom",
+        "originalSourceWifiInterfaceExportSymbolImportMatches": []
+      }
+    ],
+    "sourceNameAbsentFromExaminedDonorA17SystemAndSystemExtLib64": true,
+    "missingFilenameDoesNotEstablishFullDonorAPEXVendorOrAndroidNamespaceAbsence": true
+  },
+  "stagedLibraryFilePresence": [
+    {
+      "name": "libwifi-system-iface.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": true,
+          "lib32": false
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "vendor.xiaomi.hardware.fingerprintextension@1.0.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "stockA14SystemExt": {
+          "lib64": true,
+          "lib32": true
+        },
+        "donorA17System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17SystemExt": {
+          "lib64": true,
+          "lib32": true
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "libQSEEComAPI.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "libgf_hal.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "libion.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "libhwbinder.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    },
+    {
+      "name": "libhidltransport.so",
+      "stagedVisible": {
+        "stockA14System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "stockA14SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17System": {
+          "lib64": true,
+          "lib32": true
+        },
+        "donorA17SystemExt": {
+          "lib64": false,
+          "lib32": false
+        },
+        "donorA17Runtime": {
+          "lib64": false,
+          "lib32": false
+        }
+      },
+      "actualAndroidNamespaceResolverNotExecuted": true
+    }
+  ],
+  "linkerConfigSources": [
+    {
+      "id": "stockA14LinkerConfig",
+      "file": "work/compat-lab/stock-system-full/system/etc/linker.config.pb",
+      "sha": "84d4528c4b1d496a797288c763931a7f74bf8357492b08a7c7b3c846c56455e7",
+      "bytes": 1213,
+      "protobufSemanticsParsed": false
+    },
+    {
+      "id": "donorA17LinkerConfig",
+      "file": "work/compat-lab/donor-system-full/system/etc/linker.config.pb",
+      "sha": "0cb3b9fe157fc5fdba0873420d4304a20ff95302d95f86449e3d8001c67c6b35",
+      "bytes": 1240,
+      "protobufSemanticsParsed": false
+    }
+  ],
+  "linkerConfigShaDiffer": true,
+  "originalA14DynamicLinkerConfigSemanticDiffAnalyzed": false,
+  "donorA17LinkerNamespaceRuntimeResolutionProven": false,
+  "originalFingerprintHalRegistrationProven": false,
+  "originalWifiHalRegistrationProven": false,
+  "originalDeviceSelectedSensorOrQcaFirmwareProven": false,
+  "sourceAbiExportedSymbolComparisonOnly": true,
+  "noProprietaryElfExecuted": true,
+  "noPrivatePersistRead": true,
+  "noSourceRomImagesChanged": true,
+  "deviceTouched": false,
+  "notFlashable": true,
+  "releaseDecision": "NO_GO_M14_FINGERPRINT_EXTENSION_EXPORTS_AND_WIFI_IFACE_A17_LINKER_NAMESPACE_UNVERIFIED"
+}

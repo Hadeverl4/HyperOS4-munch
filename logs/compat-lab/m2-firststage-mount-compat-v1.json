@@ -1,0 +1,106 @@
+{
+  "status": "READ_ONLY_FIRST_STAGE_FSTAB_INCOMPATIBLE_NO_TRANSPLANT",
+  "sourceStockFstabPath": "logs/vintf/unpacked/munch-vendor/etc/fstab.qcom",
+  "sourceStockFstabSha256": "c132ed1cdfbbe72f0ccbce9fd29ac0ef039e410c09bbcfeb27a64f6f413a4cff",
+  "sourceDonorVendorBootSha256": "c2b4129e36d4ae6a2b45d31a6f23fa580c2a052d7175216cf06963ed03ded309",
+  "sourceDonorV4FstabSha256": "391d51430df0cb45a916e5508ebed51fade8b13d9674d7d04ee438031b382f1b",
+  "stockFirstStageRows": 13,
+  "donorFirstStageExcerptRows": 22,
+  "stockFirstStageMounts": [
+    "/metadata",
+    "/mnt/vendor/mi_ext",
+    "/odm",
+    "/product",
+    "/system",
+    "/system_ext",
+    "/vendor"
+  ],
+  "donorFirstStageMounts": [
+    "/boot",
+    "/dtbo",
+    "/init_boot",
+    "/metadata",
+    "/mnt/vendor/mi_ext",
+    "/odm",
+    "/product",
+    "/recovery",
+    "/system",
+    "/system_dlkm",
+    "/system_ext",
+    "/vendor",
+    "/vendor_boot",
+    "/vendor_dlkm"
+  ],
+  "commonMounts": [
+    "/metadata",
+    "/mnt/vendor/mi_ext",
+    "/odm",
+    "/product",
+    "/system",
+    "/system_ext",
+    "/vendor"
+  ],
+  "donorOnlyMounts": [
+    "/boot",
+    "/dtbo",
+    "/init_boot",
+    "/recovery",
+    "/system_dlkm",
+    "/vendor_boot",
+    "/vendor_dlkm"
+  ],
+  "stockOnlyMounts": [],
+  "commonMountAVBPolicyDifferences": [
+    {
+      "mount": "/odm",
+      "stockAVB": [
+        "avb"
+      ],
+      "donorAVB": [
+        "avb=vbmeta"
+      ],
+      "avbPoliciesDiffer": true,
+      "stockFs": [
+        "erofs",
+        "ext4"
+      ],
+      "donorFs": [
+        "erofs",
+        "ext4"
+      ]
+    },
+    {
+      "mount": "/vendor",
+      "stockAVB": [
+        "avb"
+      ],
+      "donorAVB": [
+        "avb=vbmeta"
+      ],
+      "avbPoliciesDiffer": true,
+      "stockFs": [
+        "erofs",
+        "ext4"
+      ],
+      "donorFs": [
+        "erofs",
+        "ext4"
+      ]
+    }
+  ],
+  "donorSpecificPartitionNamesNotEvidenceForMunch": [
+    "/init_boot",
+    "/vendor_dlkm",
+    "/system_dlkm"
+  ],
+  "notes": [
+    "Stock package/super layouts do not establish that donor-specific /init_boot, /vendor_dlkm, /system_dlkm can be mounted on munch; physical partition absence NOT proven",
+    "Donor fstab also uses vendor/odm AVB assignments unlike stock; any switch requires compatible signed vbmeta descriptors, not a text-only mount patch",
+    "K40S vendor_boot v3 already includes its own first_stage_ramdisk/fstab.qcom and stock vendor/etc/fstab.qcom",
+    "Do not copy Xiaomi 17 pudding hardware fstab, vendor_boot DTB, or AVB key paths into munch",
+    "First-stage mount stages and kernel/SELinux runtime remain UNKNOWN"
+  ],
+  "noRamdiskOrFstabModified": true,
+  "notFlashable": true,
+  "deviceTested": false
+}

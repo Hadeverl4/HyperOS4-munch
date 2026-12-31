@@ -1,0 +1,525 @@
+{
+  "status": "BLOCKED_NOT_FLASHABLE",
+  "target": "munch vendor FCM5 with pudding Android17 framework (offline diagnostic only)",
+  "change": "Add separate <vendor-ndk><version>30</version></vendor-ndk> element to experimental system_ext framework manifest, preserving existing 34. Original donor and KI reference unchanged.",
+  "originalManifestSha256": "14bf5e9ace4504695d6fe0067547d8ea7f51be335cdda37316641ff7083def9b",
+  "modifiedManifestSha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5",
+  "referenceManifestSha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5",
+  "files": [
+    {
+      "path": "system/etc/vintf/compatibility_matrix.202404.xml",
+      "bytes": 59688,
+      "sha256": "9373d231207920dec970ecaac611817af723313e94c32bbf54cf0c5715645b2a",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.202404.xml"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.202504.xml",
+      "bytes": 60855,
+      "sha256": "a21eba5d7ccf35458f3ca2e8205ea0be5105c4206537b4c95eb32ec4ca10d3c8",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.202504.xml"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.202604.xml",
+      "bytes": 23109,
+      "sha256": "500741b818c61d0c71b65515ff99b98d7939620fbb961d8845929be49cc5393f",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.202604.xml"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.7.xml",
+      "bytes": 103894,
+      "sha256": "e268a08dd96b5d1198a4c4948d7f3a9c96727cc4395a8bb3a1da4707530826ff",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.7.xml"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.8.xml",
+      "bytes": 100397,
+      "sha256": "d33b5d56e3d630bc9416427f3296db1cdbf457e840e939f63fb7bde85e692259",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.8.xml"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.device.xml",
+      "bytes": 107093,
+      "sha256": "0e55fd48a7dccf1a63dfd4979d96237a85fcc8fc0a91c0de54f1939bfe77f94d",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/compatibility_matrix.device.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.frameworks.stats-service.xml",
+      "bytes": 302,
+      "sha256": "0a8c3597585cf9af2c7bdbb63307fe8b166eb353a1f61e29441d4a44c83ebacc",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.frameworks.stats-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.system.keystore2-service.xml",
+      "bytes": 305,
+      "sha256": "297270541e7c2d576df080fca26b0208fcc5be095a971cda7a2c15ccc52b3430",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.system.keystore2-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.system.mieed-service.xml",
+      "bytes": 250,
+      "sha256": "3f150bbd7c50a00ad59e21febcaaf4754ddefd9811b7900b068cebaea2e204e7",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.system.mieed-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.system.net.netd-service.xml",
+      "bytes": 256,
+      "sha256": "341b514fec4eba4685925ac4e6734bae6061f2a4f9d0254b88ae39ee004f218f",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.system.net.netd-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.system.suspend-service.xml",
+      "bytes": 292,
+      "sha256": "7eff4e114e33d1275dd99b0c1a5c91a04ef6f2ba84a7d1af32ad3635735371cb",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.system.suspend-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/android.system.vold-service.xml",
+      "bytes": 241,
+      "sha256": "a211b21a679093c11afde045b54113268af6135edfa0d70ecb806a93e5fddd93",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/android.system.vold-service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/app_launcher_service.xml",
+      "bytes": 271,
+      "sha256": "188994fa0b1cfb8265d04c097da26b2fd5853300bf2827ec7e6f5456915c0d02",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/app_launcher_service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml",
+      "bytes": 549,
+      "sha256": "997a729b5836499a0d4e6387a6019916070264fcf85645035e3b426b7a344d56",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/manifest_media_c2_software.xml",
+      "bytes": 545,
+      "sha256": "efef93595686a610c379538578a5f42b70e27717d8d2ae3a9a4c47fb408a6cec",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/manifest_media_c2_software.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.devicestate.xml",
+      "bytes": 300,
+      "sha256": "cc09de50d211dfc2e707ffc9148c85bb854f350c212b94ab8fb0972d254ad898",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/manifest_services_android.frameworks.devicestate.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.location.xml",
+      "bytes": 329,
+      "sha256": "fd47c69a3f5298243fcfc21ff33dbf6cc24a68cd28eb219ddf75c3123323ece9",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/manifest_services_android.frameworks.location.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest/manifest_services_android.frameworks.vibrator.xml",
+      "bytes": 298,
+      "sha256": "7cb3d23f37270e284f3979bb8c39316e4b3d58518cfd337d3fe5dd4718fdae85",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest/manifest_services_android.frameworks.vibrator.xml"
+    },
+    {
+      "path": "system/etc/vintf/manifest.xml",
+      "bytes": 2158,
+      "sha256": "b9a2ee3ab7e2edcf3dc20737336cb838e7aa2a401f842e36d3a6402fecd0e433",
+      "from": "logs/vintf/unpacked/pudding-system/system/etc/vintf/manifest.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml",
+      "bytes": 350,
+      "sha256": "b0444198fcfedc428719034c6fcb926a66fa00e866ce5b857c1e2a0de47751f4",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/android.hidl.allocator@1.0-service.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/manifest_hypsys_system.xml",
+      "bytes": 355,
+      "sha256": "0a340d63e498f47acd83187c367e8491a5d7bc84d4adec42d197b31eb8bb98fc",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/manifest_hypsys_system.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml",
+      "bytes": 468,
+      "sha256": "77cfd4787e87a394fa178cb343b47954b42289a23bc7aa2bf5591cc94f64260d",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast_aidl.xml",
+      "bytes": 347,
+      "sha256": "2753999b5d500f0362544ee07021cb7ac2b44901a9528cf71507dd9bbfe07873",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/vendor.qti.hardware.sigma_miracast_aidl.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/vendor.qti.hardware.systemhelperaidl.xml",
+      "bytes": 444,
+      "sha256": "d33cb0b6c0f208eb30f633dd61691e24f1bbda26dcd874bf8bdf5f1e0c2a31ae",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/vendor.qti.hardware.systemhelperaidl.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/vendor.qti.qccsyshal_aidl-service.xml",
+      "bytes": 308,
+      "sha256": "05251536915bb7727df26541eda2a75b6a5c3e147c373afad622e1b3024a81de",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/vendor.qti.qccsyshal_aidl-service.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml",
+      "bytes": 298,
+      "sha256": "f85d88ae972197fae6796a899baaf2572bc899e179d628d6ffac9cb5675e6127",
+      "from": "logs/vintf/unpacked/pudding-system_ext/etc/vintf/manifest/vendor.qti.qesdsys.service.xml"
+    },
+    {
+      "path": "system_ext/etc/vintf/manifest.xml",
+      "bytes": 690,
+      "sha256": "6a3c3aac1c168f604707afad366cc2999fd73e1b2c69737d0e787ab4d421b4d5",
+      "from": "V2 manifest + KiProject reference VNDK30 declaration (offline test only)"
+    },
+    {
+      "path": "product/etc/vintf/compatibility_matrix.xml",
+      "bytes": 405,
+      "sha256": "d28566e663605590cdb192f17c525ea39e79e5a28078946838c4e22046e6252c",
+      "from": "logs/vintf/unpacked/pudding-product/etc/vintf/compatibility_matrix.xml"
+    },
+    {
+      "path": "product/etc/vintf/manifest/vendor.qti.qvirt-service.xml",
+      "bytes": 319,
+      "sha256": "c6c3a1e1c491453e5b86d63b9d51a99aee85ef6270a6076031a034a6d97f30fa",
+      "from": "logs/vintf/unpacked/pudding-product/etc/vintf/manifest/vendor.qti.qvirt-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/compatibility_matrix.xml",
+      "bytes": 2785,
+      "sha256": "d88230363c875e51bb686e9213d17db24094fb73f3841a65becb37d77dee61cc",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/compatibility_matrix.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.atrace@1.0-service.xml",
+      "bytes": 323,
+      "sha256": "49e4a804e77b653064e7cb8fc5dc6c6b4aeea2ae4a2a62dab0ff52e0c463ee01",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.atrace@1.0-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml",
+      "bytes": 348,
+      "sha256": "473cf370500637de575dc89fbac74e4942d969717a0a72cb5adaa3511bdba693",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.biometrics.fingerprint@2.1-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml",
+      "bytes": 221,
+      "sha256": "d42cd4d5e3448ebe865ca20824031d411c7ea9a0600949454959894444c74a90",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml",
+      "bytes": 323,
+      "sha256": "9357fb5a7b17fe81638ec82f79d06007bb35c19016e676104fa55449b5f0f0d2",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.dumpstate@1.1-service.xiaomi.xml",
+      "bytes": 329,
+      "sha256": "388b9e7b24adf678fccf59dacc79b948093688bc34c40124c2563c2c3809747d",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.dumpstate@1.1-service.xiaomi.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.gnss@2.1-service-qti.xml",
+      "bytes": 1779,
+      "sha256": "b12c00daff67f15983eaf9952d0ded199b2868ad1b9fb512fcab5f6bf813773d",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.gnss@2.1-service-qti.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml",
+      "bytes": 2226,
+      "sha256": "00105bbff83fa177fff8c10776678fddcf99179464d866bd688a1bf61ee563b4",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.graphics.mapper-impl-qti-display.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.health@2.1.xml",
+      "bytes": 218,
+      "sha256": "d79a8058bf0dd9d4cf7bf65f6ef2f47c3fd9452e641ebc746465d619aabb509c",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.health@2.1.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.lights-qti.xml",
+      "bytes": 171,
+      "sha256": "570ac710477a2e70c8c983e4eea18ddd398907af0502ac95557f4293e9f85cc9",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.lights-qti.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti-hta.xml",
+      "bytes": 361,
+      "sha256": "7f64773bee106cd0fd1e7328490376951f3d95eb35bb2876a1da4eca598f8695",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti-hta.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti.xml",
+      "bytes": 460,
+      "sha256": "1fe231b6b3fd8ec56d0d4063ec9e547be4248da930b9c471212ff9cc9f4afc99",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.neuralnetworks@1.3-service-qti.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml",
+      "bytes": 1844,
+      "sha256": "963119de0310765a376a61ec01854f70c6daa91bff75f0d6eaedc6e4b7f2a8b3",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.thermal@2.0-service.qti.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.usb@1.2-service.xml",
+      "bytes": 1878,
+      "sha256": "7f0bd8f15ad0f216869ae1de9c86893c67cd2ebbb6f8392bf0619afd755c5755",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.usb@1.2-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml",
+      "bytes": 606,
+      "sha256": "0987df34924f250448248c527127b2bb654e251a02e624156ef17b8a1158ad86",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.wifi.hostapd.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml",
+      "bytes": 313,
+      "sha256": "5b785b5e6f63baab071ca757ec3e5bf0ee7a877186c17e2b36ce5bc63112756e",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/android.hardware.wifi@1.0-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/c2_manifest_vendor.xml",
+      "bytes": 1926,
+      "sha256": "f91b889f1dee3d7740862fae4632df0e9e553fea8ba11b23d6ae86f97e088f29",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/c2_manifest_vendor.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest.xml",
+      "bytes": 618,
+      "sha256": "44eb838887d1bb904a0270bb80592691e0dcb01cea920012e681eb62bfb55b47",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.clearkey.xml",
+      "bytes": 945,
+      "sha256": "4b9a9214df27df7f546dcd7b27efac3803f8d172548671c8d94903ef1d804aef",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.clearkey.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml",
+      "bytes": 945,
+      "sha256": "61cee1f6a061cf5348ca82f5326bd09cedda6bf2eea016c9ad3374f2cd03df7a",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_fpc.xml",
+      "bytes": 2371,
+      "sha256": "2fc4a86c55c53cce45058b234164babe08d4a17693530b473095f4ba2a9563c8",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_fpc.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.dolby.hardware.dms.xml",
+      "bytes": 316,
+      "sha256": "9f83f02d98e92b4818e0cf5f223e9a8fd83c576756d5ac6fdc4e6badf0ec7892",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.dolby.hardware.dms.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.rongcard.hardware.eid.xml",
+      "bytes": 1849,
+      "sha256": "eec154c48026356a909cf63dee55c84e9c1630d20c02fd3f45f0816a228a300c",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.rongcard.hardware.eid.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.antdtx.xml",
+      "bytes": 1856,
+      "sha256": "e424d6a85e6f749f8ff61b056eb9432235648d42e447dcea2e601b8716b46e15",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.antdtx.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml",
+      "bytes": 1854,
+      "sha256": "45259bc6ec5b86a2f78055bca9f6735b512e461e7aa84fd0b2d1a9e4c7fda343",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mfidoca.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.midevauth@ucar.xml",
+      "bytes": 1860,
+      "sha256": "b8b890c9dbb0432bbeee68ab9f557eda3e44253298a125b932f7c920b9e17a30",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.midevauth@ucar.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml",
+      "bytes": 1854,
+      "sha256": "f56f457cd6ce24f24ded6b5557aaa02c3006dba497a9deca280019ecc3b36d46",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mlipay.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml",
+      "bytes": 1856,
+      "sha256": "976366fcd3f56df32ac5430a52f3c41fa2c8457ac0e6a745f637629ee47033a9",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.mtdservice.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.otrpagent@2.0.xml",
+      "bytes": 1885,
+      "sha256": "049263445c33a36bfb262b136cf0565dadd515efd0ff605a186d8156728ba183",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.otrpagent@2.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml",
+      "bytes": 1859,
+      "sha256": "aef5af99620a76ff1e134f4db776e3ce85639b537472005f316f1f0cef6662be",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.tidaservice.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml",
+      "bytes": 1855,
+      "sha256": "ed9f56830965353c71378e68ec5044bcfc9265e470095a869358cbb62e12ce34",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/manifest_vendor.xiaomi.hardware.vsimapp.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/mi-misight.xml",
+      "bytes": 376,
+      "sha256": "c458fb374cd1657e0c577a549eb5eeb3cd4ab5bc55af40ea6b3c935b078961ab",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/mi-misight.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/mrm.xml",
+      "bytes": 267,
+      "sha256": "77f575f3024475c53f4d0747cc022f8dd6be6c62fbdbe6a96104542d5e2306de",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/mrm.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/power.xml",
+      "bytes": 1687,
+      "sha256": "541769636e0fe848700a472da66eddaffdfd00de06aab236827edbb334ca8bc3",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/power.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml",
+      "bytes": 690,
+      "sha256": "a2febcc396f453bdabfe60f8adc9b0bc89b110845b3bd4b0c582ce35054a5f4e",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.qti.gnss@4.0-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml",
+      "bytes": 2203,
+      "sha256": "7a916b6ca645ff92e2f1df462ae44e8e7316ffe339d384cbfc352a8e395ae3f5",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.qti.hardware.display.allocator-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml",
+      "bytes": 2953,
+      "sha256": "944b74f6eba32f03cf63d5e3b956dc3f270bce4244b6babf441816c7e3b286b9",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.qti.hardware.display.composer-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.limits@1.0-service.xml",
+      "bytes": 457,
+      "sha256": "b7a7ec9cd9064450d650372f5c9a8f58ffe658190a613621c93fadbd69d63c70",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.qti.hardware.limits@1.0-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.qti.hardware.servicetracker@1.2-service.xml",
+      "bytes": 472,
+      "sha256": "f57b12f5747dc5ba00186e1254dabebd071561c72ce3ae866cf8f9ce0ef901e0",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.qti.hardware.servicetracker@1.2-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.cit.bluetooth@1.0_manifest.xml",
+      "bytes": 331,
+      "sha256": "c432201e9c8115d544934c2bff08b9c2ad7c1fb181c34b0109dae0b54994db7f",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.cit.bluetooth@1.0_manifest.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.cit.wifi@1.0_manifest.xml",
+      "bytes": 321,
+      "sha256": "4ebce8e33deeb5e52c56cc734c8c79b8f9ba5411ece5c3f3f0e300f7e557666c",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.cit.wifi@1.0_manifest.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml",
+      "bytes": 361,
+      "sha256": "6917fc87232c03ee17949ac056807c8debbc9fc7e232275b512ff60e0f5a34d2",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.micharge@1.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mimd@1.0-service.xml",
+      "bytes": 319,
+      "sha256": "b0fb8d5f10fe6dd6a78920e2a4f15cd0c90faf92fd160ea5a3369a4d06d2cc17",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mimd@1.0-service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mioob@1.0.xml",
+      "bytes": 267,
+      "sha256": "0328fdd7efd077cbff5e762de65f430bd05c14b0b3469859fb1738f888859a56",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.mioob@1.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.miperf@1.0.xml",
+      "bytes": 1848,
+      "sha256": "49fd86f85f1ff00aff0cf25b3d12919956ded7aa8a51af39b0747a486c1f9e99",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.miperf@1.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml",
+      "bytes": 1845,
+      "sha256": "602a8cfdc94b35daef282f36849223d6e23e88d5391d7af2f03debd66fcea2c4",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@1.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml",
+      "bytes": 1845,
+      "sha256": "08cb47e46714816eb8b3aac650b651e8c39e12c4dcaa709b10f79b337f684ab4",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@2.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml",
+      "bytes": 1845,
+      "sha256": "7a3c8ba2914cf7e10c6af6382586b1ec6f7354d18d6821ee4a42dcf95fe23478",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@3.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml",
+      "bytes": 1845,
+      "sha256": "d12c17f64453f3f5ac00aedd57658135def706d7c05b664b83054ffed96ebdcd",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.misys@4.0.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml",
+      "bytes": 1718,
+      "sha256": "24d49bdb7721de21a8e0204d290da6464798af149f51d47b22b80669e561ad7e",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.hardware.vibratorfeature.service.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest/vendor.xiaomi.sensor.communicate@1.0_manifest.xml",
+      "bytes": 337,
+      "sha256": "f208db0b5d02980f8ef62836ed6092a993660c9ab547a894dd744722f43cd893",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest/vendor.xiaomi.sensor.communicate@1.0_manifest.xml"
+    },
+    {
+      "path": "vendor/etc/vintf/manifest.xml",
+      "bytes": 24433,
+      "sha256": "3db75079dfc166c4fcf8c8ad6ca1e8d17d54963fd47551b023b081f2c673546f",
+      "from": "logs/vintf/unpacked/munch-vendor/etc/vintf/manifest.xml"
+    },
+    {
+      "path": "system/build.prop",
+      "bytes": 12881,
+      "sha256": "81c309e01d952d3d5ca191960d9236d733deaec92f3de3f01d50825bb4b61abd",
+      "from": "logs/vintf/unpacked/pudding-system/system/build.prop"
+    },
+    {
+      "path": "vendor/build.prop",
+      "bytes": 26689,
+      "sha256": "443a15f80e5a3ccd650140fadf53943dff046cc8f2c4a1134a00f7a90794be94",
+      "from": "logs/vintf/unpacked/munch-vendor/build.prop"
+    },
+    {
+      "path": "system/etc/vintf/compatibility_matrix.5.xml",
+      "bytes": 124662,
+      "sha256": "cd77d0b6e1168e5ac0c9c24aa957e94c0bb7e9bba71c20de14b8b09e2aca8ded",
+      "from": "logs/vintf/unpacked/munch-system/system/etc/vintf/compatibility_matrix.5.xml"
+    }
+  ],
+  "filesCount": 84,
+  "gates": {
+    "vndk30Declaration": "PASS_FILE_ONLY",
+    "vndk30ApexSignature": "PASS_CRYPTOGRAPHIC_ONLY",
+    "hostCheckvintf": "NOT_RUN",
+    "android17ApexTrust": "UNKNOWN",
+    "schedulerserviceRuntime": "UNKNOWN",
+    "strictSelinuxNeverallow": "FAIL",
+    "flashable": false
+  },
+  "note": "DO NOT copy this manifest into ROM image or flash; libvintf and Android17 platform trust, HAL runtime, SELinux, linker must be tested first."
+}

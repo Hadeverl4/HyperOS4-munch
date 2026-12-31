@@ -1,0 +1,18 @@
+{
+ "name": "system_ext-v2-gl",
+ "sourceBytes": 769851392,
+ "outputBytes": 769851392,
+ "inodesBefore": 3167,
+ "inodesAfter": 3167,
+ "inodeCountOk": true,
+ "unexpectedDifferenceCount": 0,
+ "changesNotApplied": [],
+ "features": [
+  "Filesystem blocksize:                         4096",
+  "Filesystem compatible features:               sb_csum mtime",
+  "Filesystem incompatible features:             lz4_0padding",
+  "Filesystem UUID:                              7e755919-221a-5e68-95f3-78a357c59ed8"
+ ]
+}
+OK system_ext-v2-gl
+EXIT 0

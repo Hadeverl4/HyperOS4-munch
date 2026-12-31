@@ -1,0 +1,16 @@
+{
+  "status": "VERIFIED_RESEARCH_ONLY",
+  "target": "china",
+  "device": "pudding",
+  "build": "OS3.0.319.0.WPCCNXM",
+  "android": 16,
+  "origin": "Official Xiaomi China OTA",
+  "url": "https://cdnorg.d.miui.com/OS3.0.319.0.WPCCNXM/pudding-ota_full-OS3.0.319.0.WPCCNXM-user-16.0-95932c9372.zip",
+  "file": "pudding-ota_full-OS3.0.319.0.WPCCNXM-user-16.0-95932c9372.zip",
+  "size": 8076213155,
+  "algorithm": "md5",
+  "expected": "95932c93728a7c883375278e52dc9402",
+  "actual": "95932c93728a7c883375278e52dc9402",
+  "partialFilesUntrusted": true,
+  "noFlashOrROMImageModification": true
+}

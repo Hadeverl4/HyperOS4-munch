@@ -1,0 +1,1116 @@
+{
+ "status": "M17_COMBINED_HIDL_CLIENT_EVIDENCE_SOURCE_ONLY_NOT_RUNTIME",
+ "sources": {
+  "descriptorScan": "m17-donor-hidl-client-evidence-v2.json",
+  "nativeSonameSupplement": "m17-native-soname-consumers-v1.json"
+ },
+ "summary": {
+  "aosp:NATIVE_SONAME_CONSUMER": 5,
+  "aosp:JAVA_OR_NATIVE_DESCRIPTOR_CLIENT": 28,
+  "aosp:NO_CLIENT_EVIDENCE": 3,
+  "vendorExt:NO_CLIENT_EVIDENCE": 37,
+  "vendorExt:NATIVE_SONAME_CONSUMER": 11,
+  "vendorExt:JAVA_OR_NATIVE_DESCRIPTOR_CLIENT": 29
+ },
+ "noClientEvidence": [
+  "android.hardware.dumpstate",
+  "android.hardware.ir",
+  "android.hardware.memtrack",
+  "com.fingerprints.extension",
+  "com.qualcomm.qti.bluetooth_audio",
+  "vendor.display.postproc",
+  "vendor.dolby.hardware.dms",
+  "vendor.nxp.hardware.nfc",
+  "vendor.qti.esepowermanager",
+  "vendor.qti.gnss",
+  "vendor.qti.hardware.audiohalext",
+  "vendor.qti.hardware.bluetooth_sar",
+  "vendor.qti.hardware.btconfigstore",
+  "vendor.qti.hardware.cacert",
+  "vendor.qti.hardware.camera.postproc",
+  "vendor.qti.hardware.capabilityconfigstore",
+  "vendor.qti.hardware.data.connection",
+  "vendor.qti.hardware.data.iwlan",
+  "vendor.qti.hardware.data.latency",
+  "vendor.qti.hardware.display.allocator",
+  "vendor.qti.hardware.display.mapper",
+  "vendor.qti.hardware.dsp",
+  "vendor.qti.hardware.factory",
+  "vendor.qti.hardware.radio.ims",
+  "vendor.qti.hardware.radio.internal.deviceinfo",
+  "vendor.qti.hardware.radio.lpa",
+  "vendor.qti.hardware.radio.qtiradio",
+  "vendor.qti.hardware.sensorscalibrate",
+  "vendor.qti.hardware.soter",
+  "vendor.qti.hardware.tui_comm",
+  "vendor.qti.hardware.vpp",
+  "vendor.qti.hardware.wifi.wifilearner",
+  "vendor.rongcard.hardware.eid",
+  "vendor.xiaomi.hardware.antdtx",
+  "vendor.xiaomi.hardware.citsensorservice",
+  "vendor.xiaomi.hardware.citvendorservice",
+  "vendor.xiaomi.hardware.mimd",
+  "vendor.xiaomi.hardware.miperf",
+  "vendor.xiaomi.hardware.mlipay",
+  "vendor.xiaomi.hardware.otrpagent"
+ ],
+ "rows": [
+  {
+   "pkg": "android.hardware.atrace",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.audio",
+   "versions": [
+    "6.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.audio.effect",
+   "versions": [
+    "6.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.biometrics.fingerprint",
+   "versions": [
+    "2.1"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.bluetooth",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so",
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.bluetooth.audio",
+   "versions": [
+    "2.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+   ]
+  },
+  {
+   "pkg": "android.hardware.boot",
+   "versions": [
+    "1.1"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.camera.provider",
+   "versions": [
+    "2.4"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/bin/cameraserver",
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.cas",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.media.capex!/lib64/extractors/libmpeg2extractor.so",
+    "system/framework/framework.jar!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.drm",
+   "versions": [
+    "1.3"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.dumpstate",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.gatekeeper",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.gnss",
+   "versions": [
+    "1.0",
+    "1.1",
+    "2.1"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/framework.jar!classes2.dex",
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.graphics.allocator",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.graphics.composer",
+   "versions": [
+    "2.4"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.graphics.mapper",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.health",
+   "versions": [
+    "2.1"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex",
+    "system/framework/services.jar!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.ir",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.keymaster",
+   "versions": [
+    "4.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.media.c2",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.media.omx",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.memtrack",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "android.hardware.neuralnetworks",
+   "versions": [
+    "1.3"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.neuralnetworks.capex!/lib/libneuralnetworks.so",
+    "system/apex/com.android.neuralnetworks.capex!/lib64/libneuralnetworks.so"
+   ]
+  },
+  {
+   "pkg": "android.hardware.nfc",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/pangu/system/app/Nfc_st/Nfc_st.apk!lib/arm64-v8a/libstnfc_nci_jni.so"
+   ]
+  },
+  {
+   "pkg": "android.hardware.radio",
+   "versions": [
+    "1.2",
+    "1.5"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/framework/extphonelib-product.jar!classes.dex",
+    "system/apex/com.android.bt.apex!/app/Bluetooth@CP2A.260605.016/Bluetooth.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.radio.config",
+   "versions": [
+    "1.1"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/telephony-common.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.secure_element",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/app/SecureElement/SecureElement.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.sensors",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.soundtrigger",
+   "versions": [
+    "2.3"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.tetheroffload.config",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.tetheroffload.control",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.tethering.capex!/priv-app/TetheringNext@CP2A.260605.016/TetheringNext.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.thermal",
+   "versions": [
+    "1.0",
+    "2.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/framework.jar!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.usb",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex",
+    "system/framework/services.jar!classes3.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.wifi",
+   "versions": [
+    "1.4"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.wifi.hostapd",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "android.hardware.wifi.supplicant",
+   "versions": [
+    "1.3"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "com.fingerprints.extension",
+   "versions": [
+    "3.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "com.qualcomm.qti.bluetooth_audio",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "com.qualcomm.qti.dpm.api",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.display.color",
+   "versions": [
+    "1.5"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/app/QColor/QColor.apk!classes.dex",
+    "system_ext/app/colorservice/colorservice.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.display.config",
+   "versions": [
+    "2.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.display.postproc",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.dolby.hardware.dms",
+   "versions": [
+    "2.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.nxp.hardware.nfc",
+   "versions": [
+    "2.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.data.factory",
+   "versions": [
+    "2.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/priv-app/TeleService/TeleService.apk!classes.dex",
+    "system/priv-app/TeleService/TeleService.apk!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.esepowermanager",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.gnss",
+   "versions": [
+    "1.2",
+    "2.1",
+    "3.0",
+    "4.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.alarm",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/app/PowerOffAlarm/PowerOffAlarm.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.audiohalext",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.bluetooth_audio",
+   "versions": [
+    "2.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.bt.apex!/lib64/libbluetooth_jni.so"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.bluetooth_sar",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.btconfigstore",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.cacert",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.camera.postproc",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.capabilityconfigstore",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.data.connection",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.data.iwlan",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.data.latency",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.display.allocator",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.display.composer",
+   "versions": [
+    "3.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.display.mapper",
+   "versions": [
+    "3.0",
+    "4.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.dsp",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.factory",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.iop",
+   "versions": [
+    "2.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.limits",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.perf",
+   "versions": [
+    "2.2"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.qccvndhal",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.qseecom",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.qteeconnector",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.am",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/priv-app/QtiTelephony/QtiTelephony.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.ims",
+   "versions": [
+    "1.7"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.internal.deviceinfo",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.lpa",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.qcrilhook",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/hyper-telephony-common-ext.jar!classes.dex",
+    "system_ext/framework/qti-telephony-common.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.qtiradio",
+   "versions": [
+    "1.0",
+    "2.4"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.uim",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/framework/uimservicelibrary.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.uim_remote_client",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/uimremoteclient/uimremoteclient.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.radio.uim_remote_server",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/uimremoteserver/uimremoteserver.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.sensorscalibrate",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.servicetracker",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/miui-services.jar!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.soter",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.tui_comm",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.vpp",
+   "versions": [
+    "1.3"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.wifi.hostapd",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.wifi.supplicant",
+   "versions": [
+    "2.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/apex/com.android.wifi.capex!/javalib/service-wifi.jar!classes.dex",
+    "system_ext/priv-app/QtiWifiService/QtiWifiService.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.hardware.wifi.wifilearner",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.hardware.wifidisplaysession",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.imsrtpservice",
+   "versions": [
+    "3.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/lib/lib-imsvt.so",
+    "system_ext/lib64/lib-imsvt.so"
+   ]
+  },
+  {
+   "pkg": "vendor.qti.qspmhal",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NATIVE_SONAME_CONSUMER",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.qti.sla.service",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/NetworkBoost.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.rongcard.hardware.eid",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.cit.bluetooth",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.cit.wifi",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.antdtx",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.citsensorservice",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.citvendorservice",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.displayfeature",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex",
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.fingerprintextension",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system/framework/services.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.fx.tunnel",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/miui-framework.jar!classes.dex",
+    "system_ext/framework/miui-services.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.mfidoca",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/FidoAuthen2/FidoAuthen2.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.micharge",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.midevauth",
+   "versions": [
+    "2.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/MiDevAuthService/MiDevAuthService.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.mimd",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.mioob",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.miperf",
+   "versions": [
+    "1.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.misys",
+   "versions": [
+    "1.0",
+    "2.0",
+    "3.0",
+    "4.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/CameraTools_beta/CameraTools_beta.apk!classes.dex",
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.mlipay",
+   "versions": [
+    "1.1"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.mtdservice",
+   "versions": [
+    "1.3"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+    "product/app/MIUICloudService/MIUICloudService.apk!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.otrpagent",
+   "versions": [
+    "2.0"
+   ],
+   "final": "NO_CLIENT_EVIDENCE",
+   "sample": []
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.tidaservice",
+   "versions": [
+    "1.2"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/PaymentService/PaymentService.apk!classes3.dex",
+    "product/app/split-XiaomiServiceFrameworkCN/pay-master.apk!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.touchfeature",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "system_ext/app/PowerKeeper/PowerKeeper.apk!classes.dex",
+    "system_ext/framework/miui-framework.jar!classes.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.hardware.vsimapp",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/data-app/MIUIVirtualSim/MIUIVirtualSim.apk!classes2.dex"
+   ]
+  },
+  {
+   "pkg": "vendor.xiaomi.sensor.communicate",
+   "versions": [
+    "1.0"
+   ],
+   "final": "JAVA_OR_NATIVE_DESCRIPTOR_CLIENT",
+   "sample": [
+    "product/app/DeviceInfoQR/DeviceInfoQR.apk!classes.dex",
+    "product/app/MiuiCit/MiuiCit.apk!classes.dex"
+   ]
+  }
+ ]
+}

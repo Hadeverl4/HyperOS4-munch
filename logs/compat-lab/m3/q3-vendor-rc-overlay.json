@@ -1,0 +1,58 @@
+{
+ "etc/init/exfat.rc": {
+  "linesCommented": [
+   2
+  ],
+  "sourceSha256": "03dd228d8973528c69889f77334533657c34c22aee8535a2b1866a4250071827",
+  "outputSha256": "7d2861a96b6fa391fb981cb0f0ddf188bbbe1f2b3ff21665edeede2c72a093f4"
+ },
+ "etc/init/init.fpc1540_ko.rc": {
+  "linesCommented": [
+   2
+  ],
+  "sourceSha256": "dafa63152b351df996d0e0392bc48340f613223bf5faff86be9051c5f03bc399",
+  "outputSha256": "6154f3c55b045d58249602ec2f06f97603cc5fe55b679958c6be99f3f695f679"
+ },
+ "etc/init/init.gf_spi_ko.rc": {
+  "linesCommented": [
+   2
+  ],
+  "sourceSha256": "1862f07726529833abec2493d98c2ca41d4e7d4c757d06ffcef0fde4d05509ce",
+  "outputSha256": "9d04b716bf466f4f680b881fe91033ceddc2c1a44095091b031ab61d54a03ac0"
+ },
+ "etc/init/netmgrd.rc": {
+  "linesCommented": [
+   16,
+   17,
+   18,
+   19,
+   48,
+   49,
+   52,
+   53,
+   56,
+   57,
+   60,
+   61,
+   64,
+   65,
+   68,
+   69,
+   72,
+   73,
+   76,
+   77
+  ],
+  "sourceSha256": "568143f3edf386dda7a13503cea2df6cc03904cfa798e14dfab5487aa8e6403b",
+  "outputSha256": "b7719d8715cadfc3075c467a65de6597d00430ea0858c27192b7a5657c1e0651"
+ },
+ "etc/init/hw/init.target.rc": {
+  "linesCommented": [
+   38,
+   159,
+   188
+  ],
+  "sourceSha256": "ac20b451eb8e91ded30da321055e4ac5d2d40c12744e64d4c30ca97a19bf49d3",
+  "outputSha256": "ef7cc0c38ce15afe35e85b80435d360dd0d0d9450489ad543876dd05ec8d0a56"
+ }
+}

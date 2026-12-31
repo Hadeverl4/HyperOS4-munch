@@ -1,0 +1,68 @@
+{
+  "variant": "v5",
+  "status": "SIZE_BUDGET_ONLY_NO_SUPER_IMAGE_BUILT",
+  "group": "qti_dynamic_partitions_a",
+  "groupMaximumBytes": 9122611200,
+  "superDeviceBytes": 9126805504,
+  "usableAfterMetadataBytes": 9125756928,
+  "alignmentBytes": 1048576,
+  "partitions": [
+    {
+      "name": "system_a",
+      "file": "work/compat-lab/test-images-v1/out/system.img",
+      "what": "rebuilt donor system + overlay",
+      "bytes": 958926848,
+      "stockBytes": 700727296,
+      "deltaBytes": 258199552
+    },
+    {
+      "name": "system_ext_a",
+      "file": "work/compat-lab/test-images-v1/out/system_ext.img",
+      "what": "rebuilt donor system_ext + overlay",
+      "bytes": 854237184,
+      "stockBytes": 574943232,
+      "deltaBytes": 279293952
+    },
+    {
+      "name": "product_a",
+      "file": "work/compat-lab/globalization-v5/out/product.img",
+      "what": "product: PC-only product v5, v4 + Google-signed Gboard (not flashable)",
+      "bytes": 4481449984,
+      "stockBytes": 4161789952,
+      "deltaBytes": 319660032
+    },
+    {
+      "name": "mi_ext_a",
+      "file": "work/compat-lab/test-images-v2/out/mi_ext.img",
+      "what": "mi_ext: PC-only product v5, v4 + Google-signed Gboard (not flashable)",
+      "bytes": 168828928,
+      "stockBytes": 163840,
+      "deltaBytes": 168665088
+    },
+    {
+      "name": "vendor_a",
+      "file": "work/munch/partitions/vendor_a.img",
+      "what": "stock munch vendor, unmodified",
+      "bytes": 1127686144,
+      "stockBytes": 1127686144,
+      "deltaBytes": 0
+    },
+    {
+      "name": "odm_a",
+      "file": "work/munch/partitions/odm_a.img",
+      "what": "stock munch odm, unmodified",
+      "bytes": 134217728,
+      "stockBytes": 134217728,
+      "deltaBytes": 0
+    }
+  ],
+  "totalBytes": 7725346816,
+  "totalAlignedBytes": 7728005120,
+  "freeInGroupBytes": 1394606080,
+  "fits": true,
+  "notes": [
+    "Slot b partitions stay empty (as in the stock fastboot image).",
+    "munch vendor fstab already declares mi_ext as a logical partition mounted at /mnt/vendor/mi_ext.",
+    "system/system_ext/product are listed with avb=vbmeta_system in the munch fstab: modified images do not match the stock vbmeta chain; AVB handling is undecided and nothing here is signed."
+  ]
+}

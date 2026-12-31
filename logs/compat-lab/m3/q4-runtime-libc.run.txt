@@ -1,0 +1,12 @@
+{
+ "gate": "PASS",
+ "libc64_exports_cn": 1474,
+ "libc64_exports_gl": 1474,
+ "only_in_cn": [],
+ "only_in_gl": [],
+ "apex_manifest_equal": true,
+ "build_id_note": [
+  "Build ID: 48c4b18304acf519b26457ccbc3d435f",
+  "Build ID: 48c4b18304acf519b26457ccbc3d435f"
+ ]
+}

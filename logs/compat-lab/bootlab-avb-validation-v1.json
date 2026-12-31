@@ -1,0 +1,27 @@
+{
+  "status": "STOCK_AVB_AUTHENTIC_LAB_BOOT_MISMATCH_NOT_FLASHABLE",
+  "sourceOriginalBootSize": 134217728,
+  "originalBootSha256": "07fda2c3c9f6429cdfb74bf21a8f60534c2504f2425a53456fa6a93ffae02f53",
+  "stockVbmetaFlags": 0,
+  "stockVbmetaBootDescriptorImageSize": 69308416,
+  "originalStockBootSaltedDigestExpected": "360f95d9f4c02b14b95600cbfd34891c60babf1cef964eeafd6dab1d467eacf3",
+  "originalStockBootSaltedDigestActual": "360f95d9f4c02b14b95600cbfd34891c60babf1cef964eeafd6dab1d467eacf3",
+  "originalStockBootDescriptorMatches": true,
+  "stockAvbBootSalt": "0271b44ac4a872f006c1f15c67378ff7e14a104c773549a4077e41fd1573acf5",
+  "trialBootBytes": 72216576,
+  "trialBootSha256": "eefb1bc57fdedf1a8eff17d1065ccf4157eb1ff2baf00523d18fc512a5cbe204",
+  "trialBootSameLengthSaltedDigest": "3f9469398b569b59374d2ddb4e2b4d0900524e6b8cf518c85e3aef9e9715f1a0",
+  "trialBootEntireLengthSaltedDigest": "93990ed7b9c306b4db7e054cf6d7f4417c1ba0d6c909f582d912b03424b26c5e",
+  "originalVbmetaWouldAuthenticateTrialBoot": false,
+  "stockOEMAVBSigningKeyAvailable": false,
+  "noVerificationDisablingPerformed": true,
+  "noKeysOrVbmetaWritten": true,
+  "notFlashable": true,
+  "phoneModified": false,
+  "conclusions": [
+    "Stock vbmeta boot descriptor SHA256(salt||boot_image_data) validated against real untouched original image",
+    "New PC-only boot payload has changed length and digest; cannot be trusted by stock vbmeta flags=0",
+    "No OEM private key was extracted or forged; no AVB disable flag changed",
+    "Even with a trusted image, original Android14 ramdisk, 4.19.157 modules, Android17 runtime and DTBO need separate validation"
+  ]
+}
